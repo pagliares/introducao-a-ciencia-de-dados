@@ -1,5 +1,5 @@
 ---
-title: "Aula 01 · Apresentação do programa"
+title: "Aula 01 · Apresentação do Programa de Ensino"
 subtitle: "Seg 01/03/2027 · 21h · Unidade I · Introdução"
 ---
 

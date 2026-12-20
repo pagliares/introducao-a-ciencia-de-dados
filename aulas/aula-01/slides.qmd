@@ -1,5 +1,5 @@
 ---
-title: "Apresentação do programa"
+title: "Apresentação do Programa de Ensino"
 subtitle: "Introdução à Ciência de Dados · Aula 01"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
