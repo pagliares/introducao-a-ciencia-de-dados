@@ -1,14 +1,17 @@
 ---
 title: "Exercícios"
+page-layout: full
+toc: false
+tbl-colwidths: [11, 32, 19, 19, 19]
 ---
 
 São três exercícios individuais, de peso igual, que juntos valem **10% da nota** (ver [Avaliação](../avaliacao.qmd)). Cada um foi dimensionado para **3h20 de trabalho em casa**, o tempo de estudo de uma semana (ver [Estudo em casa](../estudo.qmd)). O exercício fica disponível antes, mas a semana de trabalho é a indicada na tabela.
 
 | Exercício | Tema | Lançamento | Semana de trabalho | Entrega |
 |---|---|:-:|:-:|:-:|
-| [Exercício&nbsp;1](exercicio-01.qmd) | Meu perfil de competências em ciência de dados | Aula 8 (Qui 25/03 · 19h) | Semana 5 (29/03 a 04/04) | Aula 11 (Seg 05/04 · 21h) |
-| [Exercício&nbsp;2](exercicio-02.qmd) | Perguntas à DataSciencester em Python | Aula 17 (Seg 26/04 · 21h) | Semana 9 (26/04 a 02/05) | Aula 19 (Seg 03/05 · 21h) |
-| [Exercício&nbsp;3](exercicio-03.qmd) | Respondendo perguntas sobre uma pequena tabela em Python | Aula 22 (Qui 13/05 · 19h) | Semana 13 (24/05 a 30/05) | Aula 26 (Seg 31/05 · 21h) |
+| [Exercício&nbsp;1](exercicio-01.qmd) | Meu perfil de competências em ciência de dados | Aula&nbsp;8&nbsp;(Qui&nbsp;25/03&nbsp;·&nbsp;19h) | Semana&nbsp;5&nbsp;(29/03&nbsp;a&nbsp;04/04) | Aula&nbsp;11&nbsp;(Seg&nbsp;05/04&nbsp;·&nbsp;21h) |
+| [Exercício&nbsp;2](exercicio-02.qmd) | Perguntas à DataSciencester em Python | Aula&nbsp;17&nbsp;(Seg&nbsp;26/04&nbsp;·&nbsp;21h) | Semana&nbsp;9&nbsp;(26/04&nbsp;a&nbsp;02/05) | Aula&nbsp;19&nbsp;(Seg&nbsp;03/05&nbsp;·&nbsp;21h) |
+| [Exercício&nbsp;3](exercicio-03.qmd) | Respondendo perguntas sobre uma pequena tabela em Python | Aula&nbsp;22&nbsp;(Qui&nbsp;13/05&nbsp;·&nbsp;19h) | Semana&nbsp;13&nbsp;(24/05&nbsp;a&nbsp;30/05) | Aula&nbsp;26&nbsp;(Seg&nbsp;31/05&nbsp;·&nbsp;21h) |
 
 Os exercícios 2 e 3 são feitos no Google Colab, sem instalar nada. A entrega é feita pelo Moodle da disciplina.
 
