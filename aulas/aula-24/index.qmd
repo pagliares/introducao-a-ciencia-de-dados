@@ -27,7 +27,7 @@ Nesta aula não há nada a entregar ao professor.
 |---|:-:|
 | Reunião do grupo para escolher o contexto de aplicação | 1h |
 | Buscar e ler duas ou três fontes sobre o contexto escolhido | 1h30 |
-| Escrever a proposta: tema, pergunta central e fontes | 50 min |
+| Definir com o grupo a pergunta central do seminário e anotar as fontes | 50 min |
 | **Total** | **3h20** |
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

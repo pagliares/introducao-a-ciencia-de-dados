@@ -2,7 +2,7 @@
 title: "Exercícios"
 ---
 
-São três exercícios individuais, que entram na nota junto com as provas e o projeto final (ver [Avaliação](../avaliacao.qmd)). Cada um foi dimensionado para **3h20 de trabalho em casa**, o tempo de estudo de uma semana (ver [Estudo em casa](../estudo.qmd)). O exercício fica disponível antes, mas a semana de trabalho é a indicada na tabela.
+São três exercícios individuais, de peso igual, que juntos valem **10% da nota** (ver [Avaliação](../avaliacao.qmd)). Cada um foi dimensionado para **3h20 de trabalho em casa**, o tempo de estudo de uma semana (ver [Estudo em casa](../estudo.qmd)). O exercício fica disponível antes, mas a semana de trabalho é a indicada na tabela.
 
 | Exercício | Tema | Lançamento | Semana de trabalho | Entrega |
 |---|---|:-:|:-:|:-:|

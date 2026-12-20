@@ -1,6 +1,6 @@
 ---
 title: "Exercício 1 · Meu perfil de competências"
-subtitle: "Individual · lançamento na aula 8 (25/03) · entrega na aula 11 (05/04)"
+subtitle: "Individual · 1/3 de 10% da nota · lançamento na aula 8 (25/03) · entrega na aula 11 (05/04)"
 ---
 
 ::: {.callout-warning}

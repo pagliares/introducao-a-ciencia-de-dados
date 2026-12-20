@@ -131,3 +131,13 @@ Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2
 - Três exercícios individuais, cada um dimensionado para 3h20: perfil de competências (semana 5, entrega na aula 11), DataSciencester em Python (semana 9, entrega na aula 19) e perguntas a uma pequena tabela em Python (semana 13, entrega na aula 26). Substitui a "atividade: meu perfil de competências" da aula 8, que passa a ser o lançamento do exercício 1.
 - O projeto final é o seminário em grupo: lançamento na aula 23, tema e fontes na aula 26, roteiro na aula 28, versão preliminar na aula 30 e apresentações nas aulas 33 e 34.
 - Pesos, Prova Especial e recuperação ainda não definidos.
+
+## 2026-12-20 · Avaliação
+
+**Decidido.** Substitui os pesos "a definir" e as etapas do seminário da entrada "Estudo em casa, exercícios e projeto final".
+
+- Nota final = 0,35 × Prova 1 (aula 20) + 0,35 × Prova 2 (aula 35) + 0,1 × média dos três exercícios individuais + 0,2 × Seminário (aulas 33 e 34).
+- O seminário é uma apresentação em grupo, com no máximo 4 integrantes por grupo.
+- O seminário em grupo é o projeto final e tem **entrega única**: os slides vão pelo Moodle no dia da apresentação. Não há entregas de tema, roteiro ou versão preliminar. As semanas 12, 14, 15 e 17 continuam reservadas para a preparação do grupo.
+- Os três exercícios individuais têm peso igual e somam 10% da nota.
+- Prova Especial e recuperação ainda não definidas.

@@ -4,29 +4,31 @@ title: "Avaliação"
 
 | Componente | Quando | Peso |
 |---|---|:-:|
-| Prova 1 | Aula 20, Qui 06/05 · 19h (conteúdo das aulas 2 a 18) | *a definir* |
-| Prova 2 | Aula 35, Qui 01/07 · 19h (conteúdo das aulas 21 a 32) | *a definir* |
-| Exercícios (três) | Ver [Exercícios](exercicios/index.qmd) | *a definir* |
-| [Projeto final](projeto/index.qmd) em grupo: seminário sobre um contexto de aplicação | Lançado na aula 23 (17/05), apresentado nas aulas 33 e 34 (24/06 e 28/06) | *a definir* |
+| Prova 1 | Aula 20, Qui 06/05 · 19h (conteúdo das aulas 2 a 18) | 35% |
+| Prova 2 | Aula 35, Qui 01/07 · 19h (conteúdo das aulas 21 a 32) | 35% |
+| Exercícios individuais (três, de peso igual) | Ver [Exercícios](exercicios/index.qmd) | 10% |
+| [Projeto final](projeto/index.qmd) em grupo: seminário sobre um contexto de aplicação | Lançado na aula 23 (17/05), apresentado nas aulas 33 e 34 (24/06 e 28/06), em entrega única | 20% |
+
+Nota final = 0,35 × Prova 1 + 0,35 × Prova 2 + 0,1 × média dos exercícios + 0,2 × Seminário.
 
 ::: {.callout-note}
-Os pesos de cada componente, a data da Prova Especial e as regras de recuperação ainda serão definidos. Os critérios detalhados de cada exercício e do projeto estão nas respectivas páginas.
+A data da Prova Especial e as regras de recuperação ainda serão definidas. Os critérios de cada exercício e do seminário estão nas respectivas páginas.
 :::
 
 ## Estudo em casa
 
-Para cada semana de aulas (3h20 em sala), reserve no mínimo **3h20 de estudo em casa**. Nas semanas com trabalho avaliado, esse tempo vai inteiro para o trabalho, e cada exercício e cada etapa do projeto foram dimensionados para caber nele. Nas semanas de prova, ele vai para a revisão.
+Para cada semana de aulas (3h20 em sala), reserve no mínimo **3h20 de estudo em casa**. Nas semanas de exercício ou de preparação do seminário, esse tempo vai inteiro para esse trabalho, que foi dimensionado para caber nele. Nas semanas de prova, ele vai para a revisão.
 
 | Semana | Período | Para onde vão as 3h20 |
 |:-:|---|---|
 | 5 | 29/03 a 04/04 | Exercício 1 |
 | 9 | 26/04 a 02/05 | Exercício 2 |
 | 10 | 03/05 a 09/05 | Revisão para a Prova 1 |
-| 12 | 17/05 a 23/05 | Tema e fontes do projeto |
+| 12 | 17/05 a 23/05 | Seminário: contexto e fontes |
 | 13 | 24/05 a 30/05 | Exercício 3 |
-| 14 | 31/05 a 06/06 | Roteiro do projeto |
-| 15 | 07/06 a 13/06 | Versão preliminar do projeto |
-| 17 | 21/06 a 27/06 | Versão final do projeto |
+| 14 | 31/05 a 06/06 | Seminário: conteúdo e roteiro |
+| 15 | 07/06 a 13/06 | Seminário: slides |
+| 17 | 21/06 a 27/06 | Seminário: revisão e ensaio |
 | 18 | 28/06 a 04/07 | Revisão para a Prova 2 |
 
 Nas outras semanas, o tempo vai para leituras e prática de Python. Veja o plano completo em [Estudo em casa](estudo.qmd).

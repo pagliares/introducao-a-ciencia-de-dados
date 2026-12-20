@@ -1,6 +1,6 @@
 ---
 title: "Projeto final"
-subtitle: "Seminário em grupo: um contexto de aplicação da ciência de dados e o mercado para ele no Brasil"
+subtitle: "Seminário em grupo sobre um contexto de aplicação da ciência de dados e o mercado para ele no Brasil · 20% da nota"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
     affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
@@ -12,29 +12,28 @@ Rascunho do enunciado.
 
 ## Objetivo
 
-Em grupo, escolher um contexto de aplicação da ciência de dados, explicar como os dados são usados nele e mostrar como é o mercado de trabalho para esse contexto no Brasil. O projeto final é apresentado como um seminário para a turma.
+Em grupos de **até 4 integrantes**, escolher um contexto de aplicação da ciência de dados, explicar como os dados são usados nele e mostrar como é o mercado de trabalho para esse contexto no Brasil. O projeto final é apresentado como um seminário para a turma.
 
 ## Etapas
 
 | Etapa | Aula | Data | O que entregar |
 |---|:-:|:-:|---|
-| Lançamento | 23 | Seg 17/05 · 21h | Formação dos grupos |
-| Tema e fontes | 26 | Seg 31/05 · 21h | Contexto escolhido, pergunta central e duas ou três fontes |
-| Roteiro | 28 | Seg 07/06 · 21h | Ordem das partes, quem apresenta cada uma e dados e exemplos usados |
-| Versão preliminar | 30 | Seg 14/06 · 21h | Slides quase prontos, para retorno do professor |
-| Apresentação | 33 | Qui 24/06 · 19h | Seminário (primeira metade dos grupos) |
-| Apresentação | 34 | Seg 28/06 · 21h | Seminário (segunda metade dos grupos) |
+| Lançamento | 23 | Seg 17/05 · 21h | Formação dos grupos (até 4 integrantes) e escolha do contexto |
+| Apresentação | 33 | Qui 24/06 · 19h | Seminário e slides (primeira metade dos grupos) |
+| Apresentação | 34 | Seg 28/06 · 21h | Seminário e slides (segunda metade dos grupos) |
+
+A entrega é única: os slides são enviados pelo Moodle no dia da apresentação do grupo. Não há entregas intermediárias. Dúvidas podem ser tiradas com o professor a qualquer momento.
 
 ## Tempo previsto
 
-O projeto ocupa quatro semanas de estudo em casa, com **3h20 por pessoa** em cada uma (ver [Estudo em casa](../estudo.qmd)).
+A preparação ocupa quatro semanas de estudo em casa, com **3h20 por pessoa** em cada uma (ver [Estudo em casa](../estudo.qmd)). A tabela é uma sugestão de como organizar o tempo; nada disso é entregue antes da apresentação.
 
 | Semana | Período | Etapa | O que cabe nas 3h20 de cada pessoa |
 |:-:|---|---|---|
-| 12 | 17/05 a 23/05 | Tema e fontes | Reunião para escolher o contexto (1h), busca e leitura de duas ou três fontes (1h30), texto da proposta (50 min) |
-| 14 | 31/05 a 06/06 | Roteiro | Leitura das fontes restantes (1h30), pesquisa sobre vagas e mercado no Brasil (1h), roteiro com o grupo (50 min) |
-| 15 | 07/06 a 13/06 | Versão preliminar | Slides da sua parte (2h), junção e revisão dos slides do grupo (1h), lista de pendências (20 min) |
-| 17 | 21/06 a 27/06 | Versão final | Ajustes pedidos na versão preliminar (1h20), ensaio cronometrado (1h20), preparação para perguntas (40 min) |
+| 12 | 17/05 a 23/05 | Contexto e fontes | Reunião para escolher o contexto (1h), busca e leitura de duas ou três fontes (1h30), definição da pergunta central (50 min) |
+| 14 | 31/05 a 06/06 | Conteúdo e roteiro | Leitura das fontes restantes (1h30), pesquisa sobre vagas e mercado no Brasil (1h), roteiro com o grupo (50 min) |
+| 15 | 07/06 a 13/06 | Slides | Slides da sua parte (2h), junção e revisão dos slides do grupo (1h), lista de pendências (20 min) |
+| 17 | 21/06 a 27/06 | Revisão e ensaio | Revisão dos slides com o grupo (1h20), ensaio cronometrado (1h20), preparação para perguntas (40 min) |
 
 Na semana 13, o tempo de casa vai para o [exercício 3](../exercicios/exercicio-03.qmd), e na semana 16, para o estudo do mercado de dados no Brasil, que entra no seminário.
 

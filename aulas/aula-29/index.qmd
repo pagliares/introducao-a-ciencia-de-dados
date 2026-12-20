@@ -27,7 +27,7 @@ Nesta aula não há nada a entregar ao professor.
 |---|:-:|
 | Montar os slides da sua parte | 2h |
 | Juntar os slides do grupo e revisar a sequência | 1h |
-| Listar o que falta para a versão final | 20 min |
+| Listar o que falta para a apresentação | 20 min |
 | **Total** | **3h20** |
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

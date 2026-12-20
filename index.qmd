@@ -24,7 +24,7 @@ Evolução da área de Ciência de Dados. Noções de atuação do profissional.
 | Horário | Segundas das 21h às 22h40 e quintas das 19h às 20h40 · Laboratório da Pós (Lab. Pós) |
 | Semestre | 2027/01 (aulas de 1º de março a 8 de julho de 2027) |
 | Linguagem | Python, no Google Colab, sem precisar instalar nada |
-| Avaliação | Duas provas, três exercícios e um projeto final em grupo, apresentado como seminário ([detalhes](avaliacao.qmd)) |
+| Avaliação | Duas provas (35% cada), três exercícios (10% no total) e um projeto final em grupo, apresentado como seminário (20%) ([detalhes](avaliacao.qmd)) |
 | Estudo em casa | No mínimo 3h20 por semana, o mesmo tempo das aulas ([detalhes](estudo.qmd)) |
 
 ## Por onde começar
