@@ -56,7 +56,7 @@ CABECALHO = [
      "notebooks executados no Google Colab, sem necessidade de instalação. Três exercícios "
      "individuais acompanham o semestre: o perfil de competências do discente, um estudo de caso "
      "em Python com a empresa fictícia DataSciencester e perguntas a uma pequena tabela de dados. "
-     "Um seminário em grupo, com entrega única, relaciona um contexto "
+     "Um seminário, apresentado em grupos de até quatro integrantes, com entrega única, relaciona um contexto "
      "de aplicação da ciência de dados ao mercado de trabalho no Brasil. Todo o material "
      f"(cronograma, slides, notebooks e enunciados) fica disponível no site da disciplina ({SITE}). "
      "Além das aulas, o discente reserva no mínimo 3h20 semanais de estudo em casa.", None),
@@ -198,7 +198,7 @@ AVALIACAO = [
     ("Prova 1 (Unidades I a IV, aulas 2 a 18)", "06/05/2027", "10.0", "0.35"),
     ("Prova 2 (Unidades IV a VI, aulas 21 a 32)", "01/07/2027", "10.0", "0.35"),
     ("Exercícios individuais (três)", "05/04, 03/05 e 31/05/2027", "10.0", "0.1"),
-    ("Seminário em grupo: um contexto de aplicação e o mercado de trabalho no Brasil",
+    ("Seminário em grupo (até quatro integrantes): um contexto de aplicação e o mercado de trabalho no Brasil",
      "24/06 e 28/06/2027", "10.0", "0.2"),
     ("Prova Especial", "05/07/2027", "", ""),
 ]
