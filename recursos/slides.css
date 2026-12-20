@@ -67,15 +67,16 @@ html.print-pdf .reveal #title-slide { padding-left: 11% !important; padding-righ
    Reveal copia as classes de cada slide (level1, level2...) para o elemento de
    fundo correspondente, inclusive no modo de impressão (?print-pdf), por isso
    as regras abaixo valem para a tela e para o PDF.
-   - Slides de conteúdo (##): fundo claro, para a leitura no projetor, com uma
-     faixa discreta da constelação na margem direita (recursos/fundo/, gerada
-     por scripts/gerar-fundo-margens.py) e títulos no azul-noite da capa.
+   - Slides de conteúdo (##): azul bem claro, para a leitura no projetor, com
+     redemoinhos no estilo Van Gogh e a constelação da capa esmaecidos nas bordas
+     (recursos/fundo/slides-conteudo.svg, gerado por scripts/gerar-fundo-slides.py)
+     e títulos no azul-noite da capa.
    - Slides de abertura de seção (#): o mesmo fundo escuro da capa. */
 .reveal .slide-background.level2 .slide-background-content {
-  background-color: #fbfcfe;
-  background-image: url("fundo/margem-direita-claro.svg");
-  background-size: auto 100%;
-  background-position: right top;
+  background-color: #eef3fa;
+  background-image: url("fundo/slides-conteudo.svg");
+  background-size: cover;
+  background-position: center;
   background-repeat: no-repeat;
 }
 .reveal .slide-background.level1 .slide-background-content {
