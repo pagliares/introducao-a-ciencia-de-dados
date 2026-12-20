@@ -1,0 +1,42 @@
+---
+title: "Cronograma"
+toc: false
+page-layout: full
+tbl-colwidths: [4, 8, 16, 11, 26, 22, 13]
+---
+
+As aulas são às **segundas, das 21h às 22h40**, e às **quintas, das 19h às 20h40**, no Laboratório da Pós (Lab. Pós) do campus Varginha, de 1º de março a 8 de julho de 2027. As datas seguem o calendário acadêmico 2027 da UNIFAL-MG e já descontam os feriados e recessos.
+
+São 36 aulas de 1h40 (2 horas-aula de 50 min), que somam 60 h, ao longo das 18 semanas letivas de Varginha. Na tabela, o horário indica o início da aula. A única data sem aula é a quinta 27/5 (Corpus Christi).
+
+A coluna Unidade liga cada aula ao tópico da ementa:
+
+| Unidade | Aulas | Tópico da ementa |
+|---|:-:|---|
+| 1. Abertura | 1–2 | Apresentação da disciplina |
+| 2. Evolução da área | 3, 5, 6 | Evolução da área de Ciência de Dados |
+| 3. Atuação do profissional | 8, 9, 11, 12, 14 | Noções de atuação do profissional |
+| 4. Formação profissional | 4, 7, 10, 13, 15–18, 21, 22 | Aspectos da formação profissional (inclui os laboratórios de Python) |
+| 5. Contextos de aplicação | 23–30 | Contextos de aplicação de Ciência de Dados |
+| 6. Mercado de trabalho e fechamento | 31–34, 36 | Interação com o mercado de trabalho |
+
+As aulas de laboratório (Python I a VI e DataSciencester I e II) são uma introdução leve à programação, pensada para quem nunca programou. Elas usam o Google Colab e não exigem instalar nada.
+
+## Leituras
+
+- **O'Neil e Schutt**: O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Livro-base das unidades 2, 3, 5 e 6.
+- **Grus**: GRUS, Joel. *Data science do zero: noções fundamentais com Python*. Rio de Janeiro: Alta Books. Caps. 1 (Introdução) e 2 (curso intensivo de Python), base dos laboratórios.
+
+Os capítulos de O'Neil e Schutt e as seções do cap. 1 de Grus foram conferidos no sumário publicado pelas editoras. As marcas ⚠️ indicam a parte do cap. 2 de Grus usada em cada laboratório, que ainda precisa ser conferida no exemplar da Minha Biblioteca.
+
+## Fontes sobre o mercado de trabalho brasileiro
+
+Nenhum dos dois livros trata do mercado brasileiro atual. As aulas 31 e 32 usam estas fontes:
+
+1. BAIN & COMPANY; DATA HACKERS. *State of Data Brazil 2025-2026*. 2026. Pesquisa com cerca de 3.200 profissionais de dados do Brasil. Disponível em: <https://www.bain.com/pt-br/insights/state-of-data-2025/>.
+2. BRASSCOM. *Relatório Perspectivas do Mercado de Trabalho do Macrossetor TIC*. 2026. Disponível em: <https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf>.
+3. LINKEDIN. *Empregos em Alta 2026: Brasil*. Jan. 2026. Resumo em: <https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/>.
+
+## Aulas
+
+{{< include _cronograma_tabela.md >}}

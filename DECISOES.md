@@ -104,3 +104,14 @@ Referências complementares:
 3. ROCH, Sébastien. *Mathematical methods in data science: bridging theory and applications with Python*. Cambridge: Cambridge University Press, 2025. 582 p. (Cambridge Mathematical Textbooks).
 4. PERKOVIC, Ljubomir. *Introdução à computação usando Python: um foco no desenvolvimento de aplicações*. Rio de Janeiro: LTC, 2016. E-book. ISBN 9788521630937. Disponível em: <https://integrada.minhabiblioteca.com.br/books/9788521630937>. Acesso em: 28 nov. 2025.
 5. BRAUN, John. *A first course in statistical programming with R*. Cambridge; New York: Cambridge University Press, c2007. ISBN 9780521694247.
+
+## 2026-12-20 · Cronograma das 36 aulas
+
+**Em avaliação.** O cronograma aula a aula está em [cronograma.qmd](cronograma.qmd), com a tabela em `_cronograma_tabela.md`, no mesmo formato da disciplina Visualização de Dados.
+
+- Fontes: O'Neil e Schutt (*Doing Data Science*) como espinha dorsal dos tópicos da ementa, e Grus (*Data Science do Zero*), caps. 1 e 2, para os laboratórios de Python.
+- Seis unidades: abertura, evolução da área, atuação do profissional, formação profissional (com os laboratórios de Python), contextos de aplicação e mercado de trabalho.
+- Para o mercado brasileiro, que os livros não cobrem, as aulas 31 e 32 usam o *State of Data Brazil 2025-2026* (Bain & Company e Data Hackers), o relatório de mercado de trabalho da Brasscom (2026) e a lista Empregos em Alta 2026 do LinkedIn.
+- Avaliação proposta: duas provas (aulas 20 e 35) e um seminário em grupo sobre um contexto de aplicação (aulas 33 e 34). Pesos ainda não definidos.
+
+Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2 usadas em cada laboratório (marcadas com ⚠️ no cronograma).
