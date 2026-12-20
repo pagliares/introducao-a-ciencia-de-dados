@@ -1,7 +1,7 @@
 | Aula | Data | Tema | Unidade | Conteúdo | Leituras | Entregas |
 |:-:|:-:|---|---|---|---|---|
 | 1 | Seg 01/03 · 21h | [Apresentação do Programa de Ensino](aulas/aula-01/index.qmd) | I. Introdução | Objetivos, ementa, cronograma e avaliação; conta no Google Colab | — | — |
-| 2 | Qui 04/03 · 19h | [O que é ciência de dados?](aulas/aula-02/index.qmd) | I. Introdução | A ascensão dos dados; primeiras definições de ciência de dados; dados no dia a dia dos alunos | Grus cap. 1 (seções “A Ascensão dos Dados” e “O Que É Data Science?”) | — |
+| 2 | Qui 04/03 · 19h | [O que é ciência de dados?](aulas/aula-02/index.qmd) | I. Introdução | A ascensão dos dados; primeiras definições de ciência de dados; dados no dia a dia dos alunos | Grus cap. 1 (seções “A Ascensão dos Dados” e “O Que É Data Science?”); O'Neil e Schutt cap. 1 (*datafication*, complementar) | — |
 | 3 | Seg 08/03 · 21h | [Big Data e o “hype”](aulas/aula-03/index.qmd) | II. Evolução da área de Ciência de Dados | O que há de novo e o que é exagero no discurso sobre Big Data e ciência de dados | O'Neil e Schutt cap. 1 | — |
 | 4 | Qui 11/03 · 19h | [Python I: primeiros passos no Colab](aulas/aula-04/index.qmd) | IV. Aspectos da formação profissional | Notebooks no Colab; Python como calculadora; o Zen do Python; indentação | Grus cap. 2 (início) ⚠️ | — |
 | 5 | Seg 15/03 · 21h | [Datificação: por que agora?](aulas/aula-05/index.qmd) | II. Evolução da área de Ciência de Dados | Datificação do cotidiano; por que a área cresceu na última década e meia | O'Neil e Schutt cap. 1 | — |
