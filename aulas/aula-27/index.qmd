@@ -25,9 +25,10 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler as fontes restantes e anotar os dados e exemplos que entram no seminário | 1h30 |
-| Pesquisar as vagas e o mercado no Brasil para o contexto escolhido | 1h |
-| Escrever o roteiro com o grupo: ordem das partes e quem apresenta cada uma | 50 min |
+| Ler O'Neil e Schutt caps. 9 e 10, só as explicações e os exemplos | 1h |
+| Ler as fontes restantes e anotar os dados e exemplos que entram no seminário | 1h |
+| Pesquisar as vagas e o mercado no Brasil para o contexto escolhido | 40 min |
+| Escrever o roteiro com o grupo: ordem das partes e quem apresenta cada uma | 40 min |
 | **Total** | **3h20** |
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

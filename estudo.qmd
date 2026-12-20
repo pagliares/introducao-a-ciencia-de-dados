@@ -30,12 +30,12 @@ A semana de estudo começa na segunda, com a primeira aula, e vai até o domingo
 | 7 | 12/04 a 18/04 | 13–14 | Estudo: listas, tuplas e dicionários | [Aula 14](aulas/aula-14/index.qmd#estudo-da-semana) |
 | 8 | 19/04 a 25/04 | 15–16 | Estudo: DataSciencester e a experiência de quem estuda dados | [Aula 16](aulas/aula-16/index.qmd#estudo-da-semana) |
 | 9 | 26/04 a 02/05 | 17–18 | Estudo: decisões, repetições e DataSciencester II | [Aula 18](aulas/aula-18/index.qmd#estudo-da-semana) |
-| 10 | 03/05 a 09/05 | 19–20 | **Trabalho:** [exercício 2](exercicios/exercicio-02.qmd) (entrega 10/05) | [Aula 20](aulas/aula-20/index.qmd#estudo-da-semana) |
+| 10 | 03/05 a 09/05 | 19–20 | **Trabalho:** [exercício 2](exercicios/exercicio-02.qmd) (entrega 10/05); O'Neil e Schutt cap. 16 | [Aula 20](aulas/aula-20/index.qmd#estudo-da-semana) |
 | 11 | 10/05 a 16/05 | 21–22 | **Revisão:** Prova 1 (13/05) | [Aula 21](aulas/aula-21/index.qmd#estudo-da-semana) |
-| 12 | 17/05 a 23/05 | 23–24 | **Trabalho:** preparação do [seminário](projeto/index.qmd): contexto e fontes | [Aula 24](aulas/aula-24/index.qmd#estudo-da-semana) |
-| 13 | 24/05 a 30/05 | 25 | **Trabalho:** exercício 3 (entrega 31/05) | [Aula 25](aulas/aula-25/index.qmd#estudo-da-semana) |
-| 14 | 31/05 a 06/06 | 26–27 | **Trabalho:** preparação do seminário: conteúdo e roteiro | [Aula 27](aulas/aula-27/index.qmd#estudo-da-semana) |
-| 15 | 07/06 a 13/06 | 28–29 | **Trabalho:** preparação do seminário: slides | [Aula 29](aulas/aula-29/index.qmd#estudo-da-semana) |
+| 12 | 17/05 a 23/05 | 23–24 | **Trabalho:** preparação do [seminário](projeto/index.qmd): contexto e fontes; O'Neil e Schutt caps. 4 e 6 | [Aula 24](aulas/aula-24/index.qmd#estudo-da-semana) |
+| 13 | 24/05 a 30/05 | 25 | **Trabalho:** exercício 3 (entrega 31/05); O'Neil e Schutt cap. 8 | [Aula 25](aulas/aula-25/index.qmd#estudo-da-semana) |
+| 14 | 31/05 a 06/06 | 26–27 | **Trabalho:** preparação do seminário: conteúdo e roteiro; O'Neil e Schutt caps. 9 e 10 | [Aula 27](aulas/aula-27/index.qmd#estudo-da-semana) |
+| 15 | 07/06 a 13/06 | 28–29 | **Trabalho:** preparação do seminário: slides; O'Neil e Schutt caps. 11 a 13 | [Aula 29](aulas/aula-29/index.qmd#estudo-da-semana) |
 | 16 | 14/06 a 20/06 | 30–31 | Estudo: o mercado de dados no Brasil | [Aula 31](aulas/aula-31/index.qmd#estudo-da-semana) |
 | 17 | 21/06 a 27/06 | 32–33 | **Trabalho:** seminário (apresentação 24/06 ou 28/06) | [Aula 32](aulas/aula-32/index.qmd#estudo-da-semana) |
 | 18 | 28/06 a 04/07 | 34–35 | **Revisão:** Prova 2 (01/07) | [Aula 34](aulas/aula-34/index.qmd#estudo-da-semana) |

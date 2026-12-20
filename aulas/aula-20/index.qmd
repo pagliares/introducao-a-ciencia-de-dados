@@ -25,9 +25,10 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Resolver as perguntas sobre usuários e amizades | 1h30 |
-| Resolver as perguntas sobre salários e interesses | 1h20 |
-| Escrever as respostas em texto, revisar e entregar | 30 min |
+| Resolver as perguntas sobre usuários e amizades | 1h10 |
+| Resolver as perguntas sobre salários e interesses | 1h10 |
+| Escrever as respostas em texto, revisar e entregar | 20 min |
+| Ler O'Neil e Schutt cap. 16 e anotar um dilema ético que você reconhece no seu dia a dia | 40 min |
 | **Total** | **3h20** |
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

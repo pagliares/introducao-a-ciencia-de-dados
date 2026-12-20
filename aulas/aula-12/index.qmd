@@ -27,8 +27,9 @@ Nesta aula não há nada para me entregar.
 | Atividade | Tempo |
 |---|:-:|
 | Refazer o notebook do laboratório Python I numa cópia em branco, sem olhar o original | 50 min |
-| Refazer o notebook do laboratório Python II e conferir no final | 50 min |
-| Prática: escrever três funções simples (por exemplo, converter temperatura, calcular média, formatar um nome) | 1h20 |
+| Refazer o notebook do laboratório Python II e conferir no final | 40 min |
+| Ler em Grus cap. 2 as partes vistas nos laboratórios Python I e II | 40 min |
+| Prática: escrever três funções simples (por exemplo, converter temperatura, calcular média, formatar um nome) | 50 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 

@@ -26,9 +26,11 @@ Lançamento do [exercício 2](../../exercicios/exercicio-02.qmd).
 
 | Atividade | Tempo |
 |---|:-:|
-| Refazer o notebook do laboratório Python V (decisões e repetições) | 1h |
-| Refazer o notebook do laboratório DataSciencester II | 1h |
-| Prática: escrever um laço que percorre uma lista de notas e diz quem foi aprovado | 40 min |
+| Refazer o notebook do laboratório Python V (decisões e repetições) | 40 min |
+| Refazer o notebook do laboratório DataSciencester II | 40 min |
+| Ler em Grus cap. 2 a parte sobre decisões e repetições (`if`, `for`, `while`) | 20 min |
+| Ler em Grus cap. 1 as seções de “Cientistas de Dados Que Você Talvez Conheça” a “Tópicos de Interesse” | 40 min |
+| Prática: escrever um laço que percorre uma lista de notas e diz quem foi aprovado | 20 min |
 | Ler o enunciado do [exercício 2](../../exercicios/exercicio-02.qmd) e abrir o notebook no Colab | 20 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
