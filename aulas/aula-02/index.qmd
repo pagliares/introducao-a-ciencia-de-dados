@@ -11,6 +11,8 @@ A ascensão dos dados; primeiras definições de ciência de dados; dados no dia
 
 Grus cap. 1 (seções “A Ascensão dos Dados” e “O Que É Data Science?”)
 
+Complementar: O'Neil e Schutt cap. 1 (seção sobre *datafication*)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-02-slides.pdf"}
@@ -27,7 +29,8 @@ Nesta aula não há nada a entregar ao professor.
 |---|:-:|
 | Criar a conta Google, abrir o Colab e rodar a primeira célula seguindo a página [Ambiente](../../ambiente.qmd) | 30 min |
 | Ler as seções “A Ascensão dos Dados” e “O Que É Data Science?” do cap. 1 de Grus, anotando as ideias principais | 1h30 |
-| Listar dez situações do seu dia a dia que geram dados (celular, banco, transporte, compras) e, para cada uma, quem guarda esses dados | 1h |
+| Ler a seção sobre *datafication* do cap. 1 de O'Neil e Schutt, ligando-a à atividade “Seu rastro de dados” feita em sala | 20 min |
+| Listar dez situações do seu dia a dia que geram dados (celular, banco, transporte, compras) e, para cada uma, quem guarda esses dados | 40 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 

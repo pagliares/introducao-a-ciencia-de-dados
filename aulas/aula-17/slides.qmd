@@ -41,7 +41,3 @@ format:
 Abra o notebook da aula no Colab:
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-17/notebook.ipynb)
-
-## Leituras
-
-Grus cap. 1 (seções “Cientistas de Dados Que Você Talvez Conheça” a “Tópicos de Interesse”)

@@ -35,7 +35,3 @@ format:
 ## Epidemiologia
 
 *Em construção.*
-
-## Leituras
-
-O'Neil e Schutt caps. 11 e 12

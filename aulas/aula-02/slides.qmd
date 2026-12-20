@@ -222,9 +222,3 @@ O'Neil e Schutt cap. 1
 ::: {.callout-tip appearance="simple"}
 **Para pensar até a aula de ética:** quem pode coletar esses dados, e com que consentimento? No Brasil, a resposta passa pela LGPD (Lei Geral de Proteção de Dados, Lei nº 13.709/2018).
 :::
-
-## Leituras
-
-Grus cap. 1 (seções “A Ascensão dos Dados” e “O Que É Data Science?”)
-
-Complementar: O'Neil e Schutt cap. 1 (seção sobre *datafication*)
