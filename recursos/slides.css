@@ -105,3 +105,8 @@ html.print-pdf .reveal #title-slide { padding-left: 11% !important; padding-righ
 .reveal .slides section.level1 { text-align: left; }
 /* No PDF, recua o título da seção para não encostar no eixo y do fundo, como na capa. */
 html.print-pdf .reveal .slides section.level1 { padding-left: 11% !important; box-sizing: border-box; }
+
+/* Logo de empresa ao lado do texto (ex.: aula 2, OkCupid e Facebook).
+   Logos de Simple Icons (simple-icons.org, CC0), nas cores oficiais das marcas. */
+.reveal .column.logo-empresa { display: inline-flex; vertical-align: top; align-items: center; justify-content: center; min-height: 380px; }
+.reveal .logo-empresa img { width: 170px; height: auto; margin: 0; }
