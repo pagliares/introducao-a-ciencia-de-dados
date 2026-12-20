@@ -140,4 +140,15 @@ Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2
 - O seminário é uma apresentação em grupo, com no máximo 4 integrantes por grupo.
 - O seminário em grupo é o projeto final e tem **entrega única**: os slides vão pelo Moodle no dia da apresentação. Não há entregas de tema, roteiro ou versão preliminar. As semanas 12, 14, 15 e 17 continuam reservadas para a preparação do grupo.
 - Os três exercícios individuais têm peso igual e somam 10% da nota.
-- Prova Especial e recuperação ainda não definidas.
+- Prova Especial na segunda 5/7/2027 (dia de reposição de quinta em Varginha) e Instrumento de Recuperação de Aprendizagem na quinta 8/7/2027, na aula 36. Substitui "Prova Especial e recuperação ainda não definidas".
+
+## 2026-12-20 · Programa de ensino
+
+**Decidido.** O rascunho do programa de ensino no modelo da UNIFAL-MG é gerado em PDF por `scripts/programa_ensino.py`, adaptado do script de Visualização de Dados, com o mesmo conteúdo do site: seis unidades, objetivos específicos por unidade, bibliografia da ementa e sistema de avaliação (ver "Avaliação").
+
+- O código da disciplina é **ICSA2000**. No programa, a turma fica "1º Período - Introdução à Ciência de Dados (ICSA2000)".
+- Distribuição da carga horária: Teórica - 60h.
+- O campo Observações explica que parte da bibliografia usa R e que a prática da disciplina usa Python.
+- Os logos ficam em `estudo-professor/logos/` (ignorada pelo Git) e o PDF gerado fica em `/programa/`, fora do repositório, como em Visualização de Dados.
+
+Pendente: data de aprovação pelo Colegiado.

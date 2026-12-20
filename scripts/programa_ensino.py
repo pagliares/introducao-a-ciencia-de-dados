@@ -39,7 +39,7 @@ pdfmetrics.registerFontFamily("DejaVu", normal="DejaVu", bold="DejaVu-Bold")
 SITE = "https://pagliares.github.io/introducao-a-ciencia-de-dados/"
 
 CABECALHO = [
-    ("Turma: 1º Período - Introdução à Ciência de Dados", None),
+    ("Turma: 1º Período - Introdução à Ciência de Dados (ICSA2000)", None),
     ("Curso: Ciência de Dados (58)", None),
     ("Carga Horária Total: 60h", "Ano / Semestre: 2027 / Primeiro"),
     ("Distribuição da Carga Horária: Teórica - 60h", None),
