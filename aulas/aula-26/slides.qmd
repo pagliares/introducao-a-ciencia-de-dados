@@ -1,0 +1,36 @@
+---
+title: "Contexto: visualização e detecção de fraudes"
+subtitle: "Introdução à Ciência de Dados · Aula 26"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-a-constelacao.svg
+  data-background-size: cover
+  data-background-color: "#0a1830"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+## Roteiro da aula
+
+- Gráficos para entender dados
+- Como bancos e empresas detectam fraudes
+
+<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+
+## Gráficos para entender dados
+
+*Em construção.*
+
+## Como bancos e empresas detectam fraudes
+
+*Em construção.*
+
+## Leituras
+
+O'Neil e Schutt cap. 9

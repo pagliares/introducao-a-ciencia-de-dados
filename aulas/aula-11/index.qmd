@@ -1,0 +1,20 @@
+---
+title: "Aula 11 · Pensamento estatístico sem fórmulas"
+subtitle: "Seg 05/04/2027 · 21h · Unidade 3 · Atuação do profissional"
+---
+
+## Conteúdo
+
+População e amostra, incerteza, o que é um modelo; Big Data dispensa a estatística?.
+
+## Leituras
+
+O'Neil e Schutt cap. 2
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-11-slides.pdf"}
+
+## Entregas
+
+Entrega do exercício 1.

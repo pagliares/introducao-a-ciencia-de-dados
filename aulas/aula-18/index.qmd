@@ -1,0 +1,34 @@
+---
+title: "Aula 18 · O que dizem os estudantes"
+subtitle: "Qui 29/04/2027 · 19h · Unidade 4 · Formação profissional"
+---
+
+## Conteúdo
+
+Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, trabalho em equipe.
+
+## Leituras
+
+O'Neil e Schutt cap. 15
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-18-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 9** · Seg 26/04 a Dom 02/05 · aulas 17 e 18 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler o enunciado do [exercício 2](../../exercicios/exercicio-02.qmd) e abrir o notebook no Colab | 20 min |
+| Resolver as perguntas sobre usuários e amizades | 1h20 |
+| Resolver as perguntas sobre salários e interesses | 1h10 |
+| Escrever as respostas em texto, revisar e entregar | 30 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

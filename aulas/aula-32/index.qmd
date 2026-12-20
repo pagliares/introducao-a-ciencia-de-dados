@@ -1,0 +1,33 @@
+---
+title: "Aula 32 · Demanda, vagas e como se preparar"
+subtitle: "Seg 21/06/2027 · 21h · Unidade 6 · Mercado de trabalho e fechamento"
+---
+
+## Conteúdo
+
+Demanda por profissionais de TIC no Brasil; profissões em alta; ler uma vaga real e comparar com o próprio perfil de competências.
+
+## Leituras
+
+Brasscom (2026); LinkedIn, Empregos em Alta 2026
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-32-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 17** · Seg 21/06 a Dom 27/06 · aulas 32 e 33 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ajustar os slides com o retorno da versão preliminar | 1h20 |
+| Ensaiar a apresentação com o grupo, cronometrando | 1h20 |
+| Preparar respostas para as perguntas mais prováveis | 40 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

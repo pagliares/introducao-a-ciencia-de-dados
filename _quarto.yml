@@ -1,0 +1,58 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "*.ipynb"
+    - "!estudo-professor/"
+    - "!README.md"
+    - "!DECISOES.md"
+    - "!MAPA_FONTES.md"
+
+lang: pt-BR
+
+website:
+  title: "Introdução à Ciência de Dados"
+  description: "Disciplina Introdução à Ciência de Dados · Bacharelado em Ciência de Dados · Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG, campus Varginha · 2027/01"
+  site-url: "https://pagliares.github.io/introducao-a-ciencia-de-dados/"
+  repo-url: "https://github.com/pagliares/introducao-a-ciencia-de-dados"
+  repo-actions: [source, issue]
+  page-navigation: true
+  navbar:
+    background: "#0a1830"
+    foreground: "#e8eef7"
+    left:
+      - text: "Início"
+        href: index.qmd
+      - text: "Cronograma"
+        href: cronograma.qmd
+      - text: "Estudo em casa"
+        href: estudo.qmd
+      - text: "Exercícios"
+        href: exercicios/index.qmd
+      - text: "Avaliação"
+        href: avaliacao.qmd
+      - text: "Projeto final"
+        href: projeto/index.qmd
+      - text: "Referências"
+        href: referencias.qmd
+    right:
+      - text: "Ambiente"
+        href: ambiente.qmd
+      - icon: github
+        href: "https://github.com/pagliares/introducao-a-ciencia-de-dados"
+  page-footer:
+    center: "Introdução à Ciência de Dados · Prof. Rodrigo Martins Pagliares · ICSA/UNIFAL-MG · 2027/01"
+
+format:
+  html:
+    # Modo claro e modo escuro: o Quarto põe um ícone de alternância no menu
+    # e guarda a escolha do aluno no navegador. Na primeira visita, vale a
+    # preferência do sistema operacional. Os slides não são afetados.
+    theme:
+      light: cosmo
+      dark: [cosmo, recursos/tema-escuro.scss]
+    respect-user-color-scheme: true
+    toc: true
+    toc-title: "Nesta página"
+    css: recursos/site.css

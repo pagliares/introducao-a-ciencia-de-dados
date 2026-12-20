@@ -1,0 +1,20 @@
+---
+title: "Aula 21 · Ética e a próxima geração de cientistas de dados"
+subtitle: "Seg 10/05/2027 · 21h · Unidade 4 · Formação profissional"
+---
+
+## Conteúdo
+
+Arrogância, responsabilidade e ética; o que se espera de quem trabalha com dados.
+
+## Leituras
+
+O'Neil e Schutt cap. 16
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-21-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.

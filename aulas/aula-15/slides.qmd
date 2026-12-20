@@ -1,0 +1,47 @@
+---
+title: "DataSciencester I: quem são os conectores?"
+subtitle: "Introdução à Ciência de Dados · Aula 15"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-a-constelacao.svg
+  data-background-size: cover
+  data-background-color: "#0a1830"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+## Roteiro da aula
+
+- Uma empresa fictícia e suas perguntas
+- Usuários e amizades em listas e dicionários
+- Contar conexões
+
+<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+
+## Uma empresa fictícia e suas perguntas
+
+*Em construção.*
+
+## Usuários e amizades em listas e dicionários
+
+*Em construção.*
+
+## Contar conexões
+
+*Em construção.*
+
+## Mão na massa
+
+Abra o notebook da aula no Colab:
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-15/notebook.ipynb)
+
+## Leituras
+
+Grus cap. 1 (seções “Motivação Hipotética: DataSciencester” e “Encontrando Conectores-Chave”)

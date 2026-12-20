@@ -1,0 +1,20 @@
+---
+title: "Aula 28 · Contexto: causalidade e saúde"
+subtitle: "Seg 07/06/2027 · 21h · Unidade 5 · Contextos de aplicação"
+---
+
+## Conteúdo
+
+Correlação não é causa; experimentos e estudos observacionais; epidemiologia.
+
+## Leituras
+
+O'Neil e Schutt caps. 11 e 12
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-28-slides.pdf"}
+
+## Entregas
+
+Roteiro do seminário.

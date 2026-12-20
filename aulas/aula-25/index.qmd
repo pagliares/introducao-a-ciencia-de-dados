@@ -1,0 +1,33 @@
+---
+title: "Aula 25 · Contexto: sistemas de recomendação"
+subtitle: "Seg 24/05/2027 · 21h · Unidade 5 · Contextos de aplicação"
+---
+
+## Conteúdo
+
+Como plataformas recomendam filmes, músicas e produtos; produtos de dados em grande escala.
+
+## Leituras
+
+O'Neil e Schutt cap. 8
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-25-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 13** · Seg 24/05 a Dom 30/05 · aula 25 (quinta 27/5 sem aula, Corpus Christi) · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler o enunciado do [exercício 3](../../exercicios/exercicio-03.qmd) e abrir o notebook no Colab | 20 min |
+| Resolver as perguntas com listas, dicionários e laços | 2h |
+| Escrever as conclusões em texto, revisar e entregar | 1h |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

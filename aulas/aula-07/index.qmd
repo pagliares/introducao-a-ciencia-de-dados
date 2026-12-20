@@ -1,0 +1,21 @@
+---
+title: "Aula 07 · Python II: funções e textos"
+subtitle: "Seg 22/03/2027 · 21h · Unidade 4 · Formação profissional"
+---
+
+## Conteúdo
+
+Módulos, funções e *strings*.
+
+## Leituras
+
+Grus cap. 2 ⚠️
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-07-slides.pdf"}
+- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-07/notebook.ipynb)
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.

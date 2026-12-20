@@ -1,0 +1,20 @@
+---
+title: "Aula 26 · Contexto: visualização e detecção de fraudes"
+subtitle: "Seg 31/05/2027 · 21h · Unidade 5 · Contextos de aplicação"
+---
+
+## Conteúdo
+
+Gráficos para entender dados; como bancos e empresas detectam fraudes.
+
+## Leituras
+
+O'Neil e Schutt cap. 9
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-26-slides.pdf"}
+
+## Entregas
+
+Entrega do exercício 3; tema e fontes do seminário.

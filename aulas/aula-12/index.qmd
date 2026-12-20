@@ -1,0 +1,34 @@
+---
+title: "Aula 12 · Análise exploratória como atitude"
+subtitle: "Qui 08/04/2027 · 19h · Unidade 3 · Atuação do profissional"
+---
+
+## Conteúdo
+
+Olhar os dados antes de modelar; perguntas, resumos e gráficos simples.
+
+## Leituras
+
+O'Neil e Schutt cap. 2
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-12-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 6** · Seg 05/04 a Dom 11/04 · aulas 11 e 12 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler O'Neil e Schutt cap. 2, partes sobre o processo de ciência de dados e a análise exploratória | 1h40 |
+| Desenhar à mão o processo de ciência de dados para uma pergunta da sua escolha, da coleta à comunicação | 40 min |
+| Refazer os exemplos do laboratório Python III (listas e tuplas) | 40 min |
+| Anotar as dúvidas para levar à próxima aula | 20 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

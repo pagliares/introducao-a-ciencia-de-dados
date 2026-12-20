@@ -115,3 +115,19 @@ Referências complementares:
 - Avaliação proposta: duas provas (aulas 20 e 35) e um seminário em grupo sobre um contexto de aplicação (aulas 33 e 34). Pesos ainda não definidos.
 
 Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2 usadas em cada laboratório (marcadas com ⚠️ no cronograma).
+
+## 2026-12-20 · Site da disciplina
+
+**Decidido.** O site segue a mesma estrutura do site de Visualização de Dados: página inicial com capa, cronograma com uma página por aula, slides em Quarto (reveal.js) com versão em PDF, notebooks com botão **Abrir no Colab**, Estudo em casa, Exercícios, Avaliação, Projeto final e Referências.
+
+- Ordem do menu, igual nas duas disciplinas: Início, Cronograma, Estudo em casa, Exercícios, Avaliação, Projeto final, Referências. À direita, Ambiente e o link para o GitHub.
+- Os oito laboratórios de Python (aulas 4, 7, 10, 13, 15, 16, 17 e 22) têm notebook no Colab, para ninguém precisar instalar nada no 1º período.
+- As entregas são pelo Moodle. O GitHub Classroom fica opcional, para o fim do semestre, se for usado.
+
+## 2026-12-20 · Estudo em casa, exercícios e projeto final
+
+**Em avaliação.** Mesma regra de Visualização de Dados: no mínimo 3h20 de estudo em casa por semana, com a semana de estudo de segunda a domingo (18 semanas, de 1/3 a 4/7). O plano semana a semana está em `estudo.qmd` e nas seções **Estudo da semana** das páginas das aulas.
+
+- Três exercícios individuais, cada um dimensionado para 3h20: perfil de competências (semana 5, entrega na aula 11), DataSciencester em Python (semana 9, entrega na aula 19) e perguntas a uma pequena tabela em Python (semana 13, entrega na aula 26). Substitui a "atividade: meu perfil de competências" da aula 8, que passa a ser o lançamento do exercício 1.
+- O projeto final é o seminário em grupo: lançamento na aula 23, tema e fontes na aula 26, roteiro na aula 28, versão preliminar na aula 30 e apresentações nas aulas 33 e 34.
+- Pesos, Prova Especial e recuperação ainda não definidos.

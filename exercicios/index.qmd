@@ -1,0 +1,17 @@
+---
+title: "Exercícios"
+---
+
+São três exercícios individuais, que entram na nota junto com as provas e o projeto final (ver [Avaliação](../avaliacao.qmd)). Cada um foi dimensionado para **3h20 de trabalho em casa**, o tempo de estudo de uma semana (ver [Estudo em casa](../estudo.qmd)). O exercício fica disponível antes, mas a semana de trabalho é a indicada na tabela.
+
+| Exercício | Tema | Lançamento | Semana de trabalho | Entrega |
+|---|---|:-:|:-:|:-:|
+| [Exercício&nbsp;1](exercicio-01.qmd) | Meu perfil de competências em ciência de dados | Aula 8 (Qui 25/03 · 19h) | Semana 5 (29/03 a 04/04) | Aula 11 (Seg 05/04 · 21h) |
+| [Exercício&nbsp;2](exercicio-02.qmd) | Perguntas à DataSciencester em Python | Aula 17 (Seg 26/04 · 21h) | Semana 9 (26/04 a 02/05) | Aula 19 (Seg 03/05 · 21h) |
+| [Exercício&nbsp;3](exercicio-03.qmd) | Respondendo perguntas sobre uma pequena tabela em Python | Aula 22 (Qui 13/05 · 19h) | Semana 13 (24/05 a 30/05) | Aula 26 (Seg 31/05 · 21h) |
+
+Os exercícios 2 e 3 são feitos no Google Colab, sem instalar nada. A entrega é feita pelo Moodle da disciplina.
+
+::: {.callout-warning}
+Enunciados em elaboração. Os detalhes podem mudar até a data de lançamento de cada exercício.
+:::

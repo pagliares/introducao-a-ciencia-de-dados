@@ -1,0 +1,42 @@
+---
+title: "Exercício 2 · Perguntas à DataSciencester"
+subtitle: "Individual · lançamento na aula 17 (26/04) · entrega na aula 19 (03/05)"
+---
+
+::: {.callout-warning}
+Rascunho do enunciado.
+:::
+
+## Objetivo
+
+Usar o que vimos nos laboratórios de Python e DataSciencester (aulas 4 a 17) para responder, com código, perguntas de uma empresa fictícia (Grus, cap. 1).
+
+## O que fazer
+
+O professor publica um notebook com uma versão ampliada dos dados da DataSciencester: usuários, amizades, salários e interesses. No notebook, responda:
+
+1. Quem é o usuário com mais amigos? E com menos?
+2. Qual é o número médio de amigos?
+3. Para um usuário à sua escolha, quem ele talvez conheça?
+4. O salário médio cresce com os anos de experiência?
+5. Quais são os três tópicos de interesse mais comuns?
+
+Para cada pergunta, escreva também a resposta em uma ou duas frases, numa célula de texto.
+
+## Tempo previsto
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler o enunciado e abrir o notebook no Colab | 20 min |
+| Perguntas 1 a 3 (usuários e amizades) | 1h20 |
+| Perguntas 4 e 5 (salários e interesses) | 1h10 |
+| Respostas em texto, revisão e entrega | 30 min |
+| **Total** | **3h20** |
+
+## Entrega
+
+O link do notebook no Colab (com permissão de leitura) ou o arquivo `.ipynb`, no Moodle, até a aula 19 (Seg 03/05 · 21h).
+
+## Critérios de avaliação
+
+*A definir.*

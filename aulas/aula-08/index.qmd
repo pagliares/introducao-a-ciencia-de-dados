@@ -1,0 +1,34 @@
+---
+title: "Aula 08 · O perfil do cientista de dados"
+subtitle: "Qui 25/03/2027 · 19h · Unidade 3 · Atuação do profissional"
+---
+
+## Conteúdo
+
+Perfil de competências (estatística, programação, domínio, comunicação); cada aluno monta o seu.
+
+## Leituras
+
+O'Neil e Schutt cap. 1
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-08-slides.pdf"}
+
+## Entregas
+
+Lançamento do [exercício 1](../../exercicios/exercicio-01.qmd).
+
+## Estudo da semana
+
+**Semana 4** · Seg 22/03 a Dom 28/03 · aulas 7 e 8 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Refazer o notebook do laboratório Python II numa cópia em branco e conferir no final | 1h |
+| Prática: escrever três funções simples (por exemplo, converter temperatura, calcular média, formatar um nome) | 1h |
+| Ler o enunciado do [exercício 1](../../exercicios/exercicio-01.qmd) e fazer um primeiro rascunho do seu perfil de competências | 1h |
+| Anotar as dúvidas para levar à próxima aula | 20 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

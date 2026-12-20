@@ -1,0 +1,20 @@
+---
+title: "Aula 36 · Retrospectiva"
+subtitle: "Qui 08/07/2027 · 19h · Unidade 6 · Mercado de trabalho e fechamento"
+---
+
+## Conteúdo
+
+Revisão do semestre; perfil de competências refeito e comparado ao da aula 8; próximos passos no curso.
+
+## Leituras
+
+Nesta aula não há leitura indicada.
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-36-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.

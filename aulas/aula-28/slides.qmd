@@ -1,0 +1,41 @@
+---
+title: "Contexto: causalidade e saúde"
+subtitle: "Introdução à Ciência de Dados · Aula 28"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-a-constelacao.svg
+  data-background-size: cover
+  data-background-color: "#0a1830"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+## Roteiro da aula
+
+- Correlação não é causa
+- Experimentos e estudos observacionais
+- Epidemiologia
+
+<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+
+## Correlação não é causa
+
+*Em construção.*
+
+## Experimentos e estudos observacionais
+
+*Em construção.*
+
+## Epidemiologia
+
+*Em construção.*
+
+## Leituras
+
+O'Neil e Schutt caps. 11 e 12

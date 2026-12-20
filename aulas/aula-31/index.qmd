@@ -1,0 +1,34 @@
+---
+title: "Aula 31 · O mercado de dados no Brasil"
+subtitle: "Qui 17/06/2027 · 19h · Unidade 6 · Mercado de trabalho e fechamento"
+---
+
+## Conteúdo
+
+Cargos (analista, cientista, engenheiro de dados), níveis, salários, modelos de trabalho e uso de IA.
+
+## Leituras
+
+State of Data Brazil 2025-2026; O'Neil e Schutt cap. 1 (empregos em ciência de dados)
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-31-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 16** · Seg 14/06 a Dom 20/06 · aulas 30 e 31 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler o resumo do *State of Data Brazil 2025-2026* | 1h30 |
+| Escolher três vagas reais de dados e anotar o que cada uma pede | 1h |
+| Comparar as vagas com o seu perfil de competências do exercício 1 | 30 min |
+| Anotar as dúvidas para levar à próxima aula | 20 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

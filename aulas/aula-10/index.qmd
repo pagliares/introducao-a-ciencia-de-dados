@@ -1,0 +1,35 @@
+---
+title: "Aula 10 · Python III: listas e tuplas"
+subtitle: "Qui 01/04/2027 · 19h · Unidade 4 · Formação profissional"
+---
+
+## Conteúdo
+
+Criar, acessar e fatiar listas; tuplas.
+
+## Leituras
+
+Grus cap. 2 ⚠️
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-10-slides.pdf"}
+- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-10/notebook.ipynb)
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 5** · Seg 29/03 a Dom 04/04 · aulas 9 e 10 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Avaliar seu nível em cada competência do [exercício 1](../../exercicios/exercicio-01.qmd) e justificar cada nota com um exemplo | 1h30 |
+| Montar o gráfico ou a tabela do seu perfil de competências | 40 min |
+| Escrever o texto final: pontos fortes, pontos a desenvolver e um plano para o 1º ano do curso | 1h |
+| Revisar e entregar | 10 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

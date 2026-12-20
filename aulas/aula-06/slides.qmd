@@ -1,0 +1,41 @@
+---
+title: "De onde veio o cientista de dados"
+subtitle: "Introdução à Ciência de Dados · Aula 06"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-a-constelacao.svg
+  data-background-size: cover
+  data-background-color: "#0a1830"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+## Roteiro da aula
+
+- Panorama histórico: estatística, computação e negócios
+- Origem do termo *data scientist*
+- Diagrama de Venn de Drew Conway
+
+<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+
+## Panorama histórico: estatística, computação e negócios
+
+*Em construção.*
+
+## Origem do termo *data scientist*
+
+*Em construção.*
+
+## Diagrama de Venn de Drew Conway
+
+*Em construção.*
+
+## Leituras
+
+O'Neil e Schutt cap. 1
