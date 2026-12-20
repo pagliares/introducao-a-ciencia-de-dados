@@ -30,7 +30,3 @@ format:
 ## Regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal
 
 *Em construção.*
-
-## Leituras
-
-O'Neil e Schutt cap. 3

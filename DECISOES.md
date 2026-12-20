@@ -162,3 +162,7 @@ Pendente: data de aprovação pelo Colegiado.
 ## 2026-12-20 · Título da aula 1
 
 **Decidido.** A aula 1 se chama "Apresentação do Programa de Ensino", nos slides, na página da aula e no cronograma. Substitui "Aula 1: apresentação do programa" em "Carga horária e calendário".
+
+## 2026-12-20 · Slides sem slide de leituras
+
+**Decidido.** Os slides das aulas não têm slide de "Leituras" nem slides que só apontem atividades ou leituras da semana, para não confundir os alunos. Leituras, exercícios e atividades da semana ficam só nas seções **Estudo da semana** das páginas das aulas e nas páginas Estudo em casa e Exercícios. A indicação discreta da seção do livro no canto dos slides continua.

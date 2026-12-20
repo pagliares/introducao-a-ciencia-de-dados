@@ -30,7 +30,3 @@ format:
 ## Por que a área cresceu na última década e meia
 
 *Em construção.*
-
-## Leituras
-
-O'Neil e Schutt cap. 1

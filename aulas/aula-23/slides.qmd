@@ -35,7 +35,3 @@ format:
 ## Limpeza de dados
 
 *Em construção.*
-
-## Leituras
-
-O'Neil e Schutt cap. 4

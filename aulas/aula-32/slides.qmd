@@ -35,7 +35,3 @@ format:
 ## Ler uma vaga real e comparar com o próprio perfil de competências
 
 *Em construção.*
-
-## Leituras
-
-Brasscom (2026); LinkedIn, Empregos em Alta 2026
