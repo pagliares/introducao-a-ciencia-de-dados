@@ -1,6 +1,6 @@
 ---
 title: "Aula 21 · Ética e a próxima geração de cientistas de dados"
-subtitle: "Seg 10/05/2027 · 21h · Unidade 4 · Formação profissional"
+subtitle: "Seg 10/05/2027 · 21h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo

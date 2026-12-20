@@ -1,6 +1,6 @@
 ---
 title: "Aula 09 · O processo de ciência de dados"
-subtitle: "Seg 29/03/2027 · 21h · Unidade 3 · Atuação do profissional"
+subtitle: "Seg 29/03/2027 · 21h · Unidade III · Noções de atuação do profissional"
 ---
 
 ## Conteúdo

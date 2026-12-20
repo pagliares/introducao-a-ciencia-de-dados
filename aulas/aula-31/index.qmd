@@ -1,6 +1,6 @@
 ---
 title: "Aula 31 · O mercado de dados no Brasil"
-subtitle: "Qui 17/06/2027 · 19h · Unidade 6 · Mercado de trabalho e fechamento"
+subtitle: "Qui 17/06/2027 · 19h · Unidade VI · Interação com o mercado de trabalho e fechamento"
 ---
 
 ## Conteúdo

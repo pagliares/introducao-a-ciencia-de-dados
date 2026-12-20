@@ -1,6 +1,6 @@
 ---
 title: "Aula 29 · Contexto: competições de dados"
-subtitle: "Qui 10/06/2027 · 19h · Unidade 5 · Contextos de aplicação"
+subtitle: "Qui 10/06/2027 · 19h · Unidade V · Contextos de aplicação de Ciência de Dados"
 ---
 
 ## Conteúdo

@@ -1,6 +1,6 @@
 ---
 title: "Aula 03 · Big Data e o “hype”"
-subtitle: "Seg 08/03/2027 · 21h · Unidade 2 · Evolução da área"
+subtitle: "Seg 08/03/2027 · 21h · Unidade II · Evolução da área de Ciência de Dados"
 ---
 
 ## Conteúdo

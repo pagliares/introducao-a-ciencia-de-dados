@@ -1,6 +1,6 @@
 ---
 title: "Aula 27 · Contexto: redes sociais e jornalismo de dados"
-subtitle: "Qui 03/06/2027 · 19h · Unidade 5 · Contextos de aplicação"
+subtitle: "Qui 03/06/2027 · 19h · Unidade V · Contextos de aplicação de Ciência de Dados"
 ---
 
 ## Conteúdo

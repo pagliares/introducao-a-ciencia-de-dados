@@ -1,6 +1,6 @@
 ---
 title: "Aula 08 · O perfil do cientista de dados"
-subtitle: "Qui 25/03/2027 · 19h · Unidade 3 · Atuação do profissional"
+subtitle: "Qui 25/03/2027 · 19h · Unidade III · Noções de atuação do profissional"
 ---
 
 ## Conteúdo

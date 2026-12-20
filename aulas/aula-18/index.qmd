@@ -1,6 +1,6 @@
 ---
 title: "Aula 18 · O que dizem os estudantes"
-subtitle: "Qui 29/04/2027 · 19h · Unidade 4 · Formação profissional"
+subtitle: "Qui 29/04/2027 · 19h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo
