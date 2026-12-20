@@ -194,7 +194,7 @@ Cada slide traz no canto o capítulo e o nome original da seção do livro (por 
 - Na unidade IV, "O que dizem os estudantes" (aula 16) e "Ética" (aula 20) ficam entre os laboratórios para quebrar a sequência de Python. O primeiro laboratório passa a ser a aula 11 (05/04).
 - Prova 1: aula 22, quinta 13/05, sobre as aulas 2 a 20. Prova 2: aula 35, sobre as aulas 23 a 32.
 - Exercícios: o 1 é lançado na aula 6 e entregue na aula 9 (29/03); o 2 é lançado na aula 18 e entregue na aula 21 (10/05); o 3 é lançado na aula 19 e continua com entrega na aula 26 (31/05).
-- O programa de ensino oficial precisa ser lançado de novo, com as aulas de cada unidade e a nova data da Prova 1. O script `scripts/programa_ensino.py` já está atualizado.
+- O programa de ensino oficial foi lançado de novo no sistema acadêmico em 20/12/2026, com as aulas de cada unidade, a Prova 1 em 13/05 e as entregas dos exercícios nas aulas 9, 21 e 26. O PDF do site (`programa-de-ensino.pdf`) foi trocado por essa versão.
 
 
 ## 2026-12-20 · Texto do site em primeira pessoa
