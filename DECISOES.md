@@ -132,13 +132,12 @@ Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2
 - O projeto final é o seminário em grupo: lançamento na aula 23, tema e fontes na aula 26, roteiro na aula 28, versão preliminar na aula 30 e apresentações nas aulas 33 e 34.
 - Pesos, Prova Especial e recuperação ainda não definidos.
 
-## 2026-12-20 · Programa de ensino (rascunho)
+## 2026-12-20 · Avaliação
 
-**Em avaliação.** O rascunho do programa de ensino no modelo da UNIFAL-MG é gerado em PDF por `scripts/programa_ensino.py`, adaptado do script de Visualização de Dados, com o mesmo conteúdo do site: seis unidades, objetivos específicos por unidade, bibliografia da ementa e sistema de avaliação.
+**Decidido.** Substitui os pesos "a definir" e as etapas do seminário da entrada "Estudo em casa, exercícios e projeto final".
 
-- Pesos definidos pelo professor: Prova 1 com 0,35, Prova 2 com 0,35, os três exercícios individuais com 0,1 no total e o seminário em grupo com 0,2. O seminário é uma apresentação em grupos de até quatro integrantes, com entrega única, apresentada nas aulas 33 e 34, sem entregas intermediárias.
-- Datas propostas, a confirmar: Prova Especial na segunda 5/7 (dia de reposição de quinta em Varginha) e Instrumento de Recuperação de Aprendizagem na quinta 8/7, na aula 36.
-- O campo Observações explica que parte da bibliografia usa R e que a prática da disciplina usa Python.
-- Os logos ficam em `estudo-professor/logos/` (ignorada pelo Git) e o PDF gerado fica em `/programa/`, fora do repositório, como em Visualização de Dados.
-
-Pendente: código da disciplina, distribuição da carga horária conforme o PPC (o rascunho usa "Teórica - 60h", como em Visualização de Dados) e data de aprovação pelo Colegiado.
+- Nota final = 0,35 × Prova 1 (aula 20) + 0,35 × Prova 2 (aula 35) + 0,1 × média dos três exercícios individuais + 0,2 × Seminário (aulas 33 e 34).
+- O seminário é uma apresentação em grupo, com no máximo 4 integrantes por grupo.
+- O seminário em grupo é o projeto final e tem **entrega única**: os slides vão pelo Moodle no dia da apresentação. Não há entregas de tema, roteiro ou versão preliminar. As semanas 12, 14, 15 e 17 continuam reservadas para a preparação do grupo.
+- Os três exercícios individuais têm peso igual e somam 10% da nota.
+- Prova Especial e recuperação ainda não definidas.
