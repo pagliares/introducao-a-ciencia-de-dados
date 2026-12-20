@@ -195,3 +195,13 @@ Cada slide traz no canto o capítulo e o nome original da seção do livro (por 
 - Prova 1: aula 22, quinta 13/05, sobre as aulas 2 a 20. Prova 2: aula 35, sobre as aulas 23 a 32.
 - Exercícios: o 1 é lançado na aula 6 e entregue na aula 9 (29/03); o 2 é lançado na aula 18 e entregue na aula 21 (10/05); o 3 é lançado na aula 19 e continua com entrega na aula 26 (31/05).
 - O programa de ensino oficial precisa ser lançado de novo, com as aulas de cada unidade e a nova data da Prova 1. O script `scripts/programa_ensino.py` já está atualizado.
+
+
+## 2026-12-20 · Texto do site em primeira pessoa
+
+**Decidido.** Nas páginas do site, nos slides e nos notebooks, o professor fala com os alunos na primeira pessoa do singular. Nada de "O professor publica…" ou "O professor fornece…": usar "Publicarei…", "Fornecerei…", "Tire suas dúvidas comigo…".
+
+- Continuam em terceira pessoa só os dados de identificação: o nome no campo `author`, a capa e a linha "Professor" da tabela de informações gerais.
+- Citações e resumos de autores (por exemplo, "não há professores de ciência de dados na academia") ficam como estão.
+- Vale também para o site da outra disciplina, para que os dois tenham o mesmo estilo.
+- README, DECISOES e MAPA_FONTES são documentos de trabalho, fora do site, e podem continuar em terceira pessoa.

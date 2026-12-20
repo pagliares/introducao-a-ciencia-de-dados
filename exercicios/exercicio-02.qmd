@@ -13,7 +13,7 @@ Usar o que vimos nos laboratórios de Python e DataSciencester (aulas 11 a 18) p
 
 ## O que fazer
 
-O professor publica um notebook com uma versão ampliada dos dados da DataSciencester: usuários, amizades, salários e interesses. No notebook, responda:
+Publicarei um notebook com uma versão ampliada dos dados da DataSciencester: usuários, amizades, salários e interesses. No notebook, responda:
 
 1. Quem é o usuário com mais amigos? E com menos?
 2. Qual é o número médio de amigos?

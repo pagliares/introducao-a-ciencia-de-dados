@@ -13,7 +13,7 @@ Fechar os laboratórios de Python respondendo perguntas sobre uma pequena tabela
 
 ## O que fazer
 
-O professor publica um notebook com uma tabela pequena de dados abertos dos municípios do Sul de Minas, já escrita como lista de dicionários. No notebook:
+Publicarei um notebook com uma tabela pequena de dados abertos dos municípios do Sul de Minas, já escrita como lista de dicionários. No notebook:
 
 1. Conte quantos registros há em cada categoria.
 2. Calcule a média, o maior e o menor valor de uma coluna numérica.
