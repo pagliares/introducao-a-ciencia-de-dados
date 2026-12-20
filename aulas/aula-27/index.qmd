@@ -7,10 +7,6 @@ subtitle: "Qui 03/06/2027 · 19h · Unidade V · Contextos de aplicação de Ci�
 
 Redes de relacionamento como dados; o jornalismo que investiga com dados.
 
-## Leituras
-
-O'Neil e Schutt cap. 10
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-27-slides.pdf"}

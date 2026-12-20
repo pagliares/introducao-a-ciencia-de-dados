@@ -7,10 +7,6 @@ subtitle: "Seg 26/04/2027 · 21h · Unidade IV · Aspectos da formação profiss
 
 Controle de fluxo, valores verdadeiros e falsos, ordenação, compreensões de lista.
 
-## Leituras
-
-Grus cap. 2 ⚠️
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-17-slides.pdf"}
@@ -19,3 +15,7 @@ Grus cap. 2 ⚠️
 ## Entregas
 
 Nesta aula não há nada para me entregar.
+
+## Estudo da semana
+
+O estudo em casa da semana 9, com as leituras, está na [página da aula 18](../aula-18/index.qmd#estudo-da-semana).

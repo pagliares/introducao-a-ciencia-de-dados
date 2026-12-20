@@ -7,10 +7,6 @@ subtitle: "Seg 15/03/2027 · 21h · Unidade II · Evolução da área de Ciênci
 
 Panorama histórico: estatística, computação e negócios; origem do termo *data scientist*; diagrama de Venn de Drew Conway; o papel do cientista social; empregos em ciência de dados.
 
-## Leituras
-
-O'Neil e Schutt cap. 1, seção “The Current Landscape (with a Little History)” (com o quadro “The Role of the Social Scientist in Data Science” e “Data Science Jobs”)
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-05-slides.pdf"}
@@ -18,3 +14,7 @@ O'Neil e Schutt cap. 1, seção “The Current Landscape (with a Little History)
 ## Entregas
 
 Nesta aula não há nada para me entregar.
+
+## Estudo da semana
+
+O estudo em casa da semana 3, com as leituras, está na [página da aula 06](../aula-06/index.qmd#estudo-da-semana).

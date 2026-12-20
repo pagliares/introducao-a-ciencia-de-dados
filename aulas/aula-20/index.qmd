@@ -7,10 +7,6 @@ subtitle: "Qui 06/05/2027 · 19h · Unidade IV · Aspectos da formação profiss
 
 Arrogância, responsabilidade e ética; o que se espera de quem trabalha com dados.
 
-## Leituras
-
-O'Neil e Schutt cap. 16
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-20-slides.pdf"}
@@ -30,5 +26,7 @@ Nesta aula não há nada para me entregar.
 | Escrever as respostas em texto, revisar e entregar | 20 min |
 | Ler O'Neil e Schutt cap. 16 e anotar um dilema ético que você reconhece no seu dia a dia | 40 min |
 | **Total** | **3h20** |
+
+**Para ir além (opcional):** Grus cap. 2, a parte usada no laboratório da aula 19.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

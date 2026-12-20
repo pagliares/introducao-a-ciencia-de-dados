@@ -7,10 +7,6 @@ subtitle: "Seg 14/06/2027 · 21h · Unidade V · Contextos de aplicação de Ci�
 
 Quando os dados não cabem num computador; o papel do engenheiro de dados.
 
-## Leituras
-
-O'Neil e Schutt cap. 14 (só a parte conceitual)
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-30-slides.pdf"}
@@ -18,3 +14,7 @@ O'Neil e Schutt cap. 14 (só a parte conceitual)
 ## Entregas
 
 Nesta aula não há nada para me entregar.
+
+## Estudo da semana
+
+O estudo em casa da semana 16, com as leituras, está na [página da aula 31](../aula-31/index.qmd#estudo-da-semana).

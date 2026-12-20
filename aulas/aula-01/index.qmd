@@ -7,10 +7,6 @@ subtitle: "Seg 01/03/2027 · 21h · Unidade I · Introdução"
 
 Objetivos, ementa, cronograma e avaliação; conta no Google Colab.
 
-## Leituras
-
-Nesta aula não há leitura indicada.
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-01-slides.pdf"}
@@ -18,3 +14,7 @@ Nesta aula não há leitura indicada.
 ## Entregas
 
 Nesta aula não há nada para me entregar.
+
+## Estudo da semana
+
+O estudo em casa da semana 1, com as leituras, está na [página da aula 02](../aula-02/index.qmd#estudo-da-semana).

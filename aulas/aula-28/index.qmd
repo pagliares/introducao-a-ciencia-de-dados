@@ -7,10 +7,6 @@ subtitle: "Seg 07/06/2027 · 21h · Unidade V · Contextos de aplicação de Ci�
 
 Correlação não é causa; experimentos e estudos observacionais; epidemiologia.
 
-## Leituras
-
-O'Neil e Schutt caps. 11 e 12
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-28-slides.pdf"}
@@ -18,3 +14,7 @@ O'Neil e Schutt caps. 11 e 12
 ## Entregas
 
 Nesta aula não há nada para me entregar.
+
+## Estudo da semana
+
+O estudo em casa da semana 15, com as leituras, está na [página da aula 29](../aula-29/index.qmd#estudo-da-semana).

@@ -114,7 +114,7 @@ Referências complementares:
 - Para o mercado brasileiro, que os livros não cobrem, as aulas 31 e 32 usam o *State of Data Brazil 2025-2026* (Bain & Company e Data Hackers), o relatório de mercado de trabalho da Brasscom (2026) e a lista Empregos em Alta 2026 do LinkedIn.
 - Avaliação proposta: duas provas (aulas 20 e 35) e um seminário em grupo sobre um contexto de aplicação (aulas 33 e 34). Pesos ainda não definidos.
 
-Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2 usadas em cada laboratório (marcadas com ⚠️ no cronograma).
+Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2 usadas em cada laboratório (marcadas com ⚠️ no cronograma até 20/12/2026; hoje citadas no Estudo da semana das semanas 6, 7, 9 e 10).
 
 ## 2026-12-20 · Site da disciplina
 
@@ -214,3 +214,11 @@ Cada slide traz no canto o capítulo e o nome original da seção do livro (por 
 - A seção "Leituras" mais abaixo na página do cronograma (bibliografia dos dois livros-base) continua.
 - Toda leitura indicada numa aula entra no Estudo da semana, com tempo estimado, mantendo as 3h20 por semana. Para isso, as semanas 6, 7, 9, 10 e 12 a 17 foram reequilibradas: as outras atividades perderam tempo para caber a leitura. Nas semanas de trabalho, os capítulos de O'Neil e Schutt são lidos só nas explicações e exemplos.
 - Duas leituras ficam em semana vizinha: O'Neil e Schutt cap. 2 (aulas 7 e 8) é lido na semana 5, porque a semana 4 é do exercício 1 e o capítulo continua na aula 9; e a parte de Grus cap. 2 da aula 19 é praticada no exercício 2.
+
+## 2026-12-20 · Páginas das aulas sem a seção Leituras
+
+**Decidido.** As páginas das aulas deixam de ter a seção "Leituras". Toda leitura já estava no Estudo da semana (entrada "Cronograma sem a coluna Leituras"), então a seção só repetia a informação.
+
+- As aulas que não trazem o Estudo da semana ganham um link para a página da aula que o traz.
+- Semana 4: uma nota "Para ir além" avisa que o cap. 2 de O'Neil e Schutt entra na semana 5. Semana 10: a parte de Grus cap. 2 da aula 19 fica como leitura opcional, fora das 3h20.
+- A mesma regra vale para o site de Visualização de Dados.

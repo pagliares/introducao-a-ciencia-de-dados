@@ -7,10 +7,6 @@ subtitle: "Seg 19/04/2027 · 21h · Unidade IV · Aspectos da formação profiss
 
 Uma empresa fictícia e suas perguntas; usuários e amizades em listas e dicionários; contar conexões.
 
-## Leituras
-
-Grus cap. 1 (seções “Motivação Hipotética: DataSciencester” e “Encontrando Conectores-Chave”)
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-15-slides.pdf"}
@@ -19,3 +15,7 @@ Grus cap. 1 (seções “Motivação Hipotética: DataSciencester” e “Encont
 ## Entregas
 
 Nesta aula não há nada para me entregar.
+
+## Estudo da semana
+
+O estudo em casa da semana 8, com as leituras, está na [página da aula 16](../aula-16/index.qmd#estudo-da-semana).

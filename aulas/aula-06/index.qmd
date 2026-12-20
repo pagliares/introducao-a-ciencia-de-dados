@@ -7,10 +7,6 @@ subtitle: "Qui 18/03/2027 · 19h · Unidade III · Noções de atuação do prof
 
 Perfil de competências (estatística, programação, domínio, comunicação); cada aluno monta o seu; equipes de ciência de dados; experimento mental de metadefinição; o cientista de dados na academia e na indústria.
 
-## Leituras
-
-O'Neil e Schutt cap. 1, seções “A Data Science Profile”, “Thought Experiment: Meta-Definition” e “OK, So What Is a Data Scientist, Really?”
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-06-slides.pdf"}

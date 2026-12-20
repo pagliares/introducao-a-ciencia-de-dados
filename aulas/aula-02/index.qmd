@@ -7,12 +7,6 @@ subtitle: "Qui 04/03/2027 · 19h · Unidade I · Introdução"
 
 A ascensão dos dados; primeiras definições de ciência de dados; dados no dia a dia dos alunos.
 
-## Leituras
-
-Grus cap. 1 (seções “A Ascensão dos Dados” e “O Que É Data Science?”)
-
-Complementar: O'Neil e Schutt cap. 1 (seção sobre *datafication*)
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-02-slides.pdf"}

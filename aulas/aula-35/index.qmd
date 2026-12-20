@@ -7,10 +7,6 @@ subtitle: "Qui 01/07/2027 · 19h · Avaliação"
 
 Conteúdo das aulas 23 a 32.
 
-## Leituras
-
-Nesta aula não há leitura indicada.
-
 ## Materiais
 
 Nesta aula não há materiais.
@@ -18,3 +14,7 @@ Nesta aula não há materiais.
 ## Entregas
 
 Prova 2.
+
+## Estudo da semana
+
+O estudo em casa da semana 18, com as leituras, está na [página da aula 34](../aula-34/index.qmd#estudo-da-semana).

@@ -7,10 +7,6 @@ subtitle: "Seg 24/05/2027 · 21h · Unidade V · Contextos de aplicação de Ci�
 
 Como plataformas recomendam filmes, músicas e produtos; produtos de dados em grande escala.
 
-## Leituras
-
-O'Neil e Schutt cap. 8
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-25-slides.pdf"}

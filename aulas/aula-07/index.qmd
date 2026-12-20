@@ -7,10 +7,6 @@ subtitle: "Seg 22/03/2027 · 21h · Unidade III · Noções de atuação do prof
 
 Da pergunta ao produto de dados: coleta, limpeza, exploração, modelo, comunicação; onde o cientista de dados entra.
 
-## Leituras
-
-O'Neil e Schutt cap. 2
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-07-slides.pdf"}
@@ -18,3 +14,7 @@ O'Neil e Schutt cap. 2
 ## Entregas
 
 Nesta aula não há nada para me entregar.
+
+## Estudo da semana
+
+O estudo em casa da semana 4, com as leituras, está na [página da aula 08](../aula-08/index.qmd#estudo-da-semana).

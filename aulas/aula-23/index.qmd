@@ -7,10 +7,6 @@ subtitle: "Seg 17/05/2027 · 21h · Unidade V · Contextos de aplicação de Ci�
 
 Como um classificador decide o que é spam; dados de texto; limpeza de dados.
 
-## Leituras
-
-O'Neil e Schutt cap. 4
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-23-slides.pdf"}
@@ -18,3 +14,7 @@ O'Neil e Schutt cap. 4
 ## Entregas
 
 Lançamento do [projeto final](../../projeto/index.qmd) (seminário em grupo).
+
+## Estudo da semana
+
+O estudo em casa da semana 12, com as leituras, está na [página da aula 24](../aula-24/index.qmd#estudo-da-semana).

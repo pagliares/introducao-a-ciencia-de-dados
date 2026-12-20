@@ -7,10 +7,6 @@ subtitle: "Qui 24/06/2027 · 19h · Unidade VI · Interação com o mercado de t
 
 Apresentação dos grupos: um contexto de aplicação e o mercado para ele no Brasil.
 
-## Leituras
-
-Nesta aula não há leitura indicada.
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-33-slides.pdf"}
@@ -18,3 +14,7 @@ Nesta aula não há leitura indicada.
 ## Entregas
 
 Seminário (primeira metade dos grupos).
+
+## Estudo da semana
+
+O estudo em casa da semana 17, com as leituras, está na [página da aula 32](../aula-32/index.qmd#estudo-da-semana).

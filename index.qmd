@@ -32,7 +32,7 @@ Evolução da área de Ciência de Dados. Noções de atuação do profissional.
 
 1. Veja o [cronograma](cronograma.qmd) do semestre.
 2. Prepare o [ambiente](ambiente.qmd). O caminho mais simples é o Google Colab: cada notebook tem um botão **Abrir no Colab**, e não é preciso instalar nada.
-3. Antes de cada aula, abra a página dela pelo [cronograma](cronograma.qmd) para ver leituras e materiais.
+3. Antes de cada aula, abra a página dela pelo [cronograma](cronograma.qmd) para ver os materiais e o estudo da semana.
 4. Reserve 3h20 por semana para estudar em casa, o mesmo tempo das aulas. A página da aula traz, em **Estudo da semana**, o que fazer, e a página [Estudo em casa](estudo.qmd) explica a regra.
 
 Ninguém precisa saber programar para começar. Os laboratórios de Python partem do zero.
