@@ -110,7 +110,7 @@ Referências complementares:
 **Em avaliação.** O cronograma aula a aula está em [cronograma.qmd](cronograma.qmd), com a tabela em `_cronograma_tabela.md`, no mesmo formato da disciplina Visualização de Dados.
 
 - Fontes: O'Neil e Schutt (*Doing Data Science*) como espinha dorsal dos tópicos da ementa, e Grus (*Data Science do Zero*), caps. 1 e 2, para os laboratórios de Python.
-- Seis unidades: abertura, evolução da área, atuação do profissional, formação profissional (com os laboratórios de Python), contextos de aplicação e mercado de trabalho.
+- Seis unidades: introdução, evolução da área, atuação do profissional, formação profissional (com os laboratórios de Python), contextos de aplicação e mercado de trabalho.
 - Para o mercado brasileiro, que os livros não cobrem, as aulas 31 e 32 usam o *State of Data Brazil 2025-2026* (Bain & Company e Data Hackers), o relatório de mercado de trabalho da Brasscom (2026) e a lista Empregos em Alta 2026 do LinkedIn.
 - Avaliação proposta: duas provas (aulas 20 e 35) e um seminário em grupo sobre um contexto de aplicação (aulas 33 e 34). Pesos ainda não definidos.
 
@@ -152,3 +152,7 @@ Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2
 - Os logos ficam em `estudo-professor/logos/` (ignorada pelo Git) e o PDF gerado fica em `/programa/`, fora do repositório, como em Visualização de Dados.
 
 Pendente: data de aprovação pelo Colegiado.
+
+## 2026-12-20 · Nome da unidade 1
+
+**Decidido.** A unidade 1 (aulas 1 e 2) passa a se chamar "Introdução", no lugar de "Abertura".

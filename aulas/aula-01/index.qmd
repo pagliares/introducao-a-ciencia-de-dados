@@ -1,6 +1,6 @@
 ---
 title: "Aula 01 · Apresentação do programa"
-subtitle: "Seg 01/03/2027 · 21h · Unidade 1 · Abertura"
+subtitle: "Seg 01/03/2027 · 21h · Unidade 1 · Introdução"
 ---
 
 ## Conteúdo

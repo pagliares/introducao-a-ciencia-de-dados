@@ -1,6 +1,6 @@
 ---
 title: "Aula 02 · O que é ciência de dados?"
-subtitle: "Qui 04/03/2027 · 19h · Unidade 1 · Abertura"
+subtitle: "Qui 04/03/2027 · 19h · Unidade 1 · Introdução"
 ---
 
 ## Conteúdo
