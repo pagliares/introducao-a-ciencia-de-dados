@@ -56,7 +56,7 @@ CABECALHO = [
      "notebooks executados no Google Colab, sem necessidade de instalação. Três exercícios "
      "individuais acompanham o semestre: o perfil de competências do discente, um estudo de caso "
      "em Python com a empresa fictícia DataSciencester e perguntas a uma pequena tabela de dados. "
-     "Um seminário em grupo, construído em etapas com retorno do professor, relaciona um contexto "
+     "Um seminário em grupo, com entrega única, relaciona um contexto "
      "de aplicação da ciência de dados ao mercado de trabalho no Brasil. Todo o material "
      f"(cronograma, slides, notebooks e enunciados) fica disponível no site da disciplina ({SITE}). "
      "Além das aulas, o discente reserva no mínimo 3h20 semanais de estudo em casa.", None),
@@ -202,9 +202,8 @@ AVALIACAO = [
     ("Prova Especial", "05/07/2027", "", ""),
 ]
 
-NOTA_TABELA = ("(*) Datas de avaliação sujeitas à alteração posterior. O seminário é construído em etapas "
-               "(tema e fontes na aula 26, roteiro na aula 28 e versão preliminar na aula 30) e apresentado "
-               "nas aulas 33 e 34. Os três exercícios individuais (entregas nas aulas 11, 19 e 26) são "
+NOTA_TABELA = ("(*) Datas de avaliação sujeitas à alteração posterior. O seminário é lançado na aula 23 e "
+               "apresentado, em entrega única, nas aulas 33 e 34. Os três exercícios individuais (entregas nas aulas 11, 19 e 26) são "
                "formativos: recebem retorno do professor, sem peso na nota.")
 
 NOTAS_AVALIACAO = [
