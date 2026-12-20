@@ -269,6 +269,18 @@ O cronograma completo, aula a aula, está no site.
 
 A página [Ambiente](../../ambiente.qmd) do site repete esses passos.
 
+## A página inicial do Colab
+
+![](imagens/colab-inicio.png){height="400" fig-alt="Página inicial do Google Colab, com a busca de notebooks, os botões Novo notebook e Fazer upload de notebook e notebooks de exemplo."}
+
+O botão **Novo notebook** fica no alto, à esquerda. Os notebooks de exemplo, como **Conheça o Colab**, ajudam a explorar a ferramenta.
+
+## Um notebook no Colab
+
+![](imagens/colab-notebook.png){height="420" fig-alt="Notebook da aula 4 aberto no Google Colab, com os menus Arquivo, Editar, Ver e Inserir, os botões Código e Texto e células de código como 2 + 3 e 10 / 4."}
+
+O notebook da aula 4 aberto no Colab: células de texto, células de código e o menu **Arquivo**.
+
 ## Para a próxima aula
 
 - Leia as seções “A Ascensão dos Dados” e “O Que É Data Science?” do cap. 1 de Grus.
