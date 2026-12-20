@@ -136,7 +136,7 @@ Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2
 
 **Em avaliação.** O rascunho do programa de ensino no modelo da UNIFAL-MG é gerado em PDF por `scripts/programa_ensino.py`, adaptado do script de Visualização de Dados, com o mesmo conteúdo do site: seis unidades, objetivos específicos por unidade, bibliografia da ementa e sistema de avaliação.
 
-- Pesos propostos pelo professor: Prova 1 com 0,4, Prova 2 com 0,4 e seminário em grupo com 0,2. O seminário é uma entrega única, apresentada nas aulas 33 e 34, sem entregas intermediárias. Com isso, os três exercícios ficam formativos (retorno do professor, sem peso na nota), a confirmar.
+- Pesos definidos pelo professor: Prova 1 com 0,35, Prova 2 com 0,35, os três exercícios individuais com 0,1 no total e o seminário em grupo com 0,2. O seminário é uma entrega única, apresentada nas aulas 33 e 34, sem entregas intermediárias.
 - Datas propostas, a confirmar: Prova Especial na segunda 5/7 (dia de reposição de quinta em Varginha) e Instrumento de Recuperação de Aprendizagem na quinta 8/7, na aula 36.
 - O campo Observações explica que parte da bibliografia usa R e que a prática da disciplina usa Python.
 - Os logos ficam em `estudo-professor/logos/` (ignorada pelo Git) e o PDF gerado fica em `/programa/`, fora do repositório, como em Visualização de Dados.

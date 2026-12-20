@@ -193,18 +193,19 @@ BIB_COMPLEMENTAR = [
     "WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. R for data science: import, tidy, transform, visualize, and model data. 2. ed. Sebastopol: O'Reilly Media, 2023.",
 ]
 
-# Pesos propostos pelo professor em 20/12/2026: provas 0,4 cada e seminário 0,2.
+# Pesos definidos pelo professor em 20/12/2026: provas 0,35 cada, exercícios 0,1 e seminário 0,2.
 AVALIACAO = [
-    ("Prova 1 (Unidades I a IV, aulas 2 a 18)", "06/05/2027", "10.0", "0.4"),
-    ("Prova 2 (Unidades IV a VI, aulas 21 a 32)", "01/07/2027", "10.0", "0.4"),
+    ("Prova 1 (Unidades I a IV, aulas 2 a 18)", "06/05/2027", "10.0", "0.35"),
+    ("Prova 2 (Unidades IV a VI, aulas 21 a 32)", "01/07/2027", "10.0", "0.35"),
+    ("Exercícios individuais (três)", "05/04, 03/05 e 31/05/2027", "10.0", "0.1"),
     ("Seminário em grupo: um contexto de aplicação e o mercado de trabalho no Brasil",
      "24/06 e 28/06/2027", "10.0", "0.2"),
     ("Prova Especial", "05/07/2027", "", ""),
 ]
 
 NOTA_TABELA = ("(*) Datas de avaliação sujeitas à alteração posterior. O seminário é lançado na aula 23 e "
-               "apresentado, em entrega única, nas aulas 33 e 34. Os três exercícios individuais (entregas nas aulas 11, 19 e 26) são "
-               "formativos: recebem retorno do professor, sem peso na nota.")
+               "apresentado, em entrega única, nas aulas 33 e 34. Os três exercícios individuais são entregues "
+               "nas aulas 11, 19 e 26.")
 
 NOTAS_AVALIACAO = [
     "1) As datas de entrega dos trabalhos e as datas de realização das avaliações e respectivos "
