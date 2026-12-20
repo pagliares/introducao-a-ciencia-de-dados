@@ -73,7 +73,7 @@ html.print-pdf .reveal #title-slide { padding-left: 11% !important; padding-righ
      e títulos no azul-noite da capa.
    - Slides de abertura de seção (#): o mesmo fundo escuro da capa. */
 .reveal .slide-background.level2 .slide-background-content {
-  background-color: #eef3fa;
+  background-color: #f4f7fc;
   background-image: url("fundo/slides-conteudo.svg");
   background-size: cover;
   background-position: center;

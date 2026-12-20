@@ -69,27 +69,26 @@ def constelacao(cx, cy, n):
     return out
 
 
-pinceis = correntes(260)
-for cx, cy, rmax, n in [(1480, 110, 230, 260), (90, 820, 260, 280), (1530, 760, 170, 170),
-                        (140, 90, 150, 140), (820, -40, 200, 160), (760, 960, 180, 140)]:
+pinceis = correntes(45)
+for cx, cy, rmax, n in [(1500, 90, 220, 150), (80, 840, 240, 160)]:
     pinceis += redemoinho(cx, cy, rmax, n)
 
 estrelas = []
-for cx, cy, n in [(1330, 230, 11), (250, 700, 12), (1450, 600, 8), (330, 130, 8)]:
+for cx, cy, n in [(1340, 250, 9), (260, 690, 9)]:
     estrelas += constelacao(cx, cy, n)
-for _ in range(90):
+for _ in range(35):
     estrelas.append(f'<circle cx="{rng.uniform(0, L):.1f}" cy="{rng.uniform(0, A):.1f}" '
                     f'r="{rng.choice([1, 1.3, 1.6])}" fill="#5b7fa8"/>')
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {L} {A}" preserveAspectRatio="xMidYMid slice">
   <defs>
     <linearGradient id="ceu" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e9f0fa"/>
-      <stop offset="0.5" stop-color="#f4f7fc"/>
-      <stop offset="1" stop-color="#e6eef9"/>
+      <stop offset="0" stop-color="#f1f5fc"/>
+      <stop offset="0.5" stop-color="#fafbfe"/>
+      <stop offset="1" stop-color="#eff4fb"/>
     </linearGradient>
     <radialGradient id="centro" cx="0.47" cy="0.52" r="0.62">
-      <stop offset="0.35" stop-color="#000"/>
+      <stop offset="0.45" stop-color="#000"/>
       <stop offset="0.75" stop-color="#777"/>
       <stop offset="1" stop-color="#fff"/>
     </radialGradient>
@@ -97,8 +96,8 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {L} {A}" preserve
   </defs>
   <rect width="{L}" height="{A}" fill="url(#ceu)"/>
   <g mask="url(#bordas)">
-    <g opacity="0.45">{"".join(pinceis)}</g>
-    <g opacity="0.5">{"".join(estrelas)}</g>
+    <g opacity="0.3">{"".join(pinceis)}</g>
+    <g opacity="0.45">{"".join(estrelas)}</g>
   </g>
 </svg>
 '''
