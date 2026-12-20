@@ -131,3 +131,14 @@ Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2
 - Três exercícios individuais, cada um dimensionado para 3h20: perfil de competências (semana 5, entrega na aula 11), DataSciencester em Python (semana 9, entrega na aula 19) e perguntas a uma pequena tabela em Python (semana 13, entrega na aula 26). Substitui a "atividade: meu perfil de competências" da aula 8, que passa a ser o lançamento do exercício 1.
 - O projeto final é o seminário em grupo: lançamento na aula 23, tema e fontes na aula 26, roteiro na aula 28, versão preliminar na aula 30 e apresentações nas aulas 33 e 34.
 - Pesos, Prova Especial e recuperação ainda não definidos.
+
+## 2026-12-20 · Programa de ensino (rascunho)
+
+**Em avaliação.** O rascunho do programa de ensino no modelo da UNIFAL-MG é gerado em PDF por `scripts/programa_ensino.py`, adaptado do script de Visualização de Dados, com o mesmo conteúdo do site: seis unidades, objetivos específicos por unidade, bibliografia da ementa e sistema de avaliação.
+
+- Pesos propostos pelo professor: Prova 1 com 0,4, Prova 2 com 0,4 e seminário em grupo com 0,2. Com isso, os três exercícios ficam formativos (retorno do professor, sem peso na nota), a confirmar.
+- Datas propostas, a confirmar: Prova Especial na segunda 5/7 (dia de reposição de quinta em Varginha) e Instrumento de Recuperação de Aprendizagem na quinta 8/7, na aula 36.
+- O campo Observações explica que parte da bibliografia usa R e que a prática da disciplina usa Python.
+- Os logos ficam em `estudo-professor/logos/` (ignorada pelo Git) e o PDF gerado fica em `/programa/`, fora do repositório, como em Visualização de Dados.
+
+Pendente: código da disciplina, distribuição da carga horária conforme o PPC (o rascunho usa "Teórica - 60h", como em Visualização de Dados) e data de aprovação pelo Colegiado.
