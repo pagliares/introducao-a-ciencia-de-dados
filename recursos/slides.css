@@ -62,3 +62,45 @@
 /* No PDF a página é mais estreita que a tela 16:9 e o título encostaria no eixo y
    do fundo: recua o texto como na tela. */
 html.print-pdf .reveal #title-slide { padding-left: 11% !important; padding-right: 22% !important; }
+
+/* Fundo dos slides internos combinando com a capa "Constelação".
+   Reveal copia as classes de cada slide (level1, level2...) para o elemento de
+   fundo correspondente, inclusive no modo de impressão (?print-pdf), por isso
+   as regras abaixo valem para a tela e para o PDF.
+   - Slides de conteúdo (##): fundo claro, para a leitura no projetor, com uma
+     faixa discreta da constelação na margem direita (recursos/fundo/, gerada
+     por scripts/gerar-fundo-margens.py) e títulos no azul-noite da capa.
+   - Slides de abertura de seção (#): o mesmo fundo escuro da capa. */
+.reveal .slide-background.level2 .slide-background-content {
+  background-color: #fbfcfe;
+  background-image: url("fundo/margem-direita-claro.svg");
+  background-size: auto 100%;
+  background-position: right top;
+  background-repeat: no-repeat;
+}
+.reveal .slide-background.level1 .slide-background-content {
+  background-color: #0a1830;
+  background-image: url("capa/capa-a-constelacao.svg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Títulos dos slides de conteúdo: azul-noite com o traço turquesa da capa. */
+.reveal .slides section.level2 > h2 { color: #0a1830; }
+.reveal .slides section.level2 > h2::after {
+  content: ""; display: block; width: 70px; height: 4px;
+  background: #2ec4b6; margin-top: 0.25em;
+}
+/* Slides sem título (como a epígrafe) não ganham o traço. */
+.reveal .slides section.level2 > h2:empty::after { display: none; }
+
+/* Aberturas de seção: texto claro sobre o fundo escuro. */
+.reveal .slides section.level1 h1 { color: #ffffff; }
+.reveal .slides section.level1 h1::after {
+  content: ""; display: block; width: 110px; height: 5px;
+  background: #2ec4b6; margin-top: 0.35em;
+}
+.reveal .slides section.level1 .secao-livro p { color: #9fb6d6; }
+.reveal .slides section.level1 { text-align: left; }
+/* No PDF, recua o título da seção para não encostar no eixo y do fundo, como na capa. */
+html.print-pdf .reveal .slides section.level1 { padding-left: 11% !important; box-sizing: border-box; }
