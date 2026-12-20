@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - programa-de-ensino.pdf
   render:
     - "*.qmd"
     - "*.ipynb"
