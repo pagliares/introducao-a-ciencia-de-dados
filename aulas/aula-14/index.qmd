@@ -26,9 +26,10 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Refazer o notebook do laboratório Python III (listas e tuplas) | 50 min |
-| Refazer o notebook do laboratório Python IV (dicionários e contagens) | 50 min |
-| Prática: contar as palavras de um parágrafo com `Counter` e mostrar as cinco mais frequentes | 1h20 |
+| Refazer o notebook do laboratório Python III (listas e tuplas) | 40 min |
+| Refazer o notebook do laboratório Python IV (dicionários e contagens) | 40 min |
+| Ler em Grus cap. 2 as partes sobre listas, tuplas, dicionários e `Counter` | 40 min |
+| Prática: contar as palavras de um parágrafo com `Counter` e mostrar as cinco mais frequentes | 1h |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 

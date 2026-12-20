@@ -25,9 +25,10 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Revisar os slides com o grupo e acertar os detalhes | 1h20 |
+| Ler o relatório da Brasscom (2026) e a lista Empregos em Alta 2026 do LinkedIn, anotando duas profissões de dados | 40 min |
+| Revisar os slides com o grupo e acertar os detalhes | 1h |
 | Ensaiar a apresentação com o grupo, cronometrando | 1h20 |
-| Preparar respostas para as perguntas mais prováveis | 40 min |
+| Preparar respostas para as perguntas mais prováveis | 20 min |
 | **Total** | **3h20** |
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

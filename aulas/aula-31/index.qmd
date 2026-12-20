@@ -25,8 +25,9 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler o resumo do *State of Data Brazil 2025-2026* | 1h30 |
-| Escolher três vagas reais de dados e anotar o que cada uma pede | 1h |
+| Ler o resumo do *State of Data Brazil 2025-2026* | 1h |
+| Ler a parte conceitual de O'Neil e Schutt cap. 14 e reler a seção “Data Science Jobs” do cap. 1 | 40 min |
+| Escolher três vagas reais de dados e anotar o que cada uma pede | 50 min |
 | Comparar as vagas com o seu perfil de competências do exercício 1 | 30 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |

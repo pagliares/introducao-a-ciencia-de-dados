@@ -25,9 +25,10 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Reunião do grupo para escolher o contexto de aplicação | 1h |
-| Buscar e ler duas ou três fontes sobre o contexto escolhido | 1h30 |
-| Definir com o grupo a pergunta central do seminário e anotar as fontes | 50 min |
+| Ler O'Neil e Schutt caps. 4 e 6, só as explicações e os exemplos (pule as fórmulas e o código) | 1h |
+| Reunião do grupo para escolher o contexto de aplicação | 40 min |
+| Buscar e ler duas ou três fontes sobre o contexto escolhido | 1h |
+| Definir com o grupo a pergunta central do seminário e anotar as fontes | 40 min |
 | **Total** | **3h20** |
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).
