@@ -83,7 +83,7 @@ CABECALHO = [
 UNIDADES = [
     {
         "titulo": "UNIDADE I",
-        "tema": "-ABERTURA (AULAS 1 E 2)",
+        "tema": "-INTRODUÇÃO (AULAS 1 E 2)",
         "conteudo": [
             "Apresentação do programa, do cronograma e do sistema de avaliação; acesso ao Google Colab",
             "O que é ciência de dados: a ascensão dos dados e as primeiras definições da área",

@@ -1,6 +1,6 @@
 ---
 title: "Aula 05 · Datificação: por que agora?"
-subtitle: "Seg 15/03/2027 · 21h · Unidade 2 · Evolução da área"
+subtitle: "Seg 15/03/2027 · 21h · Unidade II · Evolução da área de Ciência de Dados"
 ---
 
 ## Conteúdo

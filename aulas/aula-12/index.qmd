@@ -1,6 +1,6 @@
 ---
 title: "Aula 12 · Análise exploratória como atitude"
-subtitle: "Qui 08/04/2027 · 19h · Unidade 3 · Atuação do profissional"
+subtitle: "Qui 08/04/2027 · 19h · Unidade III · Noções de atuação do profissional"
 ---
 
 ## Conteúdo

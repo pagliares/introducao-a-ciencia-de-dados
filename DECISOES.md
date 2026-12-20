@@ -156,3 +156,5 @@ Pendente: data de aprovação pelo Colegiado.
 ## 2026-12-20 · Nome da unidade 1
 
 **Decidido.** A unidade 1 (aulas 1 e 2) passa a se chamar "Introdução", no lugar de "Abertura".
+
+- No site, as unidades usam os mesmos títulos e a mesma numeração romana do programa de ensino: I. Introdução; II. Evolução da área de Ciência de Dados; III. Noções de atuação do profissional; IV. Aspectos da formação profissional; V. Contextos de aplicação de Ciência de Dados; VI. Interação com o mercado de trabalho e fechamento.

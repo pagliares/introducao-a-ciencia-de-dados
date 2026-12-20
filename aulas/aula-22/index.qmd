@@ -1,6 +1,6 @@
 ---
 title: "Aula 22 · Python VI: aleatoriedade e próximos passos"
-subtitle: "Qui 13/05/2027 · 19h · Unidade 4 · Formação profissional"
+subtitle: "Qui 13/05/2027 · 19h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo

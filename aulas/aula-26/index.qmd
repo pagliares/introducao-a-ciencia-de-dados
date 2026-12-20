@@ -1,6 +1,6 @@
 ---
 title: "Aula 26 · Contexto: visualização e detecção de fraudes"
-subtitle: "Seg 31/05/2027 · 21h · Unidade 5 · Contextos de aplicação"
+subtitle: "Seg 31/05/2027 · 21h · Unidade V · Contextos de aplicação de Ciência de Dados"
 ---
 
 ## Conteúdo

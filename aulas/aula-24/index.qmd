@@ -1,6 +1,6 @@
 ---
 title: "Aula 24 · Contexto: finanças e dados no tempo"
-subtitle: "Qui 20/05/2027 · 19h · Unidade 5 · Contextos de aplicação"
+subtitle: "Qui 20/05/2027 · 19h · Unidade V · Contextos de aplicação de Ciência de Dados"
 ---
 
 ## Conteúdo

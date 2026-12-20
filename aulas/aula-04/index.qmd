@@ -1,6 +1,6 @@
 ---
 title: "Aula 04 · Python I: primeiros passos no Colab"
-subtitle: "Qui 11/03/2027 · 19h · Unidade 4 · Formação profissional"
+subtitle: "Qui 11/03/2027 · 19h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo

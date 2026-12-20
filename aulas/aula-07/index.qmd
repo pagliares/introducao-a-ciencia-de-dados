@@ -1,6 +1,6 @@
 ---
 title: "Aula 07 · Python II: funções e textos"
-subtitle: "Seg 22/03/2027 · 21h · Unidade 4 · Formação profissional"
+subtitle: "Seg 22/03/2027 · 21h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo

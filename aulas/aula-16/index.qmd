@@ -1,6 +1,6 @@
 ---
 title: "Aula 16 · Python V: decisões e repetições"
-subtitle: "Qui 22/04/2027 · 19h · Unidade 4 · Formação profissional"
+subtitle: "Qui 22/04/2027 · 19h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo

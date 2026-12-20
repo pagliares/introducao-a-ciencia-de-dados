@@ -1,6 +1,6 @@
 ---
 title: "Aula 17 · DataSciencester II: salários e interesses"
-subtitle: "Seg 26/04/2027 · 21h · Unidade 4 · Formação profissional"
+subtitle: "Seg 26/04/2027 · 21h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo

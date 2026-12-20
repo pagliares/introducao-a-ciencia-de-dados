@@ -1,6 +1,6 @@
 ---
 title: "Aula 33 · Seminários I"
-subtitle: "Qui 24/06/2027 · 19h · Unidade 6 · Mercado de trabalho e fechamento"
+subtitle: "Qui 24/06/2027 · 19h · Unidade VI · Interação com o mercado de trabalho e fechamento"
 ---
 
 ## Conteúdo

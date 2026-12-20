@@ -1,6 +1,6 @@
 ---
 title: "Aula 30 · Contexto: engenharia de dados"
-subtitle: "Seg 14/06/2027 · 21h · Unidade 5 · Contextos de aplicação"
+subtitle: "Seg 14/06/2027 · 21h · Unidade V · Contextos de aplicação de Ciência de Dados"
 ---
 
 ## Conteúdo

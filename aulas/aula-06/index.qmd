@@ -1,6 +1,6 @@
 ---
 title: "Aula 06 · De onde veio o cientista de dados"
-subtitle: "Qui 18/03/2027 · 19h · Unidade 2 · Evolução da área"
+subtitle: "Qui 18/03/2027 · 19h · Unidade II · Evolução da área de Ciência de Dados"
 ---
 
 ## Conteúdo
