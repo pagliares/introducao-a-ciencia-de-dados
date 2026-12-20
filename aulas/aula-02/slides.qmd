@@ -18,23 +18,144 @@ format:
 
 ## Roteiro da aula
 
-- A ascensão dos dados
-- Primeiras definições de ciência de dados
-- Dados no dia a dia dos alunos
+- A ascensão dos dados [Grus cap. 1]{.secao-inline}
+- O que é ciência de dados? [Grus cap. 1]{.secao-inline}
+- Exemplos: OkCupid, Facebook, Target e campanhas eleitorais
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+## {.center}
 
-## A ascensão dos dados
+> “Dados! Dados! Dados!”, gritou ele, impaciente. “Não posso fazer tijolos sem barro.”
+>
+> — Arthur Conan Doyle
 
-*Em construção.*
+# A ascensão dos dados
 
-## Primeiras definições de ciência de dados
+::: {.secao-livro}
+Grus cap. 1
+:::
 
-*Em construção.*
+## Afogados em dados
 
-## Dados no dia a dia dos alunos
+::: {.secao-livro}
+Grus cap. 1
+:::
 
-*Em construção.*
+Vivemos em um mundo que está se afogando em dados.
+
+- Os sites rastreiam cada clique de cada usuário.
+- Seu smartphone está construindo um registro da sua localização e velocidade a cada segundo de cada dia.
+- Os “quantified selfers” usam pedômetros turbinados que estão sempre registrando seus batimentos cardíacos, hábitos de movimento, dieta e padrões de sono.
+- Carros inteligentes coletam hábitos de direção, casas inteligentes coletam hábitos de vida e profissionais de marketing inteligentes coletam hábitos de compra.
+
+## A internet como um enorme grafo de conhecimento
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+A própria internet representa um enorme grafo de conhecimento que contém (entre outras coisas):
+
+- uma enorme enciclopédia com referências cruzadas;
+- bancos de dados de domínios específicos sobre filmes, música, resultados esportivos, máquinas de pinball, memes e coquetéis;
+- e estatísticas governamentais demais (algumas delas quase verdadeiras!) de governos demais para você conseguir assimilar.
+
+## Respostas enterradas nos dados
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+Enterradas nesses dados estão respostas para inúmeras perguntas que ninguém jamais pensou em fazer.
+
+Neste livro, aprenderemos a encontrá-las.
+
+# O que é ciência de dados?
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+## Uma piada
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+Há uma piada que diz que um cientista de dados é alguém que sabe mais estatística do que um cientista da computação e mais ciência da computação do que um estatístico.
+
+(Eu não disse que era uma boa piada.)
+
+## Quem são os cientistas de dados
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+- Na verdade, alguns cientistas de dados são, para todos os efeitos práticos, estatísticos, enquanto outros são praticamente indistinguíveis de engenheiros de software.
+- Alguns são especialistas em aprendizado de máquina, enquanto outros não conseguiriam usar o aprendizado de máquina nem para sair do jardim de infância.
+- Alguns são doutores com registros impressionantes de publicações, enquanto outros nunca leram um artigo acadêmico (que vergonha, no entanto).
+
+## Nenhuma definição agrada a todos
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+Em suma, praticamente não importa como você defina ciência de dados: você encontrará profissionais para os quais a definição está total e absolutamente errada.
+
+## Uma definição
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+Ainda assim, não deixaremos que isso nos impeça de tentar.
+
+> Diremos que um cientista de dados é alguém que **extrai *insights* de dados bagunçados**.
+
+O mundo de hoje está cheio de pessoas tentando transformar dados em *insights*.
+
+## OkCupid e Facebook
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+- Por exemplo, o site de namoro **OkCupid** pede aos seus membros que respondam a milhares de perguntas para encontrar os pares mais adequados para eles. Mas ele também analisa esses resultados para descobrir perguntas de aparência inofensiva que você pode fazer a alguém para saber qual a probabilidade de essa pessoa dormir com você no primeiro encontro.
+- O **Facebook** pede que você informe sua cidade natal e sua localização atual, aparentemente para facilitar que seus amigos encontrem você e se conectem com você. Mas ele também analisa essas localizações para identificar padrões de migração global e onde vivem as torcidas de diferentes times de futebol.
+
+## Target
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+Como uma grande varejista, a **Target** rastreia suas compras e interações, tanto *online* quanto nas lojas físicas.
+
+E ela usa os dados para modelar de forma preditiva quais de suas clientes estão grávidas, para melhor oferecer a elas produtos relacionados a bebês.
+
+## Campanhas eleitorais
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+- Em 2012, a campanha de **Obama** empregou dezenas de cientistas de dados que mineraram dados e fizeram experimentos até identificar os eleitores que precisavam de atenção extra, escolher apelos e programas de arrecadação ideais para cada doador e concentrar os esforços de mobilização para o voto onde era mais provável que fossem úteis.
+- E, em 2016, a campanha de **Trump** testou uma variedade impressionante de anúncios *online* e analisou os dados para descobrir o que funcionava e o que não funcionava.
+
+## Ciência de dados para o bem
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+Agora, antes que você comece a se sentir desiludido demais: alguns cientistas de dados também usam, de vez em quando, suas habilidades para o bem:
+
+- usando dados para tornar o governo mais eficaz,
+- para ajudar os sem-teto
+- e para melhorar a saúde pública.
+
+Mas certamente não vai prejudicar sua carreira se você gostar de descobrir a melhor maneira de fazer as pessoas clicarem em anúncios.
 
 ## Leituras
 
