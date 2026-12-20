@@ -18,15 +18,263 @@ format:
 
 ## Roteiro da aula
 
-- Objetivos, ementa, cronograma e avaliação
+- A disciplina: ementa, objetivos e metodologia
+- Conteúdo programático: as seis unidades
+- Avaliação e datas importantes
+- Bibliografia
 - Conta no Google Colab
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+## Boas-vindas
 
-## Objetivos, ementa, cronograma e avaliação
+- Disciplina do **1º período** do bacharelado em Ciência de Dados (ICSA2000), ICSA/UNIFAL-MG, campus Varginha.
+- **60 h** em **36 aulas** de 1h40min, de 1/3 a 8/7/2027.
+- **Segundas, das 21h às 22h40**, e **quintas, das 19h às 20h40**, no Laboratório da Pós (Lab. Pós).
+- Não é preciso saber programar: os laboratórios de Python partem do zero.
+- Todo o material fica no site da disciplina: <https://pagliares.github.io/introducao-a-ciencia-de-dados/>
 
-*Em construção.*
+# A disciplina
 
-## Conta no Google Colab
+## Ementa
 
-*Em construção.*
+> Evolução da área de Ciência de Dados. Noções de atuação do profissional. Aspectos da formação profissional. Contextos de aplicação de Ciência de dados. Interação com mercado de Trabalho.
+
+Cada frase da ementa vira uma unidade do curso, com uma unidade de introdução antes delas.
+
+## Objetivo geral
+
+Ao final da disciplina, você estará apto a:
+
+- explicar o que é ciência de dados, como a área surgiu e evoluiu;
+- descrever o que faz o profissional que nela atua e quais competências ele precisa desenvolver;
+- reconhecer os principais contextos de aplicação e o mercado de trabalho da área no Brasil;
+- dar os primeiros passos em Python para responder perguntas simples com dados;
+- planejar a própria formação ao longo do curso.
+
+## Competências
+
+- Compreender a ciência de dados como área **interdisciplinar**, que reúne estatística, computação e conhecimento de domínio.
+- Reconhecer o papel do profissional e seus **compromissos éticos** com o uso de dados.
+- Relacionar a formação no curso às demandas do **mercado de trabalho**.
+
+## Habilidades
+
+::: {style="font-size: 0.85em;"}
+- Descrever as etapas do processo de ciência de dados.
+- Explicar em linguagem simples o que fazem alguns algoritmos e modelos.
+- Escrever programas curtos em Python com listas, dicionários, funções, decisões e repetições para responder perguntas sobre dados.
+- Identificar riscos éticos em aplicações reais.
+- Pesquisar fontes, organizar e apresentar em grupo um seminário sobre um contexto de aplicação.
+- Comparar o próprio perfil de competências com as exigências de vagas reais.
+:::
+
+## Como serão as aulas
+
+::: {style="font-size: 0.85em;"}
+- Aulas expositivas dialogadas no laboratório, com **casos reais** e leitura orientada da bibliografia.
+- **Laboratórios de Python** em notebooks no Google Colab, sem instalar nada.
+- **Três exercícios individuais**: o seu perfil de competências, um estudo de caso em Python com a empresa fictícia DataSciencester e perguntas a uma pequena tabela de dados.
+- **Um seminário em grupo** (até quatro pessoas) sobre um contexto de aplicação e o mercado de trabalho para ele no Brasil.
+- Além das aulas, reserve **no mínimo 3h20 por semana** de estudo em casa.
+:::
+
+# Conteúdo programático
+
+## Unidade I
+
+**Introdução** [· Aulas 1 e 2]{.secao-inline}
+
+- Apresentação do programa, do cronograma e do sistema de avaliação; acesso ao Google Colab.
+- O que é ciência de dados: a ascensão dos dados e as primeiras definições da área.
+- Dados no dia a dia.
+
+## Unidade II
+
+**Evolução da área de Ciência de Dados** [· Aulas 3, 5 e 6]{.secao-inline}
+
+- Big Data e o “hype”: o que há de novo e o que é exagero no discurso sobre dados.
+- Datificação do cotidiano e o crescimento da área na última década e meia.
+- Panorama histórico: estatística, computação e negócios; a origem do termo cientista de dados; o diagrama de Venn de Drew Conway.
+
+## Unidade III
+
+**Noções de atuação do profissional** [· Aulas 8, 9, 11, 12 e 14]{.secao-inline}
+
+::: {style="font-size: 0.85em;"}
+- O perfil do cientista de dados: estatística, programação, conhecimento de domínio e comunicação.
+- O processo de ciência de dados: da pergunta ao produto de dados (coleta, limpeza, exploração, modelo e comunicação).
+- Pensamento estatístico sem fórmulas: população e amostra, incerteza e modelos.
+- Análise exploratória como atitude: olhar os dados antes de modelar.
+- Algoritmos e modelos em linguagem simples: regressão linear, k-vizinhos mais próximos e k-médias.
+:::
+
+## Unidade IV
+
+**Aspectos da formação profissional** [· Aulas 4, 7, 10, 13, 15 a 18, 21 e 22]{.secao-inline}
+
+::: {style="font-size: 0.85em;"}
+- Laboratórios de Python no Google Colab: notebooks, variáveis, módulos, funções e textos.
+- Python: listas, tuplas, dicionários, contagens e conjuntos.
+- Python: decisões, repetições, ordenação, compreensões de lista e aleatoriedade.
+- Estudo de caso DataSciencester: conectores-chave, recomendação de amigos, salários e tópicos de interesse.
+- A experiência de estudantes de ciência de dados: dificuldades, descobertas e trabalho em equipe.
+- Ética e responsabilidade de quem trabalha com dados.
+:::
+
+## Unidade V
+
+**Contextos de aplicação de Ciência de Dados** [· Aulas 23 a 30]{.secao-inline}
+
+:::: {.columns style="font-size: 0.85em;"}
+::: {.column width="50%"}
+- Filtros de spam e dados de texto
+- Finanças e dados no tempo
+- Sistemas de recomendação
+- Visualização e detecção de fraudes
+:::
+::: {.column width="50%"}
+- Redes sociais e jornalismo de dados
+- Causalidade e saúde
+- Competições de dados
+- Engenharia de dados
+:::
+::::
+
+Esses oito contextos são o ponto de partida para o tema do seu seminário.
+
+## Unidade VI
+
+**Interação com o mercado de trabalho e fechamento** [· Aulas 31 a 34 e 36]{.secao-inline}
+
+::: {style="font-size: 0.85em;"}
+- O mercado de dados no Brasil: cargos, níveis, salários, modelos de trabalho e uso de inteligência artificial.
+- Demanda por profissionais, profissões em alta e leitura de vagas reais.
+- Seminários em grupo: um contexto de aplicação e o mercado para ele no Brasil.
+- Retrospectiva do semestre: o perfil de competências refeito e os próximos passos no curso.
+:::
+
+# Avaliação
+
+## Sistema de avaliação
+
+| Componente | Data | Peso |
+|:----------------------------------------------|:------------------:|:-----:|
+| Prova 1 (Unidades I a IV, aulas 2 a 18) | Qui 06/05 | 0,35 |
+| Prova 2 (Unidades IV a VI, aulas 21 a 32) | Qui 01/07 | 0,35 |
+| Exercícios individuais (três, de peso igual) | 05/04, 03/05 e 31/05 | 0,1 |
+| Seminário em grupo (até quatro integrantes) | 24/06 e 28/06 | 0,2 |
+
+Cada componente vale de 0 a 10.
+
+::: {.callout-note appearance="simple"}
+**Nota do semestre** = 0,35 × Prova 1 + 0,35 × Prova 2 + 0,1 × média dos exercícios + 0,2 × Seminário
+:::
+
+## Exercícios individuais
+
+| Exercício | Tema | Lançamento | Entrega |
+|:--:|:-----------------------------------------|:---------------:|:---------------:|
+| 1 | Meu perfil de competências em ciência de dados | Aula 8 (25/03) | Aula 11 (05/04) |
+| 2 | Perguntas à DataSciencester em Python | Aula 17 (26/04) | Aula 19 (03/05) |
+| 3 | Perguntas a uma pequena tabela em Python | Aula 22 (13/05) | Aula 26 (31/05) |
+
+- Cada exercício cabe em uma semana de estudo em casa (3h20).
+- Os exercícios 2 e 3 são feitos no Google Colab.
+- A entrega é pelo Moodle da disciplina.
+
+## Seminário em grupo
+
+- Grupos de **até quatro integrantes**.
+- Tema: **um contexto de aplicação** da ciência de dados (aulas 23 a 30) e o **mercado de trabalho** para ele no Brasil.
+- Lançado na **aula 23 (17/05)** e apresentado nas **aulas 33 e 34 (24/06 e 28/06)**.
+- **Entrega única**: os slides vão pelo Moodle no dia da apresentação do grupo.
+- O site sugere como dividir a preparação em quatro semanas de estudo em casa.
+
+## Prova Especial e recuperação
+
+- **Prova Especial**: segunda, 05/07/2027.
+- Quem não obtiver nota mínima **6,0** tem direito ao **Instrumento de Recuperação de Aprendizagem**, previsto para a quinta, 08/07/2027, sobre todo o conteúdo do semestre.
+- A nota final será a **maior** entre:
+  a) a nota do semestre; ou
+  b) a média simples entre a nota do semestre e a nota da recuperação.
+
+::: {.callout-warning appearance="simple"}
+As datas de entrega e de avaliação podem ser modificadas em comum acordo com a turma.
+:::
+
+## Datas para anotar
+
+| Data | O que acontece |
+|:----------------------:|:----------------------------------------------|
+| Seg 05/04 | Entrega do exercício 1 |
+| Seg 03/05 | Entrega do exercício 2 · revisão para a Prova 1 |
+| Qui 06/05 | **Prova 1** |
+| Seg 17/05 | Lançamento do seminário |
+| Qui 27/05 | Corpus Christi: sem aula |
+| Seg 31/05 | Entrega do exercício 3 |
+| Qui 24/06 e Seg 28/06 | **Seminários** |
+| Qui 01/07 | **Prova 2** |
+| Seg 05/07 | Prova Especial |
+| Qui 08/07 | Retrospectiva · recuperação |
+
+O cronograma completo, aula a aula, está no site.
+
+## Estudo em casa
+
+- Para cada semana de aulas (3h20 em sala), reserve **no mínimo 3h20 de estudo em casa**.
+- Nas semanas de exercício ou de preparação do seminário, esse tempo vai inteiro para esse trabalho, que foi dimensionado para caber nele.
+- Nas semanas de prova, ele vai para a revisão.
+- Nas outras semanas, vai para as leituras e a prática de Python.
+- Cada página de aula no site traz o plano da semana, atividade por atividade.
+
+# Bibliografia
+
+## Bibliografia básica
+
+- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. E-book na Minha Biblioteca.
+- VANDERPLAS, Jake. *Guia do Python para data science: ferramentas essenciais para trabalhar com dados*. 1. ed. Rio de Janeiro: Alta Books, 2025. E-book na Minha Biblioteca.
+- ZUMEL, Nina; MOUNT, John. *Practical data science with R*. Shelter Island: Manning Publications, 2014.
+
+## Bibliografia complementar
+
+::: {style="font-size: 0.85em;"}
+- BRAUN, John. *A first course in statistical programming with R*. Cambridge: Cambridge University Press, 2007.
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014.
+- PERKOVIC, Ljubomir. *Introdução à computação usando Python: um foco no desenvolvimento de aplicações*. Rio de Janeiro: LTC, 2016. E-book na Minha Biblioteca.
+- ROCH, Sébastien. *Mathematical methods in data science: bridging theory and applications with Python*. Cambridge: Cambridge University Press, 2025.
+- WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. *R for data science*. 2. ed. Sebastopol: O'Reilly Media, 2023.
+:::
+
+## Como vamos usar os livros
+
+- **O'Neil e Schutt** (*Doing data science*) conduz os temas da ementa: evolução da área, atuação do profissional e contextos de aplicação.
+- **Grus** (*Data science do zero*), caps. 1 e 2, guia os laboratórios de Python e o estudo de caso DataSciencester.
+- Zumel e Mount, Wickham et al. e Braun usam a linguagem R: servem como leitura sobre o **processo** de ciência de dados. A prática da disciplina é em **Python**, linguagem central do curso.
+- Para o mercado brasileiro, que os livros não cobrem, usaremos relatórios recentes de mercado de trabalho, indicados no site.
+
+# Conta no Google Colab
+
+## O que é o Google Colab
+
+- Um ambiente que roda **notebooks de Python no navegador**, nos servidores do Google.
+- Não é preciso instalar nada: basta uma **conta Google**.
+- Todos os laboratórios da disciplina têm um botão **Abrir no Colab** no site.
+
+## Primeiros passos
+
+1. Se ainda não tiver, crie uma conta Google em <https://accounts.google.com/signup>.
+2. Acesse <https://colab.research.google.com> e entre com a conta.
+3. Clique em **Novo notebook**.
+4. Na primeira célula, digite `print("Olá, ciência de dados!")` e pressione **Shift+Enter**.
+5. Para guardar o notebook, use **Arquivo → Salvar uma cópia no Drive**.
+
+A página [Ambiente](../../ambiente.qmd) do site repete esses passos.
+
+## Para a próxima aula
+
+- Leia as seções “A Ascensão dos Dados” e “O Que É Data Science?” do cap. 1 de Grus.
+- Confirme que consegue abrir o Colab e rodar uma célula.
+- Comece a reparar nos dados que você gera no seu dia a dia: vamos usá-los na aula 2.
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/introducao-a-ciencia-de-dados/>
