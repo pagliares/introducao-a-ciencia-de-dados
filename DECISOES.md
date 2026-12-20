@@ -28,12 +28,58 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 
 **Decidido.** São 18 semanas letivas em Varginha, com **36 aulas de 1h40min** (2 horas-aula de 50 min). 36 × 1h40 = 60 h.
 
-- Horário: segundas às 21h e quintas às 19h, no Laboratório da Pós (Lab. Pós).
-- Período: de 3/3 a 9/7/2027.
+- Horário: segundas das 21h às 22h40 e quintas das 19h às 20h40, no Laboratório da Pós (Lab. Pós).
+- Período: o semestre letivo vai de 3/3 a 9/7/2027, mas a disciplina só usa segundas e quintas. A primeira aula é na quinta 4/3 e a última na quinta 8/7.
 - Aula 1: apresentação do programa.
 - Aula 36: retrospectiva do semestre.
 
-Pendente: conferir os dias da semana. Pelo calendário de 2027, 3/3 cai numa quarta e 9/7 numa sexta, e não numa segunda ou quinta.
+As datas seguem o calendário acadêmico 2027 da UNIFAL-MG (Deliberação aprovada em 5/10/2026), campus Varginha:
+
+- Sem aula na quinta 27/5 (Corpus Christi, seguido de recesso didático em 28/5).
+- A segunda 5/7 é reposição de quinta no calendário de Varginha. Nesse dia vale o horário de quinta (19h), e não há a aula de segunda às 21h.
+- Os demais feriados do semestre não caem em segunda ou quinta: Sexta-feira Santa (26/3) e Tiradentes (21/4, quarta). São José (19/3) é só de Alfenas, e São Benedito (13/5) é só de Poços de Caldas.
+- Com isso há 17 segundas e 19 quintas (contando a reposição de 5/7), ou 36 aulas.
+
+| Aula | Data | Dia | Início |
+|:-:|:-:|---|:-:|
+| 1 | 4/3 | quinta | 19h |
+| 2 | 8/3 | segunda | 21h |
+| 3 | 11/3 | quinta | 19h |
+| 4 | 15/3 | segunda | 21h |
+| 5 | 18/3 | quinta | 19h |
+| 6 | 22/3 | segunda | 21h |
+| 7 | 25/3 | quinta | 19h |
+| 8 | 29/3 | segunda | 21h |
+| 9 | 1/4 | quinta | 19h |
+| 10 | 5/4 | segunda | 21h |
+| 11 | 8/4 | quinta | 19h |
+| 12 | 12/4 | segunda | 21h |
+| 13 | 15/4 | quinta | 19h |
+| 14 | 19/4 | segunda | 21h |
+| 15 | 22/4 | quinta | 19h |
+| 16 | 26/4 | segunda | 21h |
+| 17 | 29/4 | quinta | 19h |
+| 18 | 3/5 | segunda | 21h |
+| 19 | 6/5 | quinta | 19h |
+| 20 | 10/5 | segunda | 21h |
+| 21 | 13/5 | quinta | 19h |
+| 22 | 17/5 | segunda | 21h |
+| 23 | 20/5 | quinta | 19h |
+| 24 | 24/5 | segunda | 21h |
+| 25 | 31/5 | segunda | 21h |
+| 26 | 3/6 | quinta | 19h |
+| 27 | 7/6 | segunda | 21h |
+| 28 | 10/6 | quinta | 19h |
+| 29 | 14/6 | segunda | 21h |
+| 30 | 17/6 | quinta | 19h |
+| 31 | 21/6 | segunda | 21h |
+| 32 | 24/6 | quinta | 19h |
+| 33 | 28/6 | segunda | 21h |
+| 34 | 1/7 | quinta | 19h |
+| 35 | 5/7 | segunda (reposição de quinta) | 19h |
+| 36 | 8/7 | quinta | 19h |
+
+Pendente: confirmar se o Lab. Pós está livre na segunda 5/7 às 19h.
 
 ## 2026-12-20 · Repositório e site
 
