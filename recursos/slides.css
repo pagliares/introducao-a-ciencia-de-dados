@@ -19,12 +19,16 @@
 .reveal .slides section .secao-livro p { font-size: 18px; margin: 0; }
 /* Reserva o canto para o título não passar por baixo da indicação. */
 .reveal .slides section.level2:has(> .secao-livro) > h2 { padding-right: 160px; }
+/* Indicação com o nome da seção do livro (ex.: aulas 3, 5, 6 e 8: "O'Neil e Schutt cap. 1 · *Why Now?*").
+   Numa linha só, logo acima do título, para não apertar o título. */
+.reveal .slides section.level2 > .secao-livro:has(em) { top: -28px; white-space: nowrap; }
+.reveal .slides section.level2:has(> .secao-livro em) > h2 { padding-right: 0; }
 .reveal .slides section.level1 .secao-livro { position: static; margin-top: 0.4em; }
 .reveal .slides section.level1 .secao-livro p { font-size: 26px; }
 /* Mesma indicação dentro do texto, como no roteiro: [§1.1]{.secao-inline} */
 .reveal .secao-inline { color: #8a8f98; font-size: 0.7em; }
 
-/* Capa de livro-texto em miniatura (ex.: aula 3, imagem guardada na pasta imagens/ da aula). */
+/* Capa de livro-texto em miniatura (imagens em recursos/livros/, ex.: aulas 3, 5, 6 e 8). */
 .reveal img.capa-livro { max-height: 320px; width: auto; box-shadow: 0 4px 14px rgba(0,0,0,0.18); border-radius: 2px; }
 .reveal .credito-capa p { font-size: 14px !important; color: #8a8f98; margin-top: 0.6em; line-height: 1.3; }
 
