@@ -1,23 +1,24 @@
 ---
-title: "Aula 18 · O que dizem os estudantes"
+title: "Aula 18 · DataSciencester II: salários e interesses"
 subtitle: "Qui 29/04/2027 · 19h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo
 
-Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, trabalho em equipe.
+Recomendar amigos; salários e experiência; tópicos de interesse.
 
 ## Leituras
 
-O'Neil e Schutt cap. 15
+Grus cap. 1 (seções “Cientistas de Dados Que Você Talvez Conheça” a “Tópicos de Interesse”)
 
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-18-slides.pdf"}
+- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-18/notebook.ipynb)
 
 ## Entregas
 
-Nesta aula não há nada a entregar ao professor.
+Lançamento do [exercício 2](../../exercicios/exercicio-02.qmd).
 
 ## Estudo da semana
 
@@ -25,10 +26,11 @@ Nesta aula não há nada a entregar ao professor.
 
 | Atividade | Tempo |
 |---|:-:|
+| Refazer o notebook do laboratório Python V (decisões e repetições) | 1h |
+| Refazer o notebook do laboratório DataSciencester II | 1h |
+| Prática: escrever um laço que percorre uma lista de notas e diz quem foi aprovado | 40 min |
 | Ler o enunciado do [exercício 2](../../exercicios/exercicio-02.qmd) e abrir o notebook no Colab | 20 min |
-| Resolver as perguntas sobre usuários e amizades | 1h20 |
-| Resolver as perguntas sobre salários e interesses | 1h10 |
-| Escrever as respostas em texto, revisar e entregar | 30 min |
+| Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

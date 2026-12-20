@@ -1,5 +1,5 @@
 ---
-title: "Ética e a próxima geração de cientistas de dados"
+title: "Revisão para a Prova 1"
 subtitle: "Introdução à Ciência de Dados · Aula 21"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,15 +18,10 @@ format:
 
 ## Roteiro da aula
 
-- Arrogância, responsabilidade e ética
-- O que se espera de quem trabalha com dados
+- Resolução de questões e dúvidas sobre as aulas 2 a 20
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Arrogância, responsabilidade e ética
-
-*Em construção.*
-
-## O que se espera de quem trabalha com dados
+## Resolução de questões e dúvidas sobre as aulas 2 a 20
 
 *Em construção.*

@@ -1,5 +1,5 @@
 ---
-title: "Algoritmos e modelos, em linguagem simples"
+title: "Python IV: dicionários e contagens"
 subtitle: "Introdução à Ciência de Dados · Aula 14"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,15 +18,16 @@ format:
 
 ## Roteiro da aula
 
-- O que é um algoritmo
-- Regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal
+- Dicionários, `defaultdict`, `Counter` e conjuntos
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## O que é um algoritmo
+## Dicionários, `defaultdict`, `Counter` e conjuntos
 
 *Em construção.*
 
-## Regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal
+## Mão na massa
 
-*Em construção.*
+Abra o notebook da aula no Colab:
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-14/notebook.ipynb)

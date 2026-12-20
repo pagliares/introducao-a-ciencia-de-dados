@@ -22,16 +22,16 @@ A semana de estudo começa na segunda, com a primeira aula, e vai até o domingo
 | Semana | Período | Aulas | Foco das 3h20 | Onde está o Estudo da semana |
 |:-:|---|:-:|---|---|
 | 1 | 01/03 a 07/03 | 1–2 | Estudo: o que é ciência de dados (Grus cap. 1) | [Aula 02](aulas/aula-02/index.qmd#estudo-da-semana) |
-| 2 | 08/03 a 14/03 | 3–4 | Estudo: Big Data e primeiros passos em Python | [Aula 04](aulas/aula-04/index.qmd#estudo-da-semana) |
-| 3 | 15/03 a 21/03 | 5–6 | Estudo: datificação e a história da área | [Aula 06](aulas/aula-06/index.qmd#estudo-da-semana) |
-| 4 | 22/03 a 28/03 | 7–8 | Estudo: funções e textos em Python | [Aula 08](aulas/aula-08/index.qmd#estudo-da-semana) |
-| 5 | 29/03 a 04/04 | 9–10 | **Trabalho:** exercício 1 (entrega 05/04) | [Aula 10](aulas/aula-10/index.qmd#estudo-da-semana) |
-| 6 | 05/04 a 11/04 | 11–12 | Estudo: o processo de ciência de dados (O'Neil e Schutt cap. 2) | [Aula 12](aulas/aula-12/index.qmd#estudo-da-semana) |
-| 7 | 12/04 a 18/04 | 13–14 | Estudo: dicionários e algoritmos em linguagem simples | [Aula 14](aulas/aula-14/index.qmd#estudo-da-semana) |
-| 8 | 19/04 a 25/04 | 15–16 | Estudo: DataSciencester e controle de fluxo | [Aula 16](aulas/aula-16/index.qmd#estudo-da-semana) |
-| 9 | 26/04 a 02/05 | 17–18 | **Trabalho:** exercício 2 (entrega 03/05) | [Aula 18](aulas/aula-18/index.qmd#estudo-da-semana) |
-| 10 | 03/05 a 09/05 | 19–20 | **Revisão:** Prova 1 (06/05) | [Aula 19](aulas/aula-19/index.qmd#estudo-da-semana) |
-| 11 | 10/05 a 16/05 | 21–22 | Estudo: ética e aleatoriedade em Python | [Aula 22](aulas/aula-22/index.qmd#estudo-da-semana) |
+| 2 | 08/03 a 14/03 | 3–4 | Estudo: Big Data, o “hype” e a datificação (O'Neil e Schutt cap. 1) | [Aula 04](aulas/aula-04/index.qmd#estudo-da-semana) |
+| 3 | 15/03 a 21/03 | 5–6 | Estudo: a história da área e o perfil do cientista de dados | [Aula 06](aulas/aula-06/index.qmd#estudo-da-semana) |
+| 4 | 22/03 a 28/03 | 7–8 | **Trabalho:** [exercício 1](exercicios/exercicio-01.qmd) (entrega 29/03) | [Aula 08](aulas/aula-08/index.qmd#estudo-da-semana) |
+| 5 | 29/03 a 04/04 | 9–10 | Estudo: análise exploratória e algoritmos (O'Neil e Schutt caps. 2 e 3) | [Aula 10](aulas/aula-10/index.qmd#estudo-da-semana) |
+| 6 | 05/04 a 11/04 | 11–12 | Estudo: primeiros passos em Python, funções e textos | [Aula 12](aulas/aula-12/index.qmd#estudo-da-semana) |
+| 7 | 12/04 a 18/04 | 13–14 | Estudo: listas, tuplas e dicionários | [Aula 14](aulas/aula-14/index.qmd#estudo-da-semana) |
+| 8 | 19/04 a 25/04 | 15–16 | Estudo: DataSciencester e a experiência de quem estuda dados | [Aula 16](aulas/aula-16/index.qmd#estudo-da-semana) |
+| 9 | 26/04 a 02/05 | 17–18 | Estudo: decisões, repetições e DataSciencester II | [Aula 18](aulas/aula-18/index.qmd#estudo-da-semana) |
+| 10 | 03/05 a 09/05 | 19–20 | **Trabalho:** [exercício 2](exercicios/exercicio-02.qmd) (entrega 10/05) | [Aula 20](aulas/aula-20/index.qmd#estudo-da-semana) |
+| 11 | 10/05 a 16/05 | 21–22 | **Revisão:** Prova 1 (13/05) | [Aula 21](aulas/aula-21/index.qmd#estudo-da-semana) |
 | 12 | 17/05 a 23/05 | 23–24 | **Trabalho:** preparação do [seminário](projeto/index.qmd): contexto e fontes | [Aula 24](aulas/aula-24/index.qmd#estudo-da-semana) |
 | 13 | 24/05 a 30/05 | 25 | **Trabalho:** exercício 3 (entrega 31/05) | [Aula 25](aulas/aula-25/index.qmd#estudo-da-semana) |
 | 14 | 31/05 a 06/06 | 26–27 | **Trabalho:** preparação do seminário: conteúdo e roteiro | [Aula 27](aulas/aula-27/index.qmd#estudo-da-semana) |
@@ -40,4 +40,4 @@ A semana de estudo começa na segunda, com a primeira aula, e vai até o domingo
 | 17 | 21/06 a 27/06 | 32–33 | **Trabalho:** seminário (apresentação 24/06 ou 28/06) | [Aula 32](aulas/aula-32/index.qmd#estudo-da-semana) |
 | 18 | 28/06 a 04/07 | 34–35 | **Revisão:** Prova 2 (01/07) | [Aula 34](aulas/aula-34/index.qmd#estudo-da-semana) |
 
-As semanas 1 a 4, 6 a 8, 11 e 16 são de estudo livre: leituras e prática de Python. Quem as cumpre chega aos trabalhos e às provas com a base pronta.
+As semanas 1 a 3, 5 a 9 e 16 são de estudo livre: leituras e prática de Python. Quem as cumpre chega aos trabalhos e às provas com a base pronta.

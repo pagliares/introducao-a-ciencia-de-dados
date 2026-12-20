@@ -19,7 +19,7 @@ format:
 ## Roteiro da aula
 
 - Revisão do semestre
-- Perfil de competências refeito e comparado ao da aula 8
+- Perfil de competências refeito e comparado ao da aula 6
 - Próximos passos no curso
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
@@ -28,7 +28,7 @@ format:
 
 *Em construção.*
 
-## Perfil de competências refeito e comparado ao da aula 8
+## Perfil de competências refeito e comparado ao da aula 6
 
 *Em construção.*
 

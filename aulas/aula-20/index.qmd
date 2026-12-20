@@ -1,20 +1,33 @@
 ---
-title: "Aula 20 · Prova 1"
-subtitle: "Qui 06/05/2027 · 19h · Avaliação"
+title: "Aula 20 · Ética e a próxima geração de cientistas de dados"
+subtitle: "Qui 06/05/2027 · 19h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo
 
-Conteúdo das aulas 2 a 18.
+Arrogância, responsabilidade e ética; o que se espera de quem trabalha com dados.
 
 ## Leituras
 
-Nesta aula não há leitura indicada.
+O'Neil e Schutt cap. 16
 
 ## Materiais
 
-Nesta aula não há materiais.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-20-slides.pdf"}
 
 ## Entregas
 
-Prova 1.
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 10** · Seg 03/05 a Dom 09/05 · aulas 19 e 20 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Resolver as perguntas sobre usuários e amizades | 1h30 |
+| Resolver as perguntas sobre salários e interesses | 1h20 |
+| Escrever as respostas em texto, revisar e entregar | 30 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

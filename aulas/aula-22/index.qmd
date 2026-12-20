@@ -1,35 +1,20 @@
 ---
-title: "Aula 22 · Python VI: aleatoriedade e próximos passos"
-subtitle: "Qui 13/05/2027 · 19h · Unidade IV · Aspectos da formação profissional"
+title: "Aula 22 · Prova 1"
+subtitle: "Qui 13/05/2027 · 19h · Avaliação"
 ---
 
 ## Conteúdo
 
-O módulo `random`; `zip`; revisão do curso intensivo; como continuar estudando Python.
+Conteúdo das aulas 2 a 20.
 
 ## Leituras
 
-Grus cap. 2 ⚠️
+Nesta aula não há leitura indicada.
 
 ## Materiais
 
-- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-22-slides.pdf"}
-- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-22/notebook.ipynb)
+Nesta aula não há materiais.
 
 ## Entregas
 
-Lançamento do [exercício 3](../../exercicios/exercicio-03.qmd).
-
-## Estudo da semana
-
-**Semana 11** · Seg 10/05 a Dom 16/05 · aulas 21 e 22 · total: **3h20**
-
-| Atividade | Tempo |
-|---|:-:|
-| Ler O'Neil e Schutt cap. 16 | 1h20 |
-| Escrever um parágrafo sobre um caso real de uso de dados que levantou questões éticas | 40 min |
-| Refazer o notebook do laboratório Python VI | 1h |
-| Anotar as dúvidas para levar à próxima aula | 20 min |
-| **Total** | **3h20** |
-
-A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).
+Prova 1.

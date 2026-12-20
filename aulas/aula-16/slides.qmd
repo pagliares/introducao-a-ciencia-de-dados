@@ -1,5 +1,5 @@
 ---
-title: "Python V: decisões e repetições"
+title: "O que dizem os estudantes"
 subtitle: "Introdução à Ciência de Dados · Aula 16"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,16 +18,10 @@ format:
 
 ## Roteiro da aula
 
-- Controle de fluxo, valores verdadeiros e falsos, ordenação, compreensões de lista
+- Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, trabalho em equipe
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Controle de fluxo, valores verdadeiros e falsos, ordenação, compreensões de lista
+## Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, trabalho em equipe
 
 *Em construção.*
-
-## Mão na massa
-
-Abra o notebook da aula no Colab:
-
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-16/notebook.ipynb)

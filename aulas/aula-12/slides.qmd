@@ -1,5 +1,5 @@
 ---
-title: "Análise exploratória como atitude"
+title: "Python II: funções e textos"
 subtitle: "Introdução à Ciência de Dados · Aula 12"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,15 +18,16 @@ format:
 
 ## Roteiro da aula
 
-- Olhar os dados antes de modelar
-- Perguntas, resumos e gráficos simples
+- Módulos, funções e *strings*
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Olhar os dados antes de modelar
+## Módulos, funções e *strings*
 
 *Em construção.*
 
-## Perguntas, resumos e gráficos simples
+## Mão na massa
 
-*Em construção.*
+Abra o notebook da aula no Colab:
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-12/notebook.ipynb)

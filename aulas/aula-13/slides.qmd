@@ -1,5 +1,5 @@
 ---
-title: "Python IV: dicionários e contagens"
+title: "Python III: listas e tuplas"
 subtitle: "Introdução à Ciência de Dados · Aula 13"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,11 +18,16 @@ format:
 
 ## Roteiro da aula
 
-- Dicionários, `defaultdict`, `Counter` e conjuntos
+- Criar, acessar e fatiar listas
+- Tuplas
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Dicionários, `defaultdict`, `Counter` e conjuntos
+## Criar, acessar e fatiar listas
+
+*Em construção.*
+
+## Tuplas
 
 *Em construção.*
 

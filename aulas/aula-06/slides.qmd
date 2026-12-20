@@ -1,5 +1,5 @@
 ---
-title: "De onde veio o cientista de dados"
+title: "O perfil do cientista de dados"
 subtitle: "Introdução à Ciência de Dados · Aula 06"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -20,12 +20,12 @@ format:
 
 :::: {.columns}
 ::: {.column width="74%"}
-- O cenário atual (com um pouco de história)\
-  [cap. 1, *The Current Landscape (with a Little History)*]{.secao-inline}
-- O papel do cientista social\
-  [cap. 1, *The Role of the Social Scientist in Data Science*]{.secao-inline}
-- Empregos em ciência de dados\
-  [cap. 1, *Data Science Jobs*]{.secao-inline}
+- Um perfil de ciência de dados\
+  [cap. 1, *A Data Science Profile*]{.secao-inline}
+- Experimento mental: metadefinição\
+  [cap. 1, *Thought Experiment: Meta-Definition*]{.secao-inline}
+- Afinal, o que é um cientista de dados?\
+  [cap. 1, *OK, So What Is a Data Scientist, Really?*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
@@ -36,198 +36,296 @@ O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 1
 :::
 ::::
 
-# O cenário atual (com um pouco de história)
+# Um perfil de ciência de dados
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *A Data Science Profile*
 :::
 
-## O que é ciência de dados?
+## As fichas da turma
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *A Data Science Profile*
 :::
 
-- É algo novo, ou é só estatística ou *analytics* com outra marca?
-- É real, ou é puro *hype*? E, se for novo e real, o que isso significa?
-- Uma forma de entender o que está acontecendo é ver as discussões *online*. Isso não diz o que é ciência de dados, mas diz ao menos o que outras pessoas pensam que ela é.
-- No Quora, numa discussão de 2010 sobre “O que é ciência de dados?”, responde Mike Driscoll, CEO da Metamarkets.
-
-## A resposta de Driscoll
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
-:::
-
-> A ciência de dados, como é praticada, é uma mistura de *hacking* movido a Red Bull e estatística inspirada no expresso.
->
-> Mas a ciência de dados não é apenas *hacking*, porque, quando os *hackers* terminam de depurar seus comandos de uma linha em Bash e seus *scripts* em Pig, poucos deles se importam com métricas de distância não euclidianas.
-
-## A resposta de Driscoll (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
-:::
-
-> E a ciência de dados não é apenas estatística, porque, quando os estatísticos terminam de teorizar o modelo perfeito, poucos conseguiriam ler um arquivo delimitado por tabulações no R, mesmo que o emprego deles dependesse disso.
->
-> A ciência de dados é a **engenharia civil dos dados**. Seus adeptos possuem um conhecimento prático de ferramentas e materiais, aliado a uma compreensão teórica do que é possível.
-
-## Figura 1-1
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
-:::
+Rachel distribuiu fichas e pediu que cada um traçasse o próprio perfil (numa escala relativa, não absoluta) quanto ao nível de habilidade em:
 
 :::: {.columns}
 ::: {.column width="50%"}
-![](imagens/fig-1-1-venn-conway.png){.figura-livro fig-alt="Diagrama de Venn de Drew Conway: três círculos, habilidades de hacker, conhecimento de matemática e estatística e conhecimento substantivo, com a ciência de dados na interseção dos três"}
+- Ciência da computação
+- Matemática
+- Estatística
+- Aprendizado de máquina
 :::
 ::: {.column width="50%"}
-Driscoll cita o diagrama de Venn da ciência de dados de Drew Conway, de 2010.
+- Conhecimento do domínio
+- Comunicação e apresentação
+- Visualização de dados
+:::
+::::
 
+## Figura 1-2
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *A Data Science Profile*
+:::
+
+:::: {.columns}
+::: {.column width="58%"}
+![](imagens/fig-1-2-perfil-rachel.png){.figura-livro fig-alt="Gráfico de barras com o perfil de ciência de dados de Rachel: a barra de estatística é a mais alta, seguida de matemática; conhecimento do domínio é a mais baixa"}
+:::
+::: {.column width="42%"}
 ::: {.legenda-figura}
-Figura 1-1. Diagrama de Venn da ciência de dados de Drew Conway.
+Figura 1-2. O perfil de ciência de dados de Rachel, que ela criou para ilustrar a tentativa de se visualizar como cientista de dados. Ela queria que alunos e palestrantes convidados “improvisassem” sobre ele: acrescentar categorias ou retirar habilidades, usar outra escala ou outro método de visualização e pensar nas desvantagens da autoavaliação.
 
-- *Hacking Skills*: habilidades de *hacker*
-- *Math & Statistics Knowledge*: conhecimento de matemática e estatística
-- *Substantive Expertise*: conhecimento substantivo
-- *Machine Learning*: aprendizado de máquina
-- *Traditional Research*: pesquisa tradicional
-- *Danger Zone!*: zona de perigo!
-- *Data Science*: ciência de dados
+*Data Scientist Profile*: perfil de cientista de dados · *Data Viz*: visualização de dados · *Machine Learning*: aprendizado de máquina · *Mathematics*: matemática · *Statistics*: estatística · *Computer Science*: ciência da computação · *Communication*: comunicação · *Domain Expertise*: conhecimento do domínio
 :::
 :::
 ::::
 
-## As habilidades “sexy”
+## E o seu perfil?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *A Data Science Profile*
 :::
 
-Driscoll também menciona as habilidades “sexy” dos *data geeks*, do texto de Nathan Yau de 2009, “Rise of the Data Scientist” (“A ascensão do cientista de dados”), que incluem:
+- Colamos as fichas no quadro e vimos como cada um se via.
+- Havia bastante variação, o que é ótimo: muitas pessoas da turma vinham das ciências sociais, por exemplo.
 
-- **Estatística** (a análise tradicional em que você está acostumado a pensar)
-- ***Data munging*** (interpretar, extrair e formatar dados)
-- **Visualização** (gráficos, ferramentas etc.)
+> Onde está o seu perfil de ciência de dados neste momento, e onde você gostaria que ele estivesse daqui a alguns meses, ou anos?
 
-## Um saco de truques?
+## Definir uma equipe
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *A Data Science Profile*
 :::
 
-Mas espere: a ciência de dados é só um saco de truques? Ou é a extensão lógica de outros campos, como a estatística e o aprendizado de máquina?
+- Uma equipe de ciência de dados funciona melhor quando habilidades (perfis) diferentes estão em pessoas diferentes, porque ninguém é bom em tudo.
+- Isso nos faz pensar se não valeria mais a pena definir uma **“equipe de ciência de dados”** do que definir um cientista de dados.
 
-- Cosma Shalizi e Cathy discutem, em seus blogs, a diferença entre um estatístico e um cientista de dados.
-- Cosma argumenta que qualquer departamento de estatística que se preze faz tudo o que aparece nas descrições de ciência de dados que ele vê.
-- Para ele, a ciência de dados seria só uma nova marca e uma tomada indesejada da estatística.
-
-## “A palavra com ‘E’”
+## Figura 1-3
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *A Data Science Profile*
 :::
 
-Nancy Geller, presidente da ASA, em 2011, no artigo “Don't shun the ‘S’ word” (“Não evitem a palavra com ‘E’”), defende a estatística:
+:::: {.columns}
+::: {.column width="50%"}
+![](imagens/fig-1-3-perfil-equipe.png){.figura-livro fig-alt="Três perfis individuais de barras, em azul, vermelho e verde, somados em um perfil de equipe com barras empilhadas; título: ninguém consegue ser o cientista de dados perfeito, por isso precisamos de equipes"}
+:::
+::: {.column width="50%"}
+::: {.legenda-figura}
+Figura 1-3. Perfis de equipes de ciência de dados podem ser construídos a partir de perfis de cientistas de dados; deve haver alinhamento entre o perfil da equipe e o perfil dos problemas de dados que ela tenta resolver.
 
-> Precisamos dizer às pessoas que os Estatísticos são os que dão sentido ao dilúvio de dados na ciência, na engenharia e na medicina; que a estatística fornece métodos de análise de dados em todos os campos, da história da arte à zoologia; que é empolgante ser Estatístico no século XXI por causa dos desafios trazidos pela explosão de dados em todos esses campos.
+*No one person can be the perfect data scientist, so we need teams*: ninguém consegue ser o cientista de dados perfeito, por isso precisamos de equipes.
 
-## Indústria, não academia
+Rótulos das barras como na figura 1-2.
+:::
+:::
+::::
+
+# Experimento mental: metadefinição
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
 :::
 
-- Entendemos o argumento (“da história da arte à zoologia” representa a ideia de “de A a Z”), mas ela meio que dá um tiro no pé: esses exemplos não correspondem ao mundo da alta tecnologia, de onde vem boa parte da explosão de dados.
-- Boa parte do desenvolvimento do campo acontece na **indústria**, não na academia.
-- Há pessoas com o cargo de cientista de dados nas empresas, mas não há professores de ciência de dados na academia. (Embora isso talvez esteja mudando.)
-
-## Origem do termo
+## O experimento mental
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
 :::
 
-- DJ Patil contou como ele e Jeff Hammerbacher, então no LinkedIn e no Facebook, cunharam o termo “cientista de dados” em **2008**. Foi aí que “cientista de dados” surgiu como cargo.
-- (A Wikipédia só ganhou um verbete sobre ciência de dados em 2012.)
+- Toda aula tinha pelo menos um experimento mental, discutido pelos alunos em grupos, para provocar discussão sobre temas ligados à ciência de dados.
+- Na primeira aula, a pergunta foi:
 
-## Um padrão ganha um nome
+> Podemos usar a ciência de dados para definir a ciência de dados?
+
+A turma se dividiu em pequenos grupos para discutir. A seguir, algumas coisas interessantes que surgiram.
+
+## Um modelo de mineração de texto
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
 :::
 
-- No Google, era preciso trabalhar em equipe em problemas que pediam uma combinação de estatística e ciência da computação, com curiosidade e persistência.
-- Quando esse conjunto de habilidades se espalhou para outras empresas do Vale do Silício, exigiu um novo cargo.
-- Quando virou um padrão, mereceu um nome. E, quando ganhou um nome, todo mundo quis ser um.
-- Piorou quando a *Harvard Business Review* declarou cientista de dados “a profissão mais sexy do século XXI”.
+- Poderíamos buscar “data science” no Google e aplicar um modelo de mineração de texto.
+- Mas isso dependeria de sermos **usagistas**, e não **prescritivistas**, em relação à língua.
+- Um usagista deixaria as massas definirem a ciência de dados (em que “as massas” é o que o mecanismo de busca do Google encontrar).
 
-## O papel do cientista social
+## Usagista ou prescritivista?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Role of the Social Scientist in Data Science*
+O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
 :::
 
-- LinkedIn e Facebook são empresas de redes sociais. Muitas vezes, a definição de cientista de dados inclui um híbrido de estatístico, engenheiro de *software* e **cientista social**.
-- Isso fazia sentido em empresas cujo produto era social, e ainda faz quando lidamos com comportamento humano ou de usuários.
-- Mas, pelo diagrama de Venn de Drew Conway, os problemas de ciência de dados atravessam disciplinas: é a isso que o conhecimento substantivo se refere.
+- Seria melhor ser prescritivista e recorrer a uma autoridade, como o *Oxford English Dictionary*?
+- Infelizmente, o OED provavelmente ainda não tem um verbete, e não temos tempo para esperar.
+- Vamos concordar que há um espectro, que uma única autoridade não parece certa e que “as massas” também não.
 
-## Depende do problema
+## Um algoritmo de agrupamento?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Role of the Social Scientist in Data Science*
+O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
 :::
 
-- Se forem problemas com cara de ciências sociais, como recomendação de amigos, pessoas que você talvez conheça ou segmentação de usuários, então, sem dúvida, chamem o cientista social!
-- Cientistas sociais costumam fazer boas perguntas e ter boas qualidades de investigação. Um cientista social que também domine a parte quantitativa e a programação é um ótimo cientista de dados.
+- Que tal ver como os praticantes de ciência de dados descrevem o que fazem (talvez numa nuvem de palavras, para começar)?
+- Depois, ver como descrevem o que fazem pessoas que dizem ser outras coisas, como estatísticos, físicos ou economistas.
+- A partir daí, usar um **algoritmo de agrupamento** (cap. 3) ou outro modelo e ver se, recebendo como entrada “o que alguém faz”, ele prevê bem o campo da pessoa.
 
-## Ciências sociais computacionais
+## Figura 1-4
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Role of the Social Scientist in Data Science*
+O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
 :::
 
-- Mas é quase um artefato “histórico” (entre aspas porque 2008 não foi há tanto tempo) limitar a ideia de cientista de dados a alguém que só trabalha com dados de comportamento de usuários *online*.
-- Há outro campo emergente, chamado **ciências sociais computacionais**, que poderia ser visto como um subconjunto da ciência de dados.
+:::: {.columns}
+::: {.column width="48%"}
+![](imagens/fig-1-4-harris.png){.figura-livro fig-alt="Gráfico de mosaico com quatro perfis de cientista de dados, Data Businessperson, Data Creative, Data Developer e Data Researcher, e o peso de cinco grupos de habilidades em cada um: negócios, aprendizado de máquina e Big Data, matemática e pesquisa operacional, programação e estatística"}
+:::
+::: {.column width="52%"}
+Para comparar: Harlan Harris fez uma pesquisa e usou agrupamento para definir subcampos da ciência de dados.
 
-## Antes dos cientistas de dados
+::: {.legenda-figura}
+Figura 1-4. Agrupamento e visualização de subcampos da ciência de dados de Harlan Harris, de *Analyzing the Analyzers* (O'Reilly), de Harlan Harris, Sean Murphy e Marck Vaisman, com base numa pesquisa com várias centenas de praticantes em meados de 2012.
+
+*Skills and Self-ID Top Factors*: principais fatores de habilidades e autoidentificação · *Data Businessperson*: pessoa de negócios dos dados · *Data Creative*: criativo dos dados · *Data Developer*: desenvolvedor de dados · *Data Researcher*: pesquisador de dados · *Business*: negócios · *Math/OR*: matemática e pesquisa operacional · *Programming*: programação · *Statistics*: estatística
+:::
+:::
+::::
+
+# Afinal, o que é um cientista de dados?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist, Really?*
 :::
 
-- Podemos voltar ainda mais. Em **2001**, William Cleveland escreveu um artigo de posicionamento chamado “Data Science: An action plan to expand the field of statistics” (“Ciência de dados: um plano de ação para expandir o campo da estatística”).
-- Então a ciência de dados existia antes dos cientistas de dados? Isso é semântica, ou faz sentido?
-
-## Perguntas em aberto
+## Definir pelo uso
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist, Really?*
 :::
 
-- Dá para definir a ciência de dados pelo que os cientistas de dados fazem?
-- Quem define o campo, afinal? Há muito barulho e *hype*: é a mídia que define?
-- Ou devemos confiar nos praticantes, os autoproclamados cientistas de dados? Ou existe alguma autoridade de fato?
+- Talvez a abordagem mais concreta seja definir a ciência de dados pelo seu uso, por exemplo, pelo que os cientistas de dados são pagos para fazer.
+- Com essa motivação, vamos descrever o que os cientistas de dados fazem.
+- E vamos trapacear um pouco, falando primeiro dos cientistas de dados na academia.
 
-Vamos deixar essas perguntas em aberto por enquanto, mas voltaremos a elas ao longo do livro.
-
-## Empregos em ciência de dados
+## Na academia
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape · Data Science Jobs*
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Academia*
 :::
 
-- Columbia acabou de decidir criar um Instituto de Ciências de Dados e Engenharia com a ajuda de Bloomberg.
-- Havia 465 vagas para cientistas de dados só na cidade de Nova York na última vez que verificamos. É muito.
-- Então, **mesmo que a ciência de dados não seja um campo de verdade, ela tem empregos de verdade**.
+- Hoje, ninguém na academia se chama de cientista de dados, a não ser como título secundário: para fazer parte de um “instituto de ciência de dados” ou concorrer a financiamento de pesquisa em ciência de dados.
+- Em vez disso, uma pergunta relacionada: quem, na academia, planeja se tornar cientista de dados?
 
-## Ninguém é especialista em tudo
+## A turma de Columbia
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape · Data Science Jobs*
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Academia*
 :::
 
-- A maioria das vagas pede que os cientistas de dados sejam especialistas em ciência da computação, estatística, comunicação e visualização de dados, e que tenham amplo conhecimento do domínio.
-- Ninguém é especialista em tudo. Por isso, faz mais sentido criar **equipes** de pessoas com perfis e especialidades diferentes: juntas, elas podem se especializar em todas essas coisas.
+Havia 60 alunos na turma. Rachel supôs que seriam principalmente estatísticos, matemáticos aplicados e cientistas da computação. Mas vieram também:
+
+- sociólogos, jornalistas e cientistas políticos;
+- alunos de informática biomédica;
+- alunos de órgãos do governo de Nova York e de organizações sem fins lucrativos de assistência social;
+- arquitetura, engenharia ambiental, matemática pura, marketing;
+- e alunos que já trabalhavam como cientistas de dados.
+
+## Problemas de valor social
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Academia*
+:::
+
+- Todos estavam interessados em descobrir formas de resolver problemas importantes, muitas vezes de valor social, com dados.
+- Para o termo “ciência de dados” pegar na academia no nível dos docentes, e como título principal, a área de pesquisa precisa ser definida de modo mais formal.
+- Já existe um rico conjunto de problemas que poderia render muitas teses de doutorado.
+
+## O cientista de dados acadêmico
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Academia*
+:::
+
+Uma tentativa de como isso poderia ser:
+
+> Um cientista de dados acadêmico é um cientista, formado em qualquer área, das ciências sociais à biologia, que trabalha com grandes quantidades de dados e precisa enfrentar problemas computacionais impostos pela estrutura, pelo tamanho, pela bagunça, pela complexidade e pela natureza dos dados, enquanto resolve ao mesmo tempo um problema do mundo real.
+
+## Unir forças
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Academia*
+:::
+
+- O argumento para essa formulação: entre as disciplinas acadêmicas, os problemas computacionais e de dados profundos têm muito em comum.
+- Se pesquisadores de vários departamentos unirem forças, podem resolver vários problemas do mundo real, de domínios diferentes.
+
+## Na indústria
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
+:::
+
+- Como são os cientistas de dados na indústria? Depende do nível de senioridade e de estarmos falando especificamente da indústria de internet/*online*.
+- O papel de cientista de dados não precisa ser exclusivo do mundo da tecnologia, mas foi lá que o termo surgiu.
+- Então, para esta conversa, vamos dizer o que ele significa lá.
+
+## A cientista de dados-chefe
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
+:::
+
+Uma cientista de dados-chefe deveria definir a **estratégia de dados** da empresa, o que envolve várias coisas:
+
+- montar tudo, da engenharia e infraestrutura para coletar dados e registros (*logs*) às questões de privacidade;
+- decidir quais dados ficarão visíveis para os usuários, como serão usados para tomar decisões e como voltarão para o produto.
+
+## A cientista de dados-chefe (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
+:::
+
+- Ela deveria gerenciar uma equipe de engenheiros, cientistas e analistas.
+- Deveria se comunicar com a liderança da empresa, incluindo o CEO, o CTO e a liderança de produto.
+- Também cuidaria de patentear soluções inovadoras e de definir metas de pesquisa.
+
+## De modo mais geral
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
+:::
+
+- Uma cientista de dados é alguém que sabe **extrair significado de dados e interpretá-los**, o que exige ferramentas e métodos da estatística e do aprendizado de máquina, além de ser humano.
+- Ela passa muito tempo coletando, limpando e preparando (*munging*) dados, porque **os dados nunca estão limpos**.
+- Isso exige persistência, estatística e engenharia de *software*, habilidades também necessárias para entender vieses nos dados e depurar a saída de registros do código.
+
+## Análise exploratória
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
+:::
+
+- Com os dados em forma, uma parte crucial é a **análise exploratória de dados**, que combina visualização e senso de dados.
+- Ela encontra padrões e constrói modelos e algoritmos: alguns para entender o uso e a saúde geral do produto, outros como protótipos que, no fim, são incorporados ao produto.
+- Ela pode desenhar experimentos e é parte crítica da tomada de decisão orientada por dados.
+
+## Comunicar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
+:::
+
+- Ela se comunica com membros da equipe, engenheiros e liderança em linguagem clara e com visualizações de dados.
+- Assim, mesmo que os colegas não estejam imersos nos dados, eles entendem as implicações.
+
+## {.center}
+
+> Esse é o panorama geral, e este livro é sobre ajudar você a entender a grande maioria dele. Já chega de falar sobre ciência de dados; vamos fazer um pouco!
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
+:::

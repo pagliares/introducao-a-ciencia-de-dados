@@ -89,7 +89,7 @@ Ao final da disciplina, você estará apto a:
 
 ## Unidade II
 
-**Evolução da área de Ciência de Dados** [· Aulas 3, 5 e 6]{.secao-inline}
+**Evolução da área de Ciência de Dados** [· Aulas 3 a 5]{.secao-inline}
 
 - Big Data e o “hype”: o que há de novo e o que é exagero no discurso sobre dados.
 - Datificação do cotidiano e o crescimento da área na última década e meia.
@@ -97,7 +97,7 @@ Ao final da disciplina, você estará apto a:
 
 ## Unidade III
 
-**Noções de atuação do profissional** [· Aulas 8, 9, 11, 12 e 14]{.secao-inline}
+**Noções de atuação do profissional** [· Aulas 6 a 10]{.secao-inline}
 
 ::: {style="font-size: 0.85em;"}
 - O perfil do cientista de dados: estatística, programação, conhecimento de domínio e comunicação.
@@ -109,7 +109,7 @@ Ao final da disciplina, você estará apto a:
 
 ## Unidade IV
 
-**Aspectos da formação profissional** [· Aulas 4, 7, 10, 13, 15 a 18, 21 e 22]{.secao-inline}
+**Aspectos da formação profissional** [· Aulas 11 a 20]{.secao-inline}
 
 ::: {style="font-size: 0.85em;"}
 - Laboratórios de Python no Google Colab: notebooks, variáveis, módulos, funções e textos.
@@ -158,9 +158,9 @@ Esses oito contextos são o ponto de partida para o tema do seu seminário.
 
 | Componente | Data | Peso |
 |:----------------------------------------------|:------------------:|:-----:|
-| Prova 1 (Unidades I a IV, aulas 2 a 18) | Qui 06/05 | 0,35 |
-| Prova 2 (Unidades IV a VI, aulas 21 a 32) | Qui 01/07 | 0,35 |
-| Exercícios individuais (três, de peso igual) | 05/04, 03/05 e 31/05 | 0,1 |
+| Prova 1 (Unidades I a IV, aulas 2 a 20) | Qui 13/05 | 0,35 |
+| Prova 2 (Unidades V e VI, aulas 23 a 32) | Qui 01/07 | 0,35 |
+| Exercícios individuais (três, de peso igual) | 29/03, 10/05 e 31/05 | 0,1 |
 | Seminário em grupo (até quatro integrantes) | 24/06 e 28/06 | 0,2 |
 
 Cada componente vale de 0 a 10.
@@ -173,9 +173,9 @@ Cada componente vale de 0 a 10.
 
 | Exercício | Tema | Lançamento | Entrega |
 |:--:|:-----------------------------------------|:---------------:|:---------------:|
-| 1 | Meu perfil de competências em ciência de dados | Aula 8 (25/03) | Aula 11 (05/04) |
-| 2 | Perguntas à DataSciencester em Python | Aula 17 (26/04) | Aula 19 (03/05) |
-| 3 | Perguntas a uma pequena tabela em Python | Aula 22 (13/05) | Aula 26 (31/05) |
+| 1 | Meu perfil de competências em ciência de dados | Aula 6 (18/03) | Aula 9 (29/03) |
+| 2 | Perguntas à DataSciencester em Python | Aula 18 (29/04) | Aula 21 (10/05) |
+| 3 | Perguntas a uma pequena tabela em Python | Aula 19 (03/05) | Aula 26 (31/05) |
 
 - Cada exercício cabe em uma semana de estudo em casa (3h20).
 - Os exercícios 2 e 3 são feitos no Google Colab.
@@ -205,9 +205,9 @@ As datas de entrega e de avaliação podem ser modificadas em comum acordo com a
 
 | Data | O que acontece |
 |:----------------------:|:----------------------------------------------|
-| Seg 05/04 | Entrega do exercício 1 |
-| Seg 03/05 | Entrega do exercício 2 · revisão para a Prova 1 |
-| Qui 06/05 | **Prova 1** |
+| Seg 29/03 | Entrega do exercício 1 |
+| Seg 10/05 | Entrega do exercício 2 · revisão para a Prova 1 |
+| Qui 13/05 | **Prova 1** |
 | Seg 17/05 | Lançamento do seminário |
 | Qui 27/05 | Corpus Christi: sem aula |
 | Seg 31/05 | Entrega do exercício 3 |
@@ -277,9 +277,9 @@ O botão **Novo notebook** fica no alto, à esquerda. Os notebooks de exemplo, c
 
 ## Um notebook no Colab
 
-![](imagens/colab-notebook.png){height="420" fig-alt="Notebook da aula 4 aberto no Google Colab, com os menus Arquivo, Editar, Ver e Inserir, os botões Código e Texto e células de código como 2 + 3 e 10 / 4."}
+![](imagens/colab-notebook.png){height="420" fig-alt="Notebook da aula 11 aberto no Google Colab, com os menus Arquivo, Editar, Ver e Inserir, os botões Código e Texto e células de código como 2 + 3 e 10 / 4."}
 
-O notebook da aula 4 aberto no Colab: células de texto, células de código e o menu **Arquivo**.
+O notebook da aula 11 aberto no Colab: células de texto, células de código e o menu **Arquivo**.
 
 ## Para a próxima aula
 

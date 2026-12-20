@@ -1,5 +1,5 @@
 ---
-title: "DataSciencester II: salários e interesses"
+title: "Python V: decisões e repetições"
 subtitle: "Introdução à Ciência de Dados · Aula 17"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,21 +18,11 @@ format:
 
 ## Roteiro da aula
 
-- Recomendar amigos
-- Salários e experiência
-- Tópicos de interesse
+- Controle de fluxo, valores verdadeiros e falsos, ordenação, compreensões de lista
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Recomendar amigos
-
-*Em construção.*
-
-## Salários e experiência
-
-*Em construção.*
-
-## Tópicos de interesse
+## Controle de fluxo, valores verdadeiros e falsos, ordenação, compreensões de lista
 
 *Em construção.*
 

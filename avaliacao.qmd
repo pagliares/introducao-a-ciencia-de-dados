@@ -4,8 +4,8 @@ title: "Avaliação"
 
 | Componente | Quando | Peso |
 |---|---|:-:|
-| Prova 1 | Aula 20, Qui 06/05 · 19h (conteúdo das aulas 2 a 18) | 35% |
-| Prova 2 | Aula 35, Qui 01/07 · 19h (conteúdo das aulas 21 a 32) | 35% |
+| Prova 1 | Aula 22, Qui 13/05 · 19h (conteúdo das aulas 2 a 20) | 35% |
+| Prova 2 | Aula 35, Qui 01/07 · 19h (conteúdo das aulas 23 a 32) | 35% |
 | Exercícios individuais (três, de peso igual) | Ver [Exercícios](exercicios/index.qmd) | 10% |
 | [Projeto final](projeto/index.qmd) em grupo: seminário sobre um contexto de aplicação | Lançado na aula 23 (17/05), apresentado nas aulas 33 e 34 (24/06 e 28/06), em entrega única | 20% |
 
@@ -21,9 +21,9 @@ Para cada semana de aulas (3h20 em sala), reserve no mínimo **3h20 de estudo em
 
 | Semana | Período | Para onde vão as 3h20 |
 |:-:|---|---|
-| 5 | 29/03 a 04/04 | Exercício 1 |
-| 9 | 26/04 a 02/05 | Exercício 2 |
-| 10 | 03/05 a 09/05 | Revisão para a Prova 1 |
+| 4 | 22/03 a 28/03 | Exercício 1 |
+| 10 | 03/05 a 09/05 | Exercício 2 |
+| 11 | 10/05 a 16/05 | Revisão para a Prova 1 |
 | 12 | 17/05 a 23/05 | Seminário: contexto e fontes |
 | 13 | 24/05 a 30/05 | Exercício 3 |
 | 14 | 31/05 a 06/06 | Seminário: conteúdo e roteiro |

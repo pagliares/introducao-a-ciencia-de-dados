@@ -1,15 +1,15 @@
 ---
-title: "Aula 06 · De onde veio o cientista de dados"
-subtitle: "Qui 18/03/2027 · 19h · Unidade II · Evolução da área de Ciência de Dados"
+title: "Aula 06 · O perfil do cientista de dados"
+subtitle: "Qui 18/03/2027 · 19h · Unidade III · Noções de atuação do profissional"
 ---
 
 ## Conteúdo
 
-Panorama histórico: estatística, computação e negócios; origem do termo *data scientist*; diagrama de Venn de Drew Conway; o papel do cientista social; empregos em ciência de dados.
+Perfil de competências (estatística, programação, domínio, comunicação); cada aluno monta o seu; equipes de ciência de dados; experimento mental de metadefinição; o cientista de dados na academia e na indústria.
 
 ## Leituras
 
-O'Neil e Schutt cap. 1, seção “The Current Landscape (with a Little History)” (com o quadro “The Role of the Social Scientist in Data Science” e “Data Science Jobs”)
+O'Neil e Schutt cap. 1, seções “A Data Science Profile”, “Thought Experiment: Meta-Definition” e “OK, So What Is a Data Scientist, Really?”
 
 ## Materiais
 
@@ -17,7 +17,7 @@ O'Neil e Schutt cap. 1, seção “The Current Landscape (with a Little History)
 
 ## Entregas
 
-Nesta aula não há nada a entregar ao professor.
+Lançamento do [exercício 1](../../exercicios/exercicio-01.qmd).
 
 ## Estudo da semana
 
@@ -25,9 +25,9 @@ Nesta aula não há nada a entregar ao professor.
 
 | Atividade | Tempo |
 |---|:-:|
-| Terminar a leitura de O'Neil e Schutt cap. 1, da seção “Why Now?” até o fim do capítulo (datificação, história da área e perfil do cientista de dados) | 1h30 |
-| Pesquisar e escrever um parágrafo sobre o diagrama de Venn de Drew Conway: quais são os três círculos e o que fica na interseção | 1h |
-| Encontrar uma notícia recente que use dados e identificar de onde vieram os dados | 30 min |
+| Terminar a leitura de O'Neil e Schutt cap. 1 (história da área e perfil do cientista de dados) | 1h30 |
+| Pesquisar e escrever um parágrafo sobre o diagrama de Venn de Drew Conway: quais são os três círculos e o que fica na interseção | 50 min |
+| Ler o enunciado do [exercício 1](../../exercicios/exercicio-01.qmd) e fazer um primeiro rascunho do seu perfil de competências | 40 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 

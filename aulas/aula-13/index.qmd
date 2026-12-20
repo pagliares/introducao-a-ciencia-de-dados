@@ -1,11 +1,11 @@
 ---
-title: "Aula 13 · Python IV: dicionários e contagens"
+title: "Aula 13 · Python III: listas e tuplas"
 subtitle: "Seg 12/04/2027 · 21h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo
 
-Dicionários, `defaultdict`, `Counter` e conjuntos.
+Criar, acessar e fatiar listas; tuplas.
 
 ## Leituras
 
