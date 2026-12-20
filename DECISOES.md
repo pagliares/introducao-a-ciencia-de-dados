@@ -205,3 +205,10 @@ Cada slide traz no canto o capítulo e o nome original da seção do livro (por 
 - Citações e resumos de autores (por exemplo, "não há professores de ciência de dados na academia") ficam como estão.
 - Vale também para o site da outra disciplina, para que os dois tenham o mesmo estilo.
 - README, DECISOES e MAPA_FONTES são documentos de trabalho, fora do site, e podem continuar em terceira pessoa.
+
+## 2026-12-20 · Cronograma sem a coluna Leituras
+
+**Decidido.** A tabela do cronograma deixa de ter a coluna Leituras, como no site de Visualização de Dados. Assim a tabela fica mais curta e legível.
+
+- As leituras de cada aula continuam na seção "Leituras" da página da aula, aberta pelo link do tema.
+- A seção "Leituras" mais abaixo na página do cronograma (bibliografia dos dois livros-base) continua.

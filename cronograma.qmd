@@ -2,7 +2,7 @@
 title: "Cronograma"
 toc: false
 page-layout: full
-tbl-colwidths: [4, 8, 16, 11, 26, 22, 13]
+tbl-colwidths: [4, 9, 19, 17, 37, 14]
 ---
 
 As aulas são às **segundas, das 21h às 22h40**, e às **quintas, das 19h às 20h40**, no Laboratório da Pós (Lab. Pós) do campus Varginha, de 1º de março a 8 de julho de 2027. Clique no tema para abrir a página da aula, com conteúdo, leituras e materiais.
