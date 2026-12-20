@@ -1,0 +1,64 @@
+/* Estilo comum a todos os slides da disciplina */
+.reveal table { font-size: 0.6em; }
+.reveal pre code { font-size: 0.85em; line-height: 1.35; }
+.reveal .slide p, .reveal .slide li { font-size: 0.9em; }
+.reveal .callout { font-size: 0.85em; }
+
+/* Links de navegação no rodapé */
+.reveal .footer a { color: #2780e3; text-decoration: none; pointer-events: auto; }
+.reveal .footer a:hover { text-decoration: underline; }
+
+/* Indicação discreta da seção do livro correspondente ao slide.
+   Uso, logo abaixo do título:  ::: {.secao-livro}  O'Neil e Schutt cap. 1  :::
+   Nos slides de conteúdo fica no canto superior direito; nos slides de abertura
+   de seção (título com #), fica logo abaixo do título. */
+.reveal .slides section .secao-livro {
+  position: absolute; top: 0; right: 0; margin: 0;
+  color: #8a8f98; letter-spacing: 0.02em;
+}
+.reveal .slides section .secao-livro p { font-size: 18px; margin: 0; }
+/* Reserva o canto para o título não passar por baixo da indicação. */
+.reveal .slides section.level2:has(> .secao-livro) > h2 { padding-right: 160px; }
+.reveal .slides section.level1 .secao-livro { position: static; margin-top: 0.4em; }
+.reveal .slides section.level1 .secao-livro p { font-size: 26px; }
+/* Mesma indicação dentro do texto, como no roteiro: [§1.1]{.secao-inline} */
+.reveal .secao-inline { color: #8a8f98; font-size: 0.7em; }
+
+/* Capa de livro-texto em miniatura (imagem carregada da página oficial, não guardada no repositório). */
+.reveal img.capa-livro { max-height: 320px; width: auto; box-shadow: 0 4px 14px rgba(0,0,0,0.18); border-radius: 2px; }
+.reveal .credito-capa p { font-size: 14px !important; color: #8a8f98; margin-top: 0.6em; line-height: 1.3; }
+
+/* Slide de capa: fundo "Constelação" (recursos/capa/, gerado por scripts/gerar_capas.py).
+   Texto à esquerda, em branco; o lado direito fica livre para a foto do professor.
+   A foto do professor (recursos/capa/professor.png) entra à direita como segunda
+   camada do fundo do primeiro slide, sem mudar os arquivos .qmd. */
+.reveal #title-slide { text-align: left; padding-right: 34%; box-sizing: border-box; }
+.reveal #title-slide .subtitle {
+  color: #2ec4b6; font-size: 0.55em; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.4em;
+}
+.reveal #title-slide .title { color: #ffffff; font-size: 1.9em; line-height: 1.1; }
+.reveal #title-slide .title::after {
+  content: ""; display: block; width: 110px; height: 5px;
+  background: #2ec4b6; margin-top: 0.45em;
+}
+.reveal #title-slide .quarto-title-author-name { color: #ffffff; font-weight: 600; }
+.reveal #title-slide .quarto-title-affiliation { color: #9fb6d6; font-size: 0.6em; }
+.reveal #title-slide .quarto-title-authors { justify-content: flex-start; }
+.reveal #title-slide .quarto-title-author { padding-left: 0; }
+/* Rodapé legível sobre fundo escuro (a capa declara data-background-color escuro). */
+.reveal.has-dark-background .footer a { color: #8ecae6; }
+.reveal.has-dark-background .slide-number { color: #9fb6d6; background: transparent; }
+
+/* Foto do professor no slide de capa (sempre o primeiro slide do deck).
+   A segunda regra cobre o modo de impressão (?print-pdf), usado para gerar o PDF. */
+.reveal .backgrounds > .slide-background:first-child .slide-background-content,
+.reveal .slides > .pdf-page:first-child > .slide-background .slide-background-content {
+  background-image: url("capa/professor.png"), url("capa/capa-a-constelacao.svg") !important;
+  background-size: 29% auto, cover !important;
+  background-position: right -8vw bottom, left center !important;
+  background-repeat: no-repeat, no-repeat !important;
+}
+/* No PDF a página é mais estreita que a tela 16:9 e o título encostaria no eixo y
+   do fundo: recua o texto como na tela. */
+html.print-pdf .reveal #title-slide { padding-left: 11% !important; padding-right: 22% !important; }

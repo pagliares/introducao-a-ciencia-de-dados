@@ -1,0 +1,35 @@
+---
+title: "Aula 04 · Python I: primeiros passos no Colab"
+subtitle: "Qui 11/03/2027 · 19h · Unidade 4 · Formação profissional"
+---
+
+## Conteúdo
+
+Notebooks no Colab; Python como calculadora; o Zen do Python; indentação.
+
+## Leituras
+
+Grus cap. 2 (início) ⚠️
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-04-slides.pdf"}
+- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-04/notebook.ipynb)
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 2** · Seg 08/03 a Dom 14/03 · aulas 3 e 4 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler O'Neil e Schutt cap. 1, até a discussão sobre o “hype” | 1h30 |
+| Refazer o notebook do laboratório Python I numa cópia em branco, sem olhar o original | 1h |
+| Prática no Colab: usar o Python como calculadora para fazer contas do seu dia a dia (gastos do mês, tempo de deslocamento) | 30 min |
+| Anotar as dúvidas para levar à próxima aula | 20 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

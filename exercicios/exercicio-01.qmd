@@ -1,0 +1,36 @@
+---
+title: "Exercício 1 · Meu perfil de competências"
+subtitle: "Individual · lançamento na aula 8 (25/03) · entrega na aula 11 (05/04)"
+---
+
+::: {.callout-warning}
+Rascunho do enunciado.
+:::
+
+## Objetivo
+
+Na aula 8, vimos que o cientista de dados combina várias competências (O'Neil e Schutt, cap. 1). Neste exercício, você avalia o seu ponto de partida em cada uma delas e faz um plano para o primeiro ano do curso. Na aula 36, você refaz o perfil e compara com este.
+
+## O que fazer
+
+1. Dê uma nota de 0 a 5 para o seu nível atual em cada competência: matemática, estatística, programação, conhecimento de um domínio (área de aplicação), comunicação e visualização. Justifique cada nota com um exemplo da sua experiência.
+2. Monte um gráfico ou uma tabela com o seu perfil. Pode ser à mão, numa planilha ou no Colab.
+3. Escreva um texto de uma página com seus pontos fortes, os pontos a desenvolver e um plano para o primeiro ano do curso.
+
+## Tempo previsto
+
+| Atividade | Tempo |
+|---|:-:|
+| Avaliar e justificar cada competência | 1h30 |
+| Montar o gráfico ou a tabela do perfil | 40 min |
+| Escrever o texto | 1h |
+| Revisar e entregar | 10 min |
+| **Total** | **3h20** |
+
+## Entrega
+
+Um arquivo PDF no Moodle, até a aula 11 (Seg 05/04 · 21h).
+
+## Critérios de avaliação
+
+*A definir.*

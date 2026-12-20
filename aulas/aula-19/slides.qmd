@@ -1,0 +1,27 @@
+---
+title: "Revisão para a Prova 1"
+subtitle: "Introdução à Ciência de Dados · Aula 19"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-a-constelacao.svg
+  data-background-size: cover
+  data-background-color: "#0a1830"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+## Roteiro da aula
+
+- Resolução de questões e dúvidas sobre as aulas 2 a 18
+
+<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+
+## Resolução de questões e dúvidas sobre as aulas 2 a 18
+
+*Em construção.*

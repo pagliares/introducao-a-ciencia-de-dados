@@ -1,0 +1,36 @@
+---
+title: "Algoritmos e modelos, em linguagem simples"
+subtitle: "Introdução à Ciência de Dados · Aula 14"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-a-constelacao.svg
+  data-background-size: cover
+  data-background-color: "#0a1830"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+## Roteiro da aula
+
+- O que é um algoritmo
+- Regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal
+
+<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+
+## O que é um algoritmo
+
+*Em construção.*
+
+## Regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal
+
+*Em construção.*
+
+## Leituras
+
+O'Neil e Schutt cap. 3

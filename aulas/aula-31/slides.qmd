@@ -1,0 +1,31 @@
+---
+title: "O mercado de dados no Brasil"
+subtitle: "Introdução à Ciência de Dados · Aula 31"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-a-constelacao.svg
+  data-background-size: cover
+  data-background-color: "#0a1830"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+## Roteiro da aula
+
+- Cargos (analista, cientista, engenheiro de dados), níveis, salários, modelos de trabalho e uso de IA
+
+<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+
+## Cargos (analista, cientista, engenheiro de dados), níveis, salários, modelos de trabalho e uso de IA
+
+*Em construção.*
+
+## Leituras
+
+State of Data Brazil 2025-2026; O'Neil e Schutt cap. 1 (empregos em ciência de dados)

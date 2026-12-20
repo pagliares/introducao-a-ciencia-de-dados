@@ -1,0 +1,35 @@
+---
+title: "Aula 16 · Python V: decisões e repetições"
+subtitle: "Qui 22/04/2027 · 19h · Unidade 4 · Formação profissional"
+---
+
+## Conteúdo
+
+Controle de fluxo, valores verdadeiros e falsos, ordenação, compreensões de lista.
+
+## Leituras
+
+Grus cap. 2 ⚠️
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-16-slides.pdf"}
+- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-16/notebook.ipynb)
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 8** · Seg 19/04 a Dom 25/04 · aulas 15 e 16 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler em Grus cap. 1 as seções “Motivação Hipotética: DataSciencester” e “Encontrando Conectores-Chave” | 1h |
+| Refazer os notebooks dos laboratórios DataSciencester I e Python V | 1h20 |
+| Prática: escrever um laço que percorre uma lista de notas e diz quem foi aprovado | 40 min |
+| Anotar as dúvidas para levar à próxima aula | 20 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

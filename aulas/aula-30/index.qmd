@@ -1,0 +1,20 @@
+---
+title: "Aula 30 · Contexto: engenharia de dados"
+subtitle: "Seg 14/06/2027 · 21h · Unidade 5 · Contextos de aplicação"
+---
+
+## Conteúdo
+
+Quando os dados não cabem num computador; o papel do engenheiro de dados.
+
+## Leituras
+
+O'Neil e Schutt cap. 14 (só a parte conceitual)
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-30-slides.pdf"}
+
+## Entregas
+
+Versão preliminar dos slides do seminário.

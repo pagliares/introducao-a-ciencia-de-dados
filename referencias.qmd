@@ -1,0 +1,28 @@
+---
+title: "Referências"
+---
+
+## Básicas
+
+- ZUMEL, Nina; MOUNT, John. *Practical data science with R*. Shelter Island: Manning Publications, 2014.
+- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. E-book. ISBN 9788550816463. Disponível em: <https://integrada.minhabiblioteca.com.br/books/9788550816463>. Acesso em: 28 nov. 2025.
+- VANDERPLAS, Jake. *Guia do Python para data science: ferramentas essenciais para trabalhar com dados*. 1. ed. Rio de Janeiro: Alta Books, 2025. E-book. ISBN 9788550821795. Disponível em: <https://app.minhabiblioteca.com.br/books/9788550821795>. Acesso em: 28 nov. 2025.
+
+## Complementares
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014.
+- WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. *R for Data Science: import, tidy, transform, visualize, and model data*. 2. ed. Sebastopol: O'Reilly Media, 2023.
+- ROCH, Sébastien. *Mathematical methods in data science: bridging theory and applications with Python*. Cambridge: Cambridge University Press, 2025. 582 p. (Cambridge Mathematical Textbooks).
+- PERKOVIC, Ljubomir. *Introdução à computação usando Python: um foco no desenvolvimento de aplicações*. Rio de Janeiro: LTC, 2016. E-book. ISBN 9788521630937. Disponível em: <https://integrada.minhabiblioteca.com.br/books/9788521630937>. Acesso em: 28 nov. 2025.
+- BRAUN, John. *A first course in statistical programming with R*. Cambridge; New York: Cambridge University Press, c2007. ISBN 9780521694247.
+
+## Mercado de trabalho no Brasil
+
+- BAIN & COMPANY; DATA HACKERS. *State of Data Brazil 2025-2026*. 2026. Disponível em: <https://www.bain.com/pt-br/insights/state-of-data-2025/>.
+- BRASSCOM. *Relatório Perspectivas do Mercado de Trabalho do Macrossetor TIC*. 2026. Disponível em: <https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf>.
+- LINKEDIN. *Empregos em Alta 2026: Brasil*. Jan. 2026. Resumo em: <https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/>.
+
+## Material de apoio gratuito
+
+- Tutorial oficial do Python, em português: <https://docs.python.org/pt-br/3/tutorial/>.
+- WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. *R for Data Science*. 2. ed. Versão online gratuita: <https://r4ds.hadley.nz/>.

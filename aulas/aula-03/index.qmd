@@ -1,0 +1,20 @@
+---
+title: "Aula 03 · Big Data e o “hype”"
+subtitle: "Seg 08/03/2027 · 21h · Unidade 2 · Evolução da área"
+---
+
+## Conteúdo
+
+O que há de novo e o que é exagero no discurso sobre Big Data e ciência de dados.
+
+## Leituras
+
+O'Neil e Schutt cap. 1
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-03-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.

@@ -1,0 +1,33 @@
+---
+title: "Aula 19 · Revisão para a Prova 1"
+subtitle: "Seg 03/05/2027 · 21h · Avaliação"
+---
+
+## Conteúdo
+
+Resolução de questões e dúvidas sobre as aulas 2 a 18.
+
+## Leituras
+
+Nesta aula não há leitura indicada.
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-19-slides.pdf"}
+
+## Entregas
+
+Entrega do exercício 2.
+
+## Estudo da semana
+
+**Semana 10** · Seg 03/05 a Dom 09/05 · aulas 19 e 20 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Reler as anotações e os slides das aulas 2 a 18 | 1h30 |
+| Refazer as questões de revisão da aula 19 | 1h |
+| Resumir em uma página os conceitos principais de cada unidade | 50 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

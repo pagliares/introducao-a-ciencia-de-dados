@@ -1,0 +1,39 @@
+---
+title: "Exercício 3 · Perguntas a uma pequena tabela"
+subtitle: "Individual · lançamento na aula 22 (13/05) · entrega na aula 26 (31/05)"
+---
+
+::: {.callout-warning}
+Rascunho do enunciado.
+:::
+
+## Objetivo
+
+Fechar os laboratórios de Python respondendo perguntas sobre uma pequena tabela de dados reais, só com listas, dicionários, laços e o módulo `random`, sem bibliotecas de análise.
+
+## O que fazer
+
+O professor publica um notebook com uma tabela pequena de dados abertos dos municípios do Sul de Minas, já escrita como lista de dicionários. No notebook:
+
+1. Conte quantos registros há em cada categoria.
+2. Calcule a média, o maior e o menor valor de uma coluna numérica.
+3. Ordene os municípios por essa coluna e mostre os cinco primeiros.
+4. Sorteie uma amostra de dez registros com `random.seed` e compare a média da amostra com a média de todos.
+5. Escreva, em um parágrafo, o que os números mostram e o que eles não permitem concluir.
+
+## Tempo previsto
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler o enunciado e abrir o notebook no Colab | 20 min |
+| Perguntas 1 a 4 | 2h |
+| Conclusões em texto, revisão e entrega | 1h |
+| **Total** | **3h20** |
+
+## Entrega
+
+O link do notebook no Colab (com permissão de leitura) ou o arquivo `.ipynb`, no Moodle, até a aula 26 (Seg 31/05 · 21h).
+
+## Critérios de avaliação
+
+*A definir.*

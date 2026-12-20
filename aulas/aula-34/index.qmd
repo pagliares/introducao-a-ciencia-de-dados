@@ -1,0 +1,33 @@
+---
+title: "Aula 34 · Seminários II"
+subtitle: "Seg 28/06/2027 · 21h · Unidade 6 · Mercado de trabalho e fechamento"
+---
+
+## Conteúdo
+
+Apresentação dos grupos e discussão.
+
+## Leituras
+
+Nesta aula não há leitura indicada.
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-34-slides.pdf"}
+
+## Entregas
+
+Seminário (segunda metade dos grupos).
+
+## Estudo da semana
+
+**Semana 18** · Seg 28/06 a Dom 04/07 · aulas 34 e 35 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Reler as anotações e os slides das aulas 21 a 32 | 1h30 |
+| Refazer as atividades feitas em sala nas aulas 23 a 30 | 1h |
+| Resumir em uma página os contextos de aplicação vistos | 50 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

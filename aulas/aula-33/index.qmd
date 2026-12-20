@@ -1,0 +1,20 @@
+---
+title: "Aula 33 · Seminários I"
+subtitle: "Qui 24/06/2027 · 19h · Unidade 6 · Mercado de trabalho e fechamento"
+---
+
+## Conteúdo
+
+Apresentação dos grupos: um contexto de aplicação e o mercado para ele no Brasil.
+
+## Leituras
+
+Nesta aula não há leitura indicada.
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-33-slides.pdf"}
+
+## Entregas
+
+Seminário (primeira metade dos grupos).

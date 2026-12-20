@@ -1,0 +1,34 @@
+---
+title: "Aula 02 · O que é ciência de dados?"
+subtitle: "Qui 04/03/2027 · 19h · Unidade 1 · Abertura"
+---
+
+## Conteúdo
+
+A ascensão dos dados; primeiras definições de ciência de dados; dados no dia a dia dos alunos.
+
+## Leituras
+
+Grus cap. 1 (seções “A Ascensão dos Dados” e “O Que É Data Science?”)
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-02-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 1** · Seg 01/03 a Dom 07/03 · aulas 1 e 2 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Criar a conta Google, abrir o Colab e rodar a primeira célula seguindo a página [Ambiente](../../ambiente.qmd) | 30 min |
+| Ler as seções “A Ascensão dos Dados” e “O Que É Data Science?” do cap. 1 de Grus, anotando as ideias principais | 1h30 |
+| Listar dez situações do seu dia a dia que geram dados (celular, banco, transporte, compras) e, para cada uma, quem guarda esses dados | 1h |
+| Anotar as dúvidas para levar à próxima aula | 20 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

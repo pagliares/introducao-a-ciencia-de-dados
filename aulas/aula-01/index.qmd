@@ -1,0 +1,20 @@
+---
+title: "Aula 01 · Apresentação do programa"
+subtitle: "Seg 01/03/2027 · 21h · Unidade 1 · Abertura"
+---
+
+## Conteúdo
+
+Objetivos, ementa, cronograma e avaliação; conta no Google Colab.
+
+## Leituras
+
+Nesta aula não há leitura indicada.
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-01-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.

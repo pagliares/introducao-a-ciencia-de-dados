@@ -1,0 +1,33 @@
+---
+title: "Aula 27 · Contexto: redes sociais e jornalismo de dados"
+subtitle: "Qui 03/06/2027 · 19h · Unidade 5 · Contextos de aplicação"
+---
+
+## Conteúdo
+
+Redes de relacionamento como dados; o jornalismo que investiga com dados.
+
+## Leituras
+
+O'Neil e Schutt cap. 10
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-27-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 14** · Seg 31/05 a Dom 06/06 · aulas 26 e 27 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler as fontes restantes e anotar os dados e exemplos que entram no seminário | 1h30 |
+| Pesquisar as vagas e o mercado no Brasil para o contexto escolhido | 1h |
+| Escrever o roteiro com o grupo: ordem das partes e quem apresenta cada uma | 50 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

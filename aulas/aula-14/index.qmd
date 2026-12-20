@@ -1,0 +1,34 @@
+---
+title: "Aula 14 · Algoritmos e modelos, em linguagem simples"
+subtitle: "Qui 15/04/2027 · 19h · Unidade 3 · Atuação do profissional"
+---
+
+## Conteúdo
+
+O que é um algoritmo; regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal.
+
+## Leituras
+
+O'Neil e Schutt cap. 3
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-14-slides.pdf"}
+
+## Entregas
+
+Nesta aula não há nada a entregar ao professor.
+
+## Estudo da semana
+
+**Semana 7** · Seg 12/04 a Dom 18/04 · aulas 13 e 14 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Refazer o notebook do laboratório Python IV (dicionários e contagens) numa cópia em branco | 1h |
+| Ler O'Neil e Schutt cap. 3, só as explicações e exemplos (pule as fórmulas) | 1h20 |
+| Prática: contar as palavras de um parágrafo com `Counter` e mostrar as cinco mais frequentes | 40 min |
+| Anotar as dúvidas para levar à próxima aula | 20 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

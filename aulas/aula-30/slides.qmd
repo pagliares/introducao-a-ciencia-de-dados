@@ -1,0 +1,36 @@
+---
+title: "Contexto: engenharia de dados"
+subtitle: "Introdução à Ciência de Dados · Aula 30"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-a-constelacao.svg
+  data-background-size: cover
+  data-background-color: "#0a1830"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+## Roteiro da aula
+
+- Quando os dados não cabem num computador
+- O papel do engenheiro de dados
+
+<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+
+## Quando os dados não cabem num computador
+
+*Em construção.*
+
+## O papel do engenheiro de dados
+
+*Em construção.*
+
+## Leituras
+
+O'Neil e Schutt cap. 14 (só a parte conceitual)

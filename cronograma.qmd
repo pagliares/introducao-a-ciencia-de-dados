@@ -5,11 +5,15 @@ page-layout: full
 tbl-colwidths: [4, 8, 16, 11, 26, 22, 13]
 ---
 
-As aulas são às **segundas, das 21h às 22h40**, e às **quintas, das 19h às 20h40**, no Laboratório da Pós (Lab. Pós) do campus Varginha, de 1º de março a 8 de julho de 2027. As datas seguem o calendário acadêmico 2027 da UNIFAL-MG e já descontam os feriados e recessos.
+As aulas são às **segundas, das 21h às 22h40**, e às **quintas, das 19h às 20h40**, no Laboratório da Pós (Lab. Pós) do campus Varginha, de 1º de março a 8 de julho de 2027. As datas seguem o [calendário acadêmico 2027 da UNIFAL-MG](https://www.unifal-mg.edu.br/graduacao/wp-content/uploads/sites/94/2026/11/Calendario_Academico_2027_aprovado_5_10_2026.pdf) e já descontam os feriados e recessos.
 
 São 36 aulas de 1h40 (2 horas-aula de 50 min), que somam 60 h, ao longo das 18 semanas letivas de Varginha. Na tabela, o horário indica o início da aula. A única data sem aula é a quinta 27/5 (Corpus Christi).
 
-A coluna Unidade liga cada aula ao tópico da ementa:
+Além das aulas, cada semana pede no mínimo 3h20 de estudo em casa. O que fazer em cada semana está na página [Estudo em casa](estudo.qmd).
+
+Clique no tema para abrir a página da aula, com conteúdo, leituras e materiais.
+
+A coluna Unidade liga cada aula ao tópico da ementa, conforme a tabela de unidades da [página inicial](index.qmd#organização):
 
 | Unidade | Aulas | Tópico da ementa |
 |---|:-:|---|

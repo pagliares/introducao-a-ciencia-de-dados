@@ -1,0 +1,21 @@
+---
+title: "Aula 17 · DataSciencester II: salários e interesses"
+subtitle: "Seg 26/04/2027 · 21h · Unidade 4 · Formação profissional"
+---
+
+## Conteúdo
+
+Recomendar amigos; salários e experiência; tópicos de interesse.
+
+## Leituras
+
+Grus cap. 1 (seções “Cientistas de Dados Que Você Talvez Conheça” a “Tópicos de Interesse”)
+
+## Materiais
+
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-17-slides.pdf"}
+- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-17/notebook.ipynb)
+
+## Entregas
+
+Lançamento do [exercício 2](../../exercicios/exercicio-02.qmd).

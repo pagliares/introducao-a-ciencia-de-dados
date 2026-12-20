@@ -1,0 +1,41 @@
+---
+title: "Demanda, vagas e como se preparar"
+subtitle: "Introdução à Ciência de Dados · Aula 32"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-a-constelacao.svg
+  data-background-size: cover
+  data-background-color: "#0a1830"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+## Roteiro da aula
+
+- Demanda por profissionais de TIC no Brasil
+- Profissões em alta
+- Ler uma vaga real e comparar com o próprio perfil de competências
+
+<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+
+## Demanda por profissionais de TIC no Brasil
+
+*Em construção.*
+
+## Profissões em alta
+
+*Em construção.*
+
+## Ler uma vaga real e comparar com o próprio perfil de competências
+
+*Em construção.*
+
+## Leituras
+
+Brasscom (2026); LinkedIn, Empregos em Alta 2026
