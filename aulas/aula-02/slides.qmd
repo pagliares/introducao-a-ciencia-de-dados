@@ -116,14 +116,39 @@ Ainda assim, não deixaremos que isso nos impeça de tentar.
 
 O mundo de hoje está cheio de pessoas tentando transformar dados em *insights*.
 
-## OkCupid e Facebook
+## OkCupid
 
 ::: {.secao-livro}
 Grus cap. 1
 :::
 
-- Por exemplo, o site de namoro **OkCupid** pede aos seus membros que respondam a milhares de perguntas para encontrar os pares mais adequados para eles. Mas ele também analisa esses resultados para descobrir perguntas de aparência inofensiva que você pode fazer a alguém para saber qual a probabilidade de essa pessoa dormir com você no primeiro encontro.
-- O **Facebook** pede que você informe sua cidade natal e sua localização atual, aparentemente para facilitar que seus amigos encontrem você e se conectem com você. Mas ele também analisa essas localizações para identificar padrões de migração global e onde vivem as torcidas de diferentes times de futebol.
+:::: {.columns}
+::: {.column width="72%"}
+Por exemplo, o site de namoro **OkCupid** pede aos seus membros que respondam a milhares de perguntas para encontrar os pares mais adequados para eles.
+
+Mas ele também analisa esses resultados para descobrir perguntas de aparência inofensiva que você pode fazer a alguém para saber qual a probabilidade de essa pessoa dormir com você no primeiro encontro.
+:::
+::: {.column width="28%" .logo-empresa}
+![](imagens/logo-okcupid.svg){fig-alt="Logo do OkCupid"}
+:::
+::::
+
+## Facebook
+
+::: {.secao-livro}
+Grus cap. 1
+:::
+
+:::: {.columns}
+::: {.column width="72%"}
+O **Facebook** pede que você informe sua cidade natal e sua localização atual, aparentemente para facilitar que seus amigos encontrem você e se conectem com você.
+
+Mas ele também analisa essas localizações para identificar padrões de migração global e onde vivem as torcidas de diferentes times de futebol.
+:::
+::: {.column width="28%" .logo-empresa}
+![](imagens/logo-facebook.svg){fig-alt="Logo do Facebook"}
+:::
+::::
 
 ## Target
 
