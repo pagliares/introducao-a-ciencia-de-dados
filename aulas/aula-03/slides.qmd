@@ -18,10 +18,238 @@ format:
 
 ## Roteiro da aula
 
-- O que há de novo e o que é exagero no discurso sobre Big Data e ciência de dados
+:::: {.columns}
+::: {.column width="74%"}
+- Abertura do capítulo\
+  [cap. 1, *Introduction: What Is Data Science?*]{.secao-inline}
+- Big Data e o *hype* da ciência de dados\
+  [cap. 1, *Big Data and Data Science Hype*]{.secao-inline}
+- Superando o *hype*\
+  [cap. 1, *Getting Past the Hype*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 1
+:::
+:::
+::::
 
-## O que há de novo e o que é exagero no discurso sobre Big Data e ciência de dados
+## Ceticismo e confusão
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Introduction: What Is Data Science?*
+:::
+
+- Nos últimos anos, houve muito *hype* na mídia sobre “ciência de dados” e “Big Data”.
+- Uma primeira reação razoável pode ser uma combinação de ceticismo e confusão; de fato, nós, Cathy e Rachel, tivemos exatamente essa reação.
+- Mas não conseguíamos nos livrar da sensação de que havia algo real ali, talvez uma **mudança de paradigma** na nossa cultura em torno dos dados.
+- Em vez de ignorar isso, decidimos explorá-lo mais.
+
+## De onde veio o livro
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Introduction: What Is Data Science?*
+:::
+
+Antes, vamos examinar o que nos pareceu confuso e vago. Depois, explicaremos o que nos fez superar nossas próprias dúvidas, a ponto de:
+
+- Rachel criar um curso de ciência de dados na Universidade Columbia,
+- Cathy escrever sobre o curso em seu blog,
+- e você estar agora lendo um livro baseado nele.
+
+# Big Data e o *hype* da ciência de dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
+:::
+
+## Estamos com você
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
+:::
+
+- Muitos de vocês provavelmente já estão céticos em relação à ciência de dados, por muitos dos mesmos motivos que nós.
+- Queremos dizer logo de início: **estamos com vocês**.
+- Se você também é cético, provavelmente tem algo útil a contribuir para tornar a ciência de dados um campo mais legítimo, com o poder de ter um impacto positivo na sociedade.
+
+Então, o que causa estranheza em Big Data e ciência de dados? Vamos contar.
+
+## 1. Falta de definições
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
+:::
+
+Falta definição até para a terminologia mais básica.
+
+- O que é “Big Data”, afinal? O que significa “ciência de dados”?
+- Qual é a relação entre os dois? A ciência de dados é a ciência do Big Data?
+- Ciência de dados é só o que acontece em empresas como Google e Facebook?
+
+## 1. Falta de definições (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
+:::
+
+- Por que muitos dizem que Big Data atravessa disciplinas (astronomia, finanças, tecnologia etc.), mas que a ciência de dados só acontece na tecnologia?
+- Quão grande é grande? Ou é só um termo relativo?
+
+Esses termos são tão ambíguos que são praticamente sem sentido.
+
+## 2. Falta de respeito
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
+:::
+
+- Há uma clara falta de respeito pelos pesquisadores da academia e da indústria que trabalham com isso há anos.
+- Esse trabalho se apoia em décadas (às vezes, séculos) de trabalho de estatísticos, cientistas da computação, matemáticos, engenheiros e cientistas de todo tipo.
+- Pela mídia, parece que os algoritmos de aprendizado de máquina foram inventados semana passada e que os dados nunca foram “grandes” até o Google aparecer. **Isso simplesmente não é verdade.**
+
+## 2. Falta de respeito (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
+:::
+
+- Muitos dos métodos e técnicas que usamos, e os desafios que enfrentamos agora, fazem parte da evolução de tudo o que veio antes.
+- Isso não quer dizer que não haja coisas novas e empolgantes acontecendo.
+- Mas achamos importante mostrar um respeito básico por tudo o que veio antes.
+
+## 3. O *hype* é absurdo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
+:::
+
+- As pessoas usam expressões batidas, do auge da era anterior à crise financeira, como “Mestres do Universo”, para descrever cientistas de dados, e isso não é um bom sinal.
+- Em geral, o *hype* mascara a realidade e aumenta a razão ruído/sinal.
+- Quanto mais o *hype* durar, mais gente vai se desinteressar e mais difícil será enxergar o que há de bom por baixo de tudo isso, se é que há alguma coisa.
+
+## 4. Os estatísticos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
+:::
+
+- Os estatísticos já sentem que estudam e trabalham com a “Ciência dos Dados”. Esse é o ganha-pão deles.
+- Talvez você, caro leitor, não seja estatístico e não se importe com isso.
+- Mas imagine que, para o estatístico, isso se parece um pouco com o que um roubo de identidade seria para você.
+
+## 4. Os estatísticos (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
+:::
+
+- Vamos argumentar que a ciência de dados não é só uma nova marca para a estatística ou o aprendizado de máquina, mas **um campo próprio**.
+- Ainda assim, a mídia costuma descrever a ciência de dados como se ela fosse simplesmente estatística ou aprendizado de máquina no contexto da indústria de tecnologia.
+
+## 5. Ciência ou ofício?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
+:::
+
+> Já nos disseram: “Tudo o que precisa se chamar de ciência não é ciência.”
+
+- Pode haver alguma verdade nisso, mas não significa que o termo “ciência de dados” em si não represente nada.
+- É claro que o que ele representa pode não ser ciência, mas algo mais próximo de um **ofício**.
+
+# Superando o *hype*
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+:::
+
+## Do doutorado ao Google
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+:::
+
+A experiência de Rachel, que saiu de um doutorado em estatística para trabalhar no Google, mostra por que achamos que havia algo de substância nesse “sanduíche” da ciência de dados. Nas palavras dela:
+
+> Logo ficou claro para mim que o que eu fazia no Google era diferente de tudo o que eu tinha aprendido na escola quando fiz meu doutorado em estatística.
+
+## O que a escola ensinou
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+:::
+
+> Isso não quer dizer que meu diploma tenha sido inútil; longe disso. O que aprendi na escola me deu uma estrutura e um modo de pensar em que eu me apoiava diariamente, e boa parte do conteúdo me deu a base teórica e prática sólida necessária para fazer meu trabalho.
+>
+> Mas também houve muitas habilidades que tive de adquirir no trabalho, no Google, e que não tinha aprendido na escola.
+
+## Lacunas diferentes
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+:::
+
+> Claro, minha experiência é específica: eu tinha formação em estatística e adquiri mais habilidades de computação, programação e visualização, além de conhecimento do domínio, enquanto estava no Google.
+>
+> Outra pessoa que chegasse como cientista da computação, cientista social ou físico teria lacunas diferentes e as preencheria de acordo.
+
+## Uma equipe de dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+:::
+
+> Mas o importante aqui é que, como indivíduos, cada um de nós tinha forças e lacunas diferentes, e mesmo assim conseguíamos resolver problemas juntando-nos em uma **equipe de dados** bem preparada para os problemas de dados que apareciam.
+
+## Uma resposta razoável
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+:::
+
+Uma resposta razoável a essa história:
+
+- É uma verdade geral que, sempre que você sai da escola para um emprego de verdade, percebe que há uma distância entre o que aprendeu na escola e o que faz no trabalho.
+- Em outras palavras, você estaria apenas diante da diferença entre a estatística acadêmica e a estatística da indústria.
+
+## Nossas respostas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+:::
+
+- Claro, existe uma diferença entre a indústria e a academia. Mas precisa mesmo ser assim? Por que tantos cursos na escola precisam ser tão desligados da realidade?
+- Mesmo assim, a distância não é só uma diferença entre a estatística da indústria e a acadêmica. No trabalho, os cientistas de dados têm acesso a mais conhecimentos e métodos, e a um processo, o **processo de ciência de dados** (cap. 2), com bases na estatística e na ciência da computação.
+
+## Um fundo de verdade
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+:::
+
+- Em volta de todo o *hype*, em outras palavras, há um fundo de verdade: **isso é algo novo**.
+- Mas, ao mesmo tempo, é uma ideia frágil e nascente, sob risco real de ser rejeitada prematuramente.
+- Para começar, ela está sendo exibida como uma solução mágica, o que cria expectativas irreais que certamente serão frustradas.
+
+## A investigação de Rachel
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+:::
+
+- Rachel se deu a tarefa de entender o fenômeno cultural da ciência de dados e como outras pessoas o vivenciavam.
+- Reuniu-se com pessoas no Google, em *startups* e empresas de tecnologia e em universidades, principalmente de departamentos de estatística.
+- Dessas conversas, começou a formar uma imagem mais clara da novidade que estava surgindo.
+
+## O curso em Columbia
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+:::
+
+- Por fim, Rachel decidiu continuar a investigação dando um curso em Columbia chamado “Introdução à Ciência de Dados”, que Cathy acompanhou em seu blog.
+- Imaginamos que, ao fim do semestre, nós, e com sorte os alunos, saberíamos o que tudo isso realmente significava.
+- Com este livro, esperamos fazer o mesmo para muito mais pessoas.

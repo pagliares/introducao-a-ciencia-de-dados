@@ -166,3 +166,14 @@ Pendente: data de aprovação pelo Colegiado.
 ## 2026-12-20 · Slides sem slide de leituras
 
 **Decidido.** Os slides das aulas não têm slide de "Leituras" nem slides que só apontem atividades ou leituras da semana, para não confundir os alunos. Leituras, exercícios e atividades da semana ficam só nas seções **Estudo da semana** das páginas das aulas e nas páginas Estudo em casa e Exercícios. A indicação discreta da seção do livro no canto dos slides continua.
+
+## 2026-12-20 · Cap. 1 de O'Neil e Schutt dividido entre as aulas 3, 5, 6 e 8
+
+**Decidido.** Os slides seguem o cap. 1 de *Doing Data Science* na ordem do livro, com tradução direta, sem repetir temas entre as aulas:
+
+- Aula 3: abertura do capítulo, “Big Data and Data Science Hype” e “Getting Past the Hype”.
+- Aula 5: “Why Now?”, com “Datafication”.
+- Aula 6: “The Current Landscape (with a Little History)”, com o quadro “The Role of the Social Scientist in Data Science” e “Data Science Jobs” (figura 1-1).
+- Aula 8: “A Data Science Profile”, “Thought Experiment: Meta-Definition” e “OK, So What Is a Data Scientist, Really?” (figuras 1-2 a 1-4).
+
+Cada slide traz no canto o capítulo e o nome original da seção do livro (por exemplo, “O'Neil e Schutt cap. 1 · *Why Now?*”), e o roteiro de cada aula mostra a capa do livro (`recursos/livros/doing-data-science.jpg`).

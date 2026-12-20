@@ -5,11 +5,11 @@ subtitle: "Qui 18/03/2027 · 19h · Unidade II · Evolução da área de Ciênci
 
 ## Conteúdo
 
-Panorama histórico: estatística, computação e negócios; origem do termo *data scientist*; diagrama de Venn de Drew Conway.
+Panorama histórico: estatística, computação e negócios; origem do termo *data scientist*; diagrama de Venn de Drew Conway; o papel do cientista social; empregos em ciência de dados.
 
 ## Leituras
 
-O'Neil e Schutt cap. 1
+O'Neil e Schutt cap. 1, seção “The Current Landscape (with a Little History)” (com o quadro “The Role of the Social Scientist in Data Science” e “Data Science Jobs”)
 
 ## Materiais
 
@@ -25,7 +25,7 @@ Nesta aula não há nada a entregar ao professor.
 
 | Atividade | Tempo |
 |---|:-:|
-| Terminar a leitura de O'Neil e Schutt cap. 1 (datificação e o perfil do cientista de dados) | 1h30 |
+| Terminar a leitura de O'Neil e Schutt cap. 1, da seção “Why Now?” até o fim do capítulo (datificação, história da área e perfil do cientista de dados) | 1h30 |
 | Pesquisar e escrever um parágrafo sobre o diagrama de Venn de Drew Conway: quais são os três círculos e o que fica na interseção | 1h |
 | Encontrar uma notícia recente que use dados e identificar de onde vieram os dados | 30 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |

@@ -19,12 +19,16 @@
 .reveal .slides section .secao-livro p { font-size: 18px; margin: 0; }
 /* Reserva o canto para o título não passar por baixo da indicação. */
 .reveal .slides section.level2:has(> .secao-livro) > h2 { padding-right: 160px; }
+/* Indicação com o nome da seção do livro (ex.: aulas 3, 5, 6 e 8: "O'Neil e Schutt cap. 1 · *Why Now?*").
+   Numa linha só, logo acima do título, para não apertar o título. */
+.reveal .slides section.level2 > .secao-livro:has(em) { top: -28px; white-space: nowrap; }
+.reveal .slides section.level2:has(> .secao-livro em) > h2 { padding-right: 0; }
 .reveal .slides section.level1 .secao-livro { position: static; margin-top: 0.4em; }
 .reveal .slides section.level1 .secao-livro p { font-size: 26px; }
 /* Mesma indicação dentro do texto, como no roteiro: [§1.1]{.secao-inline} */
 .reveal .secao-inline { color: #8a8f98; font-size: 0.7em; }
 
-/* Capa de livro-texto em miniatura (imagem carregada da página oficial, não guardada no repositório). */
+/* Capa de livro-texto em miniatura (imagens em recursos/livros/, ex.: aulas 3, 5, 6 e 8). */
 .reveal img.capa-livro { max-height: 320px; width: auto; box-shadow: 0 4px 14px rgba(0,0,0,0.18); border-radius: 2px; }
 .reveal .credito-capa p { font-size: 14px !important; color: #8a8f98; margin-top: 0.6em; line-height: 1.3; }
 
@@ -110,3 +114,8 @@ html.print-pdf .reveal .slides section.level1 { padding-left: 11% !important; bo
    Logos de Simple Icons (simple-icons.org, CC0), nas cores oficiais das marcas. */
 .reveal .column.logo-empresa { display: inline-flex; vertical-align: top; align-items: center; justify-content: center; min-height: 380px; }
 .reveal .logo-empresa img { width: 170px; height: auto; margin: 0; }
+
+/* Legenda de figura do livro, com a tradução dos rótulos (ex.: aula 3, figuras 1-1 a 1-4). */
+.reveal .legenda-figura p, .reveal .legenda-figura li { font-size: 20px !important; color: #4a5566; line-height: 1.35; margin: 0.25em 0; }
+.reveal .legenda-figura ul { margin-top: 0.2em; }
+.reveal .slides section img.figura-livro { margin: 0; max-height: 470px; width: auto; }
