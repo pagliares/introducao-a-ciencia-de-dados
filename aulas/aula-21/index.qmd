@@ -1,15 +1,15 @@
 ---
-title: "Aula 21 · Ética e a próxima geração de cientistas de dados"
-subtitle: "Seg 10/05/2027 · 21h · Unidade IV · Aspectos da formação profissional"
+title: "Aula 21 · Revisão para a Prova 1"
+subtitle: "Seg 10/05/2027 · 21h · Avaliação"
 ---
 
 ## Conteúdo
 
-Arrogância, responsabilidade e ética; o que se espera de quem trabalha com dados.
+Resolução de questões e dúvidas sobre as aulas 2 a 20.
 
 ## Leituras
 
-O'Neil e Schutt cap. 16
+Nesta aula não há leitura indicada.
 
 ## Materiais
 
@@ -17,4 +17,17 @@ O'Neil e Schutt cap. 16
 
 ## Entregas
 
-Nesta aula não há nada a entregar ao professor.
+Entrega do exercício 2.
+
+## Estudo da semana
+
+**Semana 11** · Seg 10/05 a Dom 16/05 · aulas 21 e 22 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Reler as anotações e os slides das aulas 2 a 20 | 1h30 |
+| Refazer as questões de revisão da aula 21 | 1h |
+| Resumir em uma página os conceitos principais de cada unidade | 50 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

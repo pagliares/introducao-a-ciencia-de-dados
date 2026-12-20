@@ -1,15 +1,15 @@
 ---
-title: "Aula 08 · O perfil do cientista de dados"
+title: "Aula 08 · Pensamento estatístico sem fórmulas"
 subtitle: "Qui 25/03/2027 · 19h · Unidade III · Noções de atuação do profissional"
 ---
 
 ## Conteúdo
 
-Perfil de competências (estatística, programação, domínio, comunicação); cada aluno monta o seu; equipes de ciência de dados; experimento mental de metadefinição; o cientista de dados na academia e na indústria.
+População e amostra, incerteza, o que é um modelo; Big Data dispensa a estatística?.
 
 ## Leituras
 
-O'Neil e Schutt cap. 1, seções “A Data Science Profile”, “Thought Experiment: Meta-Definition” e “OK, So What Is a Data Scientist, Really?”
+O'Neil e Schutt cap. 2
 
 ## Materiais
 
@@ -17,7 +17,7 @@ O'Neil e Schutt cap. 1, seções “A Data Science Profile”, “Thought Experi
 
 ## Entregas
 
-Lançamento do [exercício 1](../../exercicios/exercicio-01.qmd).
+Nesta aula não há nada a entregar ao professor.
 
 ## Estudo da semana
 
@@ -25,10 +25,10 @@ Lançamento do [exercício 1](../../exercicios/exercicio-01.qmd).
 
 | Atividade | Tempo |
 |---|:-:|
-| Refazer o notebook do laboratório Python II numa cópia em branco e conferir no final | 1h |
-| Prática: escrever três funções simples (por exemplo, converter temperatura, calcular média, formatar um nome) | 1h |
-| Ler o enunciado do [exercício 1](../../exercicios/exercicio-01.qmd) e fazer um primeiro rascunho do seu perfil de competências | 1h |
-| Anotar as dúvidas para levar à próxima aula | 20 min |
+| Avaliar seu nível em cada competência do [exercício 1](../../exercicios/exercicio-01.qmd) e justificar cada nota com um exemplo | 1h30 |
+| Montar o gráfico ou a tabela do seu perfil de competências | 40 min |
+| Escrever o texto final: pontos fortes, pontos a desenvolver e um plano para o 1º ano do curso | 1h |
+| Revisar e entregar | 10 min |
 | **Total** | **3h20** |
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

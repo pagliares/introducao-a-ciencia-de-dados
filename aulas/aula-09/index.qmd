@@ -1,11 +1,11 @@
 ---
-title: "Aula 09 · O processo de ciência de dados"
+title: "Aula 09 · Análise exploratória como atitude"
 subtitle: "Seg 29/03/2027 · 21h · Unidade III · Noções de atuação do profissional"
 ---
 
 ## Conteúdo
 
-Da pergunta ao produto de dados: coleta, limpeza, exploração, modelo, comunicação; onde o cientista de dados entra.
+Olhar os dados antes de modelar; perguntas, resumos e gráficos simples.
 
 ## Leituras
 
@@ -17,4 +17,4 @@ O'Neil e Schutt cap. 2
 
 ## Entregas
 
-Nesta aula não há nada a entregar ao professor.
+Entrega do exercício 1.

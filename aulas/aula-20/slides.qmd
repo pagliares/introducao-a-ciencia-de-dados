@@ -1,6 +1,6 @@
 ---
-title: "Python VI: aleatoriedade e próximos passos"
-subtitle: "Introdução à Ciência de Dados · Aula 22"
+title: "Ética e a próxima geração de cientistas de dados"
+subtitle: "Introdução à Ciência de Dados · Aula 20"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
     affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
@@ -18,31 +18,15 @@ format:
 
 ## Roteiro da aula
 
-- O módulo `random`
-- `zip`
-- Revisão do curso intensivo
-- Como continuar estudando Python
+- Arrogância, responsabilidade e ética
+- O que se espera de quem trabalha com dados
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## O módulo `random`
+## Arrogância, responsabilidade e ética
 
 *Em construção.*
 
-## `zip`
+## O que se espera de quem trabalha com dados
 
 *Em construção.*
-
-## Revisão do curso intensivo
-
-*Em construção.*
-
-## Como continuar estudando Python
-
-*Em construção.*
-
-## Mão na massa
-
-Abra o notebook da aula no Colab:
-
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-22/notebook.ipynb)

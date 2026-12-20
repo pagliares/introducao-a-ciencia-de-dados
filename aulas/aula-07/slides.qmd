@@ -1,5 +1,5 @@
 ---
-title: "Python II: funções e textos"
+title: "O processo de ciência de dados"
 subtitle: "Introdução à Ciência de Dados · Aula 07"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,16 +18,15 @@ format:
 
 ## Roteiro da aula
 
-- Módulos, funções e *strings*
+- Da pergunta ao produto de dados: coleta, limpeza, exploração, modelo, comunicação
+- Onde o cientista de dados entra
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Módulos, funções e *strings*
+## Da pergunta ao produto de dados: coleta, limpeza, exploração, modelo, comunicação
 
 *Em construção.*
 
-## Mão na massa
+## Onde o cientista de dados entra
 
-Abra o notebook da aula no Colab:
-
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-07/notebook.ipynb)
+*Em construção.*

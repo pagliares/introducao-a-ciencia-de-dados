@@ -56,7 +56,7 @@ Cada grupo escolhe um dos contextos vistos nas aulas 23 a 30, ou propõe outro c
 
 - Explicar o problema do contexto e que dados ele usa.
 - Mostrar um exemplo real, de preferência brasileiro.
-- Discutir um cuidado ético ou um risco do uso de dados nesse contexto (aula 21).
+- Discutir um cuidado ético ou um risco do uso de dados nesse contexto (aula 20).
 - Mostrar quem trabalha com isso no Brasil: cargos, competências pedidas e onde estão as vagas (aulas 31 e 32).
 - Citar as fontes no último slide.
 

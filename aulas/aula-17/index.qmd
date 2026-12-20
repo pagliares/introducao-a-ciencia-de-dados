@@ -1,15 +1,15 @@
 ---
-title: "Aula 17 · DataSciencester II: salários e interesses"
+title: "Aula 17 · Python V: decisões e repetições"
 subtitle: "Seg 26/04/2027 · 21h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo
 
-Recomendar amigos; salários e experiência; tópicos de interesse.
+Controle de fluxo, valores verdadeiros e falsos, ordenação, compreensões de lista.
 
 ## Leituras
 
-Grus cap. 1 (seções “Cientistas de Dados Que Você Talvez Conheça” a “Tópicos de Interesse”)
+Grus cap. 2 ⚠️
 
 ## Materiais
 
@@ -18,4 +18,4 @@ Grus cap. 1 (seções “Cientistas de Dados Que Você Talvez Conheça” a “T
 
 ## Entregas
 
-Lançamento do [exercício 2](../../exercicios/exercicio-02.qmd).
+Nesta aula não há nada a entregar ao professor.

@@ -1,5 +1,5 @@
 ---
-title: "Python I: primeiros passos no Colab"
+title: "Datificação: por que agora?"
 subtitle: "Introdução à Ciência de Dados · Aula 04"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,31 +18,152 @@ format:
 
 ## Roteiro da aula
 
-- Notebooks no Colab
-- Python como calculadora
-- O Zen do Python
-- Indentação
+:::: {.columns}
+::: {.column width="74%"}
+- Por que agora?\
+  [cap. 1, *Why Now?*]{.secao-inline}
+- *Datafication*\
+  [cap. 1, *Datafication*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 1
+:::
+:::
+::::
 
-## Notebooks no Colab
+# Por que agora?
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now?*
+:::
 
-## Python como calculadora
+## Dados e computação barata
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now?*
+:::
 
-## O Zen do Python
+- Temos quantidades enormes de dados sobre muitos aspectos da nossa vida e, ao mesmo tempo, muito poder computacional barato.
+- Fazer compras, comunicar-se, ler notícias, ouvir música, buscar informações, expressar opiniões: tudo isso é rastreado *online*, como a maioria das pessoas sabe.
 
-*Em construção.*
+## O comportamento *offline*
 
-## Indentação
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now?*
+:::
 
-*Em construção.*
+- O que talvez as pessoas não saibam é que a ***datafication*** do nosso comportamento *offline* também começou, espelhando a revolução da coleta de dados *online*.
+- Junte as duas coisas e há muito a aprender sobre o nosso comportamento e, por extensão, sobre quem somos como espécie.
 
-## Mão na massa
+## Não só dados da internet
 
-Abra o notebook da aula no Colab:
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now?*
+:::
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-04/notebook.ipynb)
+- São também finanças, a área médica, a indústria farmacêutica, a bioinformática, a assistência social, o governo, a educação, o varejo, e a lista continua.
+- Há uma influência crescente dos dados na maioria dos setores e das indústrias.
+- Em alguns casos, a quantidade de dados pode ser suficiente para ser considerada “grande” (mais sobre isso no próximo capítulo); em outros, não.
+
+## Produtos de dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now?*
+:::
+
+Não é só o volume que torna esses dados interessantes. É que os próprios dados, muitas vezes em tempo real, viram os blocos de construção de **produtos de dados**:
+
+- **internet:** recomendações da Amazon, sugestões de amigos no Facebook, recomendações de filmes e músicas;
+- **finanças:** classificações de crédito, algoritmos de negociação e modelos;
+- **educação:** aprendizagem e avaliação personalizadas, como na Knewton e na Khan Academy;
+- **governo:** políticas baseadas em dados.
+
+## Ciclo de retroalimentação
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now?*
+:::
+
+- Estamos vendo o início de um enorme ciclo de retroalimentação, culturalmente saturado, em que **nosso comportamento muda o produto e o produto muda nosso comportamento**.
+- A tecnologia torna isso possível: infraestrutura para processar dados em larga escala, mais memória e largura de banda, e a aceitação cultural da tecnologia no tecido da nossa vida.
+- Isso não era verdade uma década atrás.
+
+## Responsabilidades
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now?*
+:::
+
+- Considerando o impacto desse ciclo, deveríamos começar a pensar seriamente em como ele está sendo conduzido.
+- E nas responsabilidades éticas e técnicas das pessoas responsáveis pelo processo.
+- Um dos objetivos deste livro é uma primeira tentativa de iniciar essa conversa.
+
+## *Datafication*
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+:::
+
+- Em 2013, na *Foreign Affairs*, Kenneth Neil Cukier e Viktor Mayer-Schoenberger escreveram “The Rise of Big Data” (“A ascensão do Big Data”).
+- O exemplo deles é como quantificamos amizades com “curtidas”: tudo o que fazemos, *online* ou não, acaba registrado para exame posterior nas unidades de armazenamento de alguém. Ou em várias, e talvez também à venda.
+
+## Definição de *datafication*
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+:::
+
+Eles definem *datafication* como um processo de
+
+> “pegar todos os aspectos da vida e transformá-los em dados.”
+
+Como exemplos, citam:
+
+> “Os óculos de realidade aumentada do Google datificam o olhar. O Twitter datifica pensamentos soltos. O LinkedIn datifica redes profissionais.”
+
+## Intencionalidade
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+:::
+
+Estamos sendo datificados, ou melhor, nossas ações estão.
+
+- Quando “curtimos” algo *online*, temos a intenção de ser datificados, ou ao menos deveríamos esperar por isso.
+- Quando só navegamos na Web, somos datificados sem intenção, ou passivamente, por *cookies* que talvez conheçamos, talvez não.
+- Quando andamos por uma loja, ou pela rua, somos datificados de forma totalmente involuntária, por sensores, câmeras ou óculos do Google.
+
+## Um espectro
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+:::
+
+- Esse espectro de intencionalidade vai de participarmos alegremente de um experimento de rede social do qual nos orgulhamos até a vigilância e a perseguição explícitas.
+- Mas tudo isso é *datafication*.
+- **Nossas intenções podem variar muito, mas os resultados não.**
+
+## Quem é o “nós”?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+:::
+
+Os autores completam a definição com uma frase que diz muito sobre a perspectiva deles:
+
+> Depois que datificamos as coisas, podemos transformar seu propósito e converter a informação em novas formas de valor.
+
+Uma pergunta importante, à qual voltaremos ao longo do livro: **quem é o “nós”** nesse caso? A que tipos de valor eles se referem?
+
+## Nadando contra a corrente
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+:::
+
+- Pelos exemplos, o “nós” são principalmente os modeladores e empreendedores que ganham dinheiro fazendo as pessoas comprarem coisas.
+- E o “valor” se traduz em algo como mais eficiência por meio da automação.
+- Se quisermos pensar maior, se quisermos que o nosso “nós” se refira às pessoas em geral, estaremos nadando contra a corrente.

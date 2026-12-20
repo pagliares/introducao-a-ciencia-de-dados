@@ -1,20 +1,19 @@
 ---
-title: "Aula 16 · Python V: decisões e repetições"
+title: "Aula 16 · O que dizem os estudantes"
 subtitle: "Qui 22/04/2027 · 19h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo
 
-Controle de fluxo, valores verdadeiros e falsos, ordenação, compreensões de lista.
+Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, trabalho em equipe.
 
 ## Leituras
 
-Grus cap. 2 ⚠️
+O'Neil e Schutt cap. 15
 
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-16-slides.pdf"}
-- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-16/notebook.ipynb)
 
 ## Entregas
 
@@ -27,8 +26,8 @@ Nesta aula não há nada a entregar ao professor.
 | Atividade | Tempo |
 |---|:-:|
 | Ler em Grus cap. 1 as seções “Motivação Hipotética: DataSciencester” e “Encontrando Conectores-Chave” | 1h |
-| Refazer os notebooks dos laboratórios DataSciencester I e Python V | 1h20 |
-| Prática: escrever um laço que percorre uma lista de notas e diz quem foi aprovado | 40 min |
+| Refazer o notebook do laboratório DataSciencester I | 1h |
+| Ler O'Neil e Schutt cap. 15 e anotar uma dificuldade e uma descoberta dos estudantes que se parecem com as suas | 1h |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 

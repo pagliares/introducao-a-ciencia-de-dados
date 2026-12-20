@@ -1,5 +1,5 @@
 ---
-title: "Datificação: por que agora?"
+title: "De onde veio o cientista de dados"
 subtitle: "Introdução à Ciência de Dados · Aula 05"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -20,10 +20,12 @@ format:
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Por que agora?\
-  [cap. 1, *Why Now?*]{.secao-inline}
-- *Datafication*\
-  [cap. 1, *Datafication*]{.secao-inline}
+- O cenário atual (com um pouco de história)\
+  [cap. 1, *The Current Landscape (with a Little History)*]{.secao-inline}
+- O papel do cientista social\
+  [cap. 1, *The Role of the Social Scientist in Data Science*]{.secao-inline}
+- Empregos em ciência de dados\
+  [cap. 1, *Data Science Jobs*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
@@ -34,136 +36,198 @@ O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 1
 :::
 ::::
 
-# Por que agora?
+# O cenário atual (com um pouco de história)
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now?*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-## Dados e computação barata
+## O que é ciência de dados?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now?*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-- Temos quantidades enormes de dados sobre muitos aspectos da nossa vida e, ao mesmo tempo, muito poder computacional barato.
-- Fazer compras, comunicar-se, ler notícias, ouvir música, buscar informações, expressar opiniões: tudo isso é rastreado *online*, como a maioria das pessoas sabe.
+- É algo novo, ou é só estatística ou *analytics* com outra marca?
+- É real, ou é puro *hype*? E, se for novo e real, o que isso significa?
+- Uma forma de entender o que está acontecendo é ver as discussões *online*. Isso não diz o que é ciência de dados, mas diz ao menos o que outras pessoas pensam que ela é.
+- No Quora, numa discussão de 2010 sobre “O que é ciência de dados?”, responde Mike Driscoll, CEO da Metamarkets.
 
-## O comportamento *offline*
+## A resposta de Driscoll
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now?*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-- O que talvez as pessoas não saibam é que a ***datafication*** do nosso comportamento *offline* também começou, espelhando a revolução da coleta de dados *online*.
-- Junte as duas coisas e há muito a aprender sobre o nosso comportamento e, por extensão, sobre quem somos como espécie.
+> A ciência de dados, como é praticada, é uma mistura de *hacking* movido a Red Bull e estatística inspirada no expresso.
+>
+> Mas a ciência de dados não é apenas *hacking*, porque, quando os *hackers* terminam de depurar seus comandos de uma linha em Bash e seus *scripts* em Pig, poucos deles se importam com métricas de distância não euclidianas.
 
-## Não só dados da internet
+## A resposta de Driscoll (cont.)
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now?*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-- São também finanças, a área médica, a indústria farmacêutica, a bioinformática, a assistência social, o governo, a educação, o varejo, e a lista continua.
-- Há uma influência crescente dos dados na maioria dos setores e das indústrias.
-- Em alguns casos, a quantidade de dados pode ser suficiente para ser considerada “grande” (mais sobre isso no próximo capítulo); em outros, não.
+> E a ciência de dados não é apenas estatística, porque, quando os estatísticos terminam de teorizar o modelo perfeito, poucos conseguiriam ler um arquivo delimitado por tabulações no R, mesmo que o emprego deles dependesse disso.
+>
+> A ciência de dados é a **engenharia civil dos dados**. Seus adeptos possuem um conhecimento prático de ferramentas e materiais, aliado a uma compreensão teórica do que é possível.
 
-## Produtos de dados
+## Figura 1-1
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now?*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-Não é só o volume que torna esses dados interessantes. É que os próprios dados, muitas vezes em tempo real, viram os blocos de construção de **produtos de dados**:
+:::: {.columns}
+::: {.column width="50%"}
+![](imagens/fig-1-1-venn-conway.png){.figura-livro fig-alt="Diagrama de Venn de Drew Conway: três círculos, habilidades de hacker, conhecimento de matemática e estatística e conhecimento substantivo, com a ciência de dados na interseção dos três"}
+:::
+::: {.column width="50%"}
+Driscoll cita o diagrama de Venn da ciência de dados de Drew Conway, de 2010.
 
-- **internet:** recomendações da Amazon, sugestões de amigos no Facebook, recomendações de filmes e músicas;
-- **finanças:** classificações de crédito, algoritmos de negociação e modelos;
-- **educação:** aprendizagem e avaliação personalizadas, como na Knewton e na Khan Academy;
-- **governo:** políticas baseadas em dados.
+::: {.legenda-figura}
+Figura 1-1. Diagrama de Venn da ciência de dados de Drew Conway.
 
-## Ciclo de retroalimentação
+- *Hacking Skills*: habilidades de *hacker*
+- *Math & Statistics Knowledge*: conhecimento de matemática e estatística
+- *Substantive Expertise*: conhecimento substantivo
+- *Machine Learning*: aprendizado de máquina
+- *Traditional Research*: pesquisa tradicional
+- *Danger Zone!*: zona de perigo!
+- *Data Science*: ciência de dados
+:::
+:::
+::::
+
+## As habilidades “sexy”
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now?*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-- Estamos vendo o início de um enorme ciclo de retroalimentação, culturalmente saturado, em que **nosso comportamento muda o produto e o produto muda nosso comportamento**.
-- A tecnologia torna isso possível: infraestrutura para processar dados em larga escala, mais memória e largura de banda, e a aceitação cultural da tecnologia no tecido da nossa vida.
-- Isso não era verdade uma década atrás.
+Driscoll também menciona as habilidades “sexy” dos *data geeks*, do texto de Nathan Yau de 2009, “Rise of the Data Scientist” (“A ascensão do cientista de dados”), que incluem:
 
-## Responsabilidades
+- **Estatística** (a análise tradicional em que você está acostumado a pensar)
+- ***Data munging*** (interpretar, extrair e formatar dados)
+- **Visualização** (gráficos, ferramentas etc.)
+
+## Um saco de truques?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now?*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-- Considerando o impacto desse ciclo, deveríamos começar a pensar seriamente em como ele está sendo conduzido.
-- E nas responsabilidades éticas e técnicas das pessoas responsáveis pelo processo.
-- Um dos objetivos deste livro é uma primeira tentativa de iniciar essa conversa.
+Mas espere: a ciência de dados é só um saco de truques? Ou é a extensão lógica de outros campos, como a estatística e o aprendizado de máquina?
 
-## *Datafication*
+- Cosma Shalizi e Cathy discutem, em seus blogs, a diferença entre um estatístico e um cientista de dados.
+- Cosma argumenta que qualquer departamento de estatística que se preze faz tudo o que aparece nas descrições de ciência de dados que ele vê.
+- Para ele, a ciência de dados seria só uma nova marca e uma tomada indesejada da estatística.
+
+## “A palavra com ‘E’”
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-- Em 2013, na *Foreign Affairs*, Kenneth Neil Cukier e Viktor Mayer-Schoenberger escreveram “The Rise of Big Data” (“A ascensão do Big Data”).
-- O exemplo deles é como quantificamos amizades com “curtidas”: tudo o que fazemos, *online* ou não, acaba registrado para exame posterior nas unidades de armazenamento de alguém. Ou em várias, e talvez também à venda.
+Nancy Geller, presidente da ASA, em 2011, no artigo “Don't shun the ‘S’ word” (“Não evitem a palavra com ‘E’”), defende a estatística:
 
-## Definição de *datafication*
+> Precisamos dizer às pessoas que os Estatísticos são os que dão sentido ao dilúvio de dados na ciência, na engenharia e na medicina; que a estatística fornece métodos de análise de dados em todos os campos, da história da arte à zoologia; que é empolgante ser Estatístico no século XXI por causa dos desafios trazidos pela explosão de dados em todos esses campos.
+
+## Indústria, não academia
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-Eles definem *datafication* como um processo de
+- Entendemos o argumento (“da história da arte à zoologia” representa a ideia de “de A a Z”), mas ela meio que dá um tiro no pé: esses exemplos não correspondem ao mundo da alta tecnologia, de onde vem boa parte da explosão de dados.
+- Boa parte do desenvolvimento do campo acontece na **indústria**, não na academia.
+- Há pessoas com o cargo de cientista de dados nas empresas, mas não há professores de ciência de dados na academia. (Embora isso talvez esteja mudando.)
 
-> “pegar todos os aspectos da vida e transformá-los em dados.”
-
-Como exemplos, citam:
-
-> “Os óculos de realidade aumentada do Google datificam o olhar. O Twitter datifica pensamentos soltos. O LinkedIn datifica redes profissionais.”
-
-## Intencionalidade
+## Origem do termo
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-Estamos sendo datificados, ou melhor, nossas ações estão.
+- DJ Patil contou como ele e Jeff Hammerbacher, então no LinkedIn e no Facebook, cunharam o termo “cientista de dados” em **2008**. Foi aí que “cientista de dados” surgiu como cargo.
+- (A Wikipédia só ganhou um verbete sobre ciência de dados em 2012.)
 
-- Quando “curtimos” algo *online*, temos a intenção de ser datificados, ou ao menos deveríamos esperar por isso.
-- Quando só navegamos na Web, somos datificados sem intenção, ou passivamente, por *cookies* que talvez conheçamos, talvez não.
-- Quando andamos por uma loja, ou pela rua, somos datificados de forma totalmente involuntária, por sensores, câmeras ou óculos do Google.
-
-## Um espectro
+## Um padrão ganha um nome
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
 :::
 
-- Esse espectro de intencionalidade vai de participarmos alegremente de um experimento de rede social do qual nos orgulhamos até a vigilância e a perseguição explícitas.
-- Mas tudo isso é *datafication*.
-- **Nossas intenções podem variar muito, mas os resultados não.**
+- No Google, era preciso trabalhar em equipe em problemas que pediam uma combinação de estatística e ciência da computação, com curiosidade e persistência.
+- Quando esse conjunto de habilidades se espalhou para outras empresas do Vale do Silício, exigiu um novo cargo.
+- Quando virou um padrão, mereceu um nome. E, quando ganhou um nome, todo mundo quis ser um.
+- Piorou quando a *Harvard Business Review* declarou cientista de dados “a profissão mais sexy do século XXI”.
 
-## Quem é o “nós”?
+## O papel do cientista social
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+O'Neil e Schutt cap. 1 · *The Role of the Social Scientist in Data Science*
 :::
 
-Os autores completam a definição com uma frase que diz muito sobre a perspectiva deles:
+- LinkedIn e Facebook são empresas de redes sociais. Muitas vezes, a definição de cientista de dados inclui um híbrido de estatístico, engenheiro de *software* e **cientista social**.
+- Isso fazia sentido em empresas cujo produto era social, e ainda faz quando lidamos com comportamento humano ou de usuários.
+- Mas, pelo diagrama de Venn de Drew Conway, os problemas de ciência de dados atravessam disciplinas: é a isso que o conhecimento substantivo se refere.
 
-> Depois que datificamos as coisas, podemos transformar seu propósito e converter a informação em novas formas de valor.
-
-Uma pergunta importante, à qual voltaremos ao longo do livro: **quem é o “nós”** nesse caso? A que tipos de valor eles se referem?
-
-## Nadando contra a corrente
+## Depende do problema
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Why Now? · Datafication*
+O'Neil e Schutt cap. 1 · *The Role of the Social Scientist in Data Science*
 :::
 
-- Pelos exemplos, o “nós” são principalmente os modeladores e empreendedores que ganham dinheiro fazendo as pessoas comprarem coisas.
-- E o “valor” se traduz em algo como mais eficiência por meio da automação.
-- Se quisermos pensar maior, se quisermos que o nosso “nós” se refira às pessoas em geral, estaremos nadando contra a corrente.
+- Se forem problemas com cara de ciências sociais, como recomendação de amigos, pessoas que você talvez conheça ou segmentação de usuários, então, sem dúvida, chamem o cientista social!
+- Cientistas sociais costumam fazer boas perguntas e ter boas qualidades de investigação. Um cientista social que também domine a parte quantitativa e a programação é um ótimo cientista de dados.
+
+## Ciências sociais computacionais
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *The Role of the Social Scientist in Data Science*
+:::
+
+- Mas é quase um artefato “histórico” (entre aspas porque 2008 não foi há tanto tempo) limitar a ideia de cientista de dados a alguém que só trabalha com dados de comportamento de usuários *online*.
+- Há outro campo emergente, chamado **ciências sociais computacionais**, que poderia ser visto como um subconjunto da ciência de dados.
+
+## Antes dos cientistas de dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+:::
+
+- Podemos voltar ainda mais. Em **2001**, William Cleveland escreveu um artigo de posicionamento chamado “Data Science: An action plan to expand the field of statistics” (“Ciência de dados: um plano de ação para expandir o campo da estatística”).
+- Então a ciência de dados existia antes dos cientistas de dados? Isso é semântica, ou faz sentido?
+
+## Perguntas em aberto
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+:::
+
+- Dá para definir a ciência de dados pelo que os cientistas de dados fazem?
+- Quem define o campo, afinal? Há muito barulho e *hype*: é a mídia que define?
+- Ou devemos confiar nos praticantes, os autoproclamados cientistas de dados? Ou existe alguma autoridade de fato?
+
+Vamos deixar essas perguntas em aberto por enquanto, mas voltaremos a elas ao longo do livro.
+
+## Empregos em ciência de dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *The Current Landscape · Data Science Jobs*
+:::
+
+- Columbia acabou de decidir criar um Instituto de Ciências de Dados e Engenharia com a ajuda de Bloomberg.
+- Havia 465 vagas para cientistas de dados só na cidade de Nova York na última vez que verificamos. É muito.
+- Então, **mesmo que a ciência de dados não seja um campo de verdade, ela tem empregos de verdade**.
+
+## Ninguém é especialista em tudo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1 · *The Current Landscape · Data Science Jobs*
+:::
+
+- A maioria das vagas pede que os cientistas de dados sejam especialistas em ciência da computação, estatística, comunicação e visualização de dados, e que tenham amplo conhecimento do domínio.
+- Ninguém é especialista em tudo. Por isso, faz mais sentido criar **equipes** de pessoas com perfis e especialidades diferentes: juntas, elas podem se especializar em todas essas coisas.

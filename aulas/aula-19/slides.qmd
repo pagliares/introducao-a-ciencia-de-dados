@@ -1,5 +1,5 @@
 ---
-title: "Revisão para a Prova 1"
+title: "Python VI: aleatoriedade e próximos passos"
 subtitle: "Introdução à Ciência de Dados · Aula 19"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,10 +18,31 @@ format:
 
 ## Roteiro da aula
 
-- Resolução de questões e dúvidas sobre as aulas 2 a 18
+- O módulo `random`
+- `zip`
+- Revisão do curso intensivo
+- Como continuar estudando Python
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Resolução de questões e dúvidas sobre as aulas 2 a 18
+## O módulo `random`
 
 *Em construção.*
+
+## `zip`
+
+*Em construção.*
+
+## Revisão do curso intensivo
+
+*Em construção.*
+
+## Como continuar estudando Python
+
+*Em construção.*
+
+## Mão na massa
+
+Abra o notebook da aula no Colab:
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-19/notebook.ipynb)

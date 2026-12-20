@@ -1,6 +1,6 @@
 ---
 title: "Exercício 1 · Meu perfil de competências"
-subtitle: "Individual · 1/3 de 10% da nota · lançamento na aula 8 (25/03) · entrega na aula 11 (05/04)"
+subtitle: "Individual · 1/3 de 10% da nota · lançamento na aula 6 (18/03) · entrega na aula 9 (29/03)"
 ---
 
 ::: {.callout-warning}
@@ -9,7 +9,7 @@ Rascunho do enunciado.
 
 ## Objetivo
 
-Na aula 8, vimos que o cientista de dados combina várias competências (O'Neil e Schutt, cap. 1). Neste exercício, você avalia o seu ponto de partida em cada uma delas e faz um plano para o primeiro ano do curso. Na aula 36, você refaz o perfil e compara com este.
+Na aula 6, vimos que o cientista de dados combina várias competências (O'Neil e Schutt, cap. 1). Neste exercício, você avalia o seu ponto de partida em cada uma delas e faz um plano para o primeiro ano do curso. Na aula 36, você refaz o perfil e compara com este.
 
 ## O que fazer
 
@@ -29,7 +29,7 @@ Na aula 8, vimos que o cientista de dados combina várias competências (O'Neil 
 
 ## Entrega
 
-Um arquivo PDF no Moodle, até a aula 11 (Seg 05/04 · 21h).
+Um arquivo PDF no Moodle, até a aula 9 (Seg 29/03 · 21h).
 
 ## Critérios de avaliação
 

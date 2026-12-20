@@ -1,5 +1,5 @@
 ---
-title: "O processo de ciência de dados"
+title: "Análise exploratória como atitude"
 subtitle: "Introdução à Ciência de Dados · Aula 09"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,15 +18,15 @@ format:
 
 ## Roteiro da aula
 
-- Da pergunta ao produto de dados: coleta, limpeza, exploração, modelo, comunicação
-- Onde o cientista de dados entra
+- Olhar os dados antes de modelar
+- Perguntas, resumos e gráficos simples
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Da pergunta ao produto de dados: coleta, limpeza, exploração, modelo, comunicação
+## Olhar os dados antes de modelar
 
 *Em construção.*
 
-## Onde o cientista de dados entra
+## Perguntas, resumos e gráficos simples
 
 *Em construção.*

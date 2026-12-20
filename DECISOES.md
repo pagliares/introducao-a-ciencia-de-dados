@@ -177,3 +177,21 @@ Pendente: data de aprovação pelo Colegiado.
 - Aula 8: “A Data Science Profile”, “Thought Experiment: Meta-Definition” e “OK, So What Is a Data Scientist, Really?” (figuras 1-2 a 1-4).
 
 Cada slide traz no canto o capítulo e o nome original da seção do livro (por exemplo, “O'Neil e Schutt cap. 1 · *Why Now?*”), e o roteiro de cada aula mostra a capa do livro (`recursos/livros/doing-data-science.jpg`).
+
+## 2026-12-20 · Aulas em sequência por unidade
+
+**Decidido.** As aulas seguem as unidades em ordem, como em Visualização de Dados, sem intercalar os laboratórios de Python com as aulas teóricas. Substitui a ordem da entrada "Cronograma das 36 aulas" para as aulas 1 a 22. As aulas 23 a 36 não mudam.
+
+| Unidade | Aulas |
+|---|:-:|
+| I. Introdução | 1–2 |
+| II. Evolução da área de Ciência de Dados | 3–5 |
+| III. Noções de atuação do profissional | 6–10 |
+| IV. Aspectos da formação profissional | 11–20 |
+| Revisão e Prova 1 | 21–22 |
+
+- O cap. 1 de O'Neil e Schutt passa a ser lido nas aulas 3 a 6, em sequência (antes 3, 5, 6 e 8).
+- Na unidade IV, "O que dizem os estudantes" (aula 16) e "Ética" (aula 20) ficam entre os laboratórios para quebrar a sequência de Python. O primeiro laboratório passa a ser a aula 11 (05/04).
+- Prova 1: aula 22, quinta 13/05, sobre as aulas 2 a 20. Prova 2: aula 35, sobre as aulas 23 a 32.
+- Exercícios: o 1 é lançado na aula 6 e entregue na aula 9 (29/03); o 2 é lançado na aula 18 e entregue na aula 21 (10/05); o 3 é lançado na aula 19 e continua com entrega na aula 26 (31/05).
+- O programa de ensino oficial precisa ser lançado de novo, com as aulas de cada unidade e a nova data da Prova 1. O script `scripts/programa_ensino.py` já está atualizado.

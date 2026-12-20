@@ -1,20 +1,19 @@
 ---
-title: "Aula 07 · Python II: funções e textos"
-subtitle: "Seg 22/03/2027 · 21h · Unidade IV · Aspectos da formação profissional"
+title: "Aula 07 · O processo de ciência de dados"
+subtitle: "Seg 22/03/2027 · 21h · Unidade III · Noções de atuação do profissional"
 ---
 
 ## Conteúdo
 
-Módulos, funções e *strings*.
+Da pergunta ao produto de dados: coleta, limpeza, exploração, modelo, comunicação; onde o cientista de dados entra.
 
 ## Leituras
 
-Grus cap. 2 ⚠️
+O'Neil e Schutt cap. 2
 
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-07-slides.pdf"}
-- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-07/notebook.ipynb)
 
 ## Entregas
 

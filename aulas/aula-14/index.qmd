@@ -1,19 +1,20 @@
 ---
-title: "Aula 14 · Algoritmos e modelos, em linguagem simples"
-subtitle: "Qui 15/04/2027 · 19h · Unidade III · Noções de atuação do profissional"
+title: "Aula 14 · Python IV: dicionários e contagens"
+subtitle: "Qui 15/04/2027 · 19h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo
 
-O que é um algoritmo; regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal.
+Dicionários, `defaultdict`, `Counter` e conjuntos.
 
 ## Leituras
 
-O'Neil e Schutt cap. 3
+Grus cap. 2 ⚠️
 
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-14-slides.pdf"}
+- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-14/notebook.ipynb)
 
 ## Entregas
 
@@ -25,9 +26,9 @@ Nesta aula não há nada a entregar ao professor.
 
 | Atividade | Tempo |
 |---|:-:|
-| Refazer o notebook do laboratório Python IV (dicionários e contagens) numa cópia em branco | 1h |
-| Ler O'Neil e Schutt cap. 3, só as explicações e exemplos (pule as fórmulas) | 1h20 |
-| Prática: contar as palavras de um parágrafo com `Counter` e mostrar as cinco mais frequentes | 40 min |
+| Refazer o notebook do laboratório Python III (listas e tuplas) | 50 min |
+| Refazer o notebook do laboratório Python IV (dicionários e contagens) | 50 min |
+| Prática: contar as palavras de um parágrafo com `Counter` e mostrar as cinco mais frequentes | 1h20 |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 

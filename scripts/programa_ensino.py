@@ -96,7 +96,7 @@ UNIDADES = [
     },
     {
         "titulo": "UNIDADE II",
-        "tema": "-EVOLUÇÃO DA ÁREA DE CIÊNCIA DE DADOS (AULAS 3, 5 E 6)",
+        "tema": "-EVOLUÇÃO DA ÁREA DE CIÊNCIA DE DADOS (AULAS 3 A 5)",
         "conteudo": [
             "Big Data e o \u201chype\u201d: o que há de novo e o que é exagero no discurso sobre dados",
             "Datificação do cotidiano e o crescimento da área na última década e meia",
@@ -110,7 +110,7 @@ UNIDADES = [
     },
     {
         "titulo": "UNIDADE III",
-        "tema": "-NOÇÕES DE ATUAÇÃO DO PROFISSIONAL (AULAS 8, 9, 11, 12 E 14)",
+        "tema": "-NOÇÕES DE ATUAÇÃO DO PROFISSIONAL (AULAS 6 A 10)",
         "conteudo": [
             "O perfil do cientista de dados: estatística, programação, conhecimento de domínio e comunicação",
             "O processo de ciência de dados: da pergunta ao produto de dados (coleta, limpeza, exploração, modelo e comunicação)",
@@ -127,7 +127,7 @@ UNIDADES = [
     },
     {
         "titulo": "UNIDADE IV",
-        "tema": "-ASPECTOS DA FORMAÇÃO PROFISSIONAL (AULAS 4, 7, 10, 13, 15 A 18, 21 E 22)",
+        "tema": "-ASPECTOS DA FORMAÇÃO PROFISSIONAL (AULAS 11 A 20)",
         "conteudo": [
             "Laboratórios de Python no Google Colab: notebooks, variáveis, módulos, funções e textos",
             "Python: listas, tuplas, dicionários, contagens e conjuntos",
@@ -195,9 +195,9 @@ BIB_COMPLEMENTAR = [
 
 # Pesos definidos pelo professor em 20/12/2026: provas 0,35 cada, exercícios 0,1 e seminário 0,2.
 AVALIACAO = [
-    ("Prova 1 (Unidades I a IV, aulas 2 a 18)", "06/05/2027", "10.0", "0.35"),
-    ("Prova 2 (Unidades IV a VI, aulas 21 a 32)", "01/07/2027", "10.0", "0.35"),
-    ("Exercícios individuais (três)", "05/04, 03/05 e 31/05/2027", "10.0", "0.1"),
+    ("Prova 1 (Unidades I a IV, aulas 2 a 20)", "13/05/2027", "10.0", "0.35"),
+    ("Prova 2 (Unidades V e VI, aulas 23 a 32)", "01/07/2027", "10.0", "0.35"),
+    ("Exercícios individuais (três)", "29/03, 10/05 e 31/05/2027", "10.0", "0.1"),
     ("Seminário em grupo (até quatro integrantes): um contexto de aplicação e o mercado de trabalho no Brasil",
      "24/06 e 28/06/2027", "10.0", "0.2"),
     ("Prova Especial", "05/07/2027", "", ""),
@@ -205,7 +205,7 @@ AVALIACAO = [
 
 NOTA_TABELA = ("(*) Datas de avaliação sujeitas à alteração posterior. O seminário é lançado na aula 23 e "
                "apresentado, em entrega única, nas aulas 33 e 34. Os três exercícios individuais são entregues "
-               "nas aulas 11, 19 e 26.")
+               "nas aulas 9, 21 e 26.")
 
 NOTAS_AVALIACAO = [
     "1) As datas de entrega dos trabalhos e as datas de realização das avaliações e respectivos "

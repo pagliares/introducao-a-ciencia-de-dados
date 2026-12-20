@@ -1,20 +1,19 @@
 ---
-title: "Aula 04 · Python I: primeiros passos no Colab"
-subtitle: "Qui 11/03/2027 · 19h · Unidade IV · Aspectos da formação profissional"
+title: "Aula 04 · Datificação: por que agora?"
+subtitle: "Qui 11/03/2027 · 19h · Unidade II · Evolução da área de Ciência de Dados"
 ---
 
 ## Conteúdo
 
-Notebooks no Colab; Python como calculadora; o Zen do Python; indentação.
+Datificação do cotidiano; por que a área cresceu na última década e meia; produtos de dados e o ciclo de retroalimentação entre comportamento e produto.
 
 ## Leituras
 
-Grus cap. 2 (início) ⚠️
+O'Neil e Schutt cap. 1, seção “Why Now?” (com “Datafication”)
 
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-04-slides.pdf"}
-- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-04/notebook.ipynb)
 
 ## Entregas
 
@@ -26,9 +25,9 @@ Nesta aula não há nada a entregar ao professor.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler O'Neil e Schutt cap. 1, até a discussão sobre o “hype” | 1h30 |
-| Refazer o notebook do laboratório Python I numa cópia em branco, sem olhar o original | 1h |
-| Prática no Colab: usar o Python como calculadora para fazer contas do seu dia a dia (gastos do mês, tempo de deslocamento) | 30 min |
+| Ler O'Neil e Schutt cap. 1, do início até a seção “Why Now?” (Big Data, o “hype” e a datificação) | 1h30 |
+| Escrever um parágrafo com um exemplo de datificação do seu cotidiano: o que vira dado e quem usa esse dado | 50 min |
+| Encontrar uma notícia recente sobre Big Data ou inteligência artificial e separar o que é novo do que é exagero | 40 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 

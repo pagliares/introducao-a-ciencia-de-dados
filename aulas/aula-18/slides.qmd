@@ -1,5 +1,5 @@
 ---
-title: "O que dizem os estudantes"
+title: "DataSciencester II: salários e interesses"
 subtitle: "Introdução à Ciência de Dados · Aula 18"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,10 +18,26 @@ format:
 
 ## Roteiro da aula
 
-- Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, trabalho em equipe
+- Recomendar amigos
+- Salários e experiência
+- Tópicos de interesse
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, trabalho em equipe
+## Recomendar amigos
 
 *Em construção.*
+
+## Salários e experiência
+
+*Em construção.*
+
+## Tópicos de interesse
+
+*Em construção.*
+
+## Mão na massa
+
+Abra o notebook da aula no Colab:
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-18/notebook.ipynb)

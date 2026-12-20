@@ -1,5 +1,5 @@
 ---
-title: "Pensamento estatístico sem fórmulas"
+title: "Python I: primeiros passos no Colab"
 subtitle: "Introdução à Ciência de Dados · Aula 11"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,15 +18,31 @@ format:
 
 ## Roteiro da aula
 
-- População e amostra, incerteza, o que é um modelo
-- Big Data dispensa a estatística?
+- Notebooks no Colab
+- Python como calculadora
+- O Zen do Python
+- Indentação
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## População e amostra, incerteza, o que é um modelo
+## Notebooks no Colab
 
 *Em construção.*
 
-## Big Data dispensa a estatística?
+## Python como calculadora
 
 *Em construção.*
+
+## O Zen do Python
+
+*Em construção.*
+
+## Indentação
+
+*Em construção.*
+
+## Mão na massa
+
+Abra o notebook da aula no Colab:
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-11/notebook.ipynb)

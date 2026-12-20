@@ -1,19 +1,20 @@
 ---
-title: "Aula 12 · Análise exploratória como atitude"
-subtitle: "Qui 08/04/2027 · 19h · Unidade III · Noções de atuação do profissional"
+title: "Aula 12 · Python II: funções e textos"
+subtitle: "Qui 08/04/2027 · 19h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo
 
-Olhar os dados antes de modelar; perguntas, resumos e gráficos simples.
+Módulos, funções e *strings*.
 
 ## Leituras
 
-O'Neil e Schutt cap. 2
+Grus cap. 2 ⚠️
 
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-12-slides.pdf"}
+- [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-12/notebook.ipynb)
 
 ## Entregas
 
@@ -25,9 +26,9 @@ Nesta aula não há nada a entregar ao professor.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler O'Neil e Schutt cap. 2, partes sobre o processo de ciência de dados e a análise exploratória | 1h40 |
-| Desenhar à mão o processo de ciência de dados para uma pergunta da sua escolha, da coleta à comunicação | 40 min |
-| Refazer os exemplos do laboratório Python III (listas e tuplas) | 40 min |
+| Refazer o notebook do laboratório Python I numa cópia em branco, sem olhar o original | 50 min |
+| Refazer o notebook do laboratório Python II e conferir no final | 50 min |
+| Prática: escrever três funções simples (por exemplo, converter temperatura, calcular média, formatar um nome) | 1h20 |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 
