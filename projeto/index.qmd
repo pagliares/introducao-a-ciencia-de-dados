@@ -22,7 +22,7 @@ Em grupos de **até 4 integrantes**, escolher um contexto de aplicação da ciê
 | Apresentação | 33 | Qui 24/06 · 19h | Seminário e slides (primeira metade dos grupos) |
 | Apresentação | 34 | Seg 28/06 · 21h | Seminário e slides (segunda metade dos grupos) |
 
-A entrega é única: os slides são enviados pelo Moodle no dia da apresentação do grupo. Não há entregas intermediárias. Dúvidas podem ser tiradas com o professor a qualquer momento.
+A entrega é única: os slides são enviados pelo Moodle no dia da apresentação do grupo. Não há entregas intermediárias. Tire suas dúvidas comigo a qualquer momento.
 
 ## Tempo previsto
 
@@ -39,7 +39,7 @@ Na semana 13, o tempo de casa vai para o [exercício 3](../exercicios/exercicio-
 
 ## Contextos sugeridos
 
-Cada grupo escolhe um dos contextos vistos nas aulas 23 a 30, ou propõe outro com o professor:
+Cada grupo escolhe um dos contextos vistos nas aulas 23 a 30, ou propõe outro, combinado comigo:
 
 | Contexto | Aula | Leitura de partida |
 |---|:-:|---|
