@@ -54,13 +54,14 @@
 .reveal.has-dark-background .footer a { color: #8ecae6; }
 .reveal.has-dark-background .slide-number { color: #9fb6d6; background: transparent; }
 
-/* Foto do professor no slide de capa (sempre o primeiro slide do deck).
+/* Foto do professor no slide de capa (sempre o primeiro slide do deck), em tamanho
+   discreto no canto inferior direito, sem halo, fundida ao fundo escuro.
    A segunda regra cobre o modo de impressão (?print-pdf), usado para gerar o PDF. */
 .reveal .backgrounds > .slide-background:first-child .slide-background-content,
 .reveal .slides > .pdf-page:first-child > .slide-background .slide-background-content {
   background-image: url("capa/professor.png"), url("capa/capa-a-constelacao.svg") !important;
-  background-size: 29% auto, cover !important;
-  background-position: right -8vw bottom, left center !important;
+  background-size: 14% auto, cover !important;
+  background-position: right 1.5vw bottom, left center !important;
   background-repeat: no-repeat, no-repeat !important;
 }
 /* No PDF a página é mais estreita que a tela 16:9 e o título encostaria no eixo y
