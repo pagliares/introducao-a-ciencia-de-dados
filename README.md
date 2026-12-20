@@ -21,7 +21,7 @@ ambiente.qmd              como usar o Colab ou o ambiente local
 referencias.qmd           bibliografia
 aulas/
   aula-NN/
-    index.qmd             página da aula: conteúdo, leituras, materiais, entregas
+    index.qmd             página da aula: conteúdo, materiais, entregas, estudo da semana
     slides.qmd            slides em Quarto (reveal.js)
     notebook.ipynb        notebook dos laboratórios de Python, quando houver
 exercicios/               enunciados dos exercícios

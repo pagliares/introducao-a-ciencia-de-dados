@@ -7,10 +7,6 @@ subtitle: "Qui 22/04/2027 · 19h · Unidade IV · Aspectos da formação profiss
 
 Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, trabalho em equipe.
 
-## Leituras
-
-O'Neil e Schutt cap. 15
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-16-slides.pdf"}

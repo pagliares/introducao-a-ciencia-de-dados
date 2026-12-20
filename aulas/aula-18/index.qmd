@@ -7,10 +7,6 @@ subtitle: "Qui 29/04/2027 · 19h · Unidade IV · Aspectos da formação profiss
 
 Recomendar amigos; salários e experiência; tópicos de interesse.
 
-## Leituras
-
-Grus cap. 1 (seções “Cientistas de Dados Que Você Talvez Conheça” a “Tópicos de Interesse”)
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-18-slides.pdf"}

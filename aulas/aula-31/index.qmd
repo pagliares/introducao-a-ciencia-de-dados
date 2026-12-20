@@ -7,10 +7,6 @@ subtitle: "Qui 17/06/2027 · 19h · Unidade VI · Interação com o mercado de t
 
 Cargos (analista, cientista, engenheiro de dados), níveis, salários, modelos de trabalho e uso de IA.
 
-## Leituras
-
-State of Data Brazil 2025-2026; O'Neil e Schutt cap. 1 (empregos em ciência de dados)
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-31-slides.pdf"}

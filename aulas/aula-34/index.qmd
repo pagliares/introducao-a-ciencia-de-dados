@@ -7,10 +7,6 @@ subtitle: "Seg 28/06/2027 · 21h · Unidade VI · Interação com o mercado de t
 
 Apresentação dos grupos e discussão.
 
-## Leituras
-
-Nesta aula não há leitura indicada.
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-34-slides.pdf"}

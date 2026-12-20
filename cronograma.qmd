@@ -5,7 +5,7 @@ page-layout: full
 tbl-colwidths: [4, 9, 19, 17, 37, 14]
 ---
 
-As aulas são às **segundas, das 21h às 22h40**, e às **quintas, das 19h às 20h40**, no Laboratório da Pós (Lab. Pós) do campus Varginha, de 1º de março a 8 de julho de 2027. Clique no tema para abrir a página da aula, com conteúdo, leituras e materiais.
+As aulas são às **segundas, das 21h às 22h40**, e às **quintas, das 19h às 20h40**, no Laboratório da Pós (Lab. Pós) do campus Varginha, de 1º de março a 8 de julho de 2027. Clique no tema para abrir a página da aula, com conteúdo, materiais e o estudo da semana.
 
 {{< include _cronograma_tabela.md >}}
 
@@ -35,7 +35,7 @@ As aulas de laboratório (Python I a VI e DataSciencester I e II) são uma intro
 - **O'Neil e Schutt**: O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Livro-base das unidades 2, 3, 5 e 6.
 - **Grus**: GRUS, Joel. *Data science do zero: noções fundamentais com Python*. Rio de Janeiro: Alta Books. Caps. 1 (Introdução) e 2 (curso intensivo de Python), base dos laboratórios.
 
-Os capítulos de O'Neil e Schutt e as seções do cap. 1 de Grus foram conferidos no sumário publicado pelas editoras. As marcas ⚠️ indicam a parte do cap. 2 de Grus usada em cada laboratório, que ainda precisa ser conferida no exemplar da Minha Biblioteca.
+Os capítulos de O'Neil e Schutt e as seções do cap. 1 de Grus foram conferidos no sumário publicado pelas editoras.
 
 ## Fontes sobre o mercado de trabalho brasileiro
 

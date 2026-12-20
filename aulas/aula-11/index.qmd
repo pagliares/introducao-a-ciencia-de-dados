@@ -7,10 +7,6 @@ subtitle: "Seg 05/04/2027 · 21h · Unidade IV · Aspectos da formação profiss
 
 Notebooks no Colab; Python como calculadora; o Zen do Python; indentação.
 
-## Leituras
-
-Grus cap. 2 (início) ⚠️
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-11-slides.pdf"}
@@ -19,3 +15,7 @@ Grus cap. 2 (início) ⚠️
 ## Entregas
 
 Nesta aula não há nada para me entregar.
+
+## Estudo da semana
+
+O estudo em casa da semana 6, com as leituras, está na [página da aula 12](../aula-12/index.qmd#estudo-da-semana).

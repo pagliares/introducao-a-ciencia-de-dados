@@ -7,10 +7,6 @@ subtitle: "Seg 31/05/2027 · 21h · Unidade V · Contextos de aplicação de Ci�
 
 Gráficos para entender dados; como bancos e empresas detectam fraudes.
 
-## Leituras
-
-O'Neil e Schutt cap. 9
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-26-slides.pdf"}
@@ -18,3 +14,7 @@ O'Neil e Schutt cap. 9
 ## Entregas
 
 Entrega do exercício 3.
+
+## Estudo da semana
+
+O estudo em casa da semana 14, com as leituras, está na [página da aula 27](../aula-27/index.qmd#estudo-da-semana).

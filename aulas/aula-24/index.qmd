@@ -7,10 +7,6 @@ subtitle: "Qui 20/05/2027 · 19h · Unidade V · Contextos de aplicação de Ci�
 
 Séries temporais e decisões financeiras; cuidado com o futuro “vazando” para o passado.
 
-## Leituras
-
-O'Neil e Schutt cap. 6
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-24-slides.pdf"}

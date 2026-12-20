@@ -7,10 +7,6 @@ subtitle: "Qui 08/04/2027 · 19h · Unidade IV · Aspectos da formação profiss
 
 Módulos, funções e *strings*.
 
-## Leituras
-
-Grus cap. 2 ⚠️
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-12-slides.pdf"}

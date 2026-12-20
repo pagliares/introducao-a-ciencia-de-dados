@@ -7,10 +7,6 @@ subtitle: "Seg 03/05/2027 · 21h · Unidade IV · Aspectos da formação profiss
 
 O módulo `random`; `zip`; revisão do curso intensivo; como continuar estudando Python.
 
-## Leituras
-
-Grus cap. 2 ⚠️
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-19-slides.pdf"}
@@ -19,3 +15,7 @@ Grus cap. 2 ⚠️
 ## Entregas
 
 Lançamento do [exercício 3](../../exercicios/exercicio-03.qmd).
+
+## Estudo da semana
+
+O estudo em casa da semana 10, com as leituras, está na [página da aula 20](../aula-20/index.qmd#estudo-da-semana).

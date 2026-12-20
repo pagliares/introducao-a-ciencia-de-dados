@@ -7,10 +7,6 @@ subtitle: "Qui 10/06/2027 · 19h · Unidade V · Contextos de aplicação de Ci�
 
 Lições de competições de dados: vazamento de dados e avaliação de modelos.
 
-## Leituras
-
-O'Neil e Schutt cap. 13
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-29-slides.pdf"}

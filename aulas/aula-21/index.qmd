@@ -7,10 +7,6 @@ subtitle: "Seg 10/05/2027 · 21h · Avaliação"
 
 Resolução de questões e dúvidas sobre as aulas 2 a 20.
 
-## Leituras
-
-Nesta aula não há leitura indicada.
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-21-slides.pdf"}

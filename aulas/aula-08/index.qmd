@@ -7,10 +7,6 @@ subtitle: "Qui 25/03/2027 · 19h · Unidade III · Noções de atuação do prof
 
 População e amostra, incerteza, o que é um modelo; Big Data dispensa a estatística?.
 
-## Leituras
-
-O'Neil e Schutt cap. 2
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-08-slides.pdf"}
@@ -30,5 +26,7 @@ Nesta aula não há nada para me entregar.
 | Escrever o texto final: pontos fortes, pontos a desenvolver e um plano para o 1º ano do curso | 1h |
 | Revisar e entregar | 10 min |
 | **Total** | **3h20** |
+
+**Para ir além (opcional):** O cap. 2 de O'Neil e Schutt, base das aulas 7 a 9, entra no estudo da semana 5.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

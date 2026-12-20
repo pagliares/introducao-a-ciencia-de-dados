@@ -7,10 +7,6 @@ subtitle: "Seg 21/06/2027 · 21h · Unidade VI · Interação com o mercado de t
 
 Demanda por profissionais de TIC no Brasil; profissões em alta; ler uma vaga real e comparar com o próprio perfil de competências.
 
-## Leituras
-
-Brasscom (2026); LinkedIn, Empregos em Alta 2026
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-32-slides.pdf"}

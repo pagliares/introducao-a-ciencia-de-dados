@@ -7,10 +7,6 @@ subtitle: "Seg 12/04/2027 · 21h · Unidade IV · Aspectos da formação profiss
 
 Criar, acessar e fatiar listas; tuplas.
 
-## Leituras
-
-Grus cap. 2 ⚠️
-
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-13-slides.pdf"}
@@ -19,3 +15,7 @@ Grus cap. 2 ⚠️
 ## Entregas
 
 Nesta aula não há nada para me entregar.
+
+## Estudo da semana
+
+O estudo em casa da semana 7, com as leituras, está na [página da aula 14](../aula-14/index.qmd#estudo-da-semana).
