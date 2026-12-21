@@ -1,11 +1,11 @@
 ---
-title: "Aula 08 · Pensamento estatístico sem fórmulas"
+title: "Aula 08 · Modelos e análise exploratória de dados"
 subtitle: "Qui 25/03/2027 · 19h · Unidade III · Noções de atuação do profissional"
 ---
 
 ## Conteúdo
 
-População e amostra, incerteza, o que é um modelo; Big Data dispensa a estatística?.
+O que é um modelo; modelagem estatística, distribuições, ajuste e sobreajuste; análise exploratória de dados como atitude.
 
 ## Materiais
 
