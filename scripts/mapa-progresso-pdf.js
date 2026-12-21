@@ -8,6 +8,7 @@
 const { chromium } = require('playwright');
 const { readFileSync, writeFileSync, mkdirSync } = require('node:fs');
 const { dirname, join, resolve } = require('node:path');
+const { execFileSync } = require('node:child_process');
 
 const raiz = resolve(__dirname, '..');
 const saida = resolve(process.argv.filter((a) => !a.startsWith('--'))[2] ?? join(raiz, '_site', 'mapa-de-progresso.pdf'));
@@ -119,6 +120,17 @@ function cartao(s) {
     ${marcos}<table>${linhas}</table></section>`;
 }
 
+// Data da última atualização: o último commit que mudou o planejamento (Estudo da
+// semana, páginas das aulas ou cronograma). Sem histórico do Git, usa a data de hoje.
+const atualizado = (() => {
+  try {
+    const iso = execFileSync('git', ['log', '-1', '--format=%cI', '--', 'estudo.qmd', 'aulas/*/index.qmd', '_cronograma_tabela.md'],
+      { cwd: raiz, encoding: 'utf8' }).trim();
+    if (iso) return new Date(iso);
+  } catch { /* sem Git */ }
+  return new Date();
+})().toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' });
+
 const html = `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Mapa de progresso</title>
 <style>
 @page { size: A4 landscape; margin: 9mm 10mm 8mm; }
@@ -161,7 +173,7 @@ td.caixa span { display: block; width: 4.2mm; height: 4.2mm; border: 1.2px solid
 code { font-family: "DejaVu Sans Mono", monospace; font-size: 7.6pt; }
 .rodape { position: fixed; bottom: 0; left: 0; right: 0; font-size: 6.4pt; color: #8a8f98; display: flex; justify-content: space-between; }
 </style></head><body>
-<div class="topo"><h1>Meu mapa de progresso<small>Introdução à Ciência de Dados · 2027/01 · ICSA/UNIFAL-MG, campus Varginha · ${total} atividades em 18 semanas</small></h1>
+<div class="topo"><h1>Meu mapa de progresso<small>Introdução à Ciência de Dados · 2027/01 · ICSA/UNIFAL-MG, campus Varginha · ${total} atividades em 18 semanas · atualizado em ${atualizado}</small></h1>
 <div class="nome">Nome:<span></span></div></div>
 <div class="faixa">${constelacao()}
 <div class="como">
@@ -171,9 +183,9 @@ code { font-family: "DejaVu Sans Mono", monospace; font-size: 7.6pt; }
 <div class="legenda"><div class="marco entrega">${ICONES.entrega}<span>entrega</span></div><div class="marco prova">${ICONES.prova}<span>prova</span></div><div class="marco seminario">${ICONES.seminario}<span>seminário</span></div></div>
 </div></div>
 <div class="grade">${semanas.slice(0, CORTE).map(cartao).join('')}</div>
-<div class="topo2 p2"><b>Meu mapa de progresso · continuação</b><span>Semanas ${semanas[CORTE].num} a ${semanas.at(-1).num} · Nome:<span style="display:inline-block;width:60mm;border-bottom:1px solid #4a5566"></span></span></div>
+<div class="topo2 p2"><b>Meu mapa de progresso · continuação</b><span>Semanas ${semanas[CORTE].num} a ${semanas.at(-1).num} · atualizado em ${atualizado} · Nome:<span style="display:inline-block;width:60mm;border-bottom:1px solid #4a5566"></span></span></div>
 <div class="grade">${semanas.slice(CORTE).map(cartao).join('')}</div>
-<div class="rodape"><span>Atividades do Estudo da semana de cada aula · versão de ${new Date().toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })}</span><span>pagliares.github.io/introducao-a-ciencia-de-dados</span></div>
+<div class="rodape"><span>Atividades do Estudo da semana de cada aula · atualizado em ${atualizado}</span><span>pagliares.github.io/introducao-a-ciencia-de-dados</span></div>
 </body></html>`;
 
 (async () => {

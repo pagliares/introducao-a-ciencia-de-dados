@@ -277,3 +277,10 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Cada slide traz no canto o capítulo e o nome original da seção (por exemplo, “Grus cap. 3 · *Bar Charts*”), e o roteiro mostra a capa da edição brasileira, *Data science do zero*, como nos laboratórios.
 - Os rótulos em inglês das figuras são traduzidos nas legendas.
 - Slides com código longo usam a classe `.codigo-compacto`, definida em `recursos/slides.css`.
+
+## 2026-12-21 · Leitura do cap. 3 de Grus na semana 14 e data no mapa de progresso
+
+**Decidido.** A leitura do cap. 3 de Grus (*Visualizando dados*, 20 min) entra no Estudo da semana 14 (aulas 26 e 27). Para manter as 3h20, “Ler as fontes restantes e anotar os dados e exemplos que entram no seminário” passa de 1h para 40 min. Com isso, o mapa de progresso passa a ter 69 atividades.
+
+- O mapa de progresso mostra a data da última atualização no cabeçalho das duas folhas e no rodapé. A data é a do último commit que mudou o planejamento (`estudo.qmd`, páginas das aulas ou `_cronograma_tabela.md`). Por isso, a publicação baixa o histórico completo do Git (`fetch-depth: 0`).
+- Quando o curso estiver completo, os exercícios serão revistos, para ver se algum deve sair ou ser mais bem distribuído.
