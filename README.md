@@ -84,6 +84,10 @@ Na publicação, o GitHub Actions gera um `slides.pdf` ao lado de cada `slides.h
 
 Para gerar os PDFs localmente, depois de `quarto render`: `npm install playwright && npx playwright install chromium && node scripts/slides-pdf.js`.
 
+### Mapa de progresso
+
+Na publicação, o GitHub Actions também gera `mapa-de-progresso.pdf` na raiz do site, com o script `scripts/mapa-progresso-pdf.js`. O PDF tem duas folhas A4 em paisagem: uma constelação de dez estrelas (10% a 100%) e uma caixa para cada atividade do Estudo da semana. As atividades vêm das tabelas "Estudo da semana" das páginas das aulas (a página de cada semana está em `estudo.qmd`), e as entregas, provas e seminários, da coluna Entregas de `_cronograma_tabela.md`. A linha "Anotar as dúvidas" não entra. Ao mudar uma atividade, basta editar a página da aula. Para gerar localmente: `node scripts/mapa-progresso-pdf.js mapa.pdf` (com `--html`, grava também o HTML).
+
 ### Adicionar um notebook a uma aula
 
 1. Salve o notebook como `aulas/aula-NN/notebook.ipynb`.

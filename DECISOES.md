@@ -250,3 +250,12 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 - Cada slide traz no canto o capítulo e o nome original da seção (por exemplo, “Grus cap. 2 · *Lists*”), e o roteiro de cada aula mostra a capa da edição brasileira, *Data science do zero* (Alta Books, ISBN 9788550816463), 2. ed., em `recursos/livros/data-science-do-zero.jpg`, imagem enviada pelo professor. A mesma capa está no roteiro da aula 2, que usa o cap. 1 de Grus.
 - O comentário com erro de aspas do livro no exemplo de `defaultdict(dict)` foi corrigido nos slides.
+
+## 2026-12-21 · Mapa de progresso para imprimir
+
+**Decidido.** Os alunos recebem um mapa de progresso em PDF para imprimir, fixar na parede e marcar com um X cada atividade concluída. O link está nas páginas Exercícios e Estudo em casa.
+
+- Duas folhas A4 em paisagem, com fundo branco para gastar pouca tinta. A primeira traz a constelação de dez estrelas (10% a 100%), com o número de X que acende cada estrela, as instruções na voz do professor e as semanas 1 a 7. A segunda traz as semanas 8 a 18.
+- Entram todas as atividades do Estudo da semana (68 em 21/12/2026), não só os três exercícios. A linha "Anotar as dúvidas", repetida toda semana, fica de fora.
+- Entregas, provas e seminários aparecem com ícones na semana em que acontecem.
+- O PDF é gerado na publicação por `scripts/mapa-progresso-pdf.js`, a partir das páginas das aulas e do cronograma, e acompanha qualquer mudança no planejamento.
