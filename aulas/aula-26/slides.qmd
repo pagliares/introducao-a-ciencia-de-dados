@@ -13,6 +13,7 @@ format:
   revealjs:
     slide-number: true
     history: false
+    code-line-numbers: false
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
@@ -25,14 +26,517 @@ Aula 26
 
 ## Roteiro da aula
 
-- Gráficos para entender dados
+:::: {.columns}
+::: {.column width="74%"}
+- Gráficos para entender dados\
+  [cap. 3, *Visualizing Data*]{.secao-inline}
+  - A matplotlib\
+    [cap. 3, *matplotlib*]{.secao-inline}
+  - Gráficos de barras, de linhas e de dispersão\
+    [cap. 3, *Bar Charts* · *Line Charts* · *Scatterplots*]{.secao-inline}
+  - Para ir além\
+    [cap. 3, *For Further Exploration*]{.secao-inline}
 - Como bancos e empresas detectam fraudes
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 3. Seções com os nomes do original, *Data Science from Scratch*
+:::
+:::
+::::
 
-## Gráficos para entender dados
+## {.center}
 
-*Em construção.*
+> Acredito que a visualização é um dos meios mais poderosos de alcançar objetivos pessoais.
+>
+> — Harvey Mackay
+
+# Visualizando dados
+
+::: {.secao-livro}
+Grus cap. 3 · *Visualizing Data*
+:::
+
+## Explorar e comunicar
+
+::: {.secao-livro}
+Grus cap. 3 · *Visualizing Data*
+:::
+
+- A **visualização de dados** é uma parte fundamental do kit de ferramentas do cientista de dados.
+- É muito fácil criar visualizações, mas é bem mais difícil produzir visualizações **boas**.
+- A visualização de dados tem dois usos principais:
+  1. **Explorar** os dados
+  2. **Comunicar** os dados
+
+## O que o capítulo cobre
+
+::: {.secao-livro}
+Grus cap. 3 · *Visualizing Data*
+:::
+
+- O capítulo se concentra nas habilidades para começar a explorar os seus próprios dados e produzir as visualizações usadas no resto do livro.
+- Como a maioria dos temas do livro, a visualização de dados é um campo rico, que merece um livro só seu. Mesmo assim, o autor tenta dar uma ideia do que faz uma visualização ser boa e do que não faz.
+
+# matplotlib
+
+::: {.secao-livro}
+Grus cap. 3 · *matplotlib*
+:::
+
+## Uma biblioteca para gráficos
+
+::: {.secao-livro}
+Grus cap. 3 · *matplotlib*
+:::
+
+- Existe uma grande variedade de ferramentas para visualizar dados. O livro usa a biblioteca **matplotlib**, muito usada (embora já mostre um pouco a idade).
+- Para visualizações interativas elaboradas para a web, provavelmente não é a escolha certa; mas, para **gráficos de barras, gráficos de linhas e gráficos de dispersão** simples, funciona muito bem.
+
+## Instalar a matplotlib
+
+::: {.secao-livro}
+Grus cap. 3 · *matplotlib*
+:::
+
+- A matplotlib não faz parte da biblioteca padrão do Python. Com o ambiente virtual ativado, o livro a instala com o comando:
+
+```bash
+python -m pip install matplotlib
+```
+
+::: {.callout-note appearance="simple"}
+No Google Colab, que usamos nos laboratórios, a matplotlib **já vem instalada**: não é preciso rodar esse comando.
+:::
+
+## O módulo `pyplot`
+
+::: {.secao-livro}
+Grus cap. 3 · *matplotlib*
+:::
+
+- O livro usa o módulo **`matplotlib.pyplot`**.
+- No uso mais simples, o `pyplot` mantém um **estado interno**, no qual você monta a visualização **passo a passo**.
+- Quando terminar, você pode **salvar** o gráfico com `savefig` ou **exibi-lo** com `show`.
+
+## Um gráfico de linhas simples {.codigo-compacto}
+
+::: {.secao-livro}
+Grus cap. 3 · *matplotlib*
+:::
+
+:::: {.columns}
+::: {.column width="55%"}
+Fazer gráficos simples é bem simples:
+
+```python
+from matplotlib import pyplot as plt
+
+years = [1950, 1960, 1970, 1980, 1990, 2000, 2010]
+gdp = [300.2, 543.3, 1075.9, 2862.5,
+       5979.6, 10289.7, 14958.3]
+
+# cria um gráfico de linhas:
+# anos no eixo x, PIB no eixo y
+plt.plot(years, gdp, color='green', marker='o',
+         linestyle='solid')
+
+# adiciona um título
+plt.title("Nominal GDP")
+
+# adiciona um rótulo ao eixo y
+plt.ylabel("Billions of $")
+plt.show()
+```
+:::
+::: {.column width="45%"}
+![](imagens/fig-3-1-linhas-simples.png){.figura-livro fig-alt="Gráfico de linhas verde, com pontos marcados, do PIB nominal de 1950 a 2010; a linha sobe devagar até 1970 e depois cresce rápido até quase 15 mil bilhões de dólares"}
+
+::: {.legenda-figura}
+Figura 3-1. Um gráfico de linhas simples. *Nominal GDP*: PIB nominal · *Billions of \$*: bilhões de dólares
+:::
+:::
+::::
+
+## Personalizar os gráficos
+
+::: {.secao-livro}
+Grus cap. 3 · *matplotlib*
+:::
+
+- Fazer gráficos com qualidade de publicação é mais complicado e está fora do escopo do capítulo.
+- Há muitas maneiras de personalizar os gráficos, por exemplo com **rótulos dos eixos**, **estilos de linha** e **marcadores de ponto**.
+- Em vez de tentar tratar todas essas opções, o livro só usa (e chama a atenção para) algumas delas nos exemplos.
+
+::: {.callout-note appearance="simple"}
+**Nota do livro.** Embora o livro use pouco dessas funcionalidades, a matplotlib é capaz de produzir gráficos dentro de gráficos, formatação sofisticada e visualizações interativas. Consulte a [documentação](https://matplotlib.org) se quiser ir mais fundo.
+:::
+
+# Gráficos de barras
+
+::: {.secao-livro}
+Grus cap. 3 · *Bar Charts*
+:::
+
+## Uma quantidade por item {.codigo-compacto}
+
+::: {.secao-livro}
+Grus cap. 3 · *Bar Charts*
+:::
+
+Um gráfico de barras é uma boa escolha quando você quer mostrar como uma quantidade varia num conjunto **discreto** de itens. Por exemplo, quantos Oscars cada filme ganhou:
+
+:::: {.columns}
+::: {.column width="60%"}
+```python
+movies = ["Annie Hall", "Ben-Hur", "Casablanca",
+          "Gandhi", "West Side Story"]
+num_oscars = [5, 11, 3, 8, 10]
+
+# barras com coordenadas x [0, 1, 2, 3, 4]
+# e alturas [num_oscars]
+plt.bar(range(len(movies)), num_oscars)
+
+plt.title("My Favorite Movies")    # título
+plt.ylabel("# of Academy Awards")  # rótulo do eixo y
+
+# rotula o eixo x com os nomes dos filmes
+# no centro das barras
+plt.xticks(range(len(movies)), movies)
+
+plt.show()
+```
+:::
+::: {.column width="40%"}
+![](imagens/fig-3-2-barras-simples.png){.figura-livro fig-alt="Gráfico de barras azuis com o número de Oscars de cinco filmes: Annie Hall 5, Ben-Hur 11, Casablanca 3, Gandhi 8 e West Side Story 10"}
+
+::: {.legenda-figura}
+Figura 3-2. Barras simples. *My Favorite Movies*: meus filmes favoritos · *\# of Academy Awards*: nº de Oscars
+:::
+:::
+::::
+
+## Barras para um histograma {.codigo-compacto}
+
+::: {.secao-livro}
+Grus cap. 3 · *Bar Charts*
+:::
+
+Barras também servem para um **histograma** de valores agrupados em faixas, para explorar como estão **distribuídos**:
+
+```python
+from collections import Counter
+grades = [83, 95, 91, 87, 70, 0, 85, 82, 100, 67, 73, 77, 0]
+
+# Agrupa as notas por decil, mas põe o 100 junto com os 90
+histogram = Counter(min(grade // 10 * 10, 90) for grade in grades)
+
+plt.bar([x + 5 for x in histogram.keys()],  # Desloca as barras 5 para a direita
+        histogram.values(),                 # Dá a cada barra a altura correta
+        10,                                 # Dá a cada barra a largura 10
+        edgecolor=(0, 0, 0))                # Borda preta em cada barra
+
+plt.axis([-5, 105, 0, 5])                  # eixo x de -5 a 105,
+                                           # eixo y de 0 a 5
+
+plt.xticks([10 * i for i in range(11)])    # rótulos do eixo x em 0, 10, ..., 100
+plt.xlabel("Decile")
+plt.ylabel("# of Students")
+plt.title("Distribution of Exam 1 Grades")
+plt.show()
+```
+
+## A distribuição das notas
+
+::: {.secao-livro}
+Grus cap. 3 · *Bar Charts*
+:::
+
+:::: {.columns}
+::: {.column width="55%"}
+![](imagens/fig-3-3-histograma.png){.figura-livro fig-alt="Histograma das notas da prova 1: duas notas entre 0 e 10, nenhuma entre 10 e 60, uma entre 60 e 70, três entre 70 e 80, quatro entre 80 e 90 e três entre 90 e 100"}
+:::
+::: {.column width="45%"}
+::: {.legenda-figura}
+Figura 3-3. Um gráfico de barras como histograma.
+
+- *Distribution of Exam 1 Grades*: distribuição das notas da prova 1
+- *Decile*: decil
+- *\# of Students*: número de alunos
+:::
+:::
+::::
+
+## Os detalhes do histograma
+
+::: {.secao-livro}
+Grus cap. 3 · *Bar Charts*
+:::
+
+- O terceiro argumento de `plt.bar` é a **largura** das barras. Aqui, 10, para preencher o decil inteiro.
+- As barras foram **deslocadas 5 para a direita**: assim a barra do “10” (o decil de 10 a 20) fica com o centro em 15 e ocupa a faixa correta.
+- Cada barra ganhou uma **borda preta**, para ficarem visualmente distintas.
+- `plt.axis` faz o eixo x ir de –5 a 105 (só para deixar um pouco de espaço à esquerda e à direita) e o eixo y de 0 a 5.
+- `plt.xticks` põe os rótulos do eixo x em 0, 10, 20, …, 100.
+
+## Cuidado com o eixo y {.codigo-compacto}
+
+::: {.secao-livro}
+Grus cap. 3 · *Bar Charts*
+:::
+
+Use `plt.axis` **com critério**. Num gráfico de barras, é especialmente feio o eixo y **não começar em 0**, porque é um jeito fácil de enganar as pessoas:
+
+:::: {.columns}
+::: {.column width="58%"}
+```python
+mentions = [500, 505]
+years = [2017, 2018]
+
+plt.bar(years, mentions, 0.8)
+plt.xticks(years)
+plt.ylabel("# of times I heard someone say 'data science'")
+
+# se você não fizer isso, a matplotlib rotula o eixo x
+# com 0, 1 e acrescenta um +2.013e3 no canto
+# (matplotlib malvada!)
+plt.ticklabel_format(useOffset=False)
+
+# eixo y enganoso: só mostra a parte acima de 500
+plt.axis([2016.5, 2018.5, 499, 506])
+plt.title("Look at the 'Huge' Increase!")
+plt.show()
+```
+:::
+::: {.column width="42%"}
+![](imagens/fig-3-4-eixo-enganoso.png){.figura-livro fig-alt="Gráfico de barras com o eixo y de 499 a 506: a barra de 2018, com 505, parece muitas vezes maior que a de 2017, com 500"}
+
+::: {.legenda-figura}
+Figura 3-4. Um gráfico com eixo y enganoso. *Look at the 'Huge' Increase!*: veja o aumento “enorme”! · eixo y: quantas vezes ouvi dizer “ciência de dados”
+:::
+:::
+::::
+
+## Um eixo que não engana
+
+::: {.secao-livro}
+Grus cap. 3 · *Bar Charts*
+:::
+
+Com eixos mais sensatos, o gráfico parece bem menos impressionante:
+
+```python
+plt.axis([2016.5, 2018.5, 0, 550])
+plt.title("Not So Huge Anymore")
+plt.show()
+```
+
+:::: {.columns}
+::: {.column width="50%"}
+![](imagens/fig-3-4-eixo-enganoso.png){.figura-livro style="max-height: 250px;" fig-alt="O gráfico enganoso da figura 3-4, com o eixo y começando em 499"}
+
+::: {.legenda-figura}
+Figura 3-4. Eixo y começando em 499
+:::
+:::
+::: {.column width="50%"}
+![](imagens/fig-3-5-eixo-nao-enganoso.png){.figura-livro style="max-height: 250px;" fig-alt="O mesmo gráfico com o eixo y começando em 0: as barras de 2017 e 2018 têm quase a mesma altura"}
+
+::: {.legenda-figura}
+Figura 3-5. O mesmo gráfico com eixo y que não engana. *Not So Huge Anymore*: já não tão enorme
+:::
+:::
+::::
+
+# Gráficos de linhas
+
+::: {.secao-livro}
+Grus cap. 3 · *Line Charts*
+:::
+
+## Mostrar tendências {.codigo-compacto}
+
+::: {.secao-livro}
+Grus cap. 3 · *Line Charts*
+:::
+
+Como já vimos, `plt.plot` faz gráficos de linhas. Eles são uma boa escolha para mostrar **tendências**:
+
+```python
+variance     = [1, 2, 4, 8, 16, 32, 64, 128, 256]
+bias_squared = [256, 128, 64, 32, 16, 8, 4, 2, 1]
+total_error  = [x + y for x, y in zip(variance, bias_squared)]
+xs = [i for i, _ in enumerate(variance)]
+
+# Podemos chamar plt.plot várias vezes
+# para mostrar várias séries no mesmo gráfico
+plt.plot(xs, variance,     'g-',  label='variance')    # linha verde contínua
+plt.plot(xs, bias_squared, 'r-.', label='bias^2')      # linha vermelha de traço e ponto
+plt.plot(xs, total_error,  'b:',  label='total error') # linha azul pontilhada
+
+# Como demos um rótulo a cada série,
+# ganhamos uma legenda de graça (loc=9 quer dizer "no alto, no centro")
+plt.legend(loc=9)
+plt.xlabel("model complexity")
+plt.xticks([])
+plt.title("The Bias-Variance Tradeoff")
+plt.show()
+```
+
+## Várias linhas com legenda
+
+::: {.secao-livro}
+Grus cap. 3 · *Line Charts*
+:::
+
+:::: {.columns}
+::: {.column width="55%"}
+![](imagens/fig-3-6-varias-linhas.png){.figura-livro fig-alt="Três linhas pela complexidade do modelo: a variância, verde, sobe; o viés ao quadrado, vermelho tracejado, desce; o erro total, azul pontilhado, tem forma de U, com o mínimo no meio"}
+:::
+::: {.column width="45%"}
+::: {.legenda-figura}
+Figura 3-6. Vários gráficos de linhas com uma legenda.
+
+- *The Bias-Variance Tradeoff*: o dilema entre viés e variância
+- *variance*: variância (linha verde contínua)
+- *bias^2*: viés ao quadrado (linha vermelha de traço e ponto)
+- *total error*: erro total (linha azul pontilhada)
+- *model complexity*: complexidade do modelo
+:::
+:::
+::::
+
+# Gráficos de dispersão
+
+::: {.secao-livro}
+Grus cap. 3 · *Scatterplots*
+:::
+
+## Relação entre dados pareados {.codigo-compacto}
+
+::: {.secao-livro}
+Grus cap. 3 · *Scatterplots*
+:::
+
+O gráfico de dispersão é a escolha certa para visualizar a **relação entre dois conjuntos de dados pareados**. Por exemplo, o número de amigos dos usuários e quantos minutos eles passam no site por dia:
+
+```python
+friends = [ 70,  65,  72,  63,  71,  64,  60,  64,  67]
+minutes = [175, 170, 205, 120, 220, 130, 105, 145, 190]
+labels =  ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i']
+
+plt.scatter(friends, minutes)
+
+# rotula cada ponto
+for label, friend_count, minute_count in zip(labels, friends, minutes):
+    plt.annotate(label,
+        xy=(friend_count, minute_count), # Põe o rótulo junto do ponto
+        xytext=(5, -5),                  # mas um pouco deslocado
+        textcoords='offset points')
+
+plt.title("Daily Minutes vs. Number of Friends")
+plt.xlabel("# of friends")
+plt.ylabel("daily minutes spent on the site")
+plt.show()
+```
+
+## Amigos e tempo no site
+
+::: {.secao-livro}
+Grus cap. 3 · *Scatterplots*
+:::
+
+:::: {.columns}
+::: {.column width="55%"}
+![](imagens/fig-3-7-dispersao.png){.figura-livro fig-alt="Gráfico de dispersão com nove pontos rotulados de a a i; quem tem mais amigos tende a passar mais minutos por dia no site"}
+:::
+::: {.column width="45%"}
+::: {.legenda-figura}
+Figura 3-7. Um gráfico de dispersão de amigos e tempo no site.
+
+- *Daily Minutes vs. Number of Friends*: minutos por dia × número de amigos
+- *\# of friends*: número de amigos
+- *daily minutes spent on the site*: minutos por dia passados no site
+:::
+:::
+::::
+
+## Eixos que não são comparáveis {.codigo-compacto}
+
+::: {.secao-livro}
+Grus cap. 3 · *Scatterplots*
+:::
+
+Se você está dispersando variáveis **comparáveis**, pode ter uma imagem enganosa se deixar a matplotlib escolher a escala:
+
+:::: {.columns}
+::: {.column width="55%"}
+```python
+test_1_grades = [ 99, 90, 85, 97, 80]
+test_2_grades = [100, 85, 60, 90, 70]
+
+plt.scatter(test_1_grades, test_2_grades)
+plt.title("Axes Aren't Comparable")
+plt.xlabel("test 1 grade")
+plt.ylabel("test 2 grade")
+plt.show()
+```
+:::
+::: {.column width="45%"}
+![](imagens/fig-3-8-eixos-nao-comparaveis.png){.figura-livro fig-alt="Gráfico de dispersão de cinco alunos, com a nota da prova 1 no eixo x, de 80 a 100, e a da prova 2 no eixo y, de 60 a 100; os eixos têm escalas diferentes"}
+
+::: {.legenda-figura}
+Figura 3-8. Um gráfico de dispersão com eixos não comparáveis. *Axes Aren't Comparable*: os eixos não são comparáveis · *test 1 grade*: nota da prova 1 · *test 2 grade*: nota da prova 2
+:::
+:::
+::::
+
+## Eixos iguais
+
+::: {.secao-livro}
+Grus cap. 3 · *Scatterplots*
+:::
+
+Com uma chamada a `plt.axis("equal")`, o gráfico mostra com mais precisão que a **maior parte da variação está na prova 2**.
+
+:::: {.columns}
+::: {.column width="50%"}
+![](imagens/fig-3-8-eixos-nao-comparaveis.png){.figura-livro style="max-height: 240px;" fig-alt="O gráfico da figura 3-8, com escalas diferentes nos dois eixos"}
+
+::: {.legenda-figura}
+Figura 3-8. Escalas escolhidas pela matplotlib
+:::
+:::
+::: {.column width="50%"}
+![](imagens/fig-3-9-eixos-iguais.png){.figura-livro style="max-height: 240px;" fig-alt="O mesmo gráfico com a mesma escala nos dois eixos: os pontos ficam espalhados na vertical e próximos na horizontal"}
+
+::: {.legenda-figura}
+Figura 3-9. O mesmo gráfico com eixos iguais. *Axes Are Comparable*: os eixos são comparáveis
+:::
+:::
+::::
+
+Isso basta para começar a fazer visualizações. O livro ensina muito mais sobre visualização ao longo dos outros capítulos.
+
+# Para ir além
+
+::: {.secao-livro}
+Grus cap. 3 · *For Further Exploration*
+:::
+
+## Outras ferramentas de visualização
+
+::: {.secao-livro}
+Grus cap. 3 · *For Further Exploration*
+:::
+
+- A [galeria da matplotlib](https://matplotlib.org/stable/gallery/index.html) dá uma boa ideia do que dá para fazer com ela (e de como fazer).
+- A [seaborn](https://seaborn.pydata.org) é construída sobre a matplotlib e permite produzir com facilidade visualizações mais bonitas (e mais complexas).
+- A [Altair](https://altair-viz.github.io) é uma biblioteca Python mais nova para criar visualizações **declarativas**.
+- A [D3.js](https://d3js.org) é uma biblioteca JavaScript para produzir visualizações interativas sofisticadas para a web. Não é em Python, mas é muito usada e vale a pena conhecê-la.
+- A [Bokeh](https://bokeh.org) é uma biblioteca que traz visualizações no estilo da D3 para o Python.
 
 ## Como bancos e empresas detectam fraudes
 
