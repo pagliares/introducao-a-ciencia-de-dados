@@ -316,3 +316,4 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - No celular, a disciplina e o professor ficam em duas linhas curtas ao lado da foto, sem "ICSA/UNIFAL-MG".
 - Os slides não têm a faixa: a identificação já está na capa de cada deck.
 - Arquivos: `recursos/faixa-professor.html` (incluído pelo `_quarto.yml`), estilos no fim de `recursos/site.css` e a foto `recursos/capa/professor-mini.jpg`, recortada de `professor.png`.
+- Ajuste (mesmo dia): a faixa deixa de repetir o nome da disciplina, que já está no menu, e fica só com foto, "Prof. Rodrigo Pagliares · ICSA/UNIFAL-MG · 2027/01". No site publicado ela aparecia sem fundo e sem a foto porque o navegador usava um `site.css` antigo guardado no cache; agora os estilos ficam dentro de `recursos/faixa-professor.html` e a foto é uma imagem comum, então a faixa chega sempre completa. A mesma faixa, em roxo, foi para o site de Visualização de Dados.
