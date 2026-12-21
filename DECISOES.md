@@ -333,6 +333,7 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Assim o conteúdo de Cronograma, aulas e Exercícios começa logo abaixo do menu, e a identificação fica onde o aluno espera achar autoria e instituição.
 - Tamanho, forma e arranjo do rodapé vão no atributo `style` do próprio `_quarto.yml`, para não depender de um `site.css` antigo no cache do navegador.
 - Sai o arquivo `recursos/faixa-professor.html`. A foto `recursos/capa/professor-mini.jpg` continua, agora no rodapé. A mesma mudança foi feita no site de Visualização de Dados.
+- Ajuste (mesmo dia): no modo claro, o rodapé ganha o azul-noite do menu, que surge aos poucos a partir do branco, como o rodapé roxo do site de Visualização de Dados. No modo escuro ele continua sem faixa, confundido com o fundo.
 
 ## 2026-12-21 · Capas dos livros na página de referências
 
