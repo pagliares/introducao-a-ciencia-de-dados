@@ -267,3 +267,13 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Entram: o que é um algoritmo (*Algorithms*), a diferença entre estatística e aprendizado de máquina (*Machine Learning Algorithms*, com a citação de Josh Wills), os três algoritmos básicos explicados de forma intuitiva (*Linear Regression*, *k-Nearest Neighbors (k-NN)* e *k-means*, com os quadros do capítulo resumidos), *Summing It All Up* e o experimento mental do estatístico automatizado.
 - Ficam de fora: as fórmulas, o código em R, o exercício longo com as soluções de Ben Reddy e o quadro *Modeling and Algorithms at Scale*. A ementa não pede esses algoritmos em detalhe e a turma está no 1º período, então o "sem matemática formal" do cronograma continua valendo.
 - São 50 slides, contando a capa, o título e as aberturas de seção. Cada slide traz no canto o capítulo e o nome original da seção do livro, e o roteiro mostra a capa do livro, como nos caps. 1 e 2.
+
+## 2026-12-21 · Cap. 3 de Grus na aula 26
+
+**Decidido.** A primeira parte da aula 26 (Contexto: visualização e detecção de fraudes), “Gráficos para entender dados”, segue o cap. 3 de *Data Science from Scratch* (*Visualizing Data*, 2. ed., O'Reilly, 2019) na ordem do livro, com tradução direta, as figuras 3-1 a 3-9 e os trechos de código do livro (nomes em inglês, comentários traduzidos), como nos laboratórios de Python. O cap. 3 de Grus só é usado nesta aula. A segunda parte, sobre detecção de fraudes, continua em construção.
+
+- Entram todas as seções do capítulo, porque todas tratam de visualização como ferramenta para explorar e comunicar dados: a abertura (epígrafe de Harvey Mackay), *matplotlib*, *Bar Charts*, *Line Charts*, *Scatterplots* e *For Further Exploration*.
+- O comando de instalação aparece como no livro, com uma nota minha de que no Colab a matplotlib já vem instalada.
+- Cada slide traz no canto o capítulo e o nome original da seção (por exemplo, “Grus cap. 3 · *Bar Charts*”), e o roteiro mostra a capa da edição brasileira, *Data science do zero*, como nos laboratórios.
+- Os rótulos em inglês das figuras são traduzidos nas legendas.
+- Slides com código longo usam a classe `.codigo-compacto`, definida em `recursos/slides.css`.
