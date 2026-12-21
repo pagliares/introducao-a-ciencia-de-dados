@@ -120,3 +120,7 @@ html.print-pdf .reveal .slides section.level1 { padding-left: 11% !important; bo
 .reveal .legenda-figura p, .reveal .legenda-figura li { font-size: 20px !important; color: #4a5566; line-height: 1.35; margin: 0.25em 0; }
 .reveal .legenda-figura ul { margin-top: 0.2em; }
 .reveal .slides section img.figura-livro { margin: 0; max-height: 470px; width: auto; }
+
+/* Figura larga, com a legenda abaixo (ex.: aula 9, figura 2-2). */
+.reveal .slides section img.figura-livro.figura-larga { display: block; margin: 0 auto; max-height: 420px; max-width: 100%; }
+.reveal .legenda-figura.legenda-abaixo p { font-size: 17px !important; margin: 0.15em 0; }

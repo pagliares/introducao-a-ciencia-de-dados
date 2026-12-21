@@ -1,5 +1,5 @@
 ---
-title: "Análise exploratória como atitude"
+title: "O processo de ciência de dados"
 subtitle: "Introdução à Ciência de Dados · Aula 09"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,15 +18,384 @@ format:
 
 ## Roteiro da aula
 
-- Olhar os dados antes de modelar
-- Perguntas, resumos e gráficos simples
+:::: {.columns}
+::: {.column width="74%"}
+- O processo de ciência de dados\
+  [cap. 2, *The Data Science Process*]{.secao-inline}
+- O papel do cientista de dados no processo\
+  [cap. 2, *A Data Scientist's Role in This Process*]{.secao-inline}
+- Experimento mental: como você simularia o caos?\
+  [cap. 2, *Thought Experiment: How Would You Simulate Chaos?*]{.secao-inline}
+- Estudo de caso: RealDirect\
+  [cap. 2, *Case Study: RealDirect*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 2
+:::
+:::
+::::
 
-## Olhar os dados antes de modelar
+# O processo de ciência de dados
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *The Data Science Process*
+:::
 
-## Perguntas, resumos e gráficos simples
+## Juntando tudo
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *The Data Science Process*
+:::
+
+- Vamos juntar o que vimos nas duas últimas aulas (inferência, modelos e análise exploratória) no que as autoras chamam de **processo de ciência de dados**.
+- Quanto mais exemplos você vê de pessoas fazendo ciência de dados, mais percebe que eles se encaixam no esquema geral da figura 2-2.
+- O livro volta às etapas desse processo, e a exemplos delas, ao longo de todos os capítulos.
+
+## Figura 2-2
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *The Data Science Process*
+:::
+
+![](imagens/fig-2-2-processo.png){.figura-livro .figura-larga fig-alt="Fluxograma: do mundo real, dados brutos são coletados, processados e viram dados limpos; dos dados limpos saem setas para a análise exploratória, que pode voltar à coleta, e para algoritmos de aprendizado de máquina e modelos estatísticos; daí saem a comunicação, as visualizações e o relatório de resultados, que levam a decisões, e a construção de um produto de dados, que volta ao mundo real por uma seta tracejada"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 2-2. O processo de ciência de dados.
+
+*Real World*: mundo real · *Raw Data is Collected*: dados brutos são coletados · *Data is Processed*: dados são processados · *Clean Data*: dados limpos · *Exploratory Data Analysis*: análise exploratória de dados · *Machine Learning Algorithms, Statistical Models*: algoritmos de aprendizado de máquina, modelos estatísticos · *Build Data Product*: construir produto de dados · *Communicate, Visualizations, Report Findings*: comunicar, visualizações, relatar resultados · *Make Decisions*: tomar decisões
+:::
+
+## Do mundo real aos dados brutos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *The Data Science Process*
+:::
+
+- Primeiro, o **mundo real**: muitas pessoas ocupadas em atividades diversas. Umas usam redes sociais, outras competem nas Olimpíadas; há quem envie *spam* e quem esteja tirando sangue. Digamos que temos dados sobre uma dessas coisas.
+- Começamos com **dados brutos**: *logs*, recordes olímpicos, *e-mails* dos funcionários da Enron, material genético. Note que muitos aspectos dessas atividades já se perderam, mesmo com os dados brutos em mãos.
+
+## Do mundo real aos dados brutos (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *The Data Science Process*
+:::
+
+- Queremos processá-los para deixá-los limpos para análise. Construímos e usamos **fluxos de tratamento de dados** (*pipelines*): juntar, raspar, organizar, como você quiser chamar. Para isso usamos ferramentas como Python, *scripts* de *shell*, R ou SQL, ou todas elas.
+
+## Dados limpos e análise exploratória
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *The Data Science Process*
+:::
+
+- Um dia os dados chegam a um formato bom, com colunas:\
+  `nome | prova | ano | sexo | tempo`
+- É daqui que uma aula comum de estatística costuma partir, com um conjunto de dados limpo e organizado. **Mas não é daqui que se parte no mundo real.**
+- Com os dados limpos, fazemos **análise exploratória**. E, ao fazê-la, podemos perceber que eles não estão tão limpos: duplicatas, valores faltantes, valores atípicos absurdos, dados que não foram registrados, ou foram registrados errado.
+- Aí talvez seja preciso **voltar e coletar mais dados**, ou gastar mais tempo na limpeza.
+
+## Modelo e comunicação
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *The Data Science Process*
+:::
+
+- Em seguida, projetamos o **modelo** com algum algoritmo: k-vizinhos mais próximos (k-NN), regressão linear, Naive Bayes ou outro.
+- O modelo depende do tipo de problema: **classificação**, **previsão** ou simples **descrição**.
+- Depois, podemos **interpretar, visualizar, relatar ou comunicar** os resultados: levar os resultados ao chefe ou aos colegas, ou publicar um artigo e apresentá-lo em congressos.
+
+## O produto de dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *The Data Science Process*
+:::
+
+- Ou o objetivo pode ser construir ou prototipar um **produto de dados**: um classificador de *spam*, um algoritmo de ordenação de buscas, um sistema de recomendação.
+- O que torna a ciência de dados especial e diferente da estatística é que **esse produto volta para o mundo real**: os usuários interagem com ele, isso gera mais dados, e cria-se um **ciclo de retroalimentação**.
+
+## Seus modelos causam o futuro
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *The Data Science Process*
+:::
+
+- Isso é muito diferente de prever o tempo, em que o modelo não influencia o resultado: você pode prever chuva para a semana que vem, mas, a menos que tenha poderes desconhecidos, não vai fazer chover.
+- Já um sistema de recomendação que mostra que “muita gente adora este livro” **provoca** esse ciclo.
+
+## Seus modelos causam o futuro (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *The Data Science Process*
+:::
+
+- Leve esse ciclo em conta em qualquer análise, ajustando os vieses que o seu modelo causou. **Seus modelos não só preveem o futuro: eles o causam!**
+- Entre os dois extremos (um produto em uso e a previsão do tempo), seja uma política pública definida por um modelo, um seguro saúde ou uma pesquisa eleitoral muito divulgada, pergunte-se **quanto o seu modelo influencia o próprio fenômeno** que você quer observar.
+
+# O papel do cientista de dados no processo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *A Data Scientist's Role in This Process*
+:::
+
+## Alguém tem que decidir
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *A Data Scientist's Role in This Process*
+:::
+
+- Do jeito que está, o modelo parece sugerir que tudo acontece magicamente, sem intervenção humana. E “humano” aqui quer dizer **cientista de dados**.
+- Alguém precisa decidir **quais dados coletar, e por quê**.
+- Essa pessoa formula perguntas e hipóteses e faz um plano para atacar o problema.
+- Essa pessoa é o cientista de dados, ou a nossa querida equipe de ciência de dados, que participa de todo o processo: tanto da programação quanto das decisões de mais alto nível (figura 2-3).
+
+## Figura 2-3
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *A Data Scientist's Role in This Process*
+:::
+
+:::: {.columns}
+::: {.column width="68%"}
+![](imagens/fig-2-3-papel-cientista.png){.figura-livro fig-alt="O começo do fluxograma da figura 2-2, do mundo real aos dados limpos, com perguntas que o cientista de dados faz em cada etapa: que dados precisam ser registrados, quais hipóteses formular, como quero que os dados limpos fiquem e que pergunta de pesquisa vou responder; abaixo de cada etapa, exemplos de domínios, fontes, tarefas de processamento e de limpeza"}
+:::
+::: {.column width="32%"}
+::: {.legenda-figura}
+Figura 2-3. O cientista de dados participa de todas as partes do processo.
+
+*Ask question - what data needs to be recorded or collected?*: faça a pergunta: que dados precisam ser registrados ou coletados? · *Formulate hypotheses*: formule hipóteses · *What do I want it to look like?*: como quero que fiquem? · *Why? What research question am I going to answer?*: por quê? Que pergunta de pesquisa vou responder?
+
+*Humans behaving*: pessoas agindo · *Medical records*: prontuários · *Web-scraping*: raspagem da web · *Outliers*: valores atípicos · *Missing values*: valores faltantes
+:::
+:::
+::::
+
+## Ligação com o método científico
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Connection to the Scientific Method*
+:::
+
+O processo de ciência de dados estende o **método científico**:
+
+:::: {.columns}
+::: {.column width="42%"}
+1. Faça uma pergunta.
+2. Pesquise o que já se sabe.
+3. Construa uma hipótese.
+4. Teste-a com um experimento.
+5. Analise os dados e conclua.
+6. Comunique os resultados.
+:::
+::: {.column width="58%"}
+- Nos dois, nem todo problema exige todas as etapas, mas quase todos usam alguma combinação delas.
+- Para uma visualização (também um produto de dados), talvez não haja modelo, mas haverá dados limpos e análise exploratória.
+:::
+::::
+
+# Experimento mental: como você simularia o caos?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Thought Experiment: How Would You Simulate Chaos?*
+:::
+
+## Criar ordem a partir do caos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Thought Experiment: How Would You Simulate Chaos?*
+:::
+
+- A maioria dos problemas de dados começa com uma boa dose de **dados sujos, perguntas mal definidas e urgência**.
+- Como cientistas de dados, tentamos, em certo sentido, **criar ordem a partir do caos**.
+- A turma fez uma pausa na aula para discutir:
+
+> Como vocês simulariam o caos?
+
+## Ideias da turma
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Thought Experiment: How Would You Simulate Chaos?*
+:::
+
+- **A roda-d'água de Lorenz**: uma roda, como uma roda-gigante, com baldes igualmente espaçados. Pinga água no topo, cada balde tem um furo e vaza no balde de baixo. Conforme a vazão, o sistema tem um comportamento caótico, que depende até das interações das moléculas de água com as paredes dos baldes.
+- Muitos sistemas podem ter caos inerente. Binder e Jensen escreveram sobre simular comportamento caótico em computadores digitais com máquinas de estados finitos.
+
+## Ideias da turma (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Thought Experiment: How Would You Simulate Chaos?*
+:::
+
+- Um programa do MIT, de Harvard e de Tufts ensinava com a técnica “simular o caos para ensinar a ordem”: uma emergência na fronteira entre o Chade e Darfur, no Sudão, com alunos no papel de Médicos Sem Fronteiras e outras agências humanitárias.
+- E o ensaio de Joel Gascoigne sobre criar ordem a partir do caos numa *startup*.
+
+## Notas da professora (1)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Instructor Notes*
+:::
+
+- Ser cientista de dados numa organização costuma ser uma experiência caótica, e é trabalho do cientista de dados tentar criar ordem a partir desse caos.
+- Por isso, Rachel quis simular essa experiência caótica para a turma ao longo do semestre, mas quis também que os alunos soubessem que as coisas seriam um pouco caóticas **por um motivo pedagógico**, e não por incompetência dela!
+
+## Notas da professora (2)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Instructor Notes*
+:::
+
+- Ela quis extrair interpretações diferentes da palavra “caos” para pensar na **importância do vocabulário**.
+- Cientistas de dados conversam com especialistas do domínio que podem não saber o que é “regressão logística”, mas fingem saber para não parecer bobos, e não perguntam. Aí a conversa não é uma comunicação de verdade.
+
+## Notas da professora (2, cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Instructor Notes*
+:::
+
+- Da mesma forma, o cientista de dados deve perguntar para entender a terminologia do especialista, seja ele astrofísico, especialista em redes sociais ou climatologista.
+- **Não há nada de errado em não saber o que uma palavra significa, mas há algo errado em não perguntar!** Perguntar sobre o vocabulário costuma revelar ainda mais sobre o problema de dados.
+
+## Notas da professora (3)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Instructor Notes*
+:::
+
+- **Simulação** é uma técnica útil em ciência de dados.
+- Simular conjuntos de dados falsos a partir de um modelo ajuda a **entender melhor o processo gerador** dos dados.
+- E também ajuda a **depurar código**.
+
+# Estudo de caso: RealDirect
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Case Study: RealDirect*
+:::
+
+## RealDirect
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Case Study: RealDirect*
+:::
+
+- Doug Perlson, CEO da RealDirect, tem experiência em direito imobiliário, *startups* e publicidade *online*. O objetivo dele é usar todos os dados disponíveis sobre imóveis para **melhorar a forma como as pessoas compram e vendem casas**.
+- Em geral, as pessoas vendem a casa uma vez a cada sete anos, com a ajuda de corretores e dos dados disponíveis. Mas há problemas tanto com o sistema de corretores quanto com a qualidade dos dados.
+
+## O problema dos corretores
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Case Study: RealDirect*
+:::
+
+- Os corretores costumam ser autônomos, como consultores de venda. Por isso **guardam seus dados a sete chaves**, e os melhores têm muita experiência. Mas, no fundo, isso quer dizer que têm só um pouco mais de dados do que os inexperientes.
+- A RealDirect contratou uma equipe de corretores licenciados que trabalham juntos e **compartilham o que sabem**.
+- Para isso, criou uma interface que dá aos vendedores dicas baseadas em dados sobre como vender a casa, e usa os dados de interação para recomendar, em tempo real, o que fazer em seguida.
+- Os corretores também viram especialistas em dados, usando ferramentas para acompanhar dados novos e dados públicos.
+
+## O problema dos dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Case Study: RealDirect*
+:::
+
+- Os dados públicos são notícia velha: há um atraso de **três meses** entre uma venda e a publicação dos dados dela.
+- A RealDirect trabalha com dados em tempo real: quando as pessoas começam a procurar um imóvel, qual a oferta inicial, o tempo entre a oferta e o fechamento, e como as pessoas procuram imóveis na internet.
+- No fim, boa informação ajuda comprador e vendedor. Pelo menos se forem honestos.
+
+## Como a RealDirect ganha dinheiro?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Case Study: RealDirect · How Does RealDirect Make Money?*
+:::
+
+- Uma **assinatura** para os vendedores, cerca de US$ 395 por mês, para usar as ferramentas de venda.
+- Os vendedores podem usar os corretores da RealDirect com **comissão menor**: em geral 2% da venda, em vez dos 2,5% ou 3% usuais. É aqui que entra a mágica de juntar os dados: com um processo mais otimizado, a empresa cobra menos e ganha em volume.
+- O *site* é uma plataforma para compradores e vendedores gerenciarem a compra ou a venda. Cada pessoa tem um status (ativo, oferta feita, oferta rejeitada, visita, em contrato etc.) e, conforme o status, o *software* sugere ações diferentes.
+
+## Desafios
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Case Study: RealDirect · How Does RealDirect Make Money?*
+:::
+
+- Uma lei de Nova York exige cadastro para mostrar todos os imóveis à venda. É um obstáculo para compradores, mas os sérios aceitam. *Sites* sem cadastro, como o Zillow, só mostram anúncios, sem serviço adicional, e não são concorrentes de verdade. E o Pinterest também exige cadastro e tem muitos usuários.
+
+## Desafios (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Case Study: RealDirect · How Does RealDirect Make Money?*
+:::
+
+- Corretores tradicionais mandaram mensagens de ódio por causa da comissão mais baixa: a RealDirect está entrando numa **corporação de ofício**. Mas eles não têm muita escolha: se recusarem mostrar casas da RealDirect, os compradores veem os anúncios em outro lugar e reclamam.
+- O que importa para quem compra: parques, metrô e escolas por perto, e o preço por metro quadrado de imóveis vendidos no mesmo prédio ou quarteirão. São dados que a RealDirect quer cobrir cada vez mais.
+
+## Exercício: estratégia de dados da RealDirect
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
+:::
+
+No livro, a turma recebe este cenário:
+
+> Você foi contratado como cientista de dados-chefe da RealDirect e responde diretamente ao CEO. A empresa (hipoteticamente) ainda não tem um plano de dados e espera que você proponha uma **estratégia de dados**.
+
+Lembra da cientista de dados-chefe do capítulo 1? É exatamente o trabalho dela.
+
+## Por onde começar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
+:::
+
+1. **Explorar o *site*** pensando em como compradores e vendedores navegam, entender o modelo de negócio e listar perguntas de pesquisa que os dados poderiam responder:
+   - que dados os engenheiros deveriam registrar, e como seriam os conjuntos de dados ideais?
+   - como os dados serviriam para relatórios e para acompanhar o uso do produto?
+   - como os dados voltariam para o produto?
+
+## Por onde começar (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
+:::
+
+2. Sem dados próprios ainda (comum numa *startup* que constrói o produto), **buscar dados auxiliares** para criar intuição sobre o mercado: o livro usa as vendas de imóveis de Nova York (*Rolling Sales*), começando por Manhattan, de agosto de 2012 a agosto de 2013.
+3. **Resumir as descobertas** num relatório curto para o CEO.
+
+## Com os dados de vendas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
+:::
+
+- **Primeiro desafio:** carregar e limpar os dados. Fazer análise exploratória para achar valores atípicos e faltantes e decidir o que fazer com eles; garantir que as datas estão no formato certo e que os números são tratados como números.
+- Com os dados em ordem, fazer **análise exploratória** para visualizar e comparar (i) bairros e (ii) períodos de tempo. Se der tempo, procurar padrões que façam sentido.
+- O exemplo de código em R do livro, de Benjamin Reddy, faz isso para o Brooklyn: converte preços de texto em números, olha os histogramas, acha muitas “vendas” com preço zero e fica só com as vendas de verdade.
+
+## Falar com quem não é cientista de dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
+:::
+
+- Ser “o cientista de dados” envolve conversar com pessoas que não são cientistas de dados. Que estratégias de comunicação ajudariam a conseguir a informação de que você precisa? Com quem mais você deveria conversar?
+- A maioria de nós não é especialista em imóveis nem em negócios *online*. Sair da zona de conforto e pensar em como “coletar dados” noutro cenário ajuda a ver como fazer isso na sua própria área?
+
+## Falar com quem não é cientista de dados (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
+:::
+
+- Especialistas têm vocabulário próprio. Doug usou palavras que você não entendeu (*comps*, *open houses*, *CPC*)? Não entender o vocabulário pode impedir você de entender o problema. **Crie o hábito de perguntar**: uma hora você chega a algo que entende. Isso exige persistência.
+
+## Não existe receita pronta
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
+:::
+
+- Doug contou que a empresa não tinha exatamente uma estratégia de dados.
+- **Não há um padrão da indústria** para criar uma.
+- Que boas práticas você recomendaria para desenvolver a estratégia de dados de um negócio *online*, ou da sua própria área?

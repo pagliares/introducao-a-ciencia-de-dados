@@ -1,11 +1,11 @@
 ---
-title: "Aula 09 · Análise exploratória como atitude"
+title: "Aula 09 · O processo de ciência de dados"
 subtitle: "Seg 29/03/2027 · 21h · Unidade III · Noções de atuação do profissional"
 ---
 
 ## Conteúdo
 
-Olhar os dados antes de modelar; perguntas, resumos e gráficos simples.
+Do mundo real ao produto de dados; o papel do cientista de dados no processo; experimento mental sobre o caos; estudo de caso RealDirect.
 
 ## Materiais
 
