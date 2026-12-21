@@ -12,19 +12,325 @@ format:
   revealjs:
     slide-number: true
     history: false
+    code-line-numbers: false
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
 
 ## Roteiro da aula
 
-- Dicionários, `defaultdict`, `Counter` e conjuntos
+:::: {.columns}
+::: {.column width="74%"}
+- Dicionários\
+  [cap. 2, *Dictionaries*]{.secao-inline}
+- `defaultdict`\
+  [cap. 2, *defaultdict*]{.secao-inline}
+- `Counter`\
+  [cap. 2, *Counters*]{.secao-inline}
+- Conjuntos\
+  [cap. 2, *Sets*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/data-science-from-scratch.jpg){.capa-livro fig-alt="Capa do livro Data Science from Scratch, segunda edição, de Joel Grus, com a ilustração de uma ave"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+Grus, *Data Science from Scratch*, 2. ed. (O'Reilly, 2019), cap. 2. Em português: *Data science do zero* (Alta Books)
+:::
+:::
+::::
 
-## Dicionários, `defaultdict`, `Counter` e conjuntos
+# Dicionários
 
-*Em construção.*
+::: {.secao-livro}
+Grus cap. 2 · *Dictionaries*
+:::
+
+## Chaves e valores
+
+::: {.secao-livro}
+Grus cap. 2 · *Dictionaries*
+:::
+
+Outra estrutura de dados fundamental é o **dicionário**, que associa **valores** a **chaves** e permite recuperar rapidamente o valor de uma chave:
+
+```python
+empty_dict = {}                     # pythônico
+empty_dict2 = dict()                # menos pythônico
+grades = {"Joel": 80, "Tim": 95}    # dicionário literal
+```
+
+Consultamos o valor de uma chave com colchetes:
+
+```python
+joels_grade = grades["Joel"]        # igual a 80
+```
+
+## Chaves que não existem
+
+::: {.secao-livro}
+Grus cap. 2 · *Dictionaries*
+:::
+
+Pedir uma chave que não está no dicionário levanta um `KeyError`:
+
+```python
+try:
+    kates_grade = grades["Kate"]
+except KeyError:
+    print("no grade for Kate!")
+```
+
+Verificamos se uma chave existe com `in`. Essa verificação é rápida mesmo em dicionários grandes:
+
+```python
+joel_has_grade = "Joel" in grades     # True
+kate_has_grade = "Kate" in grades     # False
+```
+
+## `get` e atribuição
+
+::: {.secao-livro}
+Grus cap. 2 · *Dictionaries*
+:::
+
+O método `get` devolve um valor padrão (em vez de levantar uma exceção) quando a chave não está no dicionário:
+
+```python
+joels_grade = grades.get("Joel", 0)   # igual a 80
+kates_grade = grades.get("Kate", 0)   # igual a 0
+no_ones_grade = grades.get("No One")  # o padrão é None
+```
+
+Atribuímos pares chave/valor com os mesmos colchetes:
+
+```python
+grades["Tim"] = 99                    # substitui o valor antigo
+grades["Kate"] = 100                  # acrescenta uma terceira entrada
+num_students = len(grades)            # igual a 3
+```
+
+## Dados estruturados
+
+::: {.secao-livro}
+Grus cap. 2 · *Dictionaries*
+:::
+
+Como no cap. 1, podemos usar dicionários para representar dados estruturados (embora o livro vá mostrar, mais adiante, uma abordagem melhor):
+
+```python
+tweet = {
+    "user" : "joelgrus",
+    "text" : "Data Science is Awesome",
+    "retweet_count" : 100,
+    "hashtags" : ["#data", "#science", "#datascience", "#awesome", "#yolo"]
+}
+```
+
+## Todas as chaves
+
+::: {.secao-livro}
+Grus cap. 2 · *Dictionaries*
+:::
+
+Além de procurar chaves específicas, podemos olhar todas elas:
+
+```python
+tweet_keys   = tweet.keys()     # iterável com as chaves
+tweet_values = tweet.values()   # iterável com os valores
+tweet_items  = tweet.items()    # iterável com as tuplas (chave, valor)
+
+"user" in tweet_keys            # True, mas não é pythônico
+"user" in tweet                 # jeito pythônico de verificar as chaves
+"joelgrus" in tweet_values      # True (lento, mas é o único jeito)
+```
+
+As chaves de um dicionário precisam ser “*hashable*”; em particular, **listas não podem ser chaves**. Se precisar de uma chave com várias partes, use uma tupla ou transforme a chave numa *string*.
+
+# defaultdict
+
+::: {.secao-livro}
+Grus cap. 2 · *defaultdict*
+:::
+
+## Contar as palavras de um documento
+
+::: {.secao-livro}
+Grus cap. 2 · *defaultdict*
+:::
+
+Imagine que você quer contar as palavras de um documento. Um caminho óbvio é criar um dicionário com as palavras como chaves e as contagens como valores. Para cada palavra, aumentamos a contagem se ela já estiver no dicionário, ou a acrescentamos se não estiver:
+
+```python
+word_counts = {}
+for word in document:
+    if word in word_counts:
+        word_counts[word] += 1
+    else:
+        word_counts[word] = 1
+```
+
+## Pedir perdão ou usar `get`
+
+::: {.secao-livro}
+Grus cap. 2 · *defaultdict*
+:::
+
+Também dá para seguir a ideia “é melhor pedir perdão do que permissão” e tratar a exceção de procurar uma chave que falta:
+
+```python
+word_counts = {}
+for word in document:
+    try:
+        word_counts[word] += 1
+    except KeyError:
+        word_counts[word] = 1
+```
+
+Uma terceira forma é usar `get`, que lida bem com chaves que faltam:
+
+```python
+word_counts = {}
+for word in document:
+    previous_count = word_counts.get(word, 0)
+    word_counts[word] = previous_count + 1
+```
+
+## `defaultdict`
+
+::: {.secao-livro}
+Grus cap. 2 · *defaultdict*
+:::
+
+Todas essas formas são um pouco desajeitadas, e por isso o `defaultdict` é útil. Ele é como um dicionário comum, mas, quando procuramos uma chave que ele não tem, primeiro acrescenta um valor para ela usando uma função sem argumentos que informamos ao criá-lo:
+
+```python
+from collections import defaultdict
+
+word_counts = defaultdict(int)          # int() produz 0
+for word in document:
+    word_counts[word] += 1
+```
+
+## Com listas, dicionários e funções
+
+::: {.secao-livro}
+Grus cap. 2 · *defaultdict*
+:::
+
+O `defaultdict` também é útil com `list`, com `dict` ou até com as nossas próprias funções:
+
+```python
+dd_list = defaultdict(list)             # list() produz uma lista vazia
+dd_list[2].append(1)                    # agora dd_list contém {2: [1]}
+
+dd_dict = defaultdict(dict)             # dict() produz um dicionário vazio
+dd_dict["Joel"]["City"] = "Seattle"     # {"Joel": {"City": "Seattle"}}
+
+dd_pair = defaultdict(lambda: [0, 0])
+dd_pair[2][1] = 1                       # agora dd_pair contém {2: [0, 1]}
+```
+
+Eles serão úteis quando usarmos dicionários para “juntar” resultados por alguma chave sem precisar verificar, toda vez, se a chave já existe.
+
+# Counter
+
+::: {.secao-livro}
+Grus cap. 2 · *Counters*
+:::
+
+## Contar com `Counter`
+
+::: {.secao-livro}
+Grus cap. 2 · *Counters*
+:::
+
+Um `Counter` transforma uma sequência de valores num objeto parecido com um `defaultdict(int)`, que liga chaves a contagens:
+
+```python
+from collections import Counter
+c = Counter([0, 1, 2, 0])          # c é (basicamente) {0: 2, 1: 1, 2: 1}
+```
+
+Isso resolve de um jeito bem simples o nosso problema de `word_counts`:
+
+```python
+# lembrete: document é uma lista de palavras
+word_counts = Counter(document)
+```
+
+Um `Counter` tem o método `most_common`, muito útil:
+
+```python
+# mostra as 10 palavras mais comuns e as suas contagens
+for word, count in word_counts.most_common(10):
+    print(word, count)
+```
+
+# Conjuntos
+
+::: {.secao-livro}
+Grus cap. 2 · *Sets*
+:::
+
+## Elementos distintos
+
+::: {.secao-livro}
+Grus cap. 2 · *Sets*
+:::
+
+Outra estrutura de dados útil é o **conjunto** (`set`), uma coleção de elementos **distintos**. Definimos um conjunto listando os elementos entre chaves:
+
+```python
+primes_below_10 = {2, 3, 5, 7}
+```
+
+Isso não funciona para conjuntos vazios, porque `{}` já significa “dicionário vazio”. Nesse caso, usamos `set()`:
+
+```python
+s = set()
+s.add(1)       # s agora é {1}
+s.add(2)       # s agora é {1, 2}
+s.add(2)       # s continua {1, 2}
+x = len(s)     # igual a 2
+y = 2 in s     # igual a True
+z = 3 in s     # igual a False
+```
+
+## Para que usar conjuntos
+
+::: {.secao-livro}
+Grus cap. 2 · *Sets*
+:::
+
+O primeiro motivo: `in` é uma operação muito rápida em conjuntos. Para testar se um item pertence a uma coleção grande, o conjunto é mais adequado que a lista:
+
+```python
+stopwords_list = ["a", "an", "at"] + hundreds_of_other_words + \
+                 ["yet", "you"]
+
+"zip" in stopwords_list     # False, mas verifica elemento por elemento
+
+stopwords_set = set(stopwords_list)
+"zip" in stopwords_set      # verificação muito rápida
+```
+
+## Itens distintos
+
+::: {.secao-livro}
+Grus cap. 2 · *Sets*
+:::
+
+O segundo motivo é encontrar os itens **distintos** de uma coleção:
+
+```python
+item_list = [1, 2, 3, 1, 2, 3]
+num_items = len(item_list)                # 6
+item_set = set(item_list)                 # {1, 2, 3}
+num_distinct_items = len(item_set)        # 3
+distinct_item_list = list(item_set)       # [1, 2, 3]
+```
+
+Usaremos conjuntos com menos frequência que dicionários e listas.
 
 ## Mão na massa
 

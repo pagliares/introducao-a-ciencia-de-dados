@@ -12,34 +12,254 @@ format:
   revealjs:
     slide-number: true
     history: false
+    code-line-numbers: false
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
 
 ## Roteiro da aula
 
-- Notebooks no Colab
-- Python como calculadora
-- O Zen do Python
-- Indentação
+:::: {.columns}
+::: {.column width="74%"}
+- Um curso relâmpago de Python\
+  [cap. 2, *A Crash Course in Python*]{.secao-inline}
+- O Zen do Python\
+  [cap. 2, *The Zen of Python*]{.secao-inline}
+- Como obter o Python e ambientes virtuais\
+  [cap. 2, *Getting Python* e *Virtual Environments*]{.secao-inline}
+- Notebooks no Colab e Python como calculadora
+- Indentação\
+  [cap. 2, *Whitespace Formatting*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/data-science-from-scratch.jpg){.capa-livro fig-alt="Capa do livro Data Science from Scratch, segunda edição, de Joel Grus, com a ilustração de uma ave"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+Grus, *Data Science from Scratch*, 2. ed. (O'Reilly, 2019), cap. 2. Em português: *Data science do zero* (Alta Books)
+:::
+:::
+::::
 
-## Notebooks no Colab
+## {.center}
 
-*Em construção.*
+> As pessoas ainda são loucas por Python depois de vinte e cinco anos, o que eu acho difícil de acreditar.
+>
+> — Michael Palin
+
+# Um curso relâmpago de Python
+
+::: {.secao-livro}
+Grus cap. 2 · *A Crash Course in Python*
+:::
+
+## A orientação dos novos funcionários
+
+::: {.secao-livro}
+Grus cap. 2 · *A Crash Course in Python*
+:::
+
+- Todos os novos funcionários da DataSciencester, a empresa fictícia do livro, passam por uma orientação, e a parte mais interessante dela é um **curso relâmpago de Python**.
+- Não é um tutorial completo de Python: o objetivo é destacar as partes da linguagem que serão mais importantes para nós (algumas delas costumam ficar de fora dos tutoriais de Python).
+- Quem nunca usou Python provavelmente vai querer complementar com algum tutorial para iniciantes.
+
+Nos laboratórios de Python I a VI, faremos esse curso juntos, seção por seção.
+
+# O Zen do Python
+
+::: {.secao-livro}
+Grus cap. 2 · *The Zen of Python*
+:::
+
+## Os princípios da linguagem
+
+::: {.secao-livro}
+Grus cap. 2 · *The Zen of Python*
+:::
+
+O Python tem uma descrição um tanto “zen” dos seus princípios de projeto, que também pode ser encontrada no próprio interpretador digitando:
+
+```python
+import this
+```
+
+Um dos princípios mais discutidos é:
+
+> Deve haver um, e de preferência apenas um, jeito óbvio de fazer as coisas.
+
+## Código “pythônico”
+
+::: {.secao-livro}
+Grus cap. 2 · *The Zen of Python*
+:::
+
+- O código escrito nesse jeito “óbvio” (que pode não ser nada óbvio para um iniciante) é chamado de **pythônico**.
+- Grus vai comparar, de vez em quando, formas pythônicas e não pythônicas de fazer a mesma coisa, e que em geral vai preferir as pythônicas.
+- Outros princípios tratam de estética e são ideais que buscaremos no código:
+
+> Bonito é melhor que feio. Explícito é melhor que implícito. Simples é melhor que complexo.
+
+# Como obter o Python
+
+::: {.secao-livro}
+Grus cap. 2 · *Getting Python* e *Virtual Environments*
+:::
+
+## Python 3
+
+::: {.secao-livro}
+Grus cap. 2 · *Getting Python*
+:::
+
+- O Python pode ser baixado em [python.org](https://www.python.org). Grus recomenda instalar a distribuição **Anaconda**, que já traz a maioria das bibliotecas necessárias para ciência de dados.
+- A primeira edição do livro usava o Python 2.7, a versão preferida dos cientistas de dados na época.
+- Hoje, praticamente todo mundo migrou para o **Python 3**, que tem muitos recursos para escrever código limpo. O livro usa recursos que só existem a partir do Python 3.6.
+- Como as instruções de instalação mudam e o livro impresso não, as instruções atualizadas ficam no repositório do livro no GitHub.
+
+## Ambientes virtuais
+
+::: {.secao-livro}
+Grus cap. 2 · *Virtual Environments*
+:::
+
+- Bibliotecas como a matplotlib, de gráficos, não fazem parte do núcleo do Python: é preciso instalá-las.
+- Cada projeto de ciência de dados usa uma combinação de bibliotecas externas, às vezes em versões diferentes das usadas em outros projetos. Com uma única instalação do Python, essas bibliotecas entrariam em conflito.
+- A solução padrão são os **ambientes virtuais**: ambientes isolados do Python, cada um com as suas próprias versões das bibliotecas (e, dependendo da configuração, do próprio Python).
+
+## Criar o ambiente
+
+::: {.secao-livro}
+Grus cap. 2 · *Virtual Environments*
+:::
+
+```bash
+# cria um ambiente com Python 3.6 chamado "dsfs"
+conda create -n dsfs python=3.6
+# ativa o ambiente
+source activate dsfs
+```
+
+- Com o ambiente ativado, vale instalar o **IPython**, um *shell* de Python completo:
+
+```bash
+python -m pip install ipython
+```
+
+- O Anaconda tem o seu próprio gerenciador de pacotes, o `conda`, mas o livro usa o gerenciador padrão do Python, o `pip`.
+- Por boa disciplina, Grus recomenda trabalhar sempre num ambiente virtual, e nunca na instalação “base” do Python.
+
+## E na nossa disciplina?
+
+- Não vamos instalar nada: usaremos o **Google Colab**, que roda Python 3 no navegador, já com as principais bibliotecas de ciência de dados.
+- Cada notebook do Colab roda numa máquina separada, então funciona, na prática, como um ambiente isolado.
+- Quando quiser instalar o Python no seu computador, siga as instruções do livro e a página [Ambiente](../../ambiente.qmd) do site.
+
+# Notebooks no Colab
+
+## O notebook
+
+- Um **notebook** mistura células de texto e células de código, que executamos uma a uma.
+- Para executar uma célula de código, use **Shift+Enter**. O resultado da última linha aparece logo abaixo da célula.
+- Para guardar as suas alterações, use **Arquivo → Salvar uma cópia no Drive**.
+- Todo laboratório tem um notebook pronto, aberto pelo botão **Abrir no Colab** da página da aula.
 
 ## Python como calculadora
 
-*Em construção.*
+```python
+2 + 3          # 5
+10 / 4         # 2.5
+2 ** 10        # potência: 2 elevado a 10 = 1024
+```
 
-## O Zen do Python
+Uma **variável** guarda um valor com um nome, para usarmos depois:
 
-*Em construção.*
+```python
+salario = 3500
+meses = 12
+salario * meses                              # 42000
+print("Salário anual:", salario * meses)     # mostra o resultado na tela
+```
 
-## Indentação
+# Indentação
 
-*Em construção.*
+::: {.secao-livro}
+Grus cap. 2 · *Whitespace Formatting*
+:::
+
+## Blocos pela indentação
+
+::: {.secao-livro}
+Grus cap. 2 · *Whitespace Formatting*
+:::
+
+Muitas linguagens usam chaves para delimitar os blocos de código. O Python usa a **indentação**:
+
+```python
+# O sinal # marca o início de um comentário. O Python ignora
+# os comentários, mas eles ajudam quem lê o código.
+for i in [1, 2, 3, 4, 5]:
+    print(i)                    # primeira linha do bloco "for i"
+    for j in [1, 2, 3, 4, 5]:
+        print(j)                # primeira linha do bloco "for j"
+        print(i + j)            # última linha do bloco "for j"
+    print(i)                    # última linha do bloco "for i"
+print("done looping")
+```
+
+Isso deixa o código Python muito legível, mas também exige muito cuidado com a formatação.
+
+## Espaços, nunca tabulações
+
+::: {.secao-livro}
+Grus cap. 2 · *Whitespace Formatting*
+:::
+
+- Os programadores costumam discutir se a indentação deve usar tabulações ou espaços. Em muitas linguagens isso não importa tanto.
+- O Python, porém, considera tabulações e espaços indentações diferentes e **não consegue executar o código** se os dois forem misturados.
+- Ao escrever Python, use sempre espaços, nunca tabulações. Os editores podem ser configurados para que a tecla Tab insira espaços (o Colab já faz isso).
+
+## Dentro de parênteses e colchetes
+
+::: {.secao-livro}
+Grus cap. 2 · *Whitespace Formatting*
+:::
+
+Os espaços em branco são ignorados dentro de parênteses e colchetes, o que ajuda em contas longas:
+
+```python
+long_winded_computation = (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 + 11 + 12 +
+                           13 + 14 + 15 + 16 + 17 + 18 + 19 + 20)
+```
+
+e deixa o código mais fácil de ler:
+
+```python
+list_of_lists = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+
+easier_to_read_list_of_lists = [[1, 2, 3],
+                                [4, 5, 6],
+                                [7, 8, 9]]
+```
+
+## A barra invertida e o *shell*
+
+::: {.secao-livro}
+Grus cap. 2 · *Whitespace Formatting*
+:::
+
+Também dá para usar uma barra invertida para indicar que o comando continua na linha seguinte, embora o livro quase nunca faça isso:
+
+```python
+two_plus_three = 2 + \
+                 3
+```
+
+Uma consequência da formatação por espaços é que pode ser difícil copiar e colar código no *shell* do Python. Se colarmos um laço com uma linha em branco no meio do bloco, o interpretador reclama:
+
+```
+IndentationError: expected an indented block
+```
+
+porque entende a linha em branco como o fim do bloco do `for`. O IPython tem a função mágica `%paste`, que cola corretamente o que estiver na área de transferência, com espaços e tudo.
 
 ## Mão na massa
 
