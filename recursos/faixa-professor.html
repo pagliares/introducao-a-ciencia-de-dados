@@ -1,17 +1,50 @@
-<!-- Faixa compacta de identificação da disciplina, numa linha só, logo abaixo
-     do menu. Aparece em todas as páginas do site menos na página inicial, que
-     já tem a capa completa (regra em recursos/site.css). Não entra nos slides.
-     O Quarto põe este trecho dentro do conteúdo; o script logo abaixo o leva
-     para fora, encostado no menu, para ocupar a largura toda sem esconder o
-     sumário "Nesta página" da margem direita. -->
-<div class="faixa-professor" role="note" aria-label="Disciplina e professor">
+<!-- Faixa compacta do professor, numa linha só, logo abaixo do menu, em todas
+     as páginas do site menos na inicial, que já tem a capa completa. Não entra
+     nos slides. Incluída pelo _quarto.yml (include-before-body).
+     Os estilos ficam aqui mesmo, e não em site.css, para chegarem sempre junto
+     com a faixa: um site.css antigo guardado no cache do navegador deixava a
+     faixa sem fundo e sem a foto. -->
+<style>
+  .faixa-professor {
+    background-color: #0a1830;
+    background-image: linear-gradient(90deg,
+      #0a1830 0%, #0a1830 25%, #0b1b34 40%, #0c1e3b 50%,
+      #0f2343 60%, #102749 70%, #11274a 82%, #102546 100%);
+    border-bottom: 1px solid rgba(79, 209, 197, 0.35);
+    color: #8fe0d6; font-size: 0.92rem; line-height: 1.3;
+  }
+  body:has(#title-block-header .quarto-title-banner) .faixa-professor { display: none; }
+  .faixa-professor-conteudo {
+    display: flex; align-items: center; gap: 0.7rem;
+    padding: 0.4rem 1.75rem; /* alinha com o nome do site no menu */
+    white-space: nowrap; overflow: hidden;
+  }
+  .faixa-professor a { color: inherit; text-decoration: none; }
+  .faixa-professor a:hover, .faixa-professor a:focus-visible { color: #ffffff; text-decoration: underline; }
+  .faixa-professor a.faixa-professor-foto { flex: 0 0 auto; display: block; line-height: 0; text-decoration: none; }
+  .faixa-professor-foto img {
+    width: 32px; height: 32px; max-width: none; border-radius: 50%;
+    object-fit: cover; background: #ffffff;
+    box-shadow: 0 0 0 2px rgba(79, 209, 197, 0.55);
+  }
+  .faixa-professor-dados { overflow: hidden; text-overflow: ellipsis; }
+  .faixa-professor-dados a { color: #ffffff; font-weight: 600; }
+  .faixa-professor .faixa-sep { color: #6f86a8; }
+  @media (max-width: 575.98px) {
+    .faixa-professor { font-size: 0.86rem; }
+    .faixa-professor-conteudo { padding: 0.4rem 0.9rem; gap: 0.6rem; }
+    .faixa-instituicao { display: none; } /* sem cortar o semestre no celular */
+  }
+</style>
+<div class="faixa-professor" role="note" aria-label="Professor da disciplina">
   <div class="faixa-professor-conteudo">
-    <a class="faixa-professor-foto" href="/professor.qmd" aria-label="Página do professor"></a>
-    <a class="faixa-professor-disciplina" href="/index.qmd">Introdução à Ciência de Dados</a>
+    <a class="faixa-professor-foto" href="/professor.qmd" aria-label="Página do professor"><img src="/recursos/capa/professor-mini.jpg" alt="" width="32" height="32"></a>
     <span class="faixa-professor-dados"><a href="/professor.qmd">Prof. Rodrigo Pagliares</a><span class="faixa-instituicao"><span class="faixa-sep"> · </span>ICSA/UNIFAL-MG</span><span class="faixa-sep"> · </span>2027/01</span>
   </div>
 </div>
 <script>
+  // O Quarto põe a faixa dentro do conteúdo; aqui ela vai para logo abaixo do
+  // menu, para ocupar a largura toda sem recolher o sumário "Nesta página".
   (function () {
     var faixa = document.currentScript.previousElementSibling;
     var menu = document.getElementById("quarto-header");
