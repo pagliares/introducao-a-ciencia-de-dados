@@ -61,6 +61,7 @@ Este documento cruza cada tópico da ementa com os capítulos da bibliografia b�
 | Livro | Onde | Observação |
 |---|---|---|
 | O'Neil & Schutt ⚠️ | Caps. 4 a 13 (spam, finanças, recomendação, fraude, redes sociais, jornalismo de dados, causalidade, epidemiologia, competições de dados) | A melhor fonte para este tópico. Cada aula pode trabalhar um contexto. |
+| Grus ✅ | Cap. 3 *Visualizing Data* | Base da primeira parte dos slides da aula 26 (gráficos de barras, de linhas e de dispersão, eixos que enganam), na ordem do livro, com as figuras 3-1 a 3-9 e o código do livro. |
 | Grus ⚠️ | Caps. 21 *Processamento de linguagem natural*, 22 *Análise de redes*, 23 *Sistemas de recomendação* | Usar só as introduções, como exemplos de aplicação. |
 | Zumel & Mount ⚠️ | Exemplos ao longo dos caps. 1 a 3 (crédito, seguro, evasão de clientes) | Exemplos de negócio. |
 | VanderPlas ⚠️ | Parte V, cap. 38 *O que é aprendizado de máquina?* e exemplos dos caps. 39 a 50 | Bom para mostrar aplicações de aprendizado de máquina sem entrar na técnica. |
@@ -82,7 +83,7 @@ Este documento cruza cada tópico da ementa com os capítulos da bibliografia b�
 | Livro | Capítulos mais úteis para a ementa | Uso sugerido |
 |---|---|---|
 | **Zumel & Mount (2014)** ⚠️ | Parte 1, cap. 1 *The data science process*; Parte 3, caps. 10 e 11 | Papéis, etapas do projeto, comunicação de resultados. Caps. 2 a 9 são técnicos em R (fora da ementa). |
-| **Grus, 2. ed.** ⚠️ | Cap. 1 *Introdução*; cap. 26 *Ética de dados*; cap. 27 *Vá em frente…* | Abertura da disciplina e fechamento ético. Cap. 2 *Curso relâmpago de Python* serve de nivelamento opcional. Caps. 3 a 25 são técnicos. |
+| **Grus, 2. ed.** ⚠️ | Cap. 1 *Introdução*; cap. 26 *Ética de dados*; cap. 27 *Vá em frente…* | Abertura da disciplina e fechamento ético. Cap. 2 *Curso relâmpago de Python* é a base dos laboratórios de Python. Cap. 3 *Visualizando dados* é a base da aula 26. Caps. 4 a 25 são técnicos. |
 | **VanderPlas (2025)** ⚠️ | Prefácio *O que é ciência de dados?*; Parte I (Jupyter, caps. 1 a 3); cap. 38 | Apresentar o ambiente de trabalho (Jupyter) e o que é aprendizado de máquina, em nível conceitual. NumPy, Pandas, Matplotlib e aprendizado de máquina (caps. 4 a 50) ficam para disciplinas seguintes. |
 | **O'Neil & Schutt (2014)** ⚠️ | Caps. 1, 2, 15, 16 e os estudos de caso dos caps. 4 a 14 | **A fonte mais alinhada à ementa.** Base para evolução, atuação, formação, contextos e mercado. |
 | **Wickham et al., R4DS 2. ed. (2023)** ⚠️ | *Introdução* (ciclo da ciência de dados) | A figura do ciclo. O restante é técnico em R. |

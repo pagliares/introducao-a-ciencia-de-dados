@@ -134,13 +134,13 @@ Grus cap. 1 · *Data Scientists You May Know*
 
 Como cientista de dados, você sabe que também pode ser bom conhecer usuários com **interesses parecidos**. (Esse é um bom exemplo do aspecto de "conhecimento do domínio" da ciência de dados.) Depois de perguntar por aí, você consegue esses dados, como uma lista de pares `(user_id, interest)`.
 
-## Os dados de interesses
+## Os dados de interesses {.codigo-compacto}
 
 ::: {.secao-livro}
 Grus cap. 1 · *Data Scientists You May Know*
 :::
 
-```{.python .codigo-compacto}
+```python
 interests = [
     (0, "Hadoop"), (0, "Big Data"), (0, "HBase"), (0, "Scala"),
     (0, "Spark"), (0, "Storm"), (0, "Cassandra"),

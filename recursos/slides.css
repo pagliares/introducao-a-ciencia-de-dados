@@ -140,5 +140,8 @@ html.print-pdf .reveal .slides section.level1 { padding-left: 11% !important; bo
 .reveal .slides section img.figura-livro.figura-larga { display: block; margin: 0 auto; max-height: 420px; max-width: 100%; }
 .reveal .legenda-figura.legenda-abaixo p { font-size: 17px !important; margin: 0.15em 0; }
 
-/* Bloco de código longo que precisa caber num slide (ex.: aula 18, lista interests). */
-.reveal div.codigo-compacto pre code, .reveal pre.codigo-compacto code { font-size: 0.78em; line-height: 1.3; }
+/* Slide com código longo do livro ao lado de uma figura ou com muitas linhas
+   (ex.: aula 26, Grus cap. 3). Uso: ## Título {.codigo-compacto} */
+.reveal .slides section.codigo-compacto pre { margin: 0.3em 0; }
+.reveal .slides section.codigo-compacto pre code { font-size: 0.8em; line-height: 1.3; }
+.reveal .slides section.codigo-compacto p { margin: 0.3em 0; }
