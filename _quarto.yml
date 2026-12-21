@@ -60,3 +60,6 @@ format:
     toc: true
     toc-title: "Nesta página"
     css: recursos/site.css
+    # Faixa compacta com foto, disciplina e professor, abaixo do menu, em
+    # todas as páginas menos a inicial. Só no formato html: slides não têm.
+    include-before-body: recursos/faixa-professor.html
