@@ -325,3 +325,11 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Os livros foram sorteados da lista de leituras do professor, entre os de 2026 que têm nota e ainda não estavam na página. Os sem nota ficaram fora do sorteio, porque podem ainda não ter sido lidos.
 - *Macabéa: Flor de Mulungu* também foi sorteado, mas não tem capa no Open Library. *Devoradores de estrelas*, o seguinte no sorteio, entrou no lugar.
 - As capas continuam vindo do Open Library. As de *Viagem ao fim da noite* e *A ilha de coral* são de edições em inglês, porque o Open Library não tem capa das edições em português.
+
+## 2026-12-21 · Foto do professor no rodapé, no lugar da faixa do topo
+
+**Decidido.** A faixa do professor abaixo do menu sai. A foto em círculo vai para o rodapé de todas as páginas, à esquerda da identificação, que fica em duas linhas: "Introdução à Ciência de Dados" e "Prof. Rodrigo Martins Pagliares · ICSA/UNIFAL-MG · 2027/01". O nome do professor leva à página "Professor".
+
+- Assim o conteúdo de Cronograma, aulas e Exercícios começa logo abaixo do menu, e a identificação fica onde o aluno espera achar autoria e instituição.
+- Tamanho, forma e arranjo do rodapé vão no atributo `style` do próprio `_quarto.yml`, para não depender de um `site.css` antigo no cache do navegador.
+- Sai o arquivo `recursos/faixa-professor.html`. A foto `recursos/capa/professor-mini.jpg` continua, agora no rodapé. A mesma mudança foi feita no site de Visualização de Dados.
