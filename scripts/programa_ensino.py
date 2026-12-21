@@ -113,9 +113,9 @@ UNIDADES = [
         "tema": "-NOÇÕES DE ATUAÇÃO DO PROFISSIONAL (AULAS 6 A 10)",
         "conteudo": [
             "O perfil do cientista de dados: estatística, programação, conhecimento de domínio e comunicação",
-            "O processo de ciência de dados: da pergunta ao produto de dados (coleta, limpeza, exploração, modelo e comunicação)",
-            "Pensamento estatístico sem fórmulas: população e amostra, incerteza e modelos",
+            "Pensamento estatístico na era do Big Data: inferência, população e amostra, vieses e modelos",
             "Análise exploratória como atitude: olhar os dados antes de modelar",
+            "O processo de ciência de dados: da pergunta ao produto de dados (coleta, limpeza, exploração, modelo e comunicação)",
             "Algoritmos e modelos em linguagem simples: regressão linear, k-vizinhos mais próximos e k-médias",
         ],
         "objetivos": [
@@ -129,7 +129,7 @@ UNIDADES = [
         "titulo": "UNIDADE IV",
         "tema": "-ASPECTOS DA FORMAÇÃO PROFISSIONAL (AULAS 11 A 20)",
         "conteudo": [
-            "Laboratórios de Python no Google Colab: notebooks, variáveis, módulos, funções e textos",
+            "Laboratórios de Python no Google Colab: notebooks, variáveis, módulos, funções, textos e exceções",
             "Python: listas, tuplas, dicionários, contagens e conjuntos",
             "Python: decisões, repetições, ordenação, compreensões de lista e aleatoriedade",
             "Estudo de caso DataSciencester: conectores-chave, recomendação de amigos, salários e tópicos de interesse",
