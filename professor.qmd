@@ -59,6 +59,10 @@ Gosto de literatura clássica e de música. Toco e gravo covers acústicos, que 
 | ![](https://covers.openlibrary.org/b/id/14566809-M.jpg){.capa-livro fig-alt="Capa de A terceira margem do rio, de João Guimarães Rosa." loading="lazy"} | *A terceira margem do rio* | João Guimarães Rosa | 1962 |
 | ![](https://covers.openlibrary.org/b/id/5404762-M.jpg){.capa-livro fig-alt="Capa de O pagador de promessas, de Dias Gomes." loading="lazy"} | *O pagador de promessas* | Dias Gomes | 1960 |
 | ![](https://covers.openlibrary.org/b/id/15621609-M.jpg){.capa-livro fig-alt="Capa de Agosto, de Rubem Fonseca." loading="lazy"} | *Agosto* | Rubem Fonseca | 1990 |
+| ![](https://covers.openlibrary.org/b/id/598507-M.jpg){.capa-livro fig-alt="Capa de Viagem ao fim da noite, de Louis-Ferdinand Céline." loading="lazy"} | *Viagem ao fim da noite* | Louis-Ferdinand Céline | 1932 |
+| ![](https://covers.openlibrary.org/b/id/102174-M.jpg){.capa-livro fig-alt="Capa de A ilha de coral, de R. M. Ballantyne." loading="lazy"} | *A ilha de coral* | R. M. Ballantyne | 1857 |
+| ![](https://covers.openlibrary.org/b/id/9372907-M.jpg){.capa-livro fig-alt="Capa de Eram os deuses astronautas?, de Erich von Däniken." loading="lazy"} | *Eram os deuses astronautas?* | Erich von Däniken | 1968 |
+| ![](https://covers.openlibrary.org/b/id/15133841-M.jpg){.capa-livro fig-alt="Capa de Devoradores de estrelas, de Andy Weir." loading="lazy"} | *Devoradores de estrelas* | Andy Weir | 2021 |
 
 : {.tabela-livros tbl-colwidths="[14,40,32,14]"}
 

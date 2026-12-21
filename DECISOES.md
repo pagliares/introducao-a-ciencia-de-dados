@@ -316,3 +316,11 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - No celular, a disciplina e o professor ficam em duas linhas curtas ao lado da foto, sem "ICSA/UNIFAL-MG".
 - Os slides não têm a faixa: a identificação já está na capa de cada deck.
 - Arquivos: `recursos/faixa-professor.html` (incluído pelo `_quarto.yml`), estilos no fim de `recursos/site.css` e a foto `recursos/capa/professor-mini.jpg`, recortada de `professor.png`.
+
+## 2026-12-21 · Mais quatro livros na página "Professor"
+
+**Decidido.** A tabela de livros lidos em 2026 passa de seis para dez, com *Viagem ao fim da noite*, *A ilha de coral*, *Eram os deuses astronautas?* e *Devoradores de estrelas*, nos sites das duas disciplinas.
+
+- Os livros foram sorteados da lista de leituras do professor, entre os de 2026 que têm nota e ainda não estavam na página. Os sem nota ficaram fora do sorteio, porque podem ainda não ter sido lidos.
+- *Macabéa: Flor de Mulungu* também foi sorteado, mas não tem capa no Open Library. *Devoradores de estrelas*, o seguinte no sorteio, entrou no lugar.
+- As capas continuam vindo do Open Library. As de *Viagem ao fim da noite* e *A ilha de coral* são de edições em inglês, porque o Open Library não tem capa das edições em português.
