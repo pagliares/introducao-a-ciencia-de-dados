@@ -26,6 +26,9 @@ Sou professor da UNIFAL-MG desde 2010. Trabalho com Engenharia de Software e de 
 - **Segurança e privacidade de sistemas**: como evitar acidentes (*safety*), ataques (*security*) e vazamento de dados pessoais em sistemas que usam dados e IA, com a abordagem STAMP/STPA e a Lei Geral de Proteção de Dados (LGPD).
 - **Inteligência Artificial na Engenharia de Software**: como assistentes de IA mudam a forma de projetar, programar e testar software.
 - **Simulação e modelagem de processos**.
+- **Mobilidade urbana e gestão do tráfego aéreo urbano**: como organizar com segurança o espaço aéreo das cidades quando carros voadores elétricos de pouso e decolagem vertical (eVTOLs) começarem a circular ao lado do trânsito de superfície.
+
+![Varginha à noite, sob um céu inspirado na *Noite Estrelada*, de Van Gogh, com um carro voador (eVTOL) sobre a avenida.](imagens/caixa-dagua-noite.jpg){fig-alt="A caixa d'água de Varginha, em forma de disco voador, à noite, com um anel de luzes turquesa na borda do disco. À esquerda, um prédio de vidro com antena e janelas acesas em amarelo; à direita, prédios com janelas acesas e um muro branco e azul. Um carro voador cinza-azulado, com quatro hélices em anéis, sobrevoa a avenida. O céu é feito de espirais de pinceladas azuis, com uma lua crescente, estrelas com halos amarelos e grupos de pontos coloridos ligados por linhas, como uma constelação. A cena remete à Ciência de Dados Aplicada à Mobilidade Inteligente e aos Sistemas de Transporte." width="100%"}
 
 ## Disciplinas
 

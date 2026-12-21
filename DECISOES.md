@@ -305,3 +305,4 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Os dados vêm do plano de trabalho do professor. Ficam de fora o processo de remoção do ICEx para o ICSA, os motivos pessoais, os cargos de gestão, a sala e o horário de atendimento (ainda não definidos) e as orientações de TCC.
 - As capas são carregadas do Open Library pelo navegador e não ficam no repositório, que é público.
 - As duas páginas devem ser mantidas iguais, exceto pela ordem das disciplinas.
+- Ajuste (mesmo dia): nova linha de pesquisa, mobilidade urbana e gestão do tráfego aéreo urbano com eVTOLs, ilustrada pela imagem da caixa d'água de Varginha à noite com o carro voador (`imagens/caixa-dagua-noite.jpg`, gerada no repositório de Visualização de Dados por `scripts/gerar_foto_noturna_caixa_dagua.py`).
