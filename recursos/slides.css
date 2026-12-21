@@ -124,6 +124,3 @@ html.print-pdf .reveal .slides section.level1 { padding-left: 11% !important; bo
 /* Figura larga, com a legenda abaixo (ex.: aula 9, figura 2-2). */
 .reveal .slides section img.figura-livro.figura-larga { display: block; margin: 0 auto; max-height: 420px; max-width: 100%; }
 .reveal .legenda-figura.legenda-abaixo p { font-size: 17px !important; margin: 0.15em 0; }
-
-/* Capa em foto 3D, com fundo transparente (ex.: Grus, Data science do zero): sem a sombra retangular. */
-.reveal img.capa-livro.capa-3d { box-shadow: none; border-radius: 0; }
