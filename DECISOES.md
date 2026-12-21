@@ -295,3 +295,4 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - As saídas de código aparecem como no livro. No Colab, a ordem das chaves dos dicionários e das palavras empatadas pode sair diferente, com os mesmos valores.
 - Cada slide traz no canto o capítulo e o nome original da seção, e o roteiro mostra a capa de *Data science do zero*, como nos laboratórios de Python.
 - O slide com a lista `interests` usa a classe `.codigo-compacto`, a mesma da aula 26.
+- Os notebooks das aulas 15 e 18 trazem o mesmo código dos slides, na mesma ordem, com uma célula para mostrar cada resultado. O notebook da aula 18 começa recriando os usuários e as amizades da aula 15.
