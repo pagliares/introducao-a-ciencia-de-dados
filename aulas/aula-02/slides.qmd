@@ -18,10 +18,21 @@ format:
 
 ## Roteiro da aula
 
+:::: {.columns}
+::: {.column width="74%"}
 - A ascensão dos dados [Grus cap. 1]{.secao-inline}
 - O que é ciência de dados? [Grus cap. 1]{.secao-inline}
 - Exemplos: OkCupid, Facebook, Target e campanhas eleitorais
 - Atividade: dados no dia a dia [O'Neil e Schutt cap. 1]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero, segunda edição, de Joel Grus, publicado pela Alta Books"}
+
+::: {.credito-capa}
+Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 1
+:::
+:::
+::::
 
 ## {.center}
 
