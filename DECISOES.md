@@ -306,3 +306,13 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - As capas são carregadas do Open Library pelo navegador e não ficam no repositório, que é público.
 - As duas páginas devem ser mantidas iguais, exceto pela ordem das disciplinas.
 - Ajuste (mesmo dia): nova linha de pesquisa, mobilidade urbana e gestão do tráfego aéreo urbano com eVTOLs, ilustrada pela imagem da caixa d'água de Varginha à noite com o carro voador (`imagens/caixa-dagua-noite.jpg`, gerada no repositório de Visualização de Dados por `scripts/gerar_foto_noturna_caixa_dagua.py`).
+
+## 2026-12-21 · Faixa do professor nas páginas internas
+
+**Decidido.** A capa completa (foto e dados do curso) fica só na página inicial. Todas as outras páginas do site ganham, logo abaixo do menu, uma faixa compacta de uma linha no mesmo azul-noite: foto pequena do professor, "Introdução à Ciência de Dados" e "Prof. Rodrigo Pagliares · ICSA/UNIFAL-MG · 2027/01".
+
+- Replicar a capa inteira empurraria o conteúdo das páginas mais usadas (Cronograma, aulas, Exercícios) para baixo e ocuparia quase toda a tela do celular.
+- O nome da disciplina leva à página inicial; a foto e o nome do professor levam à página "Professor".
+- No celular, a disciplina e o professor ficam em duas linhas curtas ao lado da foto, sem "ICSA/UNIFAL-MG".
+- Os slides não têm a faixa: a identificação já está na capa de cada deck.
+- Arquivos: `recursos/faixa-professor.html` (incluído pelo `_quarto.yml`), estilos no fim de `recursos/site.css` e a foto `recursos/capa/professor-mini.jpg`, recortada de `professor.png`.

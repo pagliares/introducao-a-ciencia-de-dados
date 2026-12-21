@@ -1,0 +1,20 @@
+<!-- Faixa compacta de identificação da disciplina, numa linha só, logo abaixo
+     do menu. Aparece em todas as páginas do site menos na página inicial, que
+     já tem a capa completa (regra em recursos/site.css). Não entra nos slides.
+     O Quarto põe este trecho dentro do conteúdo; o script logo abaixo o leva
+     para fora, encostado no menu, para ocupar a largura toda sem esconder o
+     sumário "Nesta página" da margem direita. -->
+<div class="faixa-professor" role="note" aria-label="Disciplina e professor">
+  <div class="faixa-professor-conteudo">
+    <a class="faixa-professor-foto" href="/professor.qmd" aria-label="Página do professor"></a>
+    <a class="faixa-professor-disciplina" href="/index.qmd">Introdução à Ciência de Dados</a>
+    <span class="faixa-professor-dados"><a href="/professor.qmd">Prof. Rodrigo Pagliares</a><span class="faixa-instituicao"><span class="faixa-sep"> · </span>ICSA/UNIFAL-MG</span><span class="faixa-sep"> · </span>2027/01</span>
+  </div>
+</div>
+<script>
+  (function () {
+    var faixa = document.currentScript.previousElementSibling;
+    var menu = document.getElementById("quarto-header");
+    if (faixa && menu) menu.after(faixa);
+  })();
+</script>
