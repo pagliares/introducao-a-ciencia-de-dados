@@ -135,3 +135,23 @@ img.capa-livro {
   .navbar-expand-lg .navbar-nav .nav-link { padding-left: 0.45rem; padding-right: 0.45rem; }
 }
 
+
+/* ===== Página "Referências" =====
+   Cada livro das bibliografias tem a capa à esquerda e a referência à
+   direita, também no celular. */
+.livro { display: flex; align-items: center; gap: 1.1rem; margin: 0 0 1.2rem; }
+.livro p { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.livro > p:has(> img.capa-livro),
+.livro > .quarto-figure { flex: 0 0 84px; margin: 0; }
+.livro img.capa-livro {
+  width: 84px;
+  font-size: 0.7rem; line-height: 1.2; /* texto alternativo, se a capa não carregar */
+}
+@media (max-width: 575.98px) {
+  .livro { gap: 0.9rem; align-items: flex-start; }
+  .livro > p:has(> img.capa-livro),
+  .livro > .quarto-figure { flex-basis: 68px; }
+  .livro img.capa-livro { width: 68px; }
+}
+/* Endereços longos quebram linha em vez de alargar a página no celular. */
+a.uri { overflow-wrap: anywhere; }

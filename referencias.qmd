@@ -4,17 +4,59 @@ title: "Referências"
 
 ## Básicas
 
-- ZUMEL, Nina; MOUNT, John. *Practical data science with R*. Shelter Island: Manning Publications, 2014.
-- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. E-book. ISBN 9788550816463. Disponível em: <https://integrada.minhabiblioteca.com.br/books/9788550816463>. Acesso em: 28 nov. 2025.
-- VANDERPLAS, Jake. *Guia do Python para data science: ferramentas essenciais para trabalhar com dados*. 1. ed. Rio de Janeiro: Alta Books, 2025. E-book. ISBN 9788550821795. Disponível em: <https://app.minhabiblioteca.com.br/books/9788550821795>. Acesso em: 28 nov. 2025.
+::: {.livro}
+![](https://learning.oreilly.com/covers/urn:orm:book:9781617291562/400w/){.capa-livro width="84" fig-alt="Capa do livro Practical data science with R, de Nina Zumel e John Mount." loading="lazy"}
+
+ZUMEL, Nina; MOUNT, John. *Practical data science with R*. Shelter Island: Manning Publications, 2014.
+:::
+
+::: {.livro}
+![](recursos/livros/data-science-do-zero.jpg){.capa-livro width="84" fig-alt="Capa do livro Data science do zero, segunda edição, de Joel Grus." loading="lazy"}
+
+GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. E-book. ISBN 9788550816463. Disponível em: <https://integrada.minhabiblioteca.com.br/books/9788550816463>. Acesso em: 28 nov. 2025.
+:::
+
+::: {.livro}
+![](https://books.google.com/books/content?id=Mg9bEQAAQBAJ&printsec=frontcover&img=1&zoom=1&fife=w360&f=.jpg){.capa-livro width="84" fig-alt="Capa do livro Guia do Python para data science, de Jake VanderPlas." loading="lazy"}
+
+VANDERPLAS, Jake. *Guia do Python para data science: ferramentas essenciais para trabalhar com dados*. 1. ed. Rio de Janeiro: Alta Books, 2025. E-book. ISBN 9788550821795. Disponível em: <https://app.minhabiblioteca.com.br/books/9788550821795>. Acesso em: 28 nov. 2025.
+:::
+
 
 ## Complementares
 
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014.
-- WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. *R for Data Science: import, tidy, transform, visualize, and model data*. 2. ed. Sebastopol: O'Reilly Media, 2023.
-- ROCH, Sébastien. *Mathematical methods in data science: bridging theory and applications with Python*. Cambridge: Cambridge University Press, 2025. 582 p. (Cambridge Mathematical Textbooks).
-- PERKOVIC, Ljubomir. *Introdução à computação usando Python: um foco no desenvolvimento de aplicações*. Rio de Janeiro: LTC, 2016. E-book. ISBN 9788521630937. Disponível em: <https://integrada.minhabiblioteca.com.br/books/9788521630937>. Acesso em: 28 nov. 2025.
-- BRAUN, John. *A first course in statistical programming with R*. Cambridge; New York: Cambridge University Press, c2007. ISBN 9780521694247.
+::: {.livro}
+![](recursos/livros/doing-data-science.jpg){.capa-livro width="84" fig-alt="Capa do livro Doing data science, de Cathy O'Neil e Rachel Schutt." loading="lazy"}
+
+O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014.
+:::
+
+::: {.livro}
+![](https://learning.oreilly.com/library/cover/9781492097396/400w/){.capa-livro width="84" fig-alt="Capa do livro R for Data Science, segunda edição, de Hadley Wickham, Mine Çetinkaya-Rundel e Garrett Grolemund." loading="lazy"}
+
+WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. *R for Data Science: import, tidy, transform, visualize, and model data*. 2. ed. Sebastopol: O'Reilly Media, 2023.
+:::
+
+::: {.livro}
+![](https://books.google.com/books/content?id=rwcZ0QEACAAJ&printsec=frontcover&img=1&zoom=1&fife=w360&f=.jpg){.capa-livro width="84" fig-alt="Capa do livro Mathematical methods in data science, de Sébastien Roch." loading="lazy"}
+
+ROCH, Sébastien. *Mathematical methods in data science: bridging theory and applications with Python*. Cambridge: Cambridge University Press, 2025. 582 p. (Cambridge Mathematical Textbooks).
+:::
+
+::: {.livro}
+![](https://covers.openlibrary.org/b/id/13793859-M.jpg){.capa-livro width="84" fig-alt="Capa do livro Introdução à computação usando Python, de Ljubomir Perkovic." loading="lazy"}
+
+PERKOVIC, Ljubomir. *Introdução à computação usando Python: um foco no desenvolvimento de aplicações*. Rio de Janeiro: LTC, 2016. E-book. ISBN 9788521630937. Disponível em: <https://integrada.minhabiblioteca.com.br/books/9788521630937>. Acesso em: 28 nov. 2025.
+:::
+
+::: {.livro}
+![](https://books.google.com/books/content?id=X7jfngEACAAJ&printsec=frontcover&img=1&zoom=1&fife=w360&f=.jpg){.capa-livro width="84" fig-alt="Capa do livro A first course in statistical programming with R, de John Braun." loading="lazy"}
+
+BRAUN, John. *A first course in statistical programming with R*. Cambridge; New York: Cambridge University Press, c2007. ISBN 9780521694247.
+:::
+
+
+Capas: Google Livros, Open Library e O'Reilly.
 
 ## Mercado de trabalho no Brasil
 

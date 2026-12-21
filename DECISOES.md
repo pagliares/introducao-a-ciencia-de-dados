@@ -333,3 +333,11 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Assim o conteúdo de Cronograma, aulas e Exercícios começa logo abaixo do menu, e a identificação fica onde o aluno espera achar autoria e instituição.
 - Tamanho, forma e arranjo do rodapé vão no atributo `style` do próprio `_quarto.yml`, para não depender de um `site.css` antigo no cache do navegador.
 - Sai o arquivo `recursos/faixa-professor.html`. A foto `recursos/capa/professor-mini.jpg` continua, agora no rodapé. A mesma mudança foi feita no site de Visualização de Dados.
+
+## 2026-12-21 · Capas dos livros na página de referências
+
+**Decidido.** Na página "Referências", cada livro das bibliografias básica e complementar aparece com a miniatura da capa à esquerda e a referência completa à direita.
+
+- Entram os oito livros, e não só os mais usados, para as duas listas ficarem uniformes.
+- As capas de *Data science do zero* e *Doing data science* são as que já estavam em `recursos/livros/`. As outras seis são carregadas pelo navegador (Google Livros, O'Reilly e Open Library) e não ficam no repositório, que é público, como na página "Professor".
+- A capa de *A first course in statistical programming with R* é a da edição em capa dura de 2007, e a de *Introdução à computação usando Python* é a da edição impressa da LTC, porque os ISBNs da bibliografia não têm capa nesses serviços.
