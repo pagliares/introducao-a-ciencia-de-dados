@@ -8,8 +8,6 @@ title-block-banner-color: "#ffffff"
 
 Bem-vindo ao site da disciplina. Aqui ficam o cronograma, os slides, os notebooks e os enunciados dos exercícios e do projeto final.
 
-![Prédio D do campus Varginha da UNIFAL-MG, sede do ICSA, em versão noturna com o céu inspirado na *Noite Estrelada*, de Van Gogh.](imagens/icsa-noite.jpg){fig-alt="Fachada do Prédio D do campus Varginha da UNIFAL-MG à noite, com o letreiro UNIFAL-MG na torre central e várias janelas acesas em amarelo. O céu é feito de espirais de pinceladas azuis, com uma lua crescente, estrelas com halos amarelos e grupos de pontos coloridos ligados por linhas, como uma constelação." width="100%"}
-
 ## Ementa
 
 Evolução da área de Ciência de Dados. Noções de atuação do profissional. Aspectos da formação profissional. Contextos de aplicação de Ciência de dados. Interação com mercado de Trabalho.
@@ -49,3 +47,5 @@ A disciplina se divide em seis unidades:
 | IV. Aspectos da formação profissional | 11–20 | Aspectos da formação profissional (inclui os laboratórios de Python) |
 | V. Contextos de aplicação de Ciência de Dados | 23–30 | Contextos de aplicação de Ciência de Dados |
 | VI. Interação com o mercado de trabalho e fechamento | 31–34, 36 | Interação com o mercado de trabalho |
+
+![Prédio D do campus Varginha da UNIFAL-MG, sede do ICSA, em versão noturna com o céu inspirado na *Noite Estrelada*, de Van Gogh.](imagens/icsa-noite.jpg){fig-alt="Fachada do Prédio D do campus Varginha da UNIFAL-MG à noite, com o letreiro UNIFAL-MG na torre central e várias janelas acesas em amarelo. O céu é feito de espirais de pinceladas azuis, com uma lua crescente, estrelas com halos amarelos e grupos de pontos coloridos ligados por linhas, como uma constelação." width="100%"}
