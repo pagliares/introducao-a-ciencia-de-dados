@@ -31,10 +31,10 @@ format:
   [cap. 2, *Sets*]{.secao-inline}
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero, segunda edição, de Joel Grus, publicado pela Alta Books"}
+![](../../recursos/livros/data-science-do-zero.png){.capa-livro .capa-3d fig-alt="Foto do livro Data science do zero, de Joel Grus, publicado pela Alta Books, com a ilustração de uma ave na capa"}
 
 ::: {.credito-capa}
-Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 2. Seções com os nomes do original, *Data Science from Scratch*
+Grus, *Data science do zero* (Alta Books), cap. 2. Seções com os nomes do original, *Data Science from Scratch*
 :::
 :::
 ::::
