@@ -342,3 +342,18 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Entram os oito livros, e não só os mais usados, para as duas listas ficarem uniformes.
 - As capas de *Data science do zero* e *Doing data science* são as que já estavam em `recursos/livros/`. As outras seis são carregadas pelo navegador (Google Livros, O'Reilly e Open Library) e não ficam no repositório, que é público, como na página "Professor".
 - A capa de *A first course in statistical programming with R* é a da edição em capa dura de 2007, e a de *Introdução à computação usando Python* é a da edição impressa da LTC, porque os ISBNs da bibliografia não têm capa nesses serviços.
+
+## 2026-12-21 · Cap. 15 de O'Neil e Schutt nas aulas 16, 20, 28 e 29
+
+**Decidido.** O cap. 15 de *Doing Data Science* (*The Students Speak*) é a base da aula 16, e três trechos vão para as aulas em que o tema é tratado, sem repetir conteúdo entre elas:
+
+- Aula 16 · O que dizem os estudantes: a abertura do capítulo, *Process Thinking*, *Naive No Longer* (a tarefa do *New York Times*), *Helping Hands*, *Your Mileage May Vary* (não há manual perfeito, resultados que variam, exercício de livro e contexto), *Bridging Tunnels* e *Some of Our Work* (figuras 15-1 a 15-4).
+- Aula 20 · Ética: de *Your Mileage May Vary*, a pergunta sobre para que usar os dados.
+- Aula 28 · Causalidade e saúde: de *Your Mileage May Vary*, os estudos observacionais de David Madigan.
+- Aula 29 · Competições de dados: de *Naive No Longer*, a competição no Kaggle; de *Your Mileage May Vary*, o vazamento de dados contado por Claudia Perlich.
+
+- O texto é uma síntese em português, e não a tradução integral do capítulo.
+- Ficam de fora as fórmulas do exercício citado de *The Elements of Statistical Learning* (só a crítica dos alunos entra), os detalhes técnicos dos modelos e as passagens informais sem relação com a ementa.
+- Os slides "Para conversar em sala" (aulas 16 e 20) e o desenho das duas redes da aula 16 foram criados para a disciplina, não vêm do livro. Os primeiros não trazem seção no canto.
+- As aulas 20, 28 e 29 continuam em construção: o restante virá dos caps. 16, 11, 12 e 13.
+- A leitura do capítulo inteiro continua no Estudo da semana 8.
