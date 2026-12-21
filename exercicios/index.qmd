@@ -13,6 +13,11 @@ São três exercícios individuais, de peso igual, que juntos valem **10% da not
 | [Exercício&nbsp;2](exercicio-02.qmd) | Perguntas à DataSciencester em Python | Aula&nbsp;18&nbsp;(Qui&nbsp;29/04&nbsp;·&nbsp;19h) | Semana&nbsp;10&nbsp;(03/05&nbsp;a&nbsp;09/05) | Aula&nbsp;21&nbsp;(Seg&nbsp;10/05&nbsp;·&nbsp;21h) |
 | [Exercício&nbsp;3](exercicio-03.qmd) | Respondendo perguntas sobre uma pequena tabela em Python | Aula&nbsp;19&nbsp;(Seg&nbsp;03/05&nbsp;·&nbsp;21h) | Semana&nbsp;13&nbsp;(24/05&nbsp;a&nbsp;30/05) | Aula&nbsp;26&nbsp;(Seg&nbsp;31/05&nbsp;·&nbsp;21h) |
 
+::: {.callout-tip}
+## Mapa de progresso
+Preparei um [mapa de progresso](../mapa-de-progresso.pdf){download="intro-cd-mapa-de-progresso.pdf"} com todas as atividades de casa do semestre, os três exercícios incluídos. Imprima as duas folhas, fixe-as perto de onde você estuda e marque um X em cada atividade concluída. A cada 10% do caminho, você pinta uma estrela da constelação.
+:::
+
 Os exercícios 2 e 3 são feitos no Google Colab, sem instalar nada. A entrega é feita pelo Moodle da disciplina.
 
 ::: {.callout-warning}

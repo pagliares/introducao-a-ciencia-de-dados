@@ -40,4 +40,6 @@ A semana de estudo começa na segunda, com a primeira aula, e vai até o domingo
 | 17 | 21/06 a 27/06 | 32–33 | **Trabalho:** seminário (apresentação 24/06 ou 28/06) | [Aula 32](aulas/aula-32/index.qmd#estudo-da-semana) |
 | 18 | 28/06 a 04/07 | 34–35 | **Revisão:** Prova 2 (01/07) | [Aula 34](aulas/aula-34/index.qmd#estudo-da-semana) |
 
+Todas as atividades das 18 semanas estão no [mapa de progresso](mapa-de-progresso.pdf){download="intro-cd-mapa-de-progresso.pdf"}, um PDF de duas folhas para imprimir e marcar com um X o que você já fez.
+
 As semanas 1 a 3, 5 a 9 e 16 são de estudo livre: leituras e prática de Python. Quem as cumpre chega aos trabalhos e às provas com a base pronta.
