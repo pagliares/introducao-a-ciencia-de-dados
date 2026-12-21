@@ -5,7 +5,7 @@ subtitle: "Qui 08/04/2027 · 19h · Unidade IV · Aspectos da formação profiss
 
 ## Conteúdo
 
-Módulos, funções e *strings*.
+Módulos, funções, *strings* e exceções.
 
 ## Materiais
 

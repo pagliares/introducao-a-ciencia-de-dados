@@ -11,7 +11,7 @@
 | 9 | Seg 29/03 · 21h | [O processo de ciência de dados](aulas/aula-09/index.qmd) | III. Noções de atuação do profissional | Do mundo real ao produto de dados; o papel do cientista de dados no processo; experimento mental sobre o caos; estudo de caso RealDirect | Entrega do exercício 1 |
 | 10 | Qui 01/04 · 19h | [Algoritmos e modelos, em linguagem simples](aulas/aula-10/index.qmd) | III. Noções de atuação do profissional | O que é um algoritmo; regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal | — |
 | 11 | Seg 05/04 · 21h | [Python I: primeiros passos no Colab](aulas/aula-11/index.qmd) | IV. Aspectos da formação profissional | Notebooks no Colab; Python como calculadora; o Zen do Python; indentação | — |
-| 12 | Qui 08/04 · 19h | [Python II: funções e textos](aulas/aula-12/index.qmd) | IV. Aspectos da formação profissional | Módulos, funções e *strings* | — |
+| 12 | Qui 08/04 · 19h | [Python II: funções e textos](aulas/aula-12/index.qmd) | IV. Aspectos da formação profissional | Módulos, funções, *strings* e exceções | — |
 | 13 | Seg 12/04 · 21h | [Python III: listas e tuplas](aulas/aula-13/index.qmd) | IV. Aspectos da formação profissional | Criar, acessar e fatiar listas; tuplas | — |
 | 14 | Qui 15/04 · 19h | [Python IV: dicionários e contagens](aulas/aula-14/index.qmd) | IV. Aspectos da formação profissional | Dicionários, `defaultdict`, `Counter` e conjuntos | — |
 | 15 | Seg 19/04 · 21h | [DataSciencester I: quem são os conectores?](aulas/aula-15/index.qmd) | IV. Aspectos da formação profissional | Uma empresa fictícia e suas perguntas; usuários e amizades em listas e dicionários; contar conexões | — |

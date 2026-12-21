@@ -12,34 +12,349 @@ format:
   revealjs:
     slide-number: true
     history: false
+    code-line-numbers: false
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
 
 ## Roteiro da aula
 
-- O módulo `random`
-- `zip`
-- Revisão do curso intensivo
-- Como continuar estudando Python
+:::: {.columns}
+::: {.column width="74%"}
+- O módulo `random`\
+  [cap. 2, *Randomness*]{.secao-inline}
+- `zip` e desempacotamento de argumentos\
+  [cap. 2, *zip and Argument Unpacking*]{.secao-inline}
+- Revisão do curso intensivo e o que fica para depois\
+  [cap. 2, das seções *Automated Testing and assert* a *Type Annotations*]{.secao-inline}
+- Como continuar estudando Python\
+  [cap. 2, *Welcome to DataSciencester!* e *For Further Exploration*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/data-science-from-scratch.jpg){.capa-livro fig-alt="Capa do livro Data Science from Scratch, segunda edição, de Joel Grus, com a ilustração de uma ave"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+Grus, *Data Science from Scratch*, 2. ed. (O'Reilly, 2019), cap. 2. Em português: *Data science do zero* (Alta Books)
+:::
+:::
+::::
 
-## O módulo `random`
+# O módulo random
 
-*Em construção.*
+::: {.secao-livro}
+Grus cap. 2 · *Randomness*
+:::
 
-## `zip`
+## Números aleatórios
 
-*Em construção.*
+::: {.secao-livro}
+Grus cap. 2 · *Randomness*
+:::
 
-## Revisão do curso intensivo
+Ao aprender ciência de dados, precisaremos gerar números aleatórios com frequência, o que fazemos com o módulo `random`:
 
-*Em construção.*
+```python
+import random
+random.seed(10)  # garante que teremos os mesmos resultados toda vez
 
-## Como continuar estudando Python
+four_uniform_randoms = [random.random() for _ in range(4)]
 
-*Em construção.*
+# [0.5714025946899135,       # random.random() produz números
+#  0.4288890546751146,       # distribuídos de modo uniforme entre 0 e 1.
+#  0.5780913011344704,       # É a função de random que
+#  0.20609823213950174]      # usaremos mais.
+```
+
+## Pseudoaleatórios e a semente
+
+::: {.secao-livro}
+Grus cap. 2 · *Randomness*
+:::
+
+Na verdade, o módulo `random` produz números **pseudoaleatórios** (isto é, determinísticos), a partir de um estado interno que podemos fixar com `random.seed` quando queremos resultados reproduzíveis:
+
+```python
+random.seed(10)         # fixa a semente em 10
+print(random.random())  # 0.57140259469
+random.seed(10)         # volta a semente para 10
+print(random.random())  # 0.57140259469 de novo
+```
+
+Às vezes usaremos `random.randrange`, que recebe um ou dois argumentos e devolve um elemento sorteado do `range` correspondente:
+
+```python
+random.randrange(10)    # sorteia de range(10) = [0, 1, ..., 9]
+random.randrange(3, 6)  # sorteia de range(3, 6) = [3, 4, 5]
+```
+
+## Embaralhar e sortear
+
+::: {.secao-livro}
+Grus cap. 2 · *Randomness*
+:::
+
+`random.shuffle` reordena os elementos de uma lista ao acaso:
+
+```python
+up_to_ten = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(up_to_ten)
+print(up_to_ten)
+# [7, 2, 6, 8, 9, 4, 10, 1, 3, 5]   (o seu resultado provavelmente será outro)
+```
+
+Para sortear um elemento de uma lista, use `random.choice`:
+
+```python
+my_best_friend = random.choice(["Alice", "Bob", "Charlie"])  # "Bob" p/ mim
+```
+
+## Amostras com e sem reposição
+
+::: {.secao-livro}
+Grus cap. 2 · *Randomness*
+:::
+
+Para sortear uma amostra de elementos **sem reposição** (isto é, sem repetições), use `random.sample`:
+
+```python
+lottery_numbers = range(60)
+winning_numbers = random.sample(lottery_numbers, 6)  # [16, 36, 10, 6, 25, 9]
+```
+
+Para sortear uma amostra **com reposição** (isto é, permitindo repetições), basta chamar `random.choice` várias vezes:
+
+```python
+four_with_replacement = [random.choice(range(10)) for _ in range(4)]
+print(four_with_replacement)  # [9, 4, 4, 2]
+```
+
+# zip e desempacotamento de argumentos
+
+::: {.secao-livro}
+Grus cap. 2 · *zip and Argument Unpacking*
+:::
+
+## Juntar listas com `zip`
+
+::: {.secao-livro}
+Grus cap. 2 · *zip and Argument Unpacking*
+:::
+
+Muitas vezes precisamos juntar (*zip*) dois ou mais iteráveis. A função `zip` transforma vários iteráveis num único iterável de tuplas com os elementos correspondentes:
+
+```python
+list1 = ['a', 'b', 'c']
+list2 = [1, 2, 3]
+
+# zip é preguiçoso, então é preciso fazer algo como o seguinte
+[pair for pair in zip(list1, list2)]    # é [('a', 1), ('b', 2), ('c', 3)]
+```
+
+Se as listas tiverem tamanhos diferentes, `zip` para assim que a primeira lista acaba.
+
+## “Desfazer” o `zip`
+
+::: {.secao-livro}
+Grus cap. 2 · *zip and Argument Unpacking*
+:::
+
+Também dá para “desfazer o zip” de uma lista com um truque estranho:
+
+```python
+pairs = [('a', 1), ('b', 2), ('c', 3)]
+letters, numbers = zip(*pairs)
+```
+
+O asterisco (`*`) faz o **desempacotamento de argumentos**: usa os elementos de `pairs` como argumentos individuais de `zip`. O resultado é o mesmo de chamar:
+
+```python
+letters, numbers = zip(('a', 1), ('b', 2), ('c', 3))
+```
+
+## Desempacotar argumentos em qualquer função
+
+::: {.secao-livro}
+Grus cap. 2 · *zip and Argument Unpacking*
+:::
+
+O desempacotamento de argumentos funciona com qualquer função:
+
+```python
+def add(a, b): return a + b
+
+add(1, 2)      # devolve 3
+try:
+    add([1, 2])
+except TypeError:
+    print("add expects two inputs")
+add(*[1, 2])   # devolve 3
+```
+
+Raramente isso será útil, mas, quando for, é um truque elegante.
+
+# Revisão do curso intensivo
+
+## O que vimos nos laboratórios
+
+| Aula | Laboratório | Seções do cap. 2 |
+|:-:|---|---|
+| 11 | Python I | *The Zen of Python*, *Getting Python*, *Virtual Environments*, *Whitespace Formatting* |
+| 12 | Python II | *Modules*, *Functions*, *Strings*, *Exceptions* |
+| 13 | Python III | *Lists*, *Tuples* |
+| 14 | Python IV | *Dictionaries*, *defaultdict*, *Counters*, *Sets* |
+| 17 | Python V | *Control Flow*, *Truthiness*, *Sorting*, *List Comprehensions* |
+| 19 | Python VI | *Randomness*, *zip and Argument Unpacking* |
+
+As outras seções ficam para depois. A seguir, uma amostra de cada uma.
+
+## Testes automatizados e `assert`
+
+::: {.secao-livro}
+Grus cap. 2 · *Automated Testing and assert*
+:::
+
+- Como cientistas de dados, escreveremos muito código. Como ter confiança de que ele está correto? Um jeito são os **testes automatizados**.
+- O livro usa comandos `assert`, que levantam um `AssertionError` se a condição informada não for verdadeira:
+
+```python
+def smallest_item(xs):
+    return min(xs)
+
+assert smallest_item([10, 20, 5, 40]) == 5
+assert smallest_item([1, 0, -1, 2]) == -1
+```
+
+- Grus recomenda fortemente usar `assert` à vontade no seu próprio código.
+
+## Programação orientada a objetos
+
+::: {.secao-livro}
+Grus cap. 2 · *Object-Oriented Programming*
+:::
+
+O Python permite definir **classes**, que reúnem dados e as funções que operam sobre eles. O exemplo do livro é um contador de cliques, como os usados na porta de um evento para contar quem chegou:
+
+```python
+class CountingClicker:
+    def __init__(self, count = 0):     # o construtor
+        self.count = count
+    def click(self, num_times = 1):    # clica algumas vezes
+        self.count += num_times
+    def read(self):
+        return self.count
+
+clicker = CountingClicker()
+clicker.click()
+assert clicker.read() == 1, "after one click, clicker should have count 1"
+```
+
+## Iteráveis e geradores
+
+::: {.secao-livro}
+Grus cap. 2 · *Iterables and Generators*
+:::
+
+- Uma lista de um bilhão de números ocupa muita memória. Os **geradores** podem ser percorridos com `for` como as listas, mas produzem os valores sob demanda, um de cada vez.
+- Na mesma seção está uma função que usaremos muito, `enumerate`, que transforma os valores em pares `(índice, valor)`:
+
+```python
+names = ["Alice", "Bob", "Charlie", "Debbie"]
+
+# pythônico
+for i, name in enumerate(names):
+    print(f"name {i} is {name}")
+```
+
+## Expressões regulares
+
+::: {.secao-livro}
+Grus cap. 2 · *Regular Expressions*
+:::
+
+- **Expressões regulares** são um jeito de buscar padrões em textos: muito úteis, mas bem complicadas.
+- Um alerta do livro: `re.match` verifica se o **começo** da *string* casa com a expressão, e `re.search` verifica se **qualquer parte** casa. Um dia você vai confundir os dois.
+
+```python
+import re
+not re.match("a", "cat")     # True, 'cat' não começa com 'a'
+re.search("a", "cat")        # 'cat' tem um 'a'
+```
+
+## Programação funcional, `args` e `kwargs`
+
+::: {.secao-livro}
+Grus cap. 2 · *Functional Programming* e *args and kwargs*
+:::
+
+- **Programação funcional:** Grus conta que tirou da segunda edição as funções `partial`, `map`, `reduce` e `filter`, trocando-as por compreensões de lista, laços `for` e outras construções mais pythônicas.
+- **`args` e `kwargs`:** um jeito de escrever funções que aceitam argumentos quaisquer. O livro só usa isso quando não há outra opção, porque o código fica mais correto e legível quando deixamos explícito que argumentos a função espera.
+
+## Anotações de tipo
+
+::: {.secao-livro}
+Grus cap. 2 · *Type Annotations*
+:::
+
+- O Python tem **tipagem dinâmica**: não se importa com os tipos dos objetos, se forem usados de modo válido.
+- Desde o Python 3.6, dá para anotar os tipos esperados, e o livro faz isso em todo o código depois do cap. 2:
+
+```python
+def add(a: int, b: int) -> int:
+    return a + b
+```
+
+- As anotações não mudam a execução, mas documentam o código, permitem que ferramentas como o `mypy` achem erros antes de rodá-lo, ajudam a projetar funções mais limpas e deixam o editor ajudar, por exemplo, a completar o código.
+
+## Figura 2-1
+
+::: {.secao-livro}
+Grus cap. 2 · *Type Annotations*
+:::
+
+:::: {.columns}
+::: {.column width="58%"}
+![](imagens/fig-2-1-autocompletar.png){.figura-livro fig-alt="Editor de código com a função f(xs: List[int]) -> None; ao digitar xs seguido de ponto, o editor sugere os métodos de lista append, clear, copy e count"}
+:::
+::: {.column width="42%"}
+::: {.legenda-figura}
+Figura 2-1. VSCode, mas provavelmente o seu editor faz o mesmo.
+
+Como `xs` foi anotado como uma lista de inteiros (`List[int]`), o editor já sugere os métodos de lista: `append`, `clear`, `copy`, `count`…
+:::
+:::
+::::
+
+# Como continuar estudando Python
+
+::: {.secao-livro}
+Grus cap. 2 · *Welcome to DataSciencester!* e *For Further Exploration*
+:::
+
+## Bem-vindos à DataSciencester!
+
+::: {.secao-livro}
+Grus cap. 2 · *Welcome to DataSciencester!*
+:::
+
+> Isso conclui a orientação dos novos funcionários. Ah, e também: procurem não desviar dinheiro da empresa.
+
+Com os seis laboratórios, vocês terminaram o curso relâmpago de Python da DataSciencester.
+
+## Para explorar mais
+
+::: {.secao-livro}
+Grus cap. 2 · *For Further Exploration*
+:::
+
+As sugestões de Grus:
+
+- Não faltam tutoriais de Python no mundo. O [tutorial oficial](https://docs.python.org/pt-br/3/tutorial/), que tem versão em português, é um bom ponto de partida.
+- O [tutorial oficial do IPython](https://ipython.readthedocs.io/en/stable/interactive/index.html) ajuda a começar com o IPython.
+- A [documentação do `mypy`](https://mypy.readthedocs.io/) conta mais do que você jamais quis saber sobre anotações de tipo e verificação de tipos.
+
+E a minha, para os próximos períodos:
+
+- VanderPlas, *Guia do Python para data science*, da bibliografia básica.
 
 ## Mão na massa
 

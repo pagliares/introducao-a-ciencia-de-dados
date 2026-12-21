@@ -114,7 +114,7 @@ Referências complementares:
 - Para o mercado brasileiro, que os livros não cobrem, as aulas 31 e 32 usam o *State of Data Brazil 2025-2026* (Bain & Company e Data Hackers), o relatório de mercado de trabalho da Brasscom (2026) e a lista Empregos em Alta 2026 do LinkedIn.
 - Avaliação proposta: duas provas (aulas 20 e 35) e um seminário em grupo sobre um contexto de aplicação (aulas 33 e 34). Pesos ainda não definidos.
 
-Pendente: conferir no exemplar de Grus da Minha Biblioteca as seções do cap. 2 usadas em cada laboratório (marcadas com ⚠️ no cronograma até 20/12/2026; hoje citadas no Estudo da semana das semanas 6, 7, 9 e 10).
+Resolvido em 21/12/2026: as seções do cap. 2 de Grus usadas em cada laboratório estão na entrada "Cap. 2 de Grus nos laboratórios de Python".
 
 ## 2026-12-20 · Site da disciplina
 
@@ -236,3 +236,17 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Cada slide traz no canto o capítulo e o nome original da seção do livro, e o roteiro de cada aula mostra a capa do livro, como no cap. 1.
 - As fórmulas do capítulo (reta, normal, exponencial) aparecem como no livro, com a leitura em palavras ao lado. Os trechos de código do livro, em R, aparecem só onde mostram a atitude da análise exploratória.
 - O exercício de análise exploratória e o da RealDirect aparecem como conteúdo do capítulo, sem virar atividade da semana.
+
+## 2026-12-21 · Cap. 2 de Grus nos laboratórios de Python
+
+**Decidido.** Os slides dos seis laboratórios de Python seguem o cap. 2 de *Data Science from Scratch* (*A Crash Course in Python*, 2. ed., O'Reilly, 2019) na ordem do livro, com tradução direta, os trechos de código do livro (nomes em inglês, comentários traduzidos) e sem repetir temas entre as aulas:
+
+- Aula 11 · Python I: abertura do capítulo (epígrafe de Michael Palin), “The Zen of Python”, “Getting Python”, “Virtual Environments” e “Whitespace Formatting”. Entre o ambiente e a indentação entram dois slides meus, sem seção do livro: notebooks no Colab e Python como calculadora.
+- Aula 12 · Python II: “Modules”, “Functions”, “Strings” e “Exceptions”. As exceções entraram no conteúdo da aula (página da aula e cronograma), porque vêm antes das tuplas e dos dicionários, que usam `try`/`except`.
+- Aula 13 · Python III: “Lists” e “Tuples”.
+- Aula 14 · Python IV: “Dictionaries”, “defaultdict”, “Counters” e “Sets”.
+- Aula 17 · Python V: “Control Flow”, “Truthiness”, “Sorting” e “List Comprehensions”.
+- Aula 19 · Python VI: “Randomness” e “zip and Argument Unpacking”; na revisão, uma amostra de cada seção que fica para depois (“Automated Testing and assert”, “Object-Oriented Programming”, “Iterables and Generators”, “Regular Expressions”, “Functional Programming”, “args and kwargs” e “Type Annotations”, com a figura 2-1); e o fechamento, “Welcome to DataSciencester!” e “For Further Exploration”.
+
+- Cada slide traz no canto o capítulo e o nome original da seção (por exemplo, “Grus cap. 2 · *Lists*”), e o roteiro de cada aula mostra a capa da 2. ed. em inglês (`recursos/livros/data-science-from-scratch.jpg`), com a indicação da edição brasileira (*Data science do zero*, Alta Books).
+- O comentário com erro de aspas do livro no exemplo de `defaultdict(dict)` foi corrigido nos slides.

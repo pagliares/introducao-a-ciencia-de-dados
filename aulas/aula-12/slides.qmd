@@ -12,19 +12,286 @@ format:
   revealjs:
     slide-number: true
     history: false
+    code-line-numbers: false
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
 
 ## Roteiro da aula
 
-- Módulos, funções e *strings*
+:::: {.columns}
+::: {.column width="74%"}
+- Módulos\
+  [cap. 2, *Modules*]{.secao-inline}
+- Funções\
+  [cap. 2, *Functions*]{.secao-inline}
+- Textos (*strings*)\
+  [cap. 2, *Strings*]{.secao-inline}
+- Exceções\
+  [cap. 2, *Exceptions*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/data-science-from-scratch.jpg){.capa-livro fig-alt="Capa do livro Data Science from Scratch, segunda edição, de Joel Grus, com a ilustração de uma ave"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+Grus, *Data Science from Scratch*, 2. ed. (O'Reilly, 2019), cap. 2. Em português: *Data science do zero* (Alta Books)
+:::
+:::
+::::
 
-## Módulos, funções e *strings*
+# Módulos
 
-*Em construção.*
+::: {.secao-livro}
+Grus cap. 2 · *Modules*
+:::
+
+## Importar um módulo
+
+::: {.secao-livro}
+Grus cap. 2 · *Modules*
+:::
+
+- Alguns recursos do Python não são carregados por padrão: tanto recursos que fazem parte da linguagem quanto recursos de terceiros, que você baixa por conta própria.
+- Para usá-los, é preciso **importar** os módulos que os contêm. Um jeito é importar o próprio módulo:
+
+```python
+import re
+my_regex = re.compile("[0-9]+", re.I)
+```
+
+- Aqui, `re` é o módulo com funções e constantes para trabalhar com expressões regulares. Depois desse tipo de `import`, é preciso colocar `re.` antes dessas funções para acessá-las.
+
+## Apelidos
+
+::: {.secao-livro}
+Grus cap. 2 · *Modules*
+:::
+
+Se o seu código já tivesse outro `re`, daria para usar um apelido:
+
+```python
+import re as regex
+my_regex = regex.compile("[0-9]+", regex.I)
+```
+
+Também fazemos isso quando o módulo tem um nome comprido ou quando vamos digitá-lo muitas vezes. Por exemplo, uma convenção padrão ao visualizar dados com a matplotlib é:
+
+```python
+import matplotlib.pyplot as plt
+
+plt.plot(...)
+```
+
+## Importar só o necessário
+
+::: {.secao-livro}
+Grus cap. 2 · *Modules*
+:::
+
+Se você precisa de alguns valores específicos de um módulo, pode importá-los explicitamente e usá-los sem o prefixo:
+
+```python
+from collections import defaultdict, Counter
+lookup = defaultdict(int)
+my_counter = Counter()
+```
+
+Se você fosse uma pessoa má, poderia importar todo o conteúdo de um módulo, o que pode sobrescrever sem querer variáveis que você já definiu:
+
+```python
+match = 10
+from re import *    # ih, o re tem uma função chamada match
+print(match)        # "<function match at 0x10281e6a8>"
+```
+
+Como você não é uma pessoa má, nunca vai fazer isso.
+
+# Funções
+
+::: {.secao-livro}
+Grus cap. 2 · *Functions*
+:::
+
+## Definir uma função
+
+::: {.secao-livro}
+Grus cap. 2 · *Functions*
+:::
+
+Uma **função** é uma regra que recebe zero ou mais entradas e devolve uma saída correspondente. Em Python, em geral definimos funções com `def`:
+
+```python
+def double(x):
+    """
+    Aqui você coloca uma docstring opcional, que explica o que
+    a função faz. Por exemplo, esta função multiplica a entrada por 2.
+    """
+    return x * 2
+```
+
+## Funções são de primeira classe
+
+::: {.secao-livro}
+Grus cap. 2 · *Functions*
+:::
+
+As funções em Python são de **primeira classe**: podemos atribuí-las a variáveis e passá-las para outras funções, como qualquer outro argumento:
+
+```python
+def apply_to_one(f):
+    """Chama a função f com 1 como argumento"""
+    return f(1)
+
+my_double = double             # refere-se à função definida antes
+x = apply_to_one(my_double)    # igual a 2
+```
+
+## Funções anônimas (*lambdas*)
+
+::: {.secao-livro}
+Grus cap. 2 · *Functions*
+:::
+
+Também é fácil criar funções anônimas curtas, as **lambdas**:
+
+```python
+y = apply_to_one(lambda x: x + 4)      # igual a 5
+```
+
+Dá para atribuir uma lambda a uma variável, mas a maioria das pessoas vai dizer que é melhor usar `def`:
+
+```python
+another_double = lambda x: 2 * x       # não faça isso
+
+def another_double(x):
+    """Faça isto"""
+    return 2 * x
+```
+
+## Argumentos padrão e por nome
+
+::: {.secao-livro}
+Grus cap. 2 · *Functions*
+:::
+
+Os parâmetros podem ter **argumentos padrão**, que só precisam ser informados quando queremos outro valor:
+
+```python
+def my_print(message = "my default message"):
+    print(message)
+
+my_print("hello")   # mostra 'hello'
+my_print()          # mostra 'my default message'
+```
+
+Às vezes é útil informar os argumentos **pelo nome**:
+
+```python
+def full_name(first = "What's-his-name", last = "Something"):
+    return first + " " + last
+
+full_name("Joel", "Grus")     # "Joel Grus"
+full_name("Joel")             # "Joel Something"
+full_name(last="Grus")        # "What's-his-name Grus"
+```
+
+Vamos criar muitas, muitas funções.
+
+# Textos (*strings*)
+
+::: {.secao-livro}
+Grus cap. 2 · *Strings*
+:::
+
+## Aspas e caracteres especiais
+
+::: {.secao-livro}
+Grus cap. 2 · *Strings*
+:::
+
+As *strings* podem ser delimitadas por aspas simples ou duplas (mas as aspas precisam combinar):
+
+```python
+single_quoted_string = 'data science'
+double_quoted_string = "data science"
+```
+
+O Python usa a barra invertida para codificar caracteres especiais:
+
+```python
+tab_string = "\t"        # representa o caractere de tabulação
+len(tab_string)          # é 1
+```
+
+Para usar barras invertidas como barras invertidas (por exemplo, em nomes de pastas do Windows ou em expressões regulares), criamos *strings* cruas com `r""`:
+
+```python
+not_tab_string = r"\t"   # representa os caracteres '\' e 't'
+len(not_tab_string)      # é 2
+```
+
+## Várias linhas
+
+::: {.secao-livro}
+Grus cap. 2 · *Strings*
+:::
+
+Criamos *strings* de várias linhas com três aspas duplas:
+
+```python
+multi_line_string = """This is the first line.
+and this is the second line
+and this is the third line"""
+```
+
+## *f-strings*
+
+::: {.secao-livro}
+Grus cap. 2 · *Strings*
+:::
+
+Um recurso novo do Python 3.6 é a ***f-string***, um jeito simples de colocar valores dentro de *strings*. Se tivermos o nome e o sobrenome separados:
+
+```python
+first_name = "Joel"
+last_name = "Grus"
+```
+
+podemos querer juntá-los num nome completo. Há várias formas de montar essa *string*:
+
+```python
+full_name1 = first_name + " " + last_name             # soma de strings
+full_name2 = "{0} {1}".format(first_name, last_name)  # string.format
+```
+
+mas a *f-string* é bem menos trabalhosa, e o livro a prefere em todos os capítulos:
+
+```python
+full_name3 = f"{first_name} {last_name}"
+```
+
+# Exceções
+
+::: {.secao-livro}
+Grus cap. 2 · *Exceptions*
+:::
+
+## `try` e `except`
+
+::: {.secao-livro}
+Grus cap. 2 · *Exceptions*
+:::
+
+Quando algo dá errado, o Python levanta uma **exceção**. Se não for tratada, a exceção faz o programa parar. Podemos tratá-las com `try` e `except`:
+
+```python
+try:
+    print(0 / 0)
+except ZeroDivisionError:
+    print("cannot divide by zero")
+```
+
+Em muitas linguagens as exceções são vistas como algo ruim, mas em Python não há vergonha em usá-las para deixar o código mais limpo, e o livro às vezes faz isso.
 
 ## Mão na massa
 

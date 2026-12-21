@@ -12,24 +12,214 @@ format:
   revealjs:
     slide-number: true
     history: false
+    code-line-numbers: false
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
 
 ## Roteiro da aula
 
-- Criar, acessar e fatiar listas
-- Tuplas
+:::: {.columns}
+::: {.column width="74%"}
+- Criar, acessar e fatiar listas\
+  [cap. 2, *Lists*]{.secao-inline}
+- Tuplas\
+  [cap. 2, *Tuples*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/data-science-from-scratch.jpg){.capa-livro fig-alt="Capa do livro Data Science from Scratch, segunda edição, de Joel Grus, com a ilustração de uma ave"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+Grus, *Data Science from Scratch*, 2. ed. (O'Reilly, 2019), cap. 2. Em português: *Data science do zero* (Alta Books)
+:::
+:::
+::::
 
-## Criar, acessar e fatiar listas
+# Listas
 
-*Em construção.*
+::: {.secao-livro}
+Grus cap. 2 · *Lists*
+:::
 
-## Tuplas
+## Uma coleção ordenada
 
-*Em construção.*
+::: {.secao-livro}
+Grus cap. 2 · *Lists*
+:::
+
+Provavelmente a estrutura de dados mais fundamental do Python é a **lista**, que é simplesmente uma coleção ordenada (parecida com o que outras linguagens chamam de *array*, mas com algumas funcionalidades a mais):
+
+```python
+integer_list = [1, 2, 3]
+heterogeneous_list = ["string", 0.1, True]
+list_of_lists = [integer_list, heterogeneous_list, []]
+
+list_length = len(integer_list)     # igual a 3
+list_sum    = sum(integer_list)     # igual a 6
+```
+
+## Acessar um elemento
+
+::: {.secao-livro}
+Grus cap. 2 · *Lists*
+:::
+
+Podemos ler ou alterar o n-ésimo elemento de uma lista com colchetes:
+
+```python
+x = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+zero = x[0]          # igual a 0, as listas começam no índice 0
+one = x[1]           # igual a 1
+nine = x[-1]         # igual a 9, jeito 'pythônico' de pegar o último
+eight = x[-2]        # igual a 8, jeito 'pythônico' de pegar o penúltimo
+x[0] = -1            # agora x é [-1, 1, 2, 3, ..., 9]
+```
+
+## Fatiar
+
+::: {.secao-livro}
+Grus cap. 2 · *Lists*
+:::
+
+Também usamos colchetes para **fatiar** listas. A fatia `i:j` traz todos os elementos de `i` (incluído) até `j` (excluído). Sem o início, a fatia começa no começo da lista; sem o fim, vai até o final:
+
+```python
+first_three = x[:3]                 # [-1, 1, 2]
+three_to_end = x[3:]                # [3, 4, ..., 9]
+one_to_four = x[1:5]                # [1, 2, 3, 4]
+last_three = x[-3:]                 # [7, 8, 9]
+without_first_and_last = x[1:-1]    # [1, 2, ..., 8]
+copy_of_x = x[:]                    # [-1, 1, 2, ..., 9]
+```
+
+Dá para fatiar *strings* e outros tipos “sequenciais” do mesmo jeito.
+
+## O passo da fatia
+
+::: {.secao-livro}
+Grus cap. 2 · *Lists*
+:::
+
+Uma fatia pode ter um terceiro argumento, o **passo**, que pode ser negativo:
+
+```python
+every_third = x[::3]                 # [-1, 3, 6, 9]
+five_to_three = x[5:2:-1]            # [5, 4, 3]
+```
+
+## Pertence à lista?
+
+::: {.secao-livro}
+Grus cap. 2 · *Lists*
+:::
+
+O Python tem o operador `in` para verificar se um elemento está na lista:
+
+```python
+1 in [1, 2, 3]    # True
+0 in [1, 2, 3]    # False
+```
+
+Essa verificação examina os elementos da lista um de cada vez. Por isso, é melhor não usá-la a menos que você saiba que a lista é bem pequena (ou que não se importe com o tempo que a verificação leva).
+
+## Juntar listas
+
+::: {.secao-livro}
+Grus cap. 2 · *Lists*
+:::
+
+É fácil concatenar listas. Para modificar a lista no lugar, use `extend`, que acrescenta os itens de outra coleção:
+
+```python
+x = [1, 2, 3]
+x.extend([4, 5, 6])     # agora x é [1, 2, 3, 4, 5, 6]
+```
+
+Se não quiser modificar `x`, use a soma de listas:
+
+```python
+x = [1, 2, 3]
+y = x + [4, 5, 6]       # y é [1, 2, 3, 4, 5, 6]; x não muda
+```
+
+Mais frequentemente, acrescentaremos um item de cada vez:
+
+```python
+x = [1, 2, 3]
+x.append(0)      # agora x é [1, 2, 3, 0]
+y = x[-1]        # igual a 0
+z = len(x)       # igual a 4
+```
+
+## Desempacotar
+
+::: {.secao-livro}
+Grus cap. 2 · *Lists*
+:::
+
+Muitas vezes é conveniente **desempacotar** uma lista quando sabemos quantos elementos ela tem:
+
+```python
+x, y = [1, 2]    # agora x é 1 e y é 2
+```
+
+mas o Python levanta um `ValueError` se não houver o mesmo número de elementos dos dois lados.
+
+Uma convenção comum é usar um sublinhado para um valor que vamos descartar:
+
+```python
+_, y = [1, 2]    # agora y == 2, não nos importamos com o primeiro elemento
+```
+
+# Tuplas
+
+::: {.secao-livro}
+Grus cap. 2 · *Tuples*
+:::
+
+## As primas imutáveis das listas
+
+::: {.secao-livro}
+Grus cap. 2 · *Tuples*
+:::
+
+As **tuplas** são as primas imutáveis das listas. Quase tudo o que fazemos com uma lista sem modificá-la também dá para fazer com uma tupla. Uma tupla é escrita com parênteses (ou sem nada) no lugar dos colchetes:
+
+```python
+my_list = [1, 2]
+my_tuple = (1, 2)
+other_tuple = 3, 4
+my_list[1] = 3      # agora my_list é [1, 3]
+
+try:
+    my_tuple[1] = 3
+except TypeError:
+    print("cannot modify a tuple")
+```
+
+## Devolver vários valores
+
+::: {.secao-livro}
+Grus cap. 2 · *Tuples*
+:::
+
+As tuplas são um jeito prático de uma função devolver vários valores:
+
+```python
+def sum_and_product(x, y):
+    return (x + y), (x * y)
+
+sp = sum_and_product(2, 3)      # sp é (5, 6)
+s, p = sum_and_product(5, 10)   # s é 15, p é 50
+```
+
+As tuplas (e as listas) também servem para a **atribuição múltipla**:
+
+```python
+x, y = 1, 2     # agora x é 1, y é 2
+x, y = y, x     # jeito pythônico de trocar as variáveis; agora x é 2, y é 1
+```
 
 ## Mão na massa
 
