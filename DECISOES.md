@@ -262,14 +262,8 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 ## 2026-12-21 · Cap. 3 de O'Neil e Schutt na aula 10
 
-**Decidido.** Os slides da aula 10 (Algoritmos e modelos, em linguagem simples) seguem o cap. 3 de *Doing Data Science* (*Algorithms*) inteiro, na ordem do livro, com tradução direta e as figuras 3-1 a 3-9 do capítulo. O cap. 3 só é usado nesta aula; a leitura continua no Estudo da semana 5.
+**Decidido.** Os slides da aula 10 (Algoritmos e modelos, em linguagem simples) seguem o cap. 3 de *Doing Data Science* (*Algorithms*) na ordem do livro, numa aula só, com as figuras 3-1 a 3-9 do capítulo. O cap. 3 só é usado nesta aula; a leitura continua no Estudo da semana 5.
 
-- Abertura do capítulo (*Algorithms*) e “Machine Learning Algorithms”, com a citação de Josh Wills.
-- “Three Basic Algorithms”: “Linear Regression” (com o quadro “WTF. So Is It an Algorithm or a Model?”, exemplos 1 e 2, ajuste, suposições sobre os erros, métricas de avaliação, mais preditores, transformações, revisão e exercício de simulação), “k-Nearest Neighbors (k-NN)” (com os quadros “Caution: Modeling Danger Ahead!” e “Other Terms for Sensitivity and Specificity”) e “k-means” (com o quadro “Historical Perspective: k-means”).
-- “Exercise: Basic Machine Learning Algorithms”, com um trecho de cada solução em R de Ben Reddy, e o quadro “Modeling and Algorithms at Scale”.
-- “Summing It All Up” e “Thought Experiment: Automated Statistician”.
-
-- Cada slide traz no canto o capítulo e o nome original da seção do livro, e o roteiro mostra a capa do livro, como nos caps. 1 e 2.
-- As fórmulas do capítulo aparecem como no livro, com a leitura em palavras ao lado, como no cap. 2. Os trechos curtos de R aparecem como no livro, com os comentários traduzidos; as duas soluções longas do exercício aparecem resumidas.
-- Os exercícios do capítulo aparecem como conteúdo, sem virar atividade da semana.
-
+- Entram: o que é um algoritmo (*Algorithms*), a diferença entre estatística e aprendizado de máquina (*Machine Learning Algorithms*, com a citação de Josh Wills), os três algoritmos básicos explicados de forma intuitiva (*Linear Regression*, *k-Nearest Neighbors (k-NN)* e *k-means*, com os quadros do capítulo resumidos), *Summing It All Up* e o experimento mental do estatístico automatizado.
+- Ficam de fora: as fórmulas, o código em R, o exercício longo com as soluções de Ben Reddy e o quadro *Modeling and Algorithms at Scale*. A ementa não pede esses algoritmos em detalhe e a turma está no 1º período, então o "sem matemática formal" do cronograma continua valendo.
+- São 50 slides, contando a capa, o título e as aberturas de seção. Cada slide traz no canto o capítulo e o nome original da seção do livro, e o roteiro mostra a capa do livro, como nos caps. 1 e 2.
