@@ -155,3 +155,28 @@ img.capa-livro {
 }
 /* Endereços longos quebram linha em vez de alargar a página no celular. */
 a.uri { overflow-wrap: anywhere; }
+
+/* ===== Rodapé =====
+   Modo claro: o mesmo azul-noite do menu, que surge aos poucos a partir do
+   branco, espelhando a capa que se dissolve no topo. Modo escuro: sem faixa,
+   o rodapé se confunde com o fundo do conteúdo. É o mesmo rodapé do site de
+   Visualização de Dados, lá em roxo. */
+footer.footer { border-top: 0; }
+footer.footer .nav-footer { background: transparent; }
+body:not(.quarto-dark) footer.footer {
+  padding-top: 3.2rem;
+  background-color: transparent;
+  background-image:
+    linear-gradient(to bottom,
+      #fff 0, rgba(255,255,255,0.88) 0.8rem, rgba(255,255,255,0.66) 1.6rem,
+      rgba(255,255,255,0.45) 2.4rem, rgba(255,255,255,0.3) 3.2rem,
+      rgba(255,255,255,0.2) 4.4rem, rgba(255,255,255,0.16) 100%),
+    linear-gradient(90deg,
+      #0a1830 0%, #0a1830 25%, #0b1b34 40%, #0c1e3b 50%,
+      #0f2343 60%, #102749 70%, #11274a 82%, #102546 100%);
+}
+body:not(.quarto-dark) footer.footer .nav-footer,
+body:not(.quarto-dark) footer.footer .nav-footer a,
+body:not(.quarto-dark) footer.footer .nav-footer .toc-actions a { color: #eaf1fb; }
+body:not(.quarto-dark) footer.footer .nav-footer a:hover { color: #ffffff; }
+body.quarto-dark footer.footer { background: transparent; }
