@@ -1,6 +1,7 @@
 ---
-title: "Python VI: aleatoriedade e próximos passos"
-subtitle: "Introdução à Ciência de Dados · Aula 19"
+title: "Introdução à Ciência de Dados"
+subtitle: "Bacharelado em Ciência de Dados · 2027/01"
+pagetitle: "Aula 19 · Python VI: aleatoriedade e próximos passos"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
     affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
@@ -16,6 +17,12 @@ format:
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
+
+# Python VI: aleatoriedade e próximos passos {.titulo-aula background-color="#0a1830"}
+
+::: {.aula-numero}
+Aula 19
+:::
 
 ## Roteiro da aula
 

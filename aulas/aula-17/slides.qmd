@@ -1,6 +1,7 @@
 ---
-title: "Python V: decisões e repetições"
-subtitle: "Introdução à Ciência de Dados · Aula 17"
+title: "Introdução à Ciência de Dados"
+subtitle: "Bacharelado em Ciência de Dados · 2027/01"
+pagetitle: "Aula 17 · Python V: decisões e repetições"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
     affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
@@ -16,6 +17,12 @@ format:
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
+
+# Python V: decisões e repetições {.titulo-aula background-color="#0a1830"}
+
+::: {.aula-numero}
+Aula 17
+:::
 
 ## Roteiro da aula
 
