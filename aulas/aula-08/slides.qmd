@@ -1,5 +1,5 @@
 ---
-title: "Pensamento estatístico sem fórmulas"
+title: "Modelos e análise exploratória de dados"
 subtitle: "Introdução à Ciência de Dados · Aula 08"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
@@ -18,15 +18,519 @@ format:
 
 ## Roteiro da aula
 
-- População e amostra, incerteza, o que é um modelo
-- Big Data dispensa a estatística?
+:::: {.columns}
+::: {.column width="74%"}
+- Modelagem: o que é um modelo, como construir, distribuições, ajuste e sobreajuste\
+  [cap. 2, *Statistical Thinking in the Age of Big Data · Modeling*]{.secao-inline}
+- Análise exploratória de dados\
+  [cap. 2, *Exploratory Data Analysis*]{.secao-inline}
+- A filosofia da análise exploratória\
+  [cap. 2, *Philosophy of Exploratory Data Analysis*]{.secao-inline}
+- Um exercício de análise exploratória\
+  [cap. 2, *Exercise: EDA*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 2
+:::
+:::
+::::
 
-## População e amostra, incerteza, o que é um modelo
+# Modelagem
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling*
+:::
 
-## Big Data dispensa a estatística?
+## O que você quer dizer com “modelo”?
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling*
+:::
+
+- Rachel conversava ao telefone sobre um *workshop* de modelagem e, depois de alguns minutos, percebeu que “modelo” significava coisas completamente diferentes para os dois.
+- Ele falava de **modelos de dados**: a representação escolhida para guardar os dados, o mundo dos administradores de bancos de dados.
+- Ela falava de **modelos estatísticos**, o assunto de boa parte do livro.
+
+## Perguntas fundamentais
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling*
+:::
+
+Mesmo que você use os termos “modelo estatístico” ou “modelo matemático” há anos:
+
+- está claro para você, e para quem ouve, o que você quer dizer?
+- o que faz de um modelo um modelo?
+- qual a diferença entre um modelo estatístico e um algoritmo de aprendizado de máquina?
+
+## “O fim da teoria”?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling*
+:::
+
+- Em 2008, Chris Anderson, então editor-chefe da revista *Wired*, publicou um texto propositalmente provocador: *The End of Theory: The Data Deluge Makes the Scientific Method Obsolete* (O fim da teoria: o dilúvio de dados torna o método científico obsoleto).
+- Anderson iguala grandes volumes de dados a informação completa e diz que modelos não são necessários e que **“a correlação basta”**: o Google “não precisa se contentar com modelos”.
+- Será? As autoras não acham, e acreditam que você também não vai achar ao fim do livro. É o mesmo sentimento do N = TODOS.
+
+## Pense criticamente
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling*
+:::
+
+- É a imprensa que está levantando essas questões, e alguém precisa fazer isso. Mas é difícil aceitar quando os formadores de opinião não trabalham de fato com dados.
+- Pense criticamente: você concorda com Anderson? Onde discorda, ou onde precisaria de mais informação para formar uma opinião?
+- Como a imprensa está moldando a percepção pública da ciência de dados e da modelagem, cabe a nós, cientistas de dados, **conhecer essa discussão e participar dela com comentários bem informados**.
+
+## O que é um modelo?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · What is a model?*
+:::
+
+Os seres humanos tentam entender o mundo representando-o de várias formas:
+
+- **arquitetos** captam atributos de edifícios com plantas e maquetes em escala;
+- **biólogos moleculares** captam a estrutura das proteínas com visualizações 3D das ligações entre aminoácidos;
+- **estatísticos e cientistas de dados** captam a incerteza e a aleatoriedade dos processos geradores de dados com **funções matemáticas** que expressam a forma e a estrutura dos próprios dados.
+
+## {.center}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · What is a model?*
+:::
+
+> Um modelo é a nossa tentativa de entender e representar a natureza da realidade por uma lente específica, seja ela arquitetônica, biológica ou matemática.
+
+## Um modelo deixa detalhes de fora
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · What is a model?*
+:::
+
+- Um modelo é uma construção artificial da qual todo detalhe considerado irrelevante foi removido ou abstraído.
+- Depois de analisar um modelo, é preciso **sempre** voltar a esses detalhes para ver o que pode ter ficado de fora.
+- Um modelo de proteína deixa de fora as leis da mecânica quântica que governam os elétrons e que, no fim, determinam a estrutura da proteína.
+- Num modelo estatístico, podemos ter **excluído variáveis importantes**, **incluído variáveis irrelevantes** ou suposto uma estrutura matemática **descolada da realidade**.
+
+## Modelagem estatística
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Statistical modeling*
+:::
+
+Antes de mergulhar nos dados e começar a programar, vale **desenhar** como você imagina o processo por trás deles. O que vem primeiro? O que influencia o quê? O que causa o quê? Como testar isso?
+
+Mas cada pessoa pensa de um jeito, como veremos a seguir.
+
+## Modelagem estatística (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Statistical modeling*
+:::
+
+- **Em matemática.** Por convenção, letras gregas para os **parâmetros** e letras latinas para os **dados**. Com duas colunas, $x$ e $y$, e uma relação que parece linear, escrevemos $y = \beta_0 + \beta_1 x$. Ainda não sabemos os números $\beta_0$ e $\beta_1$: eles são os parâmetros.
+- **Em figuras.** Outras pessoas desenham primeiro um diagrama do fluxo dos dados, com setas mostrando o que afeta o quê, ou o que acontece ao longo do tempo, e só depois escolhem equações.
+
+## Mas como construir um modelo?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · But how do you build a model?*
+:::
+
+- Como saber que forma os dados devem ter? A verdade é que é **parte arte, parte ciência**, e é onde os livros dão menos orientação, embora seja a chave de tudo.
+- É aqui que fazemos muitas suposições sobre a estrutura da realidade. Não há padrões globais para essas escolhas: inventamos à medida que avançamos, de preferência com cuidado.
+- Por onde começar não é óbvio (“se fosse, saberíamos o sentido da vida”). Um bom ponto de partida é a **análise exploratória de dados**: fazer gráficos e criar intuição sobre os dados. Tentativa, erro e iteração também ajudam.
+
+## Comece pelo mais simples
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · But how do you build a model?*
+:::
+
+- **Faça primeiro a coisa mais boba que conseguir imaginar. Provavelmente não é tão boba assim.**
+- Faça histogramas e gráficos de dispersão para sentir os dados. Depois, escreva alguma coisa, mesmo que esteja errada (provavelmente estará, e tudo bem).
+- Ao escrever, por exemplo, uma função linear, você se obriga a pensar: isso faz sentido? Se não, por quê? O que faria mais sentido?
+- Escreva suas suposições, até em frases completas: “Suponho que meus usuários formam uns cinco grupos, porque, quando a vendedora fala deles, ela descreve uns cinco tipos de pessoa.” Depois, transforme as palavras em equações e código.
+
+## Simples ou preciso?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · But how do you build a model?*
+:::
+
+- Na modelagem há um equilíbrio entre **simples** e **preciso**.
+- Modelos simples são mais fáceis de interpretar e entender.
+- Muitas vezes, o modelo simples e grosseiro leva você a **90%** do caminho e leva poucas horas para construir e ajustar.
+- Um modelo mais complexo pode levar meses e chegar só a **92%**.
+- Alguns dos blocos de construção dos modelos são as **distribuições de probabilidade**.
+
+## Distribuições de probabilidade
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Probability distributions*
+:::
+
+- As distribuições de probabilidade são **a base dos modelos estatísticos**. Dá para passar vários semestres estudando teoria da probabilidade; aqui fica só a ideia.
+- Antes dos computadores, cientistas observavam fenômenos, mediam e notavam que **certas formas matemáticas reapareciam**. O exemplo clássico é a altura das pessoas, que segue uma **distribuição normal**: uma curva em forma de sino, também chamada gaussiana, em homenagem a Gauss.
+
+## Distribuições de probabilidade (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Probability distributions*
+:::
+
+- Outras formas levam o nome de quem as observou (Poisson, Weibull); outras, como a gama e a exponencial, o nome de objetos matemáticos associados.
+- Muitos processos naturais geram medições cuja forma pode ser aproximada por funções com **poucos parâmetros**, que podem ser estimados a partir dos dados.
+- Nem todo processo gera dados com cara de distribuição conhecida, mas muitos geram, e podemos usar essas funções como blocos de construção dos nossos modelos.
+
+## Figura 2-1
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Probability distributions*
+:::
+
+:::: {.columns}
+::: {.column width="52%"}
+![](imagens/fig-2-1-distribuicoes.png){.figura-livro fig-alt="Dezoito pequenos gráficos, cada um com a curva de uma distribuição de probabilidade contínua: normal, uniforme, Cauchy, t, F, qui-quadrado, exponencial, Weibull, lognormal, Birnbaum-Saunders, gama, exponencial dupla, normal de potência, lognormal de potência, Tukey-lambda, valor extremo e beta"}
+:::
+::: {.column width="48%"}
+::: {.legenda-figura}
+Figura 2-1. Algumas funções de densidade contínuas (também chamadas de distribuições de probabilidade).
+
+Essas formas só têm nome porque alguém as viu vezes suficientes para achar que mereciam um. **Existem infinitas distribuições possíveis.**
+
+*Normal Distribution*: distribuição normal · *Uniform*: uniforme · *Chi-Square*: qui-quadrado · *Exponential*: exponencial · *Gamma*: gama · *Double Exponential*: exponencial dupla · *Power Normal*: normal de potência · *Extreme Value*: valor extremo · *Fatigue Life*: vida em fadiga
+:::
+:::
+::::
+
+## A distribuição normal
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Probability distributions*
+:::
+
+Uma distribuição atribui probabilidades a resultados possíveis e tem uma função. A normal é escrita assim:
+
+$$
+N(x \mid \mu, \sigma) \sim \frac{1}{\sigma\sqrt{2\pi}} \, e^{-\frac{(x-\mu)^2}{2\sigma^2}}
+$$
+
+- O parâmetro $\mu$ é a média (e a mediana) e diz **onde a curva está centrada**.
+- O parâmetro $\sigma$ diz **quão espalhada** ela é.
+- Essa é a forma geral. Para um fenômeno real, os parâmetros têm valores numéricos, que estimamos a partir dos dados.
+
+## Variável aleatória: a espera pelo ônibus
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Probability distributions*
+:::
+
+- Uma **variável aleatória** $x$ tem uma distribuição de probabilidade $p(x)$. A área total sob a curva de $p(x)$ é 1, por isso pode ser lida como probabilidade.
+- Seja $x$ o tempo até o próximo ônibus. É aleatório porque há variação e incerteza nesse tempo.
+
+## A área sob a curva
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Probability distributions*
+:::
+
+Suponha que $p(x) = 2e^{-2x}$. A chance de o ônibus chegar entre 12 e 13 minutos é **a área sob a curva entre 12 e 13**:
+
+$$
+\int_{12}^{13} 2e^{-2x}\,dx
+$$
+
+Como saber se essa é a distribuição certa? Há duas formas:
+
+1. ir ao ponto em horários aleatórios, medir a espera muitas vezes, fazer o gráfico das medidas e aproximar a função;
+2. saber que “tempo de espera” é tão comum que já existe uma distribuição para ele, a **exponencial**: $p(x) = \lambda e^{-\lambda x}$.
+
+## Distribuições conjuntas e condicionais
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Probability distributions*
+:::
+
+- Para mais de uma variável aleatória usamos **distribuições conjuntas**, como $p(x, y)$.
+- A **distribuição condicional** $p(x \mid y)$ é a distribuição de $x$ dado um valor de $y$. Com dados, **condicionar é filtrar um subconjunto**.
+
+## Exemplo: compras na Amazon
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Probability distributions*
+:::
+
+- Para cada usuário da Amazon, temos: quanto gastou no mês ($X$), sexo, e quantos itens olhou antes de pôr o primeiro no carrinho ($Y$).
+  - $p(X)$: a distribuição do gasto de todos os usuários;
+  - $p(X \mid Y > 5)$: a distribuição do gasto só de quem olhou mais de cinco itens antes de comprar.
+- Uma tabela com $n$ linhas e $k$ colunas é a observação de $n$ realizações da distribuição conjunta dessas $k$ variáveis.
+
+## Ajustar um modelo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Fitting a model*
+:::
+
+- **Ajustar um modelo** é estimar seus parâmetros com os dados observados. Você usa os dados como evidência para aproximar o processo real que os gerou.
+- Isso costuma envolver métodos de **otimização**, como a estimação por máxima verossimilhança.
+- Depois do ajuste, você pode escrever, por exemplo, $y = 7{,}2 + 4{,}5x$: seu melhor palpite para a relação entre as duas variáveis, supondo que ela é linear.
+
+## Ajustar um modelo (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Fitting a model*
+:::
+
+- É aqui que se começa a programar: o código lê os dados, você indica a forma que escreveu no papel, e o R ou o Python usa otimização para dar os valores mais prováveis dos parâmetros.
+- No início, basta entender que há uma otimização acontecendo e como ela funciona; você não precisa programá-la.
+
+## Sobreajuste
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Modeling · Overfitting*
+:::
+
+- O livro vai alertar tantas vezes sobre o **sobreajuste** (*overfitting*) que você talvez tenha pesadelos com ele.
+- Sobreajuste é quando você usou um conjunto de dados para estimar os parâmetros do modelo, mas o modelo **não capta bem a realidade além da amostra**.
+- Como saber? Você tenta prever os rótulos de outro conjunto de dados, que não foi usado no ajuste, e o modelo vai mal segundo uma métrica de avaliação, como a acurácia.
+
+# Análise exploratória de dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exploratory Data Analysis*
+:::
+
+## {.center}
+
+> A “análise exploratória de dados” é uma atitude, um estado de flexibilidade, uma disposição para procurar aquilo que acreditamos não estar lá, assim como aquilo que acreditamos estar.
+>
+> --- John Tukey
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exploratory Data Analysis*
+:::
+
+## Muito mais que histogramas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exploratory Data Analysis*
+:::
+
+- A análise exploratória de dados (**AED**, ou EDA em inglês) é o primeiro passo para construir um modelo.
+- Nos livros de introdução à estatística, ela costuma ficar no capítulo 1, o mais “fácil”, e depois é esquecida: um punhado de histogramas e diagramas de ramo e folhas. Parece trivial, e ninguém dá muita atenção.
+- Mas a AED é **parte crítica do processo de ciência de dados** e uma filosofia de fazer estatística, de uma linhagem de estatísticos vinda da tradição do Bell Labs.
+
+## Exploratória × confirmatória
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exploratory Data Analysis*
+:::
+
+- John Tukey, matemático do Bell Labs, criou a análise exploratória em contraste com a **análise confirmatória**, que trata de modelos e hipóteses, como vimos na modelagem.
+- **Na AED, não há hipótese nem modelo.**
+- O lado “exploratório” significa que **a sua compreensão do problema muda à medida que você avança**.
+
+## Perspectiva histórica: Bell Labs
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Historical Perspective: Bell Labs*
+:::
+
+- O Bell Labs é um laboratório de pesquisa dos anos 1920, com inovações em física, computação, estatística e matemática, linguagens como C++ e vários prêmios Nobel.
+- Ali havia um grupo de estatística muito produtivo, com John Tukey, considerado o pai da AED e do R (que começou como a linguagem S no Bell Labs; o R é a versão de código aberto).
+- As autoras veem o Bell Labs como um dos lugares onde a ciência de dados “nasceu”, pela colaboração entre disciplinas e pelos dados complexos disponíveis: um parque de diversões para estatísticos e cientistas da computação, como o Google hoje.
+
+## Perspectiva histórica: Bell Labs (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Historical Perspective: Bell Labs*
+:::
+
+- Em 2001, Bill Cleveland escreveu *Data Science: An Action Plan for expanding the technical areas of the field of statistics* (ciência de dados: um plano de ação para ampliar as áreas técnicas da estatística), que descrevia:
+  - investigação multidisciplinar;
+  - modelos e métodos para dados (a estatística aplicada tradicional);
+  - computação com dados (*hardware*, *software*, algoritmos, programação);
+  - pedagogia;
+  - avaliação de ferramentas (acompanhar as tendências da tecnologia);
+  - teoria (a matemática por trás dos dados).
+
+## As ferramentas da AED
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exploratory Data Analysis*
+:::
+
+As ferramentas básicas são **gráficos e estatísticas-resumo**. É percorrer os dados de forma sistemática:
+
+- distribuições de todas as variáveis (diagramas de caixa, *box plots*);
+- séries temporais;
+- transformação de variáveis;
+- todas as relações entre pares de variáveis (matrizes de gráficos de dispersão);
+- estatísticas-resumo de todas elas: no mínimo média, mínimo, máximo, quartis superior e inferior, e identificação de valores atípicos (*outliers*).
+
+## Uma mentalidade
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exploratory Data Analysis*
+:::
+
+- Mais do que um conjunto de ferramentas, a AED é uma **mentalidade**, que diz respeito à sua relação com os dados.
+- Você quer entender os dados: criar intuição, entender a forma deles e ligar o que sabe sobre o processo que os gerou aos próprios dados.
+- A AED acontece **entre você e os dados**, e ainda não tem a ver com provar alguma coisa para alguém.
+
+# A filosofia da análise exploratória
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Philosophy of Exploratory Data Analysis*
+:::
+
+## {.center}
+
+> Muito antes de se preocupar em convencer os outros, você precisa entender o que está acontecendo.
+>
+> --- Andrew Gelman
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Philosophy of Exploratory Data Analysis*
+:::
+
+## Até no Google
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Philosophy of Exploratory Data Analysis*
+:::
+
+- No Google, Rachel trabalhou com dois ex-estatísticos do Bell Labs/AT&T, Daryl Pregibon e Diane Lambert, e aprendeu com eles a fazer da AED uma boa prática.
+- Sim, **mesmo com dados na escala do Google, eles faziam AED**.
+- Numa empresa de internet, os motivos são os mesmos dos conjuntos pequenos, e há outros para dados gerados por *logs*.
+
+## Por que fazer AED
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Philosophy of Exploratory Data Analysis*
+:::
+
+- **criar intuição** sobre os dados;
+- **comparar distribuições**;
+- **verificar a sanidade** dos dados: estão na escala esperada, no formato que você imaginava?
+- descobrir onde **faltam dados** e se há **valores atípicos**;
+- **resumir** os dados.
+
+Com dados de *logs*, a AED também ajuda a **depurar o registro**: um “padrão” pode ser um erro na geração dos *logs*. Sem depurar, você continua achando que o padrão é real. No fim, a AED ajuda a garantir que **o produto funciona como deveria**.
+
+## AED não é visualização final
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Philosophy of Exploratory Data Analysis*
+:::
+
+- A AED usa muita visualização, mas as autoras distinguem:
+  - a **AED** é feita no **começo** da análise, e os gráficos servem só para **você** entender o que está acontecendo;
+  - a **visualização de dados**, no sentido delas, vem no **fim**, para **comunicar** os resultados.
+- A compreensão obtida na AED também melhora os algoritmos. Para ordenar conteúdo por “popularidade”, por exemplo, como medir? Mais cliques? Mais comentários? Comentários acima de um limite? Uma média ponderada de várias métricas? Antes de decidir, olhe os dados e **ponha a mão na massa**.
+
+## Faça disso parte do seu processo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Philosophy of Exploratory Data Analysis*
+:::
+
+- Fazer gráficos e comparações leva você muito longe, e é bem melhor do que pegar um conjunto de dados e rodar uma regressão logo de cara, só porque sabe fazer.
+- Foi um desserviço a analistas e cientistas de dados a AED não ser tratada como parte crítica do trabalho com dados.
+- **Aproveite para fazer dela parte do seu processo!**
+
+O livro indica, entre outras referências, *Exploratory Data Analysis*, de John Tukey, e *The Visual Display of Quantitative Information*, de Edward Tufte.
+
+# Um exercício de análise exploratória
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: EDA*
+:::
+
+## Os dados do *New York Times*
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: EDA*
+:::
+
+- O livro traz 31 arquivos, `nyt1.csv` a `nyt31.csv`. Cada um é um dia (simulado) de anúncios exibidos e cliques na página inicial do *New York Times* em maio de 2012.
+- Cada linha é **um usuário**. São cinco colunas:
+
+| Coluna | Significado |
+|---|---|
+| *Age* | idade |
+| *Gender* | sexo (0 = feminino, 1 = masculino) |
+| *Impressions* | número de anúncios exibidos (impressões) |
+| *Clicks* | número de cliques |
+| *Signed_In* | se o usuário estava logado |
+
+## O que o exercício pede
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: EDA*
+:::
+
+1. Criar a variável **faixa etária**: “<18”, “18-24”, “25-34”, “35-44”, “45-54”, “55-64” e “65+”.
+2. Para um único dia, várias análises (próximo slide).
+3. Estender a análise para todos os dias e ver as métricas ao longo do tempo.
+4. Descrever e interpretar os padrões encontrados.
+
+## Para um único dia
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: EDA*
+:::
+
+
+- ver a distribuição das impressões e da **taxa de cliques** (CTR = cliques ÷ impressões) por faixa etária;
+- criar uma variável que separe os usuários pelo comportamento de clique;
+- comparar segmentos, como homens e mulheres com menos de 18 anos, ou logados e não logados;
+- criar métricas que resumam os dados (CTR, quantis, média, mediana, variância, máximo). Seja seletivo: o que vale acompanhar ao longo do tempo, que comprima os dados mas ainda capte o comportamento dos usuários?
+
+## Uma suposição posta à prova
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: EDA · Sample code*
+:::
+
+O livro traz o começo de uma solução em R, escrita por uma aluna, Maura Fitzgerald. Repare nos comentários: é a atitude da AED em ação.
+
+```r
+# criar a taxa de cliques
+# não nos importam os cliques se não houve impressões
+# se houver cliques sem impressões, minhas suposições
+# sobre estes dados estão erradas
+data1$hasimps <- cut(data1$Impressions, c(-Inf, 0, Inf))
+summaryBy(Clicks ~ hasimps, data = data1, FUN = siterange)
+```
+
+Outra descoberta da aluna, ao resumir por faixa etária: **só os usuários logados têm idade e sexo**.
+
+## Dados espalhados em vários arquivos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *Exercise: EDA · Sample code*
+:::
+
+- A dica do livro: **não leia todos os arquivos para a memória**.
+- Depois de aperfeiçoar o código para um dia, leia os arquivos um de cada vez, processe, guarde só as métricas e variáveis relevantes numa tabela e descarte o arquivo antes de ler o próximo.
+- A ideia é já pensar em como lidar com dados **divididos entre várias máquinas**.
+- E sobre aprender a programar: quem tenta fazer um gráfico ou um modelo provavelmente não é o primeiro a tentar. Em vez de bater a cabeça na parede, **procure na internet**.
+
+## Sobre programar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 2 · *On Coding*
+:::
+
+Ellen Ullman, no artigo *How to be a Woman Programmer* (2013), descreve bem o que é preciso para programar:
+
+> O primeiro requisito é paixão pelo trabalho, uma necessidade profunda de sondar o espaço misterioso entre os pensamentos humanos e o que uma máquina consegue entender.
+>
+> O segundo é uma alta tolerância ao fracasso. Programar é a arte de projetar algoritmos e o ofício de depurar código com erros. Nas palavras de John Backus, criador do Fortran: é preciso estar disposto a falhar o tempo todo. Gerar muitas ideias, trabalhar duro para descobrir que não funcionam, e repetir isso até achar uma que funcione.

@@ -1,11 +1,11 @@
 ---
-title: "Aula 07 · O processo de ciência de dados"
+title: "Aula 07 · Pensamento estatístico na era do Big Data"
 subtitle: "Seg 22/03/2027 · 21h · Unidade III · Noções de atuação do profissional"
 ---
 
 ## Conteúdo
 
-Da pergunta ao produto de dados: coleta, limpeza, exploração, modelo, comunicação; onde o cientista de dados entra.
+Inferência estatística; população e amostra; população e amostra no Big Data; vieses; N = TODOS e dados que não são objetivos.
 
 ## Materiais
 

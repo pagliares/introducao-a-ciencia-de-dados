@@ -223,6 +223,20 @@ Cada slide traz no canto o capítulo e o nome original da seção do livro (por 
 - Semana 4: uma nota "Para ir além" avisa que o cap. 2 de O'Neil e Schutt entra na semana 5. Semana 10: a parte de Grus cap. 2 da aula 19 fica como leitura opcional, fora das 3h20.
 - A mesma regra vale para o site de Visualização de Dados.
 
+## 2026-12-21 · Cap. 2 de O'Neil e Schutt nas aulas 7, 8 e 9
+
+**Decidido.** Os slides das aulas 7 a 9 seguem o cap. 2 de *Doing Data Science* (*Statistical Inference, Exploratory Data Analysis, and the Data Science Process*) na ordem do livro, com tradução direta, as figuras do capítulo e sem repetir temas entre as aulas:
+
+- Aula 7 · Pensamento estatístico na era do Big Data: abertura do capítulo, “Statistical Thinking in the Age of Big Data”, “Statistical Inference”, “Populations and Samples”, “Populations and Samples of Big Data” (com o quadro “Terminology: Big Data”) e “Big Data Can Mean Big Assumptions” (com o quadro “n=1”).
+- Aula 8 · Modelos e análise exploratória de dados: “Modeling” (figura 2-1), “Exploratory Data Analysis” (com o quadro “Historical Perspective: Bell Labs”), “Philosophy of Exploratory Data Analysis”, “Exercise: EDA” e o quadro “On Coding”.
+- Aula 9 · O processo de ciência de dados: “The Data Science Process” (figura 2-2), “A Data Scientist's Role in This Process” (figura 2-3, com o quadro “Connection to the Scientific Method”), “Thought Experiment: How Would You Simulate Chaos?” (com as “Instructor Notes”) e “Case Study: RealDirect” (com “Exercise: RealDirect Data Strategy”).
+
+Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma e nas páginas das aulas. Antes eram, na ordem, “O processo de ciência de dados”, “Pensamento estatístico sem fórmulas” e “Análise exploratória como atitude”. A lista de conteúdos do programa de ensino oficial (`scripts/programa_ensino.py`) não foi alterada, porque os mesmos temas continuam na unidade III.
+
+- Cada slide traz no canto o capítulo e o nome original da seção do livro, e o roteiro de cada aula mostra a capa do livro, como no cap. 1.
+- As fórmulas do capítulo (reta, normal, exponencial) aparecem como no livro, com a leitura em palavras ao lado. Os trechos de código do livro, em R, aparecem só onde mostram a atitude da análise exploratória.
+- O exercício de análise exploratória e o da RealDirect aparecem como conteúdo do capítulo, sem virar atividade da semana.
+
 ## 2026-12-21 · Cap. 2 de Grus nos laboratórios de Python
 
 **Decidido.** Os slides dos seis laboratórios de Python seguem o cap. 2 de *Data Science from Scratch* (*A Crash Course in Python*, 2. ed., O'Reilly, 2019) na ordem do livro, com tradução direta, os trechos de código do livro (nomes em inglês, comentários traduzidos) e sem repetir temas entre as aulas:
