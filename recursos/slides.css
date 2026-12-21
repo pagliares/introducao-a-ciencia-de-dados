@@ -139,3 +139,6 @@ html.print-pdf .reveal .slides section.level1 { padding-left: 11% !important; bo
 /* Figura larga, com a legenda abaixo (ex.: aula 9, figura 2-2). */
 .reveal .slides section img.figura-livro.figura-larga { display: block; margin: 0 auto; max-height: 420px; max-width: 100%; }
 .reveal .legenda-figura.legenda-abaixo p { font-size: 17px !important; margin: 0.15em 0; }
+
+/* Bloco de código longo que precisa caber num slide (ex.: aula 18, lista interests). */
+.reveal div.codigo-compacto pre code, .reveal pre.codigo-compacto code { font-size: 0.78em; line-height: 1.3; }
