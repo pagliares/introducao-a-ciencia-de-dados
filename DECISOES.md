@@ -296,3 +296,13 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Cada slide traz no canto o capítulo e o nome original da seção, e o roteiro mostra a capa de *Data science do zero*, como nos laboratórios de Python.
 - O slide com a lista `interests` usa a classe `.codigo-compacto`, a mesma da aula 26.
 - Os notebooks das aulas 15 e 18 trazem o mesmo código dos slides, na mesma ordem, com uma célula para mostrar cada resultado. O notebook da aula 18 começa recriando os usuários e as amizades da aula 15.
+
+## 2026-12-21 · Página "Professor" no site
+
+**Decidido.** O menu ganha o item "Professor", depois de "Referências", com a mesma página do site de Visualização de Dados: foto, apresentação, formação, interesses de pesquisa, disciplinas, contato, Currículo Lattes, música e livros lidos em 2026.
+
+- A foto tem a mesma largura da foto da capa da página inicial (175 px) e os livros ficam numa tabela, com a capa pequena na primeira coluna.
+- Os dados vêm do plano de trabalho do professor. Ficam de fora o processo de remoção do ICEx para o ICSA, os motivos pessoais, os cargos de gestão, a sala e o horário de atendimento (ainda não definidos) e as orientações de TCC.
+- As capas são carregadas do Open Library pelo navegador e não ficam no repositório, que é público.
+- As duas páginas devem ser mantidas iguais, exceto pela ordem das disciplinas.
+- Ajuste (mesmo dia): nova linha de pesquisa, mobilidade urbana e gestão do tráfego aéreo urbano com eVTOLs, ilustrada pela imagem da caixa d'água de Varginha à noite com o carro voador (`imagens/caixa-dagua-noite.jpg`, gerada no repositório de Visualização de Dados por `scripts/gerar_foto_noturna_caixa_dagua.py`).

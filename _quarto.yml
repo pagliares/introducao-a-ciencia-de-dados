@@ -38,6 +38,8 @@ website:
         href: projeto/index.qmd
       - text: "Referências"
         href: referencias.qmd
+      - text: "Professor"
+        href: professor.qmd
     right:
       - text: "Ambiente"
         href: ambiente.qmd

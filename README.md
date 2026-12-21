@@ -19,6 +19,7 @@ estudo.qmd                regra e plano do estudo em casa (3h20 por semana)
 avaliacao.qmd             critérios de avaliação
 ambiente.qmd              como usar o Colab ou o ambiente local
 referencias.qmd           bibliografia
+professor.qmd             apresentação do professor (formação, pesquisa, contato, Lattes)
 aulas/
   aula-NN/
     index.qmd             página da aula: conteúdo, materiais, entregas, estudo da semana
