@@ -1,6 +1,7 @@
 ---
-title: "Contexto: competições de dados"
-subtitle: "Introdução à Ciência de Dados · Aula 29"
+title: "Introdução à Ciência de Dados"
+subtitle: "Bacharelado em Ciência de Dados · 2027/01"
+pagetitle: "Aula 29 · Contexto: competições de dados"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
     affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
@@ -15,6 +16,12 @@ format:
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
+
+# Contexto: competições de dados {.titulo-aula background-color="#0a1830"}
+
+::: {.aula-numero}
+Aula 29
+:::
 
 ## Roteiro da aula
 

@@ -1,6 +1,7 @@
 ---
-title: "O perfil do cientista de dados"
-subtitle: "Introdução à Ciência de Dados · Aula 06"
+title: "Introdução à Ciência de Dados"
+subtitle: "Bacharelado em Ciência de Dados · 2027/01"
+pagetitle: "Aula 06 · O perfil do cientista de dados"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
     affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
@@ -15,6 +16,12 @@ format:
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
+
+# O perfil do cientista de dados {.titulo-aula background-color="#0a1830"}
+
+::: {.aula-numero}
+Aula 06
+:::
 
 ## Roteiro da aula
 
