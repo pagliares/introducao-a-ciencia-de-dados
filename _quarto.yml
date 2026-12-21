@@ -46,7 +46,11 @@ website:
       - icon: github
         href: "https://github.com/pagliares/introducao-a-ciencia-de-dados"
   page-footer:
-    center: "Introdução à Ciência de Dados · Prof. Rodrigo Martins Pagliares · ICSA/UNIFAL-MG · 2027/01"
+    # Foto do professor em círculo, à esquerda da identificação em duas linhas
+    # (disciplina; professor, instituto e semestre). Tamanho, forma e arranjo
+    # vão no próprio atributo style, para não depender de um site.css antigo
+    # guardado no cache do navegador.
+    center: '[![](/recursos/capa/professor-mini.jpg){.rodape-foto width="40" height="40" style="width:40px;height:40px;flex:0 0 40px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(79,209,197,0.55)" fig-alt="Foto do professor Rodrigo Martins Pagliares"} [[Introdução à Ciência de Dados]{style="display:block"} [Prof. Rodrigo Martins Pagliares](/professor.qmd) · ICSA/UNIFAL-MG · 2027/01]{style="display:block;line-height:1.45"}]{.rodape-professor style="display:inline-flex;align-items:center;gap:0.7rem;text-align:left"}'
 
 format:
   html:
@@ -60,6 +64,3 @@ format:
     toc: true
     toc-title: "Nesta página"
     css: recursos/site.css
-    # Faixa compacta com foto, disciplina e professor, abaixo do menu, em
-    # todas as páginas menos a inicial. Só no formato html: slides não têm.
-    include-before-body: recursos/faixa-professor.html
