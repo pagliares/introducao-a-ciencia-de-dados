@@ -284,3 +284,15 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 - O mapa de progresso mostra a data da última atualização no cabeçalho das duas folhas e no rodapé. A data é a do último commit que mudou o planejamento (`estudo.qmd`, páginas das aulas ou `_cronograma_tabela.md`). Por isso, a publicação baixa o histórico completo do Git (`fetch-depth: 0`).
 - Quando o curso estiver completo, os exercícios serão revistos, para ver se algum deve sair ou ser mais bem distribuído.
+
+## 2026-12-21 · Cap. 1 de Grus nos laboratórios DataSciencester
+
+**Decidido.** Os slides das aulas 15 e 18 seguem a parte do cap. 1 de *Data Science from Scratch* (2. ed., O'Reilly, 2019) que começa em *Motivating Hypothetical: DataSciencester*, na ordem do livro, com tradução direta, os trechos de código do livro (nomes em inglês, comentários traduzidos), as figuras 1-1 a 1-3 e sem repetir temas entre as aulas. As seções do início do capítulo (*The Ascendance of Data* e *What Is Data Science?*) continuam na aula 2.
+
+- Aula 15 · DataSciencester I: *Motivating Hypothetical: DataSciencester* e *Finding Key Connectors* (figuras 1-1 e 1-2).
+- Aula 18 · DataSciencester II: *Data Scientists You May Know*, *Salaries and Experience* (figura 1-3), *Paid Accounts*, *Topics of Interest* e *Onward*. "Contas pagas" entrou no conteúdo da aula 18 (página da aula e cronograma).
+- Como os materiais não citam Java, o interesse "Java" da lista `interests` do livro virou "Scala" nos slides (usuários 0, 5 e 9). A contagem de palavras continua com as mesmas frequências ("scala 3" no lugar de "java 3").
+- As saídas de código aparecem como no livro. No Colab, a ordem das chaves dos dicionários e das palavras empatadas pode sair diferente, com os mesmos valores.
+- Cada slide traz no canto o capítulo e o nome original da seção, e o roteiro mostra a capa de *Data science do zero*, como nos laboratórios de Python.
+- O slide com a lista `interests` usa a classe `.codigo-compacto`, a mesma da aula 26.
+- Os notebooks das aulas 15 e 18 trazem o mesmo código dos slides, na mesma ordem, com uma célula para mostrar cada resultado. O notebook da aula 18 começa recriando os usuários e as amizades da aula 15.

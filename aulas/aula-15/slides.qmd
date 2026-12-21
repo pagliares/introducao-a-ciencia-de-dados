@@ -13,6 +13,7 @@ format:
   revealjs:
     slide-number: true
     history: false
+    code-line-numbers: false
     footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
     css: ../../recursos/slides.css
 ---
@@ -25,23 +26,242 @@ Aula 15
 
 ## Roteiro da aula
 
-- Uma empresa fictícia e suas perguntas
-- Usuários e amizades em listas e dicionários
-- Contar conexões
+:::: {.columns}
+::: {.column width="74%"}
+- Uma empresa fictícia e suas perguntas\
+  [cap. 1, *Motivating Hypothetical: DataSciencester*]{.secao-inline}
+- Usuários e amizades em listas e dicionários\
+  [cap. 1, *Finding Key Connectors*]{.secao-inline}
+- Contar conexões\
+  [cap. 1, *Finding Key Connectors*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 1. Seções com os nomes do original, *Data Science from Scratch*
+:::
+:::
+::::
 
-## Uma empresa fictícia e suas perguntas
+# Uma empresa fictícia e suas perguntas
 
-*Em construção.*
+::: {.secao-livro}
+Grus cap. 1 · *Motivating Hypothetical: DataSciencester*
+:::
 
-## Usuários e amizades em listas e dicionários
+## Parabéns, você foi contratado!
 
-*Em construção.*
+::: {.secao-livro}
+Grus cap. 1 · *Motivating Hypothetical: DataSciencester*
+:::
 
-## Contar conexões
+> Parabéns! Você acaba de ser contratado para liderar os esforços de ciência de dados na **DataSciencester**, a rede social para cientistas de dados.
 
-*Em construção.*
+::: {.callout-note title="Nota do autor"}
+Quando escrevi a primeira edição deste livro, achei que "uma rede social para cientistas de dados" era uma hipótese divertida e boba. De lá para cá, criaram de verdade redes sociais para cientistas de dados, e elas levantaram com investidores muito mais dinheiro do que ganhei com o livro. Deve haver aqui uma lição valiosa sobre hipóteses bobas de ciência de dados e/ou sobre publicar livros.
+:::
+
+## O seu trabalho na empresa
+
+::: {.secao-livro}
+Grus cap. 1 · *Motivating Hypothetical: DataSciencester*
+:::
+
+- Apesar de ser para cientistas de dados, a DataSciencester nunca investiu em montar a própria prática de ciência de dados. (Para ser justo, também nunca investiu de verdade no próprio produto.) **Esse será o seu trabalho!**
+- Ao longo do livro, aprendemos os conceitos de ciência de dados **resolvendo problemas que aparecem no trabalho**. Às vezes olhamos dados fornecidos pelos usuários, às vezes dados gerados pela interação deles com o site, e às vezes até dados de experimentos que nós mesmos planejamos.
+
+## Do zero
+
+::: {.secao-livro}
+Grus cap. 1 · *Motivating Hypothetical: DataSciencester*
+:::
+
+- Como a DataSciencester tem uma forte mentalidade de "não foi inventado aqui", vamos construir nossas próprias ferramentas **do zero**.
+
+> Seja bem-vindo a bordo, e boa sorte! (Às sextas é permitido usar jeans, e o banheiro fica no fim do corredor, à direita.)
+
+# Usuários e amizades em listas e dicionários
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+## O primeiro dia de trabalho
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+- É seu primeiro dia na DataSciencester, e o **vice-presidente de Networking** está cheio de perguntas sobre os usuários. Até agora ele não tinha a quem perguntar, então está muito animado com a sua chegada.
+- Em particular, ele quer que você identifique quem são os **"conectores-chave"** entre os cientistas de dados.
+- Para isso, ele entrega a você uma cópia de toda a rede da DataSciencester.
+
+::: {.callout-tip title="Na vida real"}
+Normalmente ninguém entrega os dados de que você precisa. O cap. 9 do livro é dedicado a obter dados.
+:::
+
+## Os usuários
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+A cópia é uma lista de usuários, cada um representado por um `dict` com o `id` do usuário (um número) e o `name` (que, numa grande coincidência cósmica, rima com `id`):
+
+```python
+users = [
+    { "id": 0, "name": "Hero" },
+    { "id": 1, "name": "Dunn" },
+    { "id": 2, "name": "Sue" },
+    { "id": 3, "name": "Chi" },
+    { "id": 4, "name": "Thor" },
+    { "id": 5, "name": "Clive" },
+    { "id": 6, "name": "Hicks" },
+    { "id": 7, "name": "Devin" },
+    { "id": 8, "name": "Kate" },
+    { "id": 9, "name": "Klein" }
+]
+```
+
+## As amizades
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+Ele também entrega os dados de "amizade", representados como uma lista de pares de IDs:
+
+```python
+friendship_pairs = [(0, 1), (0, 2), (1, 2), (1, 3), (2, 3), (3, 4),
+                    (4, 5), (5, 6), (5, 7), (6, 8), (7, 8), (8, 9)]
+```
+
+Por exemplo, a tupla `(0, 1)` indica que o cientista de dados de `id` 0 (Hero) e o de `id` 1 (Dunn) são amigos.
+
+## Figura 1-1
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+![](imagens/fig-1-1-rede.png){.figura-livro .figura-larga fig-alt="Rede com dez usuários numerados de 0 a 9, ligados por linhas que representam as doze amizades: 0 com 1 e 2; 1 com 2 e 3; 2 com 3; 3 com 4; 4 com 5; 5 com 6 e 7; 6 e 7 com 8; 8 com 9"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 1-1. A rede da DataSciencester. Cada círculo é um usuário, identificado pelo `id`, e cada linha é uma amizade.
+:::
+
+## Um dicionário de amizades
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+- Representar as amizades como uma lista de pares não é a forma mais fácil de trabalhar com elas. Para achar todas as amizades do usuário 1, é preciso percorrer **todos os pares** procurando os que contêm o 1. Com muitos pares, isso demoraria bastante.
+- Em vez disso, vamos criar um `dict` em que as chaves são os `id`s dos usuários e os valores são listas com os `id`s dos amigos. (Procurar algo num `dict` é muito rápido.)
+
+::: {.callout-note title="Nota do autor"}
+Não se prendam aos detalhes do código por enquanto. No cap. 2, faço um curso relâmpago de Python. Por ora, tentem só sentir o espírito geral do que estamos fazendo.
+:::
+
+## Montando o dicionário
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+Ainda temos de olhar cada par para montar o `dict`, mas só precisamos fazer isso **uma vez**, e depois as consultas saem baratas:
+
+```python
+# Inicializa o dict com uma lista vazia para cada id de usuário:
+friendships = {user["id"]: [] for user in users}
+
+# E percorre os pares de amizade para preenchê-lo:
+for i, j in friendship_pairs:
+    friendships[i].append(j)  # Adiciona j como amigo do usuário i
+    friendships[j].append(i)  # Adiciona i como amigo do usuário j
+```
+
+Agora que as amizades estão num `dict`, é fácil fazer perguntas ao nosso grafo, como **"Qual é o número médio de conexões?"**
+
+# Contar conexões
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+## O número médio de conexões
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+Primeiro achamos o número **total** de conexões, somando os comprimentos de todas as listas de amigos:
+
+```python
+def number_of_friends(user):
+    """Quantos amigos o _user_ tem?"""
+    user_id = user["id"]
+    friend_ids = friendships[user_id]
+    return len(friend_ids)
+
+total_connections = sum(number_of_friends(user)
+                        for user in users)        # 24
+```
+
+E depois é só dividir pelo número de usuários:
+
+```python
+num_users = len(users)                            # comprimento da lista users
+avg_connections = total_connections / num_users   # 24 / 10 == 2.4
+```
+
+## Os mais conectados
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+Também é fácil achar as pessoas mais conectadas: são as que têm mais amigos. Como não há muitos usuários, dá para simplesmente ordená-los de "mais amigos" para "menos amigos":
+
+```python
+# Cria uma lista de pares (user_id, number_of_friends).
+num_friends_by_id = [(user["id"], number_of_friends(user))
+                     for user in users]
+
+num_friends_by_id.sort(                                # Ordena a lista
+       key=lambda id_and_friends: id_and_friends[1],   # pelo num_friends
+       reverse=True)                                   # do maior para o menor
+
+# Cada par é (user_id, num_friends):
+# [(1, 3), (2, 3), (3, 3), (5, 3), (8, 3),
+#  (0, 2), (4, 2), (6, 2), (7, 2), (9, 1)]
+```
+
+## Centralidade de grau
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+Uma forma de ver o que fizemos é como um jeito de identificar as pessoas que são, de algum modo, **centrais** na rede. Na verdade, o que acabamos de calcular é a métrica de redes chamada **centralidade de grau** (*degree centrality*).
+
+![](imagens/fig-1-2-rede-por-grau.png){.figura-livro .figura-larga fig-alt="A mesma rede da figura 1-1, agora com o tamanho de cada círculo proporcional ao número de amigos: os usuários 1, 2, 3, 5 e 8, com três amigos, têm os maiores círculos; o usuário 9, com um amigo só, tem o menor"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 1-2. A rede da DataSciencester, com o tamanho de cada usuário dado pelo grau (o número de amigos).
+:::
+
+## Nem sempre o que esperamos
+
+::: {.secao-livro}
+Grus cap. 1 · *Finding Key Connectors*
+:::
+
+- A centralidade de grau tem a vantagem de ser bem fácil de calcular, mas **nem sempre dá o resultado que queremos ou esperamos**.
+- Por exemplo, na rede da DataSciencester, Thor (`id` 4) tem só duas conexões, enquanto Dunn (`id` 1) tem três.
+- Mesmo assim, olhando a rede, parece intuitivamente que Thor deveria ser **mais central**.
+- No cap. 22, o livro estuda redes com mais detalhe e apresenta noções mais complexas de centralidade, que podem ou não concordar melhor com a nossa intuição.
 
 ## Mão na massa
 
