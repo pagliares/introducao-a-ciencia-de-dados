@@ -38,6 +38,7 @@ Este documento cruza cada tópico da ementa com os capítulos da bibliografia b�
 | Livro | Onde | Observação |
 |---|---|---|
 | O'Neil & Schutt ✅ | Cap. 2 *Statistical Inference, Exploratory Data Analysis, and the Data Science Process* | Base dos slides das aulas 7 (inferência, população e amostra, N = TODOS), 8 (modelos e análise exploratória) e 9 (processo de ciência de dados, caos, RealDirect), na ordem do livro. |
+| O'Neil & Schutt ✅ | Cap. 3 *Algorithms* | Base dos slides da aula 10 (regressão linear, k-vizinhos mais próximos e k-médias de forma intuitiva, sem fórmulas nem código), na ordem do livro, com as figuras 3-1 a 3-9. |
 | O'Neil & Schutt ⚠️ | Caps. 4 a 14 (estudos de caso de profissionais convidados) | Bons para leituras curtas que mostram a atuação real, sem exigir a parte técnica. |
 | Zumel & Mount ⚠️ | Cap. 1 *The data science process* (papéis no projeto: patrocinador, cliente, cientista de dados, arquiteto de dados, operações; etapas do projeto) | Muito bom para a aula sobre atuação e trabalho em equipe. |
 | Zumel & Mount ⚠️ | Caps. 10 *Documentation and deployment* e 11 *Producing effective presentations* | Mostram que comunicar e entregar resultados faz parte do trabalho. |

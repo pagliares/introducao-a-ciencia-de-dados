@@ -259,3 +259,11 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Entram todas as atividades do Estudo da semana (68 em 21/12/2026), não só os três exercícios. A linha "Anotar as dúvidas", repetida toda semana, fica de fora.
 - Entregas, provas e seminários aparecem com ícones na semana em que acontecem.
 - O PDF é gerado na publicação por `scripts/mapa-progresso-pdf.js`, a partir das páginas das aulas e do cronograma, e acompanha qualquer mudança no planejamento.
+
+## 2026-12-21 · Cap. 3 de O'Neil e Schutt na aula 10
+
+**Decidido.** Os slides da aula 10 (Algoritmos e modelos, em linguagem simples) seguem o cap. 3 de *Doing Data Science* (*Algorithms*) na ordem do livro, numa aula só, com as figuras 3-1 a 3-9 do capítulo. O cap. 3 só é usado nesta aula; a leitura continua no Estudo da semana 5.
+
+- Entram: o que é um algoritmo (*Algorithms*), a diferença entre estatística e aprendizado de máquina (*Machine Learning Algorithms*, com a citação de Josh Wills), os três algoritmos básicos explicados de forma intuitiva (*Linear Regression*, *k-Nearest Neighbors (k-NN)* e *k-means*, com os quadros do capítulo resumidos), *Summing It All Up* e o experimento mental do estatístico automatizado.
+- Ficam de fora: as fórmulas, o código em R, o exercício longo com as soluções de Ben Reddy e o quadro *Modeling and Algorithms at Scale*. A ementa não pede esses algoritmos em detalhe e a turma está no 1º período, então o "sem matemática formal" do cronograma continua valendo.
+- São 50 slides, contando a capa, o título e as aberturas de seção. Cada slide traz no canto o capítulo e o nome original da seção do livro, e o roteiro mostra a capa do livro, como nos caps. 1 e 2.

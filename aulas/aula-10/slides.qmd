@@ -25,15 +25,638 @@ Aula 10
 
 ## Roteiro da aula
 
-- O que é um algoritmo
-- Regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal
+:::: {.columns}
+::: {.column width="74%"}
+- O que é um algoritmo\
+  [cap. 3, *Algorithms*]{.secao-inline}
+- Algoritmos de aprendizado de máquina\
+  [cap. 3, *Machine Learning Algorithms*]{.secao-inline}
+- Três algoritmos básicos\
+  [cap. 3, *Three Basic Algorithms*: *Linear Regression*, *k-NN*, *k-means*]{.secao-inline}
+- Resumo e o estatístico automatizado\
+  [cap. 3, *Summing It All Up* · *Thought Experiment*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 3
+:::
+:::
+::::
 
-## O que é um algoritmo
+# O que é um algoritmo
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Algorithms*
+:::
 
-## Regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal
+## Dos modelos aos algoritmos
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Algorithms*
+:::
+
+- No capítulo anterior, vimos de modo geral como os modelos são usados em ciência de dados. Agora o assunto são os **algoritmos**.
+- Um **algoritmo** é um conjunto de passos ou regras para realizar uma tarefa, um dos conceitos fundamentais da computação.
+- Tarefas básicas que os algoritmos resolvem: **ordenar**, **buscar** e problemas com **grafos**.
+- Uma mesma tarefa, como ordenar uma lista, pode ser feita por vários algoritmos. O “melhor” é o mais **eficiente** e o mais **rápido**, o que importa muito com volumes enormes de dados e produtos para o consumidor.
+
+## Três classes de algoritmos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Algorithms*
+:::
+
+Em ciência de dados, há pelo menos três classes de algoritmos que você deve conhecer:
+
+1. **Tratamento, preparação e processamento de dados**, como a ordenação. É a **engenharia de dados**: você vai tratar dados, mas o livro não enfatiza esse lado.
+2. **Otimização**, para estimar os parâmetros dos modelos. Eles trabalham “por trás” de muitas funções das linguagens de análise de dados.
+3. **Aprendizado de máquina**, uma grande parte do livro e o assunto desta aula.
+
+# Algoritmos de aprendizado de máquina
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Machine Learning Algorithms*
+:::
+
+## Prever, classificar ou agrupar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Machine Learning Algorithms*
+:::
+
+- Os algoritmos de aprendizado de máquina são usados principalmente para **prever**, **classificar** ou **agrupar**.
+- Espere! A modelagem também não servia para prever ou classificar? Sim. Vale entender quem traçou essas fronteiras.
+- A **modelagem estatística** saiu dos departamentos de estatística; os **algoritmos de aprendizado de máquina**, dos departamentos de ciência da computação.
+- Alguns métodos, como a regressão linear, são das duas áreas. Não adianta discutir quem é o “dono” deles.
+
+## Prever com a maior acurácia
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Machine Learning Algorithms*
+:::
+
+- Os algoritmos que são a base da **inteligência artificial** (reconhecimento de imagens e de fala, sistemas de recomendação, personalização de conteúdo), muitas vezes a base dos produtos de dados, não costumam fazer parte de um curso de estatística.
+- Eles não são feitos para entender o processo que gerou os dados (para **modelar** algo), mas para **prever ou classificar com a maior acurácia possível**.
+- Essas diferenças refletem diferenças **culturais** entre estatísticos e especialistas em aprendizado de máquina, que Rachel observou no Google e em congressos. O cientista de dados pode e deve usar as duas abordagens.
+
+## Duas culturas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Machine Learning Algorithms*
+:::
+
+| | Estatística | Ciência da computação |
+|---|---|---|
+| **Parâmetros do modelo** | Têm sentido no mundo real e são interpretados | O modelo é uma **caixa-preta**; os parâmetros só importam para prever melhor |
+| **Incerteza** | Intervalos de confiança: quer medir a incerteza | Muitos algoritmos, como o k-médias e o k-NN, não têm noção de incerteza |
+| **Suposições** | Explícitas, sobre o processo que gerou os dados | Métodos **não paramétricos** não supõem distribuições, ou supõem de forma implícita |
+
+## Construir ou duvidar?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Machine Learning Algorithms*
+:::
+
+- Com carinho e respeito: os estatísticos escolheram passar a vida investigando a incerteza e **nunca estão 100% seguros de nada**.
+- Os engenheiros de *software* gostam de **construir coisas**: querem modelos que prevejam o melhor possível, sem se preocupar com a incerteza. No Facebook e no Google, a filosofia é construir e iterar com frequência; se algo quebrar, dá para consertar.
+- O cientista de dados que equilibra as duas abordagens, e vê valor nas duas formas de ser, pode prosperar: é o **híbrido multicultural de estatístico e cientista da computação**.
+
+## {.center}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Machine Learning Algorithms*
+:::
+
+> **Cientista de dados** (substantivo): pessoa que é melhor em estatística do que qualquer engenheiro de *software* e melhor em engenharia de *software* do que qualquer estatístico.
+>
+> --- Josh Wills
+
+# Três algoritmos básicos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Three Basic Algorithms*
+:::
+
+## Saber qual usar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Three Basic Algorithms*
+:::
+
+- Muitos problemas reais viram problemas de **classificação** e de **previsão**, e há muitos algoritmos para isso.
+- O verdadeiro desafio é entender **qual usar**, conforme o contexto do problema. Com a experiência, você começa a pensar: “Ah, é um problema de classificação com duas respostas possíveis” ou “é classificação, mas eu nem tenho rótulos” (aí, comece pelo k-médias).
+- Os livros-texto costumam dizer qual método usar em cada problema. Na vida real, ninguém diz: o desafio, depois de dominar a técnica, é **saber quando usá-la**.
+
+## Não ande com um martelo procurando pregos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Three Basic Algorithms*
+:::
+
+- É um erro dizer: “Eu sei regressão linear, então vou resolver todo problema com ela.” **Não faça isso.**
+- Entenda o **contexto** e os atributos do problema e só depois pense nos algoritmos que se encaixam nele.
+- Se não tiver certeza, converse com quem sabe: um colega, um grupo de encontros (*meetup*), ou crie um na sua cidade.
+- Mantenha a atitude de que **não é óbvio o que fazer**, e é por isso que é um problema. Você não precisa ser o sabe-tudo da sala.
+
+## Regressão linear, k-NN e k-médias
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Three Basic Algorithms*
+:::
+
+- Os três algoritmos básicos são a **regressão linear**, os **k-vizinhos mais próximos** (*k-nearest neighbors*, k-NN) e o **k-médias** (*k-means*).
+- Olhe para eles por esta perspectiva:
+
+> Que padrões nós, humanos, conseguimos ver nos dados com os próprios olhos e gostaríamos de automatizar com uma máquina, principalmente porque, à medida que os dados ficam mais complexos, não conseguimos mais vê-los?
+
+# Regressão linear
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Three Basic Algorithms · Linear Regression*
+:::
+
+## Uma relação linear
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression*
+:::
+
+- Um dos métodos estatísticos mais comuns: expressa a **relação entre duas variáveis**.
+- Ela supõe que há uma **relação linear** (uma reta) entre:
+  - uma **variável de resultado**, também chamada de variável resposta, variável dependente ou **rótulo**; e
+  - uma **variável preditora**, também chamada de variável independente, variável explicativa ou **atributo** (*feature*).
+- Supor uma reta é uma grande suposição, mas **a mais simples possível**: um bom ponto de partida. Às vezes faz todo sentido: **quanto mais guarda-chuvas você vende, mais dinheiro ganha**.
+
+## Afinal, é um algoritmo ou um modelo?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *WTF. So Is It an Algorithm or a Model?*
+:::
+
+- No sentido mais puro, um **algoritmo** é um conjunto de passos para realizar uma tarefa, e um **modelo** é uma tentativa de descrever o mundo.
+- Parece óbvio, mas não é: a regressão pode ser descrita como modelo estatístico **e** como algoritmo de aprendizado de máquina. Estatística e computação criaram métodos em paralelo, com nomes diferentes para as mesmas coisas.
+- No dia a dia, algoritmo e modelo viram sinônimos para muitos desses métodos. Tente não se preocupar. (As autoras admitem que isso as incomoda também.)
+
+## Para que serve?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression*
+:::
+
+- Para **prever** resultados futuros, ou para **entender e descrever** uma relação.
+- Exemplos: as vendas de uma empresa e quanto ela gasta com publicidade; o número de amigos de alguém numa rede social e o tempo que a pessoa passa nela por dia.
+- São **resultados numéricos**, então a regressão linear é uma escolha sensata, pelo menos como primeira tentativa.
+
+## Exemplo 1: simples demais
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression · Example 1*
+:::
+
+:::: {.columns}
+::: {.column width="57%"}
+- Sua rede social cobra **US\$ 25 por mês**, e essa é a única receita:
+
+| usuários | receita |
+|:-:|:-:|
+| 1 | 25 |
+| 10 | 250 |
+| 100 | 2.500 |
+| 200 | 5.000 |
+
+- De cabeça: **receita = 25 × usuários**. Um padrão **linear** e **determinístico** (sem variação).
+:::
+::: {.column width="43%"}
+![](imagens/fig-3-1-padrao-linear.png){.figura-livro fig-alt="Gráfico de dispersão com a receita no eixo vertical e o número de membros no eixo horizontal; quatro pontos caem exatamente sobre uma reta que sai da origem"}
+
+::: {.legenda-figura}
+Figura 3-1. Um padrão linear óbvio. *Revenue*: receita · *Number members*: número de membros
+:::
+:::
+::::
+
+## Exemplo 2: dados por usuário
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression · Example 2*
+:::
+
+:::: {.columns}
+::: {.column width="57%"}
+- Cada linha é **um usuário**: **novos amigos na semana** e **tempo no site** (segundos), para 100 usuários sorteados.
+
+| novos amigos | tempo (s) |
+|:-:|:-:|
+| 7 | 276 |
+| 3 | 43 |
+| 10 | 417 |
+
+- Só olhando os números, ninguém descobre nada. No gráfico, **parece meio linear**.
+:::
+::: {.column width="43%"}
+![](imagens/fig-3-2-quase-linear.png){.figura-livro fig-alt="Gráfico de dispersão com cerca de cem pontos vermelhos: no eixo horizontal, o número de novos amigos, de 0 a 14; no vertical, o tempo no site em segundos, até cerca de 750; os pontos sobem da esquerda para a direita"}
+
+::: {.legenda-figura}
+Figura 3-2. Parece meio linear. *Time spent (seconds)*: tempo no site (segundos) · *Number new friends*: número de novos amigos
+:::
+:::
+::::
+
+## Qual reta escolher?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression · Start by writing something down*
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+- O modelo precisa captar duas coisas: a **tendência** e a **variação**. Comece pela tendência.
+- Suponha que a relação é uma reta. Muitas retas parecem servir. **Qual escolher?**
+:::
+::: {.column width="50%"}
+![](imagens/fig-3-3-qual-reta.png){.figura-livro fig-alt="O mesmo gráfico de dispersão da figura 3-2 com quatro retas diferentes desenhadas sobre os pontos, uma delas horizontal"}
+
+::: {.legenda-figura}
+Figura 3-3. Qual reta se ajusta melhor?
+:::
+:::
+::::
+
+## A reta mais próxima
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression · Fitting the model*
+:::
+
+:::: {.columns}
+::: {.column width="57%"}
+- A ideia: a reta que fica, em média, **mais perto de todos os pontos**.
+- Cada segmento vertical é um erro de previsão. A regressão escolhe a reta em que a soma dos erros ao quadrado é a **menor possível**: os **mínimos quadrados**.
+- O computador faz a conta numa linha de código.
+:::
+::: {.column width="43%"}
+![](imagens/fig-3-4-reta-mais-proxima.png){.figura-livro fig-alt="O gráfico de dispersão com uma única reta e segmentos verticais ligando cada ponto à reta"}
+
+::: {.legenda-figura}
+Figura 3-4. A reta mais próxima de todos os pontos.
+:::
+:::
+::::
+
+## Quão confiante você está?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression · Fitting the model*
+:::
+
+![](imagens/fig-3-5-reta-ajustada.png){.figura-livro .figura-larga fig-alt="À esquerda, o gráfico de dispersão com a reta ajustada e uma linha vertical em x igual a 5; à direita, um histograma do tempo no site das pessoas com 5 novos amigos, com valores entre 50 e 300 segundos"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 3-5. À esquerda, a reta ajustada. À direita, o tempo no site das pessoas com 5 novos amigos.
+
+Pela reta, quem tem 5 novos amigos passa uns **196 segundos** no site. Mas as pessoas com 5 novos amigos não passam todas o mesmo tempo: a reta pegou a **tendência**, mas ainda não a **variação**.
+:::
+
+## Indo além da reta simples
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression · Extending beyond least squares*
+:::
+
+Há três formas principais de melhorar o modelo:
+
+1. **Modelar os erros.** Acrescentar um termo de **ruído**: aquilo que a reta não explica. Muitas vezes se supõe que esse ruído segue uma distribuição normal, mas nem sempre é razoável (em finanças, por exemplo).
+2. **Usar mais preditores.** Além dos novos amigos, a idade e o sexo do usuário, por exemplo. É a **regressão linear múltipla**.
+3. **Transformar os preditores.** Se o gráfico parece um pouco curvo, dá para usar o quadrado ou o logaritmo de uma variável, ou transformá-la em “sim ou não”.
+
+## Como avaliar o modelo?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression · Evaluation metrics*
+:::
+
+- **R²**: a **proporção da variação** dos dados que o modelo explica. No exemplo, 0,82: o modelo explica 82% da variação do tempo no site.
+- **Valor-p**: ajuda a dizer se um coeficiente é de fato diferente de zero (**significativo**) ou se pode ser obra do acaso.
+- **Treino e teste**, a forma **altamente recomendada** pelas autoras:
+  1. separe os dados em **treino** (80%) e **teste** (20%);
+  2. ajuste o modelo só com o treino;
+  3. compare o erro no teste com o erro no treino.
+- Se os erros forem parecidos, o modelo **generaliza bem** e não está **sobreajustado** (*overfitting*).
+
+## Figura 3-6
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression · Evaluation metrics*
+:::
+
+:::: {.columns}
+::: {.column width="55%"}
+![](imagens/fig-3-6-erro-treino-teste.png){.figura-livro fig-alt="Três gráficos do erro pelo tamanho do conjunto de treino, com uma linha para o treino e outra para o teste. Modelo simples demais: os dois erros ficam altos. Modelo complexo demais: o erro de treino fica muito baixo e o de teste começa muito alto. Modelo certo: os dois erros encostam no mínimo possível"}
+:::
+::: {.column width="45%"}
+::: {.legenda-figura}
+Figura 3-6. Erro no treino e no teste, de um slide do professor Nando de Freitas, com dados simulados (a verdade é conhecida).
+
+*More data improves results, but only if the model has the right complexity*: **mais dados melhoram os resultados, mas só se o modelo tiver a complexidade certa.**
+
+- Em cima, à esquerda: modelo **simples demais**; os dois erros ficam altos.
+- Em cima, à direita: modelo **complexo demais**; vai muito bem no treino e mal no teste.
+- Embaixo: complexidade **certa**.
+
+*mse*: erro quadrático médio · *size of training set*: tamanho do treino · *train*: treino · *test*: teste
+:::
+:::
+::::
+
+## Você nunca sabe a verdade
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Linear Regression · Transformations · Review*
+:::
+
+- Um dos maiores desafios de quem modela: **você nunca sabe a verdade**. Talvez a relação real seja curva e você esteja supondo uma reta, ou o contrário. Você avalia o modelo o melhor que pode, mas nunca sabe se acertou.
+- **Quando e por que usar regressão linear?**
+  - para **prever** uma variável conhecendo outras;
+  - para **explicar ou entender** a relação entre duas ou mais coisas.
+- **Dica do livro:** para aprender, simule **dados falsos**. Você “brinca de Deus”: conhece a verdade e vê se o modelo consegue recuperá-la.
+
+# k-vizinhos mais próximos (k-NN)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Three Basic Algorithms · k-Nearest Neighbors (k-NN)*
+:::
+
+## Rotular automaticamente
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-Nearest Neighbors (k-NN)*
+:::
+
+- O k-NN serve quando você tem objetos **já rotulados** e outros parecidos **ainda sem rótulo**, e quer rotulá-los automaticamente.
+- Exemplos: pessoas com “crédito alto” ou “crédito baixo”; restaurantes com “cinco estrelas”, “quatro estrelas”… ou “zero estrela”; pacientes com “alto risco de câncer” ou “baixo risco de câncer”.
+- A regressão linear resolveria? Ela dá um **número**; aqui a resposta é uma **categoria**. Dá para usar um limite (acima de 700 pontos, crédito “alto”), mas nem tudo é número: e se os rótulos forem “provável democrata”, “provável republicano” e “provável independente”?
+
+## A intuição do k-NN
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-Nearest Neighbors (k-NN)*
+:::
+
+- Olhe os itens **mais parecidos**, veja os rótulos deles e dê ao item novo o **voto da maioria**. Se der empate, sorteie.
+- Exemplo: filmes rotulados “gostei” ou “não gostei” e um filme novo, *Data Gone Wild*. Ache filmes com duração, gênero, orçamento e elenco parecidos e dê a ele uma avaliação **sem precisar assisti-lo**.
+- Para automatizar, duas decisões:
+  1. **o que é “parecido”?** Os mais parecidos são os **vizinhos**, e cada um tem um voto;
+  2. **quantos vizinhos votam?** Esse número é o **k**, que você vai escolher.
+
+## Exemplo: pontuação de crédito
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-NN · Example with credit scores*
+:::
+
+:::: {.columns}
+::: {.column width="40%"}
+| idade | renda (mil) | crédito |
+|:-:|:-:|:-:|
+| 69 | 3 | baixo |
+| 66 | 57 | baixo |
+| 49 | 79 | baixo |
+| 49 | 17 | baixo |
+| 58 | 26 | alto |
+| 44 | 71 | alto |
+:::
+::: {.column width="60%"}
+- Para várias pessoas, você tem a idade, a renda e o crédito, alto ou baixo.
+- Quer usar a idade e a renda para prever o crédito de uma **pessoa nova**.
+- Cada pessoa vira um ponto no plano; quem tem crédito baixo aparece como um círculo vazio (figura 3-7).
+:::
+::::
+
+## Figuras 3-7 e 3-8
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-NN · Example with credit scores*
+:::
+
+:::: {.columns}
+::: {.column width="38%"}
+![](imagens/fig-3-7-credito.png){.figura-livro fig-alt="Gráfico de dispersão com a idade no eixo horizontal e a renda em milhares no vertical; círculos verdes cheios e vazios misturados"}
+
+::: {.legenda-figura}
+Figura 3-7. Crédito em função da idade e da renda.
+:::
+:::
+::: {.column width="38%"}
+![](imagens/fig-3-8-novo-cliente.png){.figura-livro fig-alt="O mesmo gráfico da figura 3-7 com um ponto de interrogação perto de 57 anos e renda de 37 mil"}
+
+::: {.legenda-figura}
+Figura 3-8. E esse sujeito?
+:::
+:::
+::: {.column width="24%"}
+::: {.legenda-figura}
+Chega um homem de **57 anos** que ganha **US\$ 37 mil**. Pelas pessoas perto dele, que rótulo você daria?
+
+*age*: idade · *income (in thousands)*: renda (em milhares)
+:::
+:::
+::::
+
+## O processo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-NN · Example with credit scores*
+:::
+
+1. Decida como medir a **distância** (o que é “perto”).
+2. Separe os dados rotulados em **treino** e **teste**.
+3. Escolha uma **métrica de avaliação** (por exemplo, a taxa de erro).
+4. Rode o k-NN algumas vezes, **mudando o k**, e veja a avaliação.
+5. Fique com o k de **melhor avaliação**.
+6. Use esse k para rotular quem você quer prever: aqui, o homem de 57 anos.
+
+## O que é “perto”?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-NN · Similarity or distance metrics*
+:::
+
+- Depende do contexto. Numa rede social, “perto” pode ser ter muitos amigos em comum. No plano, a distância comum (em linha reta, a **euclidiana**) funciona, **se** as variáveis estiverem na mesma escala.
+- **Cuidado: perigo de modelagem à frente!** Com a renda em dólares, duas pessoas viram (25 anos; 54.000; 700 pontos) e (35 anos; 76.000; 730 pontos), e a distância é **dominada pelo salário**. Com a renda em milhares (54 e 76), as três variáveis pesam parecido.
+- O jeito de escalar as variáveis pode mudar muito o resultado.
+
+## Outras distâncias
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-NN · Similarity or distance metrics*
+:::
+
+- **Jaccard**: compara **conjuntos**, como as listas de amigos de Cathy e de Rachel (amigos em comum em relação a todos).
+- **Hamming**: compara palavras do mesmo tamanho, letra a letra. *olive* e *ocean* têm distância **4**; *shoe* e *hose*, distância **3**.
+- **Manhattan**: o caminho de um táxi nas ruas em grade de Manhattan, sem cortar prédios na diagonal.
+- Há muitas outras, como a **similaridade de cosseno** e a **distância de Mahalanobis**.
+- Com atributos de tipos diferentes (orçamento e gênero de um filme), **crie a sua própria distância** e justifique a escolha.
+
+## Treino, teste e avaliação
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-NN · Training and test sets · Pick an evaluation metric*
+:::
+
+- No **treino**, o k-NN só lê os dados rotulados. No **teste** (uns 20%, sorteados), você finge não saber o rótulo e vê quanto acerta.
+- Como avaliar? Depende do problema e pode ser definido com um especialista. Ao prever câncer, o pior erro é o **falso negativo** (dizer que a pessoa não tem câncer quando tem). Mas dizer que **todo mundo** tem câncer zera os falsos negativos! Há um equilíbrio entre:
+  - **sensibilidade**: acertar quem está doente;
+  - **especificidade**: acertar quem está saudável.
+- **Acurácia**: a proporção de rótulos certos. A **taxa de erro** é o que falta para 100%.
+
+## Escolhendo o k
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-NN · Choosing k*
+:::
+
+:::: {.columns}
+::: {.column width="58%"}
+- Rode o k-NN com vários valores de k e anote a taxa de erro no teste.
+- Com duas classes (crédito alto e baixo), um k **ímpar** evita empates.
+- O menor erro foi com **k = 5**.
+- Aplicando ao homem de 57 anos com salário de US\$ 37 mil, o voto da maioria dos 5 vizinhos dá crédito **baixo**.
+:::
+::: {.column width="42%"}
+| k | taxa de erro |
+|:-:|:-:|
+| 1 | 0,28 |
+| 2 | 0,315 |
+| 3 | 0,26 |
+| 4 | 0,255 |
+| **5** | **0,23** |
+| 6 | 0,26 |
+| 7 | 0,25 |
+| 8 | 0,25 |
+| 9 | 0,235 |
+| 10 | 0,24 |
+:::
+::::
+
+## Suposições e aprendizado supervisionado
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-NN · What are the modeling assumptions?*
+:::
+
+- O k-NN é **não paramétrico**: não supõe nada sobre a distribuição dos dados. Mas supõe que:
+  - a noção de **distância** faz sentido para esses dados;
+  - os dados de treino já têm **rótulos**;
+  - você escolhe o **k**;
+  - os atributos e os rótulos têm **alguma relação** (a avaliação vai dizer). E cuidado com o **sobreajuste**.
+- Regressão linear e k-NN são **aprendizado supervisionado**: as respostas certas dos exemplos são conhecidas.
+
+# k-médias
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Three Basic Algorithms · k-means*
+:::
+
+## Aprendizado não supervisionado
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-means*
+:::
+
+- O k-médias é **aprendizado não supervisionado**: não há rótulos, e o algoritmo **descobre os grupos** nos dados para você.
+- Imagine dados por usuário: idade, sexo, renda, estado, tamanho do domicílio. O objetivo é **segmentar** (ou agrupar): juntar usuários de tipos parecidos.
+- Para quê?
+  - dar **experiências diferentes** a usuários diferentes, como oferecer *toner* a quem tem impressora;
+  - usar **modelos diferentes para grupos diferentes**.
+
+## Segmentar à mão
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-means*
+:::
+
+- À mão, você criaria **faixas**: idade de 20 a 24, de 25 a 30 etc.; o mesmo para renda; estados agrupados em regiões.
+- Com 10 faixas de idade, 2 de sexo, 50 estados, 10 de renda e 3 de domicílio, são **30 mil combinações**. Ninguém faz 30 mil campanhas de marketing; seria preciso agrupar as faixas de novo…
+- Daí a utilidade de um algoritmo que agrupe por você, principalmente se você puder escolher **quantos grupos** quer.
+- É exatamente isso o k-médias: **k é o número de grupos**.
+
+## Versão em duas dimensões
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-means · 2D version*
+:::
+
+:::: {.columns}
+::: {.column width="56%"}
+![](imagens/fig-3-9-k-medias.png){.figura-livro fig-alt="Oito pequenos gráficos de dispersão em duas colunas mostrando o k-médias passo a passo: os pontos pretos formam três grupos; três centroides coloridos são sorteados; os pontos são pintados com a cor do centroide mais próximo; os centroides se movem para o centro de cada grupo até as cores não mudarem mais"}
+:::
+::: {.column width="44%"}
+::: {.legenda-figura}
+Figura 3-9. Agrupamento em duas dimensões. Veja a coluna da esquerda de cima para baixo e depois a da direita.
+:::
+
+- Para cada usuário: quantos anúncios viu (**impressões**) e quantos clicou (**cliques**).
+- No primeiro painel, os olhos já veem três grupos. Com mais dimensões e mais dados, os olhos não dão conta: é aí que entra o algoritmo.
+:::
+::::
+
+## O algoritmo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-means · 2D version*
+:::
+
+1. Sorteie **k centroides** (os pontos que serão os centros dos grupos), perto dos dados e diferentes entre si.
+2. Associe cada ponto ao **centroide mais próximo**.
+3. **Mova cada centroide** para o meio (a média) dos pontos associados a ele.
+4. **Repita** os passos 2 e 3 até as associações pararem de mudar.
+
+Depois, cabe a você ver se há um jeito natural de **descrever os grupos**. Às vezes é preciso testar alguns valores de k.
+
+## Limites e história do k-médias
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *k-means · Historical Perspective: k-means*
+:::
+
+- **Problemas conhecidos:** escolher o k é **mais arte que ciência**; o algoritmo pode ficar indo e voltando entre duas soluções; e às vezes os grupos **não têm utilidade nenhuma**, o maior problema.
+- Mesmo assim, é **rápido** e muito usado: marketing, visão computacional (dividir uma imagem) e ponto de partida para outros modelos.
+- **Perspectiva histórica:** a ideia vem de Hugo Steinhaus e Stuart Lloyd, em 1957; o nome “k-médias” é de James MacQueen, em 1967. Em 2007, David Arthur e Sergei Vassilvitskii criaram o **k-means++**, que escolhe melhor os pontos de partida.
+
+# Resumindo tudo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Summing It All Up*
+:::
+
+## Três algoritmos na base de muitos problemas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Summing It All Up*
+:::
+
+- Estes três algoritmos são a base de muitos problemas reais. Se você os entendeu, está em boa forma. Se não, não se preocupe: leva um tempo para assentar.
+- **Regressão linear**: prevê um **número** a partir de um ou mais preditores. É a base de muitos modelos de previsão.
+- **k-NN e k-médias**: juntam **objetos parecidos**. Aqui, a ideia de **distância** e a escolha da **métrica de avaliação** ficaram importantes, e vimos que há alguma **subjetividade** nessas escolhas.
+
+# Experimento mental: o estatístico automatizado
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Thought Experiment: Automated Statistician*
+:::
+
+## O estatístico automatizado
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 3 · *Thought Experiment: Automated Statistician*
+:::
+
+- Em maio de 2013, Rachel foi a um *workshop* de mineração de Big Data no Imperial College London. Um dos palestrantes, o professor Zoubin Ghahramani, da Universidade de Cambridge, disse que um de seus projetos de longo prazo era construir um **“estatístico automatizado”**.
+
+Pense e discuta:
+
+- O que você acha que isso significa?
+- O que você acha que entraria na construção de um?
+- A ideia assusta você? Deveria?
