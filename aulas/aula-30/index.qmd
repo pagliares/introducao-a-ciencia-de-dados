@@ -5,7 +5,7 @@ subtitle: "Seg 14/06/2027 · 21h · Unidade V · Contextos de aplicação de Ci�
 
 ## Conteúdo
 
-Quando os dados não cabem num computador; o papel do engenheiro de dados.
+Quando os dados não cabem num computador; dividir o trabalho entre muitas máquinas, mesmo quando algumas falham; o papel do engenheiro de dados.
 
 ## Materiais
 

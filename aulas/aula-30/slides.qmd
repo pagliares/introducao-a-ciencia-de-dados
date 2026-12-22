@@ -27,29 +27,483 @@ Aula 30
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Quando os dados não cabem num computador
-- O papel do engenheiro de dados
-  - Levar um modelo para o mundo real\
-    [cap. 9, *Productionizing machine learning models*]{.secao-inline}
+- Quando os dados não cabem num computador\
+  [cap. 14, *MapReduce* · *Word Frequency Problem*]{.secao-inline}
+  - De um a mil computadores
+  - Quando as máquinas quebram
+- Dividir, juntar, somar: o MapReduce\
+  [cap. 14, *Enter MapReduce* · *What Can't MapReduce Do?*]{.secao-inline}
+- O papel do engenheiro de dados\
+  [cap. 14, *On Being a Data Scientist* · *Economic Interlude: Hadoop*]{.secao-inline}
+- Levar um modelo para o mundo real\
+  [cap. 9, *Productionizing machine learning models*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 9
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 9 e 14
 :::
 :::
 ::::
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+# Quando os dados não cabem num computador
 
-## Quando os dados não cabem num computador
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *MapReduce*
+:::
 
-*Em construção.*
+## Quem conta este capítulo
 
-## O papel do engenheiro de dados
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *About David Crawshaw* · *About Josh Wills*
+:::
 
-*Em construção.*
+| | David Crawshaw | Josh Wills |
+|---|---|---|
+| **Formação** | Matemática | Matemática e pesquisa operacional |
+| **Trabalho** | Engenheiro de *software* no Google | Diretor de ciência de dados na Cloudera, depois de passar pelo Google |
+| **Fama** | Apagou **10 petabytes** por engano | A definição de cientista de dados da aula 10 |
+
+- Dez petabytes são cerca de **dez mil** computadores de 1 terabyte. Bastou um programa com erro.
+- Por sorte, havia uma **cópia**. Guarde essa palavra: ela volta daqui a pouco.
+
+::: {.legenda-figura}
+A comparação com os computadores de 1 terabyte é minha. Os cargos são os da época do livro.
+:::
+
+## E se eu esperar um pouco?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *MapReduce*
+:::
+
+Na aula 7, os dados eram “grandes” quando **não cabiam em uma máquina**. Os computadores melhoram todo ano. Então o problema vai sumir sozinho?
+
+David diz que **não**:
+
+- a capacidade de cada computador cresce muito rápido;
+- mas são esses **mesmos computadores** que produzem os dados, e eles também crescem muito rápido.
+
+É como comprar um armário maior e, junto com ele, mais roupas.
+
+::: {.legenda-figura}
+A comparação com o armário é minha.
+:::
+
+# De um a mil computadores
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Word Frequency Problem*
+:::
+
+## Qual palavra aparece mais?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Word Frequency Problem*
+:::
+
+Com sete palavras, basta olhar. Com sete mil, usamos o `Counter`, da aula 14:
+
+```python
+from collections import Counter
+
+palavras = ["red", "green", "bird", "blue",
+            "green", "red", "red"]
+
+print(Counter(palavras).most_common(1))
+```
+
+```
+[('red', 3)]
+```
+
+O mesmo programa funciona com **um bilhão** de palavras? O que pode dar errado?
+
+::: {.legenda-figura}
+A lista é do livro. O código da figura 14-1 está em outra linguagem, Go; esta versão em Python é minha.
+:::
+
+## Um computador, bem usado
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Word Frequency Problem*
+:::
+
+O programa simples aguenta uns **100 milhões** de palavras. Depois disso, a **memória** acaba.
+
+| O que aperta | Uma saída |
+|---|---|
+| A lista inteira não cabe na memória | Ler **aos poucos**: 100 palavras, conta, mais 100 |
+| Um processador só é lento | Usar **todos** os processadores da máquina |
+| Ler do disco demora | **Comprimir** os dados |
+| Há palavras diferentes demais | Descartar as muito raras, que não vão ganhar |
+
+Com tudo isso, um computador chega a uns **10 trilhões** de palavras. Antes de pedir mais máquinas, use bem a que você tem.
+
+::: {.legenda-figura}
+A última frase é minha.
+:::
+
+## Chamar mais computadores
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Word Frequency Problem*
+:::
+
+Dez computadores: cada um conta a sua parte e manda o resultado a um **chefe**, que soma tudo. E se forem mais?
+
+| Computadores | O que acontece |
+|:-:|---|
+| **10** | Funciona |
+| **100** | Todos falam com o chefe ao mesmo tempo, e a **rede entope** |
+| **100**, com subchefes | Cada grupo de 10 soma antes e só então passa adiante. Deve funcionar |
+| **1.000** | Não funciona. **Por quê?** |
+
+É como apurar uma eleição: cada seção conta os seus votos, e ninguém manda as cédulas do país inteiro para uma única mesa.
+
+::: {.legenda-figura}
+A comparação com a eleição é minha.
+:::
+
+## Com mil máquinas, alguma quebra {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Word Frequency Problem*
+:::
+
+Suponha que, durante o trabalho, cada computador tenha **1 chance em 1.000** de quebrar. Qual é a chance de **nenhum** quebrar?
+
+```python
+for maquinas in [1, 10, 100, 1000]:
+    chance = 0.999 ** maquinas
+    print(maquinas, round(chance * 100), "%")
+```
+
+```
+1 100 %
+10 99 %
+100 90 %
+1000 37 %
+```
+
+Cada máquina é ótima. Com mil, o provável é que **alguma falhe**.
+
+> Os 10 primeiros computadores são fáceis, os 100 primeiros são difíceis, e os 1.000 primeiros são impossíveis.
+
+::: {.legenda-figura}
+A chance de 1 em 1.000 e a frase são do livro; o código é meu. A primeira linha é 99,9%, arredondado.
+:::
+
+## Contar com a falha
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Word Frequency Problem*
+:::
+
+Não dá para impedir as quebras. Dá para **trabalhar apesar delas**. Isso se chama **tolerância a falhas**:
+
+1. **Copiar.** O costume é guardar **três** cópias, em máquinas diferentes.
+2. **Conferir.** Um código junto dos dados avisa se algo se estragou.
+3. **Vigiar.** Uma máquina acompanha as outras.
+4. **Refazer.** Se uma para, outra assume a parte dela, sem ninguém pedir.
+
+E o trabalho do seu grupo para o seminário: em quantos lugares ele está guardado hoje?
+
+## Experimento mental: o avião a pedal
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Thought Experiment* (Josh Wills)
+:::
+
+Como você construiria um avião movido só pela **força de uma pessoa**? Um prêmio foi oferecido em 1959, e só saiu em **1977**.
+
+| | A pergunta | O que aconteceu |
+|---|----|----|
+| **Outras equipes** | Como fazer um avião que **não caia**? | Anos de projeto, e segundos de voo |
+| **A que venceu** | Como fazer um avião que se **conserta em quatro horas**? | Caiu, consertou, melhorou, muitas vezes. Resolveu em seis meses |
+
+A equipe vencedora **trocou a pergunta**, como quem parou de tentar construir mil computadores que nunca quebram. Que problema seu melhoraria com outra pergunta?
+
+::: {.legenda-figura}
+A ligação com os computadores é minha. O livro cita 1950 e dez anos de espera; as datas aqui são as do [prêmio Kremer](https://en.wikipedia.org/wiki/Kremer_prize).
+:::
+
+# Dividir, juntar, somar: o MapReduce
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Enter MapReduce*
+:::
+
+## Você escreve só duas funções
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Enter MapReduce*
+:::
+
+Em 2004, dois engenheiros do Google publicaram uma saída, o **MapReduce**:
+
+| Etapa | O que faz | Quem escreve |
+|---|---|---|
+| **Mapear** (*map*) | Transforma cada dado num par **(chave, valor)** | Você |
+| **Embaralhar** (*shuffle*) | Junta em pilhas os pares de **mesma chave** | A plataforma |
+| **Reduzir** (*reduce*) | Resume cada pilha em **um** resultado | Você |
+
+Espalhar os dados, vigiar as máquinas e refazer o que falhou também fica com a **plataforma**. Programar mil computadores ficou mais fácil do que era programar cem.
+
+## As palavras, passo a passo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Enter MapReduce*
+:::
+
+Três palavras, em dois computadores:
+
+| | Computador 1 | Computador 2 |
+|---|---|---|
+| **Recebe** | red, blue | red |
+| **Mapear** | ("red", 1), ("blue", 1) | ("red", 1) |
+| **Embaralhar** | "red": 1, 1 | "blue": 1 |
+| **Reduzir** | ("red", **2**) | ("blue", **1**) |
+
+- Para mapear, o computador não precisa saber **nada** do que está no outro.
+- Ao embaralhar, todos os “red” vão para o **mesmo** lugar. É a regra central: cada chave tem **um único** responsável.
+
+::: {.legenda-figura}
+As palavras são do livro; a divisão entre os dois computadores é minha.
+:::
+
+## O MapReduce em Python {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Enter MapReduce*
+:::
+
+```python
+from collections import defaultdict
+
+def mapear(palavra):
+    return (palavra, 1)
+
+def reduzir(palavra, valores):
+    return (palavra, sum(valores))
+
+palavras = ["red", "blue", "red"]
+
+pilhas = defaultdict(list)          # embaralhar
+for palavra in palavras:
+    chave, valor = mapear(palavra)
+    pilhas[chave].append(valor)
+
+print(dict(pilhas))
+print([reduzir(chave, valores) for chave, valores in pilhas.items()])
+```
+
+```
+{'red': [1, 1], 'blue': [1]}
+[('red', 2), ('blue', 1)]
+```
+
+A plataforma faz **o mesmo**, com milhares de máquinas. [(O código é meu.)]{.secao-inline}
+
+## Chegaram mais dados?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Enter MapReduce*
+:::
+
+- Ponha **mais computadores**. As suas duas funções não mudam.
+- Mas a divisão precisa ser **equilibrada**. Se quase todas as palavras forem “red”, uma máquina trabalha e as outras olham.
+- No Google, um painel mostra uma barra para cada máquina. Quando uma fica muito maior que as outras, a divisão saiu **torta**.
+
+Você conhece um trabalho em grupo que foi dividido assim?
+
+::: {.legenda-figura}
+A pergunta é minha.
+:::
+
+## Vamos fazer na sala
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Enter MapReduce*
+:::
+
+Cada fileira é um computador:
+
+1. **Mapear:** cada pessoa escreve num papel o mês em que nasceu.
+2. **Embaralhar:** os papéis de cada mês vão para uma pessoa responsável.
+3. **Reduzir:** ela conta a sua pilha e anuncia o total.
+
+Qual etapa demorou mais? O que acontece se um responsável sair da sala?
+
+::: {.legenda-figura}
+A atividade é minha.
+:::
+
+## Quantas pessoas viram o anúncio?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Other Examples of MapReduce*
+:::
+
+Um *site* quer saber, em cada CEP, quantas **pessoas diferentes** viram um anúncio e quantas clicaram.
+
+| Pessoa | CEP | Viu | Clicou |
+|---|:-:|:-:|:-:|
+| Ana | 37002 | 1 | 0 |
+| Ana | 37002 | 1 | 1 |
+| Beto | 37002 | 1 | 0 |
+
+- Chave = **CEP**: 3 anúncios vistos. Mas são 3 **vezes**, e não 3 pessoas.
+- Saída: **duas rodadas**. Primeiro, a chave é **CEP e pessoa**, e a Ana vira uma linha só. Depois, a chave é o **CEP**: 2 pessoas, 1 clicou.
+
+O difícil é saber **o que** se quer contar.
+
+::: {.legenda-figura}
+O problema é do livro; os dados da tabela e a conclusão são meus.
+:::
+
+## Nem todo problema se divide assim
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *What Can't MapReduce Do?* · *Pregel*
+:::
+
+| Problema | O MapReduce serve? |
+|----|-----|
+| Contar, somar, tirar médias por grupo | **Sim**: cada máquina cuida da sua parte |
+| Repetir a conta muitas vezes, cada volta usando o resultado da anterior | **Mal**: é preciso ligar tudo de novo a cada volta |
+| Dados em rede, em que cada ponto depende dos vizinhos (aula 27) | Há sistemas próprios, como o **Pregel** |
+
+- “Como toda ferramenta, é usada **demais**”, dizem as autoras: tem gente que a usa até quando não deve.
+- Para as contas repetidas, o livro já apontava o **Spark**. Em 2014, o próprio Google disse que quase não usava mais o MapReduce.
+
+A ferramenta passa. A ideia de **dividir, juntar e resumir** fica.
+
+::: {.legenda-figura}
+Sobre o Google: [Data Center Knowledge, 25/06/2014](https://datacenterknowledge.com/archives/2014/06/25/google-dumps-mapreduce-favor-new-hyper-scale-analytics-system). A última frase é minha.
+:::
+
+# O papel do engenheiro de dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Data Engineering: MapReduce, Pregel, and Hadoop*
+:::
+
+## Quem faz os dados chegarem
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Data Engineering: MapReduce, Pregel, and Hadoop*
+:::
+
+No processo da aula 9, David e Josh cuidavam do **começo**: registrar o que acontece, construir os “canos” por onde os dados passam e manter a estrutura que as análises usam.
+
+| | Engenheiro de dados | Cientista de dados |
+|--|-----|-----|
+| **Pergunta** | Os dados chegam certos, inteiros e na hora? | O que estes dados respondem? |
+| **Entrega** | Dados prontos para usar, todo dia | Análises, modelos e decisões |
+| **Um dia ruim** | O sistema parou de madrugada | A conclusão estava errada |
+
+As autoras avisam que “engenheiro de dados” é um nome tão **ambíguo** quanto “cientista de dados”. Na prática, as funções se misturam.
+
+::: {.legenda-figura}
+A tabela é minha.
+:::
+
+## Como Josh vê o trabalho
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *On Being a Data Scientist*
+:::
+
+Para ele, cerca de **90%** do trabalho de um cientista de dados é engenharia de dados: limpar e preparar. Os conselhos dele:
+
+| Conselho | Em outras palavras |
+|---|---|
+| **Resolva problemas** | Entre uma descoberta curiosa e um problema resolvido, fique com o problema |
+| **Saiba o que quer melhorar** | Comece com uma medida que diga se você avançou |
+| **Faça em paralelo** | Divida tudo o que puder ser dividido |
+| **Aprenda depressa** | Ser inteligente é bom; fazer testes rápidos e aprender com eles é melhor |
+
+Qual destes conselhos a equipe do avião a pedal seguiu?
+
+## Guardar tudo ou jogar fora?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Data Abundance Versus Data Scarcity*
+:::
+
+Muita gente economiza espaço e apaga os dados de cada etapa. Josh **guarda tudo**, por dois motivos:
+
+- **Errou?** Ele volta à etapa do erro, sem refazer o caminho inteiro.
+- **Chegou uma fonte nova?** Ele a encaixa no ponto certo.
+
+Assim ele pode **repetir** qualquer parte da análise. É a **pesquisa reprodutível**.
+
+Mas há um limite. Com dados de **pessoas**, a LGPD manda usar só o **necessário** para a finalidade. Guardar tudo, para sempre, “porque um dia pode servir”, não é uma boa razão.
+
+::: {.legenda-figura}
+O último parágrafo é meu, com base no princípio da necessidade ([LGPD, art. 6º, III](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)).
+:::
+
+## Quanto vale um dado?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Economic Interlude: Hadoop*
+:::
+
+Uma conta possível: quanto **valor** sai de cada *byte*, dividido por quanto ele **custa**. Menos de 1? Descarte. Só que há uma “lei econômica” do Big Data:
+
+> Nenhum registro sozinho vale muito, mas ter **todos** os registros vale demais.
+
+Uma busca sua não interessa a quase ninguém. Bilhões de buscas fazem um buscador.
+
+Quem fica com esse valor: a empresa ou as pessoas que geraram os registros?
+
+::: {.legenda-figura}
+O exemplo das buscas e a pergunta são meus.
+:::
+
+## Hadoop: guardar muito por menos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Economic Interlude: Hadoop · A Brief Introduction to Hadoop*
+:::
+
+Em 2001, guardar muitos dados era **caro**. O Google, ainda sem dinheiro, tinha máquinas ruins. A saída foi **copiar** os dados em várias delas.
+
+O **Hadoop** é a versão aberta dessas ideias. Tem duas partes:
+
+| Parte | O que faz |
+|---|---|
+| **Arquivos distribuídos** | Corta cada arquivo em blocos e guarda cópias em várias máquinas. Se uma morre, a máquina que vigia percebe |
+| **MapReduce** | Leva a conta até onde os dados estão |
+
+Repare: a tolerância a falhas nasceu da **falta de dinheiro**.
+
+::: {.legenda-figura}
+A última frase é minha.
+:::
+
+## Um fluxo de trabalho
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Back to Josh: Workflow*
+:::
+
+Como Josh organiza um projeto com muitos dados:
+
+| Passo | No livro | Numa escola |
+|:-:|---|---|
+| 1 | Reunir num **registro** tudo o que se sabe de uma pessoa | Notas, faltas e empréstimos da biblioteca, por aluno |
+| 2 | Trabalhar nesses registros **várias vezes**, com programas em **Python** | Calcular médias, testar perguntas, corrigir, repetir |
+| 3 | **Atualizar** quando chegam dados novos | Fim do bimestre: entram as novas notas |
+
+O passo 1 é pesado e se faz poucas vezes. O passo 2 é leve e se repete muito. Por que essa ordem **economiza** tempo?
+
+::: {.legenda-figura}
+O exemplo da escola é meu.
+:::
 
 ## Do exercício ao mundo real
 
@@ -103,3 +557,17 @@ Garantir que isso não aconteça é trabalho de **equipe**: de quem faz o modelo
 ::: {.legenda-figura}
 O exemplo dos centavos é meu.
 :::
+
+## Para conversar em sala
+
+- Um colega quer usar cem computadores para analisar uma planilha com 5 mil linhas. O que você diria a ele?
+- Quais destas tarefas dá para dividir entre muitas pessoas que **não conversam**: corrigir provas, escrever um romance, contar o público de um estádio, montar um quebra-cabeça?
+- Você prefere fazer os dados **chegarem** ou descobrir o que eles **dizem**? Compare com a sua ficha da aula 6.
+
+## Resumo
+
+- Os dados crescem junto com os computadores. O problema não vai sumir sozinho.
+- Com muitas máquinas, a falha é **certa**. O segredo é **copiar, conferir, vigiar e refazer**.
+- O **MapReduce** divide o trabalho em mapear, embaralhar e reduzir. As ferramentas mudam, a ideia fica.
+- O **engenheiro de dados** faz os dados chegarem certos e na hora. Sem ele, não há o que analisar.
+- Um modelo só está pronto quando funciona **no mundo real**, todos os dias.

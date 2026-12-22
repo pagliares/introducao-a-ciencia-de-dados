@@ -5,7 +5,7 @@ subtitle: "Qui 06/05/2027 · 19h · Unidade IV · Aspectos da formação profiss
 
 ## Conteúdo
 
-Arrogância, responsabilidade e ética; o que se espera de quem trabalha com dados.
+Arrogância, responsabilidade, privacidade e ética; o que se espera de quem trabalha com dados.
 
 ## Materiais
 
