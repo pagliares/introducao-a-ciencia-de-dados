@@ -25,20 +25,531 @@ Aula 23
 
 ## Roteiro da aula
 
-- Como um classificador decide o que é spam
-- Dados de texto
-- Limpeza de dados
+:::: {.columns}
+::: {.column width="74%"}
+- O filtro que você já tem na cabeça\
+  [cap. 4, *Thought Experiment: Learning by Example*]{.secao-inline}
+- Do texto à tabela: dados de texto e limpeza\
+  [cap. 4, *Why Won't Linear Regression Work…?* · *Jake's Exercise*]{.secao-inline}
+- Duas ferramentas conhecidas que não servem\
+  [cap. 4, *Why Won't Linear Regression…?* · *How About k-NN?*]{.secao-inline}
+- Naive Bayes: contar para decidir\
+  [cap. 4, *Naive Bayes* · *Laplace Smoothing* · *Comparing…*]{.secao-inline}
+- O filtro acertou? [cap. 4, *Digit Recognition* · *Jake's Exercise*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 4
+:::
+:::
+::::
 
-## Como um classificador decide o que é spam
+# O filtro que você já tem na cabeça
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Thought Experiment: Learning by Example*
+:::
 
-## Dados de texto
+## Quem conta este capítulo
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Spam Filters, Naive Bayes, and Wrangling*
+:::
 
-## Limpeza de dados
+- O convidado é **Jake Hofman**, então na Microsoft Research: doutor em física e professor de modelagem com dados na Universidade Columbia.
+- Ao preencher o seu perfil de ciência de dados, ele criou uma categoria nova: ***data wrangling***, a “lida” com os dados, que é obtê-los, limpá-los e arrumá-los.
+- Ele diz não saber se passa tanto tempo nisso porque é bom ou porque é ruim. As autoras respondem: ele é bom.
 
-*Em construção.*
+Você se lembra do seu perfil de competências, da aula 6? Que categoria você acrescentaria?
+
+## Figura 4-1
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Thought Experiment: Learning by Example*
+:::
+
+![](imagens/fig-4-1-caixa-de-entrada.png){.figura-livro .figura-larga fig-alt="Caixa de entrada com quinze e-mails em inglês; vários parecem spam, como promessas de emagrecimento, cassino e réplicas de relógios, e outros são conversas de trabalho"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 4-1. Suspeitamente parecido com *spam*. Alguns assuntos: “Perca gordura: 5 kg em 7 dias!” · “Empréstimo para carro: aceitamos nome sujo” · “Promoções de cassino” · “Réplicas de relógios em oferta” · “Convite para falar em evento de Big Data” · “fazendo ciência de dados”
+:::
+
+## Como você descobriu?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Thought Experiment: Learning by Example*
+:::
+
+- Vários desses *e-mails* parecem *spam*, e você percebeu em segundos.
+- **Como você percebeu?** Que pistas usou: o remetente, uma palavra, a pontuação, o assunto?
+- **Dá para escrever um programa** que faça o que o seu cérebro acabou de fazer?
+
+Em duplas, escrevam três regras que um programa poderia seguir.
+
+## As regras da turma de Rachel
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Thought Experiment: Learning by Example*
+:::
+
+| Regra proposta | Problema |
+|---|---|
+| Se cita Viagra, é *spam* | Os *spammers* descobriram a regra e passaram a mudar a grafia |
+| O tamanho do assunto entrega | Sozinho, diz pouco |
+| Pontos de exclamação demais | Há palavras legítimas com exclamação, como “Yahoo!” |
+
+- Uma regra simples demais erra **e** é fácil de driblar.
+- As suas regras têm algum desses problemas?
+
+## Uma ideia melhor: juntar muitas pistas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Thought Experiment: Learning by Example*
+:::
+
+- Em vez de **uma** regra que decide tudo, use **muitas pistas fracas**. Cada uma empurra um pouco a decisão.
+- No fim, o programa não responde “é” ou “não é”. Ele dá uma **probabilidade**: “95% de chance de ser *spam*”.
+- É um **modelo probabilístico**. O desta aula se chama ***Naive Bayes*** (“Bayes ingênuo”).
+- Antes dele, um problema: o computador não lê *e-mails* como você. Primeiro, o texto precisa virar **dados**.
+
+# Do texto à tabela
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Why Won't Linear Regression Work for Filtering Spam?* · *Jake's Exercise*
+:::
+
+## Cada *e-mail* é uma linha, cada palavra é uma coluna
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Why Won't Linear Regression Work for Filtering Spam?*
+:::
+
+| *e-mail* | grátis | clique | reunião | prova | é *spam*? |
+|---|:-:|:-:|:-:|:-:|:-:|
+| “Clique e ganhe grátis” | 1 | 1 | 0 | 0 | sim |
+| “Reunião sobre a prova” | 0 | 0 | 1 | 1 | não |
+| “Curso grátis antes da prova” | 1 | 0 | 0 | 1 | não |
+
+- **1** se a palavra aparece no *e-mail*, **0** se não aparece. Também daria para anotar quantas vezes ela aparece.
+- A última coluna é o **rótulo**: a resposta certa, que o modelo vai aprender a prever.
+
+::: {.legenda-figura}
+Os três *e-mails* são exemplos meus.
+:::
+
+## De onde vêm os rótulos?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Why Won't Linear Regression Work for Filtering Spam?*
+:::
+
+- **Pessoas** leem e marcam cada mensagem. Funciona, mas toma muito tempo.
+- Ou aproveita-se um filtro que **já existe**, como o do Gmail. (Se você já tem o filtro do Gmail, para que fazer outro? As próprias autoras fazem essa pergunta.)
+- Quando chegam mensagens novas, elas vêm **sem rótulo**, e o modelo tenta prever qual é.
+
+Você já clicou em “Denunciar *spam*”? O que você estava produzindo?
+
+## Antes de contar, limpar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Jake's Exercise: Naive Bayes for Article Classification*
+:::
+
+Os passos que Jake pede aos alunos, num exercício com artigos de jornal, valem para quase todo texto:
+
+1. **Tirar o que não interessa**, como a pontuação.
+2. **Separar o texto em palavras** (*tokenizar*).
+3. **Descartar palavras vazias** (*stop words*), tão comuns que não distinguem nada: “o”, “de”, “e”, “que”.
+
+Só depois disso o programa começa a contar.
+
+## Limpeza passo a passo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Jake's Exercise: Naive Bayes for Article Classification*
+:::
+
+| Passo | Resultado |
+|---|---|
+| Texto original | GANHE um prêmio GRÁTIS!!! Clique aqui e ganhe agora. |
+| Tudo em minúsculas | ganhe um prêmio grátis!!! clique aqui e ganhe agora. |
+| Sem pontuação | ganhe um prêmio grátis clique aqui e ganhe agora |
+| Separado em palavras | ganhe · um · prêmio · grátis · clique · aqui · e · ganhe · agora |
+| Sem palavras vazias | ganhe · prêmio · grátis · clique · ganhe |
+
+- Toda limpeza é uma **escolha**. Os “!!!” e as maiúsculas também eram pistas de *spam*, e nós as jogamos fora.
+
+::: {.legenda-figura}
+O exemplo é meu. O passo das minúsculas não está na lista do exercício, mas o programa de Jake também ignora a diferença entre maiúsculas e minúsculas.
+:::
+
+## A mesma limpeza em Python {.codigo-compacto}
+
+Tudo o que está aqui apareceu nos laboratórios, menos o `replace`, que troca um texto por outro:
+
+```python
+mensagem = "GANHE um prêmio GRÁTIS!!! Clique aqui e ganhe agora."
+vazias = {"um", "aqui", "e", "agora"}
+
+texto = mensagem.lower()
+for sinal in "!.,?":
+    texto = texto.replace(sinal, "")
+
+palavras = [p for p in texto.split() if p not in vazias]
+print(palavras)
+```
+
+```
+['ganhe', 'prêmio', 'grátis', 'clique', 'ganhe']
+```
+
+Que estrutura da aula 14 conta quantas vezes cada palavra aparece?
+
+## Um campo inteiro: linguagem natural
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Historical Context: Natural Language Processing*
+:::
+
+O filtro de *spam* é só a ponta do *iceberg* do **processamento de linguagem natural** (PLN), área de pesquisa que vem dos anos 1950. Ela trata de problemas como:
+
+- **tradução automática**;
+- **análise semântica**, sobre o significado do texto;
+- **análise morfossintática**: dizer se cada palavra é verbo, substantivo…;
+- **classificação de documentos**, como separar *spam* do resto.
+
+::: {.legenda-figura}
+O livro é de 2014. Os assistentes de IA que você usa hoje vêm dessa mesma área.
+:::
+
+# Duas ferramentas conhecidas que não servem
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Why Won't Linear Regression Work for Filtering Spam?* · *How About k-nearest Neighbors?*
+:::
+
+## Por que não a regressão linear?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Why Won't Linear Regression Work for Filtering Spam?*
+:::
+
+Na aula 10, a regressão linear previa um **número**. Aqui há dois problemas:
+
+- **A resposta não é um número qualquer.** Ela é sim ou não, 1 ou 0. Dá para inventar um limite (“acima dele, é *spam*”), mas a ferramenta não foi feita para isso, e o programa não avisa.
+- **Há colunas demais.** São cerca de 10 mil *e-mails* e 100 mil palavras. Com mais colunas do que linhas, não há uma única resposta: muitas retas diferentes explicam os dados igualmente bem.
+
+Escolher só umas 100 palavras, com ajuda de quem entende do assunto, resolveria o segundo problema. O primeiro continuaria.
+
+## Por que não os vizinhos mais próximos?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *How About k-nearest Neighbors?*
+:::
+
+- O k-NN até classifica: bastaria definir quando dois *e-mails* estão “perto”, pelas palavras que têm em comum.
+- Fazer essa conta com 100 mil palavras é pesado, mas esse não é o maior problema.
+- O maior problema: com tantas colunas, **até o vizinho mais próximo está muito longe**. É a **maldição da dimensionalidade**.
+
+::: {.legenda-figura}
+Uma comparação minha: numa rua, é fácil ter um vizinho por perto. Espalhe as mesmas pessoas por uma cidade e elas ficam mais distantes. Espalhe-as também pelos andares dos prédios, e mais ainda. Cada coluna nova é mais uma direção para se afastar.
+:::
+
+## Onde o k-NN funciona bem: figura 4-2
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *How About k-nearest Neighbors?* · *Aside: Digit Recognition*
+:::
+
+:::: {.columns}
+::: {.column width="38%"}
+![](imagens/fig-4-2-digitos.png){.figura-livro fig-alt="Dez linhas com os algarismos de 0 a 9 escritos em estilos diferentes de letra à mão"}
+
+::: {.legenda-figura}
+Figura 4-2. Dígitos escritos à mão.
+:::
+:::
+::: {.column width="62%"}
+- Tarefa: reconhecer o algarismo.
+- Mede-se o **brilho** de cada ponto (*pixel*) da imagem: numa grade de 16 por 16, são **256 números**.
+- Brilhos parecidos, algarismos vizinhos.
+- Com dados suficientes, o k-NN chega a **97%** de acerto.
+- São 256 colunas, e não 100 mil: a ferramenta ruim para *spam* é ótima aqui.
+:::
+::::
+
+## Fotos também viram números
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Scraping the Web · Thought Experiment: Image Recognition*
+:::
+
+Como um programa descobre se uma foto é uma **paisagem** ou um **retrato**?
+
+1. **Junte fotos já rotuladas**, como as marcadas num *site*.
+2. Em cada *pixel*, meça o **vermelho**, o **verde** e o **azul** (0 a 255).
+3. Para cada cor, conte quantos *pixels* caem em cada uma de **5 faixas** de intensidade. São 3 × 5 = **15 números** por foto.
+4. Use o k-NN para ver, por exemplo, quanto azul faz uma paisagem.
+
+Texto ou foto: **rotular, transformar em números e comparar**.
+
+# Naive Bayes: contar para decidir
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Naive Bayes*
+:::
+
+## Primeiro, um exame médico
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Naive Bayes · Bayes Law*
+:::
+
+Uma doença rara atinge **1%** da população. O exame é muito bom, mas não perfeito:
+
+- de cada 100 **doentes**, 99 têm resultado positivo;
+- de cada 100 **saudáveis**, 99 têm resultado negativo.
+
+O exame de uma pessoa deu **positivo**. Qual é a chance de ela estar mesmo doente?
+
+Anote o seu palpite antes de virar o slide.
+
+## Figura 4-3
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Naive Bayes · Bayes Law*
+:::
+
+![](imagens/fig-4-3-arvore.png){.figura-livro .figura-larga fig-alt="Árvore: de 10.000 pessoas, 100 são doentes e 9.900 saudáveis; dos doentes, 99 têm teste positivo e 1 negativo; dos saudáveis, 99 têm teste positivo e 9.801 negativo"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 4-3. Árvore para construir a intuição, com 10.000 pessoas. *Population*: população · *ppl* (*people*) e *per* (*person*): pessoas, pessoa · *Sick*: doentes · *Healthy*: saudáveis · *Test +* e *Test −*: exame positivo e negativo
+:::
+
+## A resposta: 50%
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Naive Bayes · Bayes Law*
+:::
+
+- Entre as 10.000 pessoas, **99 doentes** e **99 saudáveis** recebem resultado positivo.
+- São 198 positivos, e só metade está doente: a chance é de **50%**.
+- Por que tão pouco, com um exame tão bom? Porque há **muito mais saudáveis** do que doentes. Errar em 1% de um grupo enorme dá tanta gente quanto acertar em 99% de um grupo pequeno.
+
+Essa é a ideia da **Lei de Bayes**: para interpretar uma pista, leve em conta também **quão comum** é aquilo que você procura.
+
+## Trocando o exame por uma palavra
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *A Spam Filter for Individual Words*
+:::
+
+| No exame | No *e-mail* |
+|---|---|
+| A pessoa está doente? | A mensagem é *spam*? |
+| O exame deu positivo | A palavra apareceu |
+| Quantos doentes há na população | Quantos *spams* há na caixa de entrada |
+
+- O que não é *spam* tem apelido: ***ham*** (“presunto”).
+- Se as mensagens já estão rotuladas, basta **contar**: quantas são *spam*, quantas são *ham* e em quantas de cada grupo a palavra aparece.
+
+## A palavra “meeting” na Enron
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *A Spam Filter for Individual Words*
+:::
+
+A empresa Enron teve os *e-mails* dos funcionários divulgados. Na caixa de um deles, Jake contou:
+
+| | *spam* | *ham* | total |
+|---|:-:|:-:|:-:|
+| Mensagens | 1.500 | 3.672 | 5.172 |
+| Com a palavra *meeting* (“reunião”) | 16 | 153 | 169 |
+
+- Antes de ler a mensagem, a chance de ela ser *spam* é de 1.500 em 5.172: **29%**.
+- Se ela tem a palavra *meeting*, a chance é de 16 em 169: cerca de **9%**.
+
+A palavra “reunião” é uma pista de que a mensagem é **legítima**.
+
+## Certeza demais
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *A Spam Filter for Individual Words*
+:::
+
+| Palavra na mensagem | Chance de ser *spam* |
+|---|:-:|
+| *money* (“dinheiro”) | 80% |
+| *viagra* | 100% |
+| *enron* | 0% |
+
+- **100%** e **0%** são certezas. Mas é possível escrever uma mensagem legítima que cite Viagra, e um *spam* que cite a Enron.
+- O modelo decorou os exemplos que viu e ficou confiante demais. É o **sobreajuste** (*overfitting*).
+- Outro limite: uma palavra só é pouco. É preciso olhar **a mensagem inteira**.
+
+## Combinando as palavras
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *A Spam Filter That Combines Words: Naive Bayes*
+:::
+
+Imagine 1.000 *spams* e 1.000 mensagens legítimas, com estas contagens:
+
+| Aparece em… | dos 1.000 *spams* | das 1.000 legítimas |
+|---|:-:|:-:|
+| “clique” | 500 (50%) | 100 (10%) |
+| “grátis” | 400 (40%) | 50 (5%) |
+| “reunião” | 20 (2%) | 200 (20%) |
+
+Chega uma mensagem com “clique” e “grátis”. Quantas mensagens de cada grupo teriam **as duas** palavras, se uma não influenciasse a outra?
+
+::: {.legenda-figura}
+Os números são inventados por mim, para a conta ficar redonda.
+:::
+
+## Cada palavra é uma peneira
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *A Spam Filter That Combines Words: Naive Bayes*
+:::
+
+| Passo | *spam* | legítimas |
+|---|:-:|:-:|
+| Começo | 1.000 | 1.000 |
+| Têm “clique” | 50% de 1.000 = **500** | 10% de 1.000 = **100** |
+| E também “grátis” | 40% de 500 = **200** | 5% de 100 = **5** |
+| E também “reunião” | 2% de 200 = **4** | 20% de 5 = **1** |
+
+- Com “clique” e “grátis”: 200 contra 5, ou seja, **40 para 1** a favor de *spam*.
+- Se a mensagem também fala em “reunião”: 4 contra 1. Ainda parece *spam*, mas a certeza **caiu**.
+
+::: {.legenda-figura}
+Exemplo meu. O modelo completo do livro também leva em conta as palavras que **não** aparecem na mensagem.
+:::
+
+## Por que “ingênuo”?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *A Spam Filter That Combines Words: Naive Bayes*
+:::
+
+- O modelo trata as palavras como se fossem **independentes**: saber que uma apareceu não diria nada sobre as outras.
+- Isso não é verdade. Certas palavras costumam andar juntas, como “frete” e “grátis” ou “cartão” e “crédito”.
+- O modelo **sabe** que está simplificando e ignora isso de propósito. Daí o nome *naive*, “ingênuo”.
+- Mesmo assim, funciona muito bem para um método tão simples. Um dos artigos indicados no capítulo se chama “O Bayes do idiota: não tão burro, afinal?”.
+
+::: {.legenda-figura}
+Lembre-se da aula 8: todo modelo simplifica. A pergunta é se ele continua útil. Os pares de palavras são exemplos meus.
+:::
+
+## Treinar é contar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *A Spam Filter That Combines Words: Naive Bayes*
+:::
+
+- Treinar esse modelo é, mais ou menos, **contar palavras** em *spams* e em mensagens legítimas. Por isso ele é barato.
+- Chegaram mais mensagens rotuladas? Basta **somar às contagens**, sem recomeçar.
+- Na prática, há um **modelo geral**, ajustado depois para cada pessoa.
+- E, antes do modelo, muitas **regras simples e baratas** já barram parte das mensagens.
+
+As regras da turma de Rachel, afinal, também têm o seu lugar.
+
+## A palavra que nunca apareceu
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Fancy It Up: Laplace Smoothing*
+:::
+
+- Suponha que “sorteio” não esteja em **nenhuma** das 1.000 mensagens legítimas. Na peneira, 0% de qualquer coisa é **zero**.
+- Uma única palavra apagaria todas as outras pistas da mensagem.
+- A saída é a **suavização de Laplace**: somar um pouquinho às contagens, como se já tivéssemos visto alguns exemplos a mais.
+- Somando 1 à contagem e 10 ao total, 0 em 1.000 vira **1 em 1.010**: raro, mas não impossível.
+- Quanto somar é escolha **sua**. Com muitos dados bons, importa menos.
+
+::: {.legenda-figura}
+A palavra “sorteio” é exemplo meu; os valores 1 e 10 são os do livro.
+:::
+
+## Naive Bayes ou k-NN?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Comparing Naive Bayes to k-NN*
+:::
+
+| | Naive Bayes | k-NN |
+|---|---|---|
+| **Muitas colunas** (palavras) | Funciona bem | Sofre com a maldição da dimensionalidade |
+| **Treino** | Precisa: conta as palavras | Não precisa: só carrega os dados |
+| **O que você ajusta** | Dois valores, os da suavização | Um valor: k, o número de vizinhos |
+| **Dados rotulados** | Precisa | Precisa |
+
+Os dois são **aprendizado supervisionado**: aprendem com exemplos que já trazem a resposta certa.
+
+::: {.legenda-figura}
+Para ir além, o livro cita a regressão logística, que leva em conta as palavras que andam juntas.
+:::
+
+# O filtro acertou?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Aside: Digit Recognition* · *Jake's Exercise*
+:::
+
+## A matriz de confusão
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Aside: Digit Recognition*
+:::
+
+Uma tabela que cruza o rótulo **real** com o **previsto**. Vocês já viram uma na aula 16, com as seções do jornal. Para 100 *e-mails*:
+
+| | Previsto: *spam* | Previsto: legítimo |
+|---|:-:|:-:|
+| **Real: *spam*** | 27 | 3 |
+| **Real: legítimo** | 2 | 68 |
+
+- Os acertos estão na diagonal: 27 + 68 = 95. A **acurácia** é de **95%**.
+- Os 5 erros são de **dois tipos** diferentes. Quais?
+
+::: {.legenda-figura}
+Os números são inventados por mim.
+:::
+
+## Qual erro é pior?
+
+| Erro | O que acontece com você |
+|---|---|
+| ***Spam* na caixa de entrada** (3 casos) | Você perde alguns segundos e apaga |
+| **Mensagem legítima no *spam*** (2 casos) | Você pode perder uma entrevista de emprego, e nem ficar sabendo |
+
+- A acurácia trata os dois erros como iguais. Você trataria?
+- E se 95 de cada 100 mensagens fossem legítimas? Um “filtro” que **nunca** acusa *spam* teria 95% de acurácia.
+- Um bom filtro só manda para o *spam* quando tem **bastante** certeza.
+
+## Vai funcionar em outro lugar?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *A Spam Filter for Individual Words* · *Jake's Exercise*
+:::
+
+- Os *e-mails* da Enron são do começo dos anos 2000. As próprias autoras avisam: se os *spammers* aprenderam alguma coisa desde 2001, **estamos sem sorte**.
+- Na caixa da Enron, a palavra “enron” indicava mensagem legítima. E na **sua** caixa de entrada?
+- Jake fecha o exercício dele com a mesma preocupação: o que acontece se o modelo for usado com textos de **outras fontes** ou de **outra época**?
+- Um modelo aprende com os exemplos que recebeu. Quando o mundo muda, ele precisa de **exemplos novos**.
+
+## Para conversar em sala
+
+1. O seu aplicativo de mensagens também recebe golpes. Que pistas denunciam um golpe em português? Elas serviriam para um filtro de 2014?
+2. O filtro lê todas as suas mensagens para funcionar. Isso incomoda você? Por quê?
+3. Em que outros problemas do dia a dia alguém poderia **classificar textos**? Quem daria os rótulos?
+
+## Resumo
+
+- Texto vira dado quando é **limpo**, separado em palavras e colocado numa **tabela**.
+- A ferramenta certa depende do problema: a regressão linear e o k‑NN não servem para filtrar *spam*, mas brilham em outros casos.
+- O **Naive Bayes** conta palavras e combina muitas pistas fracas numa probabilidade.
+- Uma pista só faz sentido junto com **quão comum** é o que se procura.
+- Acurácia não conta tudo: veja **quais erros** o modelo comete e **com que dados** ele aprendeu.

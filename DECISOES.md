@@ -343,6 +343,19 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - As capas de *Data science do zero* e *Doing data science* são as que já estavam em `recursos/livros/`. As outras seis são carregadas pelo navegador (Google Livros, O'Reilly e Open Library) e não ficam no repositório, que é público, como na página "Professor".
 - A capa de *A first course in statistical programming with R* é a da edição em capa dura de 2007, e a de *Introdução à computação usando Python* é a da edição impressa da LTC, porque os ISBNs da bibliografia não têm capa nesses serviços.
 
+## 2026-12-21 · Cap. 4 de O'Neil e Schutt nas aulas 23 e 27
+
+**Decidido.** O cap. 4 de *Doing Data Science* (*Spam Filters, Naive Bayes, and Wrangling*) é a base da aula 23, sem fórmulas, e um trecho vai para a aula 27, sem repetir conteúdo:
+
+- Aula 23 · Filtros de spam: a abertura do capítulo, *Thought Experiment: Learning by Example* (figura 4-1), *Why Won't Linear Regression Work for Filtering Spam?*, *How About k-nearest Neighbors?* (com o quadro *Digit Recognition*, figura 4-2), *Naive Bayes* (figura 4-3), *Fancy It Up: Laplace Smoothing*, *Comparing Naive Bayes to k-NN*, o quadro *Thought Experiment: Image Recognition*, o quadro *Historical Context: Natural Language Processing* e, de *Jake's Exercise*, só os passos de limpeza do texto e a pergunta sobre outros contextos.
+- Aula 27 · Redes sociais e jornalismo de dados: *Scraping the Web: APIs and Other Tools*, porque conseguir dados é parte do trabalho do jornalista de dados. O tema entrou no conteúdo da aula (página da aula e cronograma).
+
+- A Lei de Bayes e o Naive Bayes são explicados com **contagens** (quantas pessoas, quantas mensagens), e não com probabilidades em notação matemática. Os resultados são os do livro: 50% no exame médico e 9% para a palavra *meeting*.
+- Ficam de fora todas as fórmulas (inclusive logaritmos, máxima verossimilhança e distribuição a priori), o código em bash e em R, a linguagem YQL, a lista completa de ferramentas de raspagem e o exercício do *New York Times*, cujo relato já está na aula 16.
+- A ordem é quase a do livro. As exceções são a limpeza do texto, que vem antes dos modelos, e a matriz de confusão, que vai para o fim, junto da avaliação do filtro.
+- Exemplos criados para a disciplina estão identificados nos slides ou não trazem seção no canto (as tabelas de e-mails, a peneira de palavras, a limpeza em Python, os dois tipos de erro, a API do IBGE, a LGPD).
+- A aula 27 continua em construção no restante, que virá do cap. 10. A leitura do cap. 4 continua no Estudo da semana 12.
+
 ## 2026-12-21 · Cap. 15 de O'Neil e Schutt nas aulas 16, 20, 28 e 29
 
 **Decidido.** O cap. 15 de *Doing Data Science* (*The Students Speak*) é a base da aula 16, e três trechos vão para as aulas em que o tema é tratado, sem repetir conteúdo entre elas:
