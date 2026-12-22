@@ -25,10 +25,440 @@ Aula 16
 
 ## Roteiro da aula
 
-- Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, trabalho em equipe
+:::: {.columns}
+::: {.column width="74%"}
+- Pensar no processo\
+  [cap. 15, *Process Thinking*]{.secao-inline}
+- Ingênuos, nunca mais: a tarefa que virou a chave\
+  [cap. 15, *Naive No Longer*]{.secao-inline}
+- Mãos amigas: trabalho em equipe e comunidade\
+  [cap. 15, *Helping Hands*]{.secao-inline}
+- Os resultados podem variar\
+  [cap. 15, *Your Mileage May Vary*]{.secao-inline}
+- Túneis, canos e o retrato da turma\
+  [cap. 15, *Bridging Tunnels* · *Some of Our Work*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 15
+:::
+:::
+::::
 
-## Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, trabalho em equipe
+## {.center}
 
-*Em construção.*
+> Todo algoritmo é editorial.
+>
+> — Emily Bell, diretora do Tow Center for Digital Journalism, Universidade Columbia
+
+## Quem fala neste capítulo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *The Students Speak*
+:::
+
+- Os alunos da primeira turma de *Introduction to Data Science*, da Universidade Columbia, foram convidados a escrever um capítulo do livro.
+- Eles escolheram contar como viveram o curso.
+- Assinam o capítulo Alexandra Boghosian, Jed Dougherty, Eurry Kim, Albert Lee, Adam Obeng e Kaz Sakamoto.
+- Era uma turma de **pós-graduação**. Vocês estão no 1º período, mas várias das dificuldades são as mesmas.
+
+# Pensar no processo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Process Thinking*
+:::
+
+## O que as aulas não contam
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Process Thinking*
+:::
+
+- Uma disciplina introdutória de física apresenta as ideias prontas, da mais fácil para a mais difícil.
+- Ela não mostra **como** Newton chegou lá. Que livros leu? Fazia anotações? Refazia as demonstrações dos outros? Usava rascunho?
+- Para os estudantes, esse processo quase nunca é ensinado, mas precisa ser aprendido: é o que o cientista iniciante vai fazer de verdade.
+
+## Um campo ainda em definição
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Process Thinking*
+:::
+
+- Rachel abriu o curso com um aviso: a ciência de dados **ainda está sendo definida**, na indústria e na academia.
+- A cada semana, uma pessoa convidada trazia seu estilo, sua formação e seu jeito de atacar os problemas.
+- Coube aos alunos ligar os pontos e construir uma história contínua, como os próprios cientistas de dados fazem com a área.
+
+## Uma definição que muda com as evidências
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Process Thinking*
+:::
+
+- O perfil de competências da primeira aula (o mesmo da nossa aula 6) era só o **ponto de partida**.
+- Alunos e convidados se avaliaram por ele: gente da academia, de finanças, de empresas de tecnologia e de *startups*; pessoas que largaram a pós-graduação, vencedores do Kaggle e artistas digitais.
+- Cada um trouxe uma nova evidência, e a turma foi ajustando a ideia do que é ciência de dados.
+
+## Aprender fazendo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Process Thinking*
+:::
+
+- As tarefas eram longas e difíceis. Às vezes pediam técnicas vistas em aula; às vezes, habilidades que os alunos nem sabiam que existiam.
+- Os dados eram **reais e bagunçados**, em problemas parecidos com os da indústria.
+- A entrega era um **relatório claro e bem pensado**, que desse orgulho de mostrar a um profissional.
+- Quase sempre foi preciso sair da zona de conforto e pedir ajuda aos colegas.
+
+## Para conversar em sala
+
+- Pense em algo que você aprendeu bem: um jogo, um instrumento, um esporte, um idioma. Como foi o **processo**?
+- O que você fazia quando travava?
+- O que desse processo dá para trazer para o estudo de Python?
+
+# Ingênuos, nunca mais
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Naive No Longer*
+:::
+
+## A tarefa que virou a chave
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Naive No Longer*
+:::
+
+- **O pedido:** baixar 2.000 artigos do *New York Times* e treinar um programa que descobrisse em que seção do jornal cada um saiu.
+- **Primeiro obstáculo:** o jornal só deixava baixar 20 artigos por vez. Conseguir os dados era só metade do desafio.
+- **Segundo obstáculo:** nada de pacote pronto. Era preciso escrever o próprio código, a partir de poucas equações.
+- O método se chama *Naive Bayes* (“Bayes ingênuo”), daí o trocadilho do título da seção.
+
+## Quarenta horas depois
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Naive No Longer*
+:::
+
+- Foram cerca de **40 horas** “polindo” **300 linhas** de um código em R que os próprios autores chamam de gambiarra.
+- A recompensa: modelos que chegavam perto de **90% de acerto**.
+
+> Fomos fisgados na hora. Bem, talvez fosse o custo irrecuperável. Mesmo assim, fomos fisgados.
+
+::: {.legenda-figura}
+Custo irrecuperável (*sunk cost*): continuar em algo só porque já se investiu muito nele.
+:::
+
+## Figura 15-1
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Naive No Longer*
+:::
+
+:::: {.columns}
+::: {.column width="64%"}
+![](imagens/fig-15-1-solucao-tarefa.png){.figura-livro fig-alt="Tabela que compara a seção real e a seção prevista de artigos do New York Times e, ao lado, o mesmo resultado como mapa de calor, com a diagonal em azul"}
+:::
+::: {.column width="36%"}
+::: {.legenda-figura}
+Figura 15-1. Parte da solução de um aluno para a tarefa.
+
+- *Actual*: seção real do artigo
+- *Predicted*: seção prevista pelo programa
+- *Arts*: artes · *Business*: negócios · *Obits* (*Obituaries*): obituários · *Sports*: esportes · *World*: mundo
+- *Frequency*: frequência
+:::
+:::
+::::
+
+## Como ler a figura
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Naive No Longer*
+:::
+
+- Na **diagonal** da tabela estão os acertos: 888 + 840 + 922 + 951 + 829 = **4.430**.
+- A tabela toda soma 5.000 artigos: 4.430 ÷ 5.000 = **88,6%** de acerto.
+- Fora da diagonal estão os erros. O maior deles: 71 artigos de **mundo** que o programa classificou como **negócios**.
+- Por que essas duas seções se confundem? Que palavras elas têm em comum?
+
+::: {.legenda-figura}
+O texto do capítulo fala em 2.000 artigos, mas a tabela desta solução soma 5.000. O livro não explica a diferença.
+:::
+
+# Mãos amigas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Helping Hands*
+:::
+
+## Um truque de mágica
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Helping Hands*
+:::
+
+- Numa das primeiras aulas, o convidado Jake Hofman montou um filtro de *spam* **na frente da turma**, com ferramentas simples de linha de comando e *e-mails* públicos da empresa Enron, baixados na hora.
+- Os alunos comparam a aula a ver o primeiro truque de mágica da vida.
+- Mas quem os manteve à tona num curso tão rápido foram os **laboratórios** de Jared Lander e Ben Reddy, sobre a mecânica do trabalho.
+
+## Uma mala de truques cada vez mais cheia
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Helping Hands*
+:::
+
+- **Conceitos:** da regressão linear às florestas aleatórias.
+- **Ferramentas novas para muitos:** expressões regulares, LaTeX, SQL, R, *shell*, git e Python.
+- **Novas fontes de dados:** APIs e raspagem de páginas da *web*.
+
+Vocês também já começaram a encher a de vocês: Colab, funções, listas, dicionários e contagens.
+
+## Cada um com a sua dificuldade
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Helping Hands*
+:::
+
+| Quem vinha de… | …teve de aprender |
+|---|---|
+| Computação | A teoria para escolher variáveis e o uso de R |
+| Ciências sociais | Como funciona um banco de dados e a diferença entre variáveis globais e locais |
+| Finanças | Ética |
+
+- Ninguém chegou pronto: todos tinham o seu peso para carregar.
+
+## Figura 15-2
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Helping Hands*
+:::
+
+![](imagens/fig-15-2-licao-aprendida.png){.figura-livro .figura-larga fig-alt="Duas linhas de código em R; a primeira é um comentário em maiúsculas que avisa que o comando demora muito e esquenta o computador"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 15-2. Lição aprendida. O comentário diz: “CUIDADO: ISTO DEMORA MUITO E FAZ O COMPUTADOR ESQUENTAR DE VERDADE”.
+:::
+
+- Os laços que eles escreviam tinham erros e eram lentos, mas ensinavam.
+- Com a prática, sobrou atenção para a análise: deixaram de ver o código e passaram a ver **as ideias por trás dele**.
+
+## Alguém consegue fazer tudo sozinho?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Helping Hands*
+:::
+
+- Foram horas de erros frustrantes até enxergar o que a ciência de dados permite.
+- Para entregar no prazo, era preciso aprender com colegas de **outras formações** e achar quem tivesse **habilidades complementares**.
+- Rachel não exigia grupos. Ela passava tarefas enormes que **podiam ser divididas**, e o grupo surgia por necessidade.
+- A lição: praticar ciência de dados é um trabalho **coletivo**.
+
+## Do centro para a rede
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Helping Hands*
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+**No início do curso**
+
+```{=html}
+<svg viewBox="0 0 300 220" height="250" style="display:block;margin:0 auto" role="img" aria-label="Rede em que cinco alunos se ligam apenas à professora, no centro">
+<g stroke="#8a8f98" stroke-width="2"><path d="M150 110L150 25M150 110L240 82M150 110L206 185M150 110L94 185M150 110L60 82"/></g>
+<g fill="#2780e3"><circle cx="150" cy="25" r="13"/><circle cx="240" cy="82" r="13"/><circle cx="206" cy="185" r="13"/><circle cx="94" cy="185" r="13"/><circle cx="60" cy="82" r="13"/></g>
+<circle cx="150" cy="110" r="22" fill="#0a1830"/></svg>
+```
+:::
+::: {.column width="50%"}
+**O que Rachel esperava**
+
+```{=html}
+<svg viewBox="0 0 300 220" height="250" style="display:block;margin:0 auto" role="img" aria-label="A mesma rede, agora com ligações também entre os alunos">
+<g stroke="#8a8f98" stroke-width="2"><path d="M150 110L150 25M150 110L240 82M150 110L206 185M150 110L94 185M150 110L60 82"/></g>
+<g stroke="#2ec4b6" stroke-width="4" fill="none"><path d="M150 25L240 82L206 185L94 185L60 82ZM60 82L206 185"/></g>
+<g fill="#2780e3"><circle cx="150" cy="25" r="13"/><circle cx="240" cy="82" r="13"/><circle cx="206" cy="185" r="13"/><circle cx="94" cy="185" r="13"/><circle cx="60" cy="82" r="13"/></g>
+<circle cx="150" cy="110" r="22" fill="#0a1830"/></svg>
+```
+:::
+::::
+
+Rachel mostrou uma rede com ela no centro, ligada a cada aluno. Esperava que surgissem amizades, ideias e projetos **entre** eles.
+
+::: {.legenda-figura}
+Desenho feito para esta aula, a partir da descrição do livro. É uma rede como a da DataSciencester, da aula 15.
+:::
+
+## A comunidade faz parte do trabalho
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Helping Hands*
+:::
+
+- Numa área nova, participar da comunidade não é só bom para a carreira: é **essencial para a prática**.
+- O conhecimento muda depressa e está espalhado. Para descobrir o que você deveria saber, olhe o que as outras pessoas sabem.
+- Os alunos liam *blogs*, iam a encontros da área e escreviam aos convidados, que respondiam. Alguns até ofereceram emprego.
+
+## Perguntar também se aprende
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Helping Hands*
+:::
+
+- As dúvidas eram bem concretas: por que este gráfico dá erro? O que é, afinal, uma floresta aleatória?
+- Além dos colegas, eles recorriam a comunidades *online*, como o Stack Overflow.
+- Às vezes quem respondia era o **próprio autor da ferramenta**: Hadley Wickham, Wes McKinney (criador do pandas) ou Mike Bostock (criador do D3).
+
+## Para conversar em sala
+
+- Qual foi a sua maior dificuldade nos laboratórios até aqui? E a maior descoberta?
+- Que habilidade você já tem que pode ajudar um colega?
+- Quando você trava, a quem ou a que recorre primeiro? O que uma boa pergunta precisa ter para que alguém consiga ajudar?
+
+# Os resultados podem variar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+:::
+
+## Não existe um manual perfeito
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+:::
+
+- Não há um lugar com todo o conhecimento de ciência de dados pronto para ser absorvido.
+- Há boas práticas de várias disciplinas, com vocabulários e interpretações diferentes **para o mesmo método**.
+- Como ainda não havia instituições consolidadas, os alunos concluíram que podiam **criar as suas**, e que cada um escolhe por quem se deixa influenciar.
+
+## O agricultor e o pôr do sol
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+:::
+
+- O capítulo recorre a uma imagem do sociólogo Gabriel Tarde.
+- Um jovem agricultor olha o pôr do sol. Os sentidos dizem que o Sol se move; o professor diz que é a Terra.
+- Se ele acredita no professor, forma-se uma ligação que passa pelo mestre e chega até **Galileu**.
+- Aprender é também decidir **em quem confiar, e por quê**.
+
+## Mesmos dados, resultados diferentes
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+:::
+
+- Ao comparar as soluções, a turma viu que poucas decisões bastavam para mudar muito o resultado.
+- Mesmo conhecendo todas as etapas, da hipótese ao resultado, há muitas formas de fazer **cada uma**.
+- É o que diz a frase da abertura: algoritmos são **editoriais**. Escolher o algoritmo e as variáveis é mais editorial ainda.
+
+## O exercício de livro
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+:::
+
+- Os alunos citam um exercício de um livro clássico de aprendizado estatístico: dadas duas variáveis, ajustar uma curva e comparar duas formas de calcular a margem de incerteza.
+- É um bom exercício de técnica, mas começa com os dados **já prontos**.
+- Depois do curso, a primeira reação deles passou a ser a desconfiança.
+
+## As perguntas que faltam
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+:::
+
+- Em que momento do processo esse problema apareceria?
+- Quanto trabalho já teria sido feito até chegar ali?
+- Por que **essas** duas variáveis?
+- Quem nos deu os dados? E quem está pagando essa pessoa?
+- Haveria uma forma melhor de medir o desempenho?
+
+## Técnica e contexto
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+:::
+
+- Os próprios alunos reconhecem que a crítica não é de todo justa: aquele livro tem outro objetivo.
+- Mas ela mostra o contraste com o curso: sem o contexto das decisões em volta, as ferramentas estatísticas **perdem boa parte do sentido**.
+- Não basta ouvir que dados reais são bagunçados ou que ninguém vai dizer qual modelo usar. Isso só se entende **com a experiência**.
+
+# Túneis, canos e o retrato da turma
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Bridging Tunnels*
+:::
+
+## Aventureiros, não encanadores
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Bridging Tunnels*
+:::
+
+- Na aula 5, Mike Driscoll chamou a ciência de dados de “engenharia civil dos dados”. Os alunos discordam, com respeito.
+- Quem começa nem sempre tem uma grande visão ou uma planta pronta. Tem um objetivo, algumas ferramentas, talvez um mapa e **alguns amigos**.
+- O castelo pode estar vazio, mas o que se aprendeu no caminho fica.
+- Se a ciência é uma série de canos, dizem eles, não somos encanadores: somos os **irmãos Mario**.
+
+## Figura 15-3
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Some of Our Work*
+:::
+
+:::: {.columns}
+::: {.column width="66%"}
+![](imagens/fig-15-3-estrelas.png){.figura-livro fig-alt="Infográfico As estrelas da ciência de dados: nove gráficos em estrela, um por área de formação, em volta da média da turma"}
+:::
+::: {.column width="34%"}
+::: {.legenda-figura}
+Figura 15-3. As estrelas da ciência de dados, trabalho de vários alunos, entre eles Adam Obeng, Eurry Kim, Christina Gutierrez, Kaz Sakamoto e Vaibhav Bhandari.
+
+- *Overall Class Mean*: média da turma (tracejada em cada estrela)
+- *Data Wrangling*: preparação dos dados
+- *Engineering*: engenharia · *Business*: negócios · *Architecture*: arquitetura · *Journalism*: jornalismo · *Geophysics*: geofísica · *Social Science*: ciências sociais · *Biomedical Informatics*: informática biomédica
+:::
+:::
+::::
+
+## O que as estrelas mostram
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Some of Our Work*
+:::
+
+- É o perfil de competências da aula 6, **melhorado pelos alunos**: um raio para cada habilidade e uma estrela para cada área de formação.
+- Agora são oito habilidades. R e preparação dos dados ganharam raios próprios.
+- Compare arquitetura e estatística: qual tem o maior raio de visualização? E de estatística?
+- A pergunta do infográfico: como você montaria a **sua** equipe de ciência de dados?
+
+## Figura 15-4
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Some of Our Work*
+:::
+
+:::: {.columns}
+::: {.column width="66%"}
+![](imagens/fig-15-4-constelacao.png){.figura-livro fig-alt="Infográfico Nasce uma constelação: universidades dos Estados Unidos com cursos de ciência de dados, ligadas como estrelas"}
+:::
+::: {.column width="34%"}
+::: {.legenda-figura}
+Figura 15-4. Nasce uma constelação: turmas de ciência de dados surgindo pelos Estados Unidos, com as informações disponíveis no fim de 2012. Criada por Kaz Sakamoto, Eurry Kim e Vaibhav Bhandari, como parte de uma colaboração maior da turma.
+:::
+
+Um bacharelado como o de vocês faz parte do que veio depois.
+:::
+::::
+
+## O que levar destes relatos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *The Students Speak*
+:::
+
+- **Dificuldades:** dados reais, código que falha, assuntos fora da própria formação. Acontecem com todo mundo.
+- **Descobertas:** o processo importa tanto quanto a técnica, e não há uma única resposta certa.
+- **Trabalho em equipe:** ninguém domina tudo. Colegas e comunidade fazem parte do método.

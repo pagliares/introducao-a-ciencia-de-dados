@@ -25,10 +25,90 @@ Aula 29
 
 ## Roteiro da aula
 
-- Lições de competições de dados: vazamento de dados e avaliação de modelos
+:::: {.columns}
+::: {.column width="74%"}
+- Uma competição dentro da turma: o Kaggle de Rachel\
+  [cap. 15, *Naive No Longer*]{.secao-inline}
+- Vazamento de dados: o número do paciente\
+  [cap. 15, *Your Mileage May Vary*]{.secao-inline}
+- Avaliação de modelos
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 15
+:::
+:::
+::::
+
+## Uma competição dentro da turma
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Naive No Longer*
+:::
+
+- Metade do projeto final do curso de Rachel foi uma competição no **Kaggle** entre os próprios alunos.
+- O desafio: criar um algoritmo que **desse nota a redações**.
+- As tarefas do curso imitavam o dia a dia da indústria. A competição pôs em prática tudo o que eles tinham aprendido, com um placar no meio.
+
+## O que um dos alunos tentou
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Naive No Longer*
+:::
+
+Algumas das variáveis que entraram no modelo:
+
+- o número de erros de ortografia;
+- quantas palavras estavam numa lista do que uma criança do 4º ano deveria entender;
+- o peso das 50 palavras principais do texto;
+- a **raiz quarta** do número de palavras da redação. (“Não pergunte por quê.”)
+
+## Cinquenta mil modelos depois
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Naive No Longer*
+:::
+
+- A solução combinava dois tipos de modelo e testou configurações ao acaso: **50 mil modelos** treinados, em milhares de horas de computação alugada na nuvem.
+- O veredito do próprio autor: funcionou “**OK**”.
+- O que essa história diz sobre a relação entre esforço de computação e resultado?
+
+## O número do paciente
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+:::
+
+- Claudia Perlich, então na Media 6 Degrees, venceu a KDD Cup em 2003, 2007, 2008 e 2009. Depois passou a ajudar a organizar competições.
+- Numa delas, era preciso **prever o resultado de tratamentos** em hospitais.
+- Ela percebeu que o número de identificação do paciente, que não deveria dizer nada, previa muito bem o resultado. **Como isso é possível?**
+
+## O que aconteceu
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+:::
+
+1. Os números foram dados **em sequência**: os pacientes de uma mesma clínica tinham números próximos.
+2. Cada clínica tratava casos de **gravidade diferente**.
+3. Logo, o número revelava a clínica, e a clínica revelava a gravidade.
+
+Isso é um **vazamento de dados** (*data leakage*): uma informação que não deveria estar ali entrega a resposta. Foi sem querer, e tornou a competição trivial.
+
+## Vazamento ou informação útil?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+:::
+
+- No mundo real, talvez essa informação **devesse** entrar no modelo: a clínica escolhida por médicos e pacientes provavelmente ajuda a prever o resultado.
+- Decidir se ela entra ou não é uma escolha de quem analisa.
+- Para decidir, pergunte: no momento de fazer a previsão, eu **teria** essa informação? Ela continuaria valendo para um paciente novo?
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Lições de competições de dados: vazamento de dados e avaliação de modelos
+## Avaliação de modelos
 
 *Em construção.*
