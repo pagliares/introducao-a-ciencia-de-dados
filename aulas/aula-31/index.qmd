@@ -28,4 +28,6 @@ Nesta aula não há nada para me entregar.
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 
+**No cap. 14, leia:** do início até “Enter MapReduce”, “On Being a Data Scientist” e “Data Abundance Versus Data Scarcity”. Pode pular o restante. Os slides da [aula 30](../aula-30/index.qmd) explicam as mesmas ideias em português.
+
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

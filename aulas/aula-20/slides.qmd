@@ -33,16 +33,15 @@ Aula 20
   - Resolver problemas [*Being Problem Solvers*]{.secao-inline}
   - Cultivar bons hábitos [*Cultivating Soft Skills*]{.secao-inline}
   - Fazer perguntas [*Being Question Askers*]{.secao-inline}
-- Agir com ética\
-  [cap. 16, *Being an Ethical Data Scientist*]{.secao-inline}
-- Dados e arrogância\
-  [cap. 16, *Data & Hubris*]{.secao-inline}
+- Agir com ética [cap. 16, *Being an Ethical Data Scientist*]{.secao-inline}
+- Privacidade: proteger ou compartilhar? [cap. 14]{.secao-inline}
+- Dados e arrogância [cap. 16, *Data & Hubris*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 15 e 16
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 14, 15 e 16
 :::
 :::
 ::::
@@ -355,6 +354,73 @@ O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
 - Que cláusula você **acrescentaria** ao juramento?
 - Que dilema ético com dados você já viu no seu dia a dia?
 
+# Privacidade: proteger ou compartilhar?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Thought Experiment* (David Crawshaw)
+:::
+
+## Experimento mental: o prontuário
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Thought Experiment* (David Crawshaw)
+:::
+
+Quem deveria poder ver o seu **histórico médico**? O livro conta o caso de uma cidade pequena:
+
+- o pronto-socorro e a clínica de saúde mental **não trocavam** informações;
+- por algumas estimativas, **um ou dois pacientes morriam por semana** por causa disso.
+
+| Se os dados forem… | Ganho | Risco |
+|---|---|---|
+| **Fáceis** de cruzar | Vidas salvas | Segredos expostos |
+| **Difíceis** de cruzar | Sigilo | Mortes que dava para evitar |
+
+O que você faria nessa cidade?
+
+## A privacidade tem dois lados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Thought Experiment* (David Crawshaw)
+:::
+
+- Ela pode **salvar**: há lugares em que a religião de alguém, ou a falta dela, é punida com a morte.
+- Muitas vezes o problema é **humano**, e não técnico: alguém com acesso autorizado abusa dele.
+- Com mais dados, talvez a cura do câncer viesse antes. Mas não dá para **negar a cura** a quem não quis compartilhar os seus.
+
+Em geral, dizem as autoras, as pessoas não se importam que alguém **tenha** os seus dados. Elas se importam que eles sejam usados **contra elas**. Você concorda?
+
+## Tirar o nome basta?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Thought Experiment* (David Crawshaw)
+:::
+
+Um estudo analisou o celular de **1,5 milhão** de pessoas, **sem os nomes**. Só hora e lugar aproximado.
+
+- Quatro registros bastavam para distinguir **95%** delas.
+- Pense nos seus: em casa às 7h, no trabalho às 14h, na UNIFAL às 19h, no treino no sábado. Quantas pessoas têm os **mesmos quatro**?
+
+Tirar o nome, portanto, **não basta** para tornar alguém anônimo.
+
+::: {.legenda-figura}
+Estudo: [de Montjoye e outros, *Scientific Reports*, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3607247). Os quatro registros do exemplo são meus.
+:::
+
+## E no Brasil?
+
+A LGPD, citada na aula 2, responde a parte dessas perguntas:
+
+- Dados de saúde são **sensíveis** e têm regras mais duras.
+- Mesmo assim, profissionais e serviços de saúde podem usá-los para **cuidar da pessoa**, sem pedir autorização a cada vez.
+- Um dado só conta como **anônimo** se não der para descobrir de quem ele é com um esforço razoável.
+
+Volte à cidade pequena: com essa lei, o pronto-socorro poderia consultar a clínica?
+
+::: {.legenda-figura}
+Este slide é meu, e não do livro. Fonte: [LGPD (Lei nº 13.709/2018)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), arts. 5º, 11 e 12.
+:::
+
 # Dados e arrogância
 
 ::: {.secao-livro}
@@ -439,4 +505,5 @@ O'Neil e Schutt cap. 16 · *Data & Hubris*
 - **Cultivar bons hábitos**, entre eles dizer “não sei”.
 - **Fazer perguntas**, a começar pelas incômodas sobre o próprio trabalho.
 - **Responder pelas consequências** do que constrói.
+- **Proteger as pessoas** que estão nos dados.
 - **Desconfiar da própria certeza**: o modelo não é o mundo.

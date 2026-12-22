@@ -34,14 +34,14 @@ Aula 25
   [cap. 8, *Nearest Neighbor Algorithm Review*]{.secao-inline}
 - Ensinar a máquina a descobrir o gosto\
   [cap. 8, *Beyond Nearest Neighbor* · *The Dimensionality Problem*]{.secao-inline}
-- Produtos de dados em grande escala
+- Produtos de dados em grande escala [caps. 8 e 14]{.secao-inline}
 - As bolhas de filtro [cap. 8, *Filter Bubbles*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 6 e 8
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 6, 8 e 14
 :::
 :::
 ::::
@@ -559,6 +559,26 @@ Não há um vencedor: escolhe-se o que se aceita perder.
 O quadro é meu, a partir das comparações do capítulo.
 :::
 
+## Acertar o quê, exatamente?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Designing Models · Mind the gap*
+:::
+
+Josh Wills, autor da definição de cientista de dados da aula 10, avisa: o que o modelo **mede** nem sempre é o que você **quer**.
+
+| Onde | O que se mede | O que importaria |
+|---|---|---|
+| **Sugestão de amigos** | O tempo que você passa na rede social | Você fazer bons amigos |
+| **Remédio** | O efeito do remédio | A saúde da pessoa |
+| **Cirurgia** | A operação deu certo | O paciente vive bem depois |
+
+O exemplo dele é o Facebook. Um sistema pode estar **acertando muito** e, mesmo assim, não estar a seu favor.
+
+::: {.legenda-figura}
+“Você fazer bons amigos” e a última frase são meus.
+:::
+
 # As bolhas de filtro
 
 ::: {.secao-livro}
@@ -654,7 +674,7 @@ As ideias da tabela são minhas.
 ## Para conversar em sala
 
 1. Abra um aplicativo que você usa. O que a tela inicial dele “acha” que você é? Acertou?
-2. Para o aplicativo, uma boa recomendação é a que faz você **ficar mais tempo**. Para você também?
+2. O que esse aplicativo parece **medir** para decidir o que mostrar? O que você gostaria que ele medisse?
 3. Um *site* de vagas mostra empregos parecidos com os que pessoas como você já tiveram. Que problema isso pode causar?
 
 ## Resumo

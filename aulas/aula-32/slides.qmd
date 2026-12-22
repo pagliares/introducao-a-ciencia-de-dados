@@ -30,6 +30,8 @@ Aula 32
 - Demanda por profissionais de TIC no Brasil
 - Profissões em alta
 - Ler uma vaga real e comparar com o próprio perfil de competências
+  - O que fazer com cada requisito\
+    [cap. 14, *Do You Need to Know MapReduce…?*]{.secao-inline}
 - Conselhos de carreira\
   [cap. 16, *Career Advice*]{.secao-inline}
 - O que fazer desde já\
@@ -39,7 +41,7 @@ Aula 32
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 9 e 16
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 9, 14 e 16
 :::
 :::
 ::::
@@ -57,6 +59,41 @@ O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 9 e 16
 ## Ler uma vaga real e comparar com o próprio perfil de competências
 
 *Em construção.*
+
+## “É preciso saber Hadoop”
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Do You Need to Know MapReduce to Be a Data Scientist?*
+:::
+
+Na época do livro, muitas vagas exigiam o Hadoop, da aula 30. As autoras suspeitam que quem escrevia o anúncio **nem sempre sabia** para que ele serve.
+
+- Elas mesmas só o usaram **indiretamente**, por meio de ferramentas mais simples. Foi o bastante para trabalhar.
+- O conselho: saiba **o que é** e para que serve. Talvez você nunca precise usar.
+
+Que nome ocupa hoje o lugar do Hadoop nas vagas que você leu?
+
+::: {.legenda-figura}
+A pergunta é minha.
+:::
+
+## Três perguntas para cada requisito
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 14 · *Do You Need to Know MapReduce to Be a Data Scientist?*
+:::
+
+| Ao ler um requisito, pergunte | Por quê |
+|---|---|
+| Para que serve? | Você talvez já saiba fazer isso com **outra** ferramenta |
+| É a ferramenta ou a **ideia** que importa? | Ferramentas mudam; a ideia continua útil |
+| É obrigatório ou desejável? | Poucos candidatos têm **tudo** |
+
+Pegue uma das três vagas que você escolheu e faça as três perguntas a **cada** requisito. Quantos você já atende?
+
+::: {.legenda-figura}
+A tabela e a atividade são minhas, a partir do conselho das autoras.
+:::
 
 # Conselhos de carreira
 

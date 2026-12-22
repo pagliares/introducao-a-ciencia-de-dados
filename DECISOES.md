@@ -460,3 +460,23 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
   - o "inchaço do coração" da figura 12-1 é angioedema (sigla ANG), inchaço da pele e das mucosas.
 - Exemplos criados para a disciplina estão identificados nos slides. O das pedras nos rins é real (Charig e outros, 1986).
 - "Testes A/B" e "paradoxo de Simpson" entraram no conteúdo da aula 28 (página da aula e cronograma). A leitura dos três capítulos continua no Estudo da semana 15.
+
+## 2026-12-22 · Cap. 14 de O'Neil e Schutt nas aulas 20, 25, 30 e 32
+
+**Decidido.** O cap. 14 de *Doing Data Science* (*Data Engineering: MapReduce, Pregel, and Hadoop*) completa a aula 30, sem fórmulas, e três trechos vão para as aulas em que o tema é tratado, sem repetir conteúdo:
+
+- Aula 30 · Engenharia de dados: a abertura do capítulo, *About David Crawshaw*, *MapReduce*, *Word Frequency Problem*, *Enter MapReduce*, *Other Examples of MapReduce*, *What Can't MapReduce Do?*, *Pregel* (só a ideia), *About Josh Wills*, o *Thought Experiment* do avião, *On Being a Data Scientist*, *Data Abundance Versus Data Scarcity*, *Economic Interlude: Hadoop* e *Back to Josh: Workflow*. Os 3 slides do cap. 9 (modelos em produção) continuam, no fim da aula, sem mudança.
+- Aula 20 · Ética: o *Thought Experiment* de David Crawshaw, sobre prontuários e privacidade, com um slide sobre a LGPD, que não é do livro.
+- Aula 25 · Sistemas de recomendação: *Mind the gap*, de *Designing Models*. A pergunta 2 de "Para conversar em sala" mudou, para não repetir o slide novo.
+- Aula 32 · Demanda, vagas e como se preparar: o quadro *Do You Need to Know MapReduce to Be a Data Scientist?*.
+
+- A chance de nenhum computador falhar é calculada em Python, no lugar da fórmula. O código da figura 14-1, em Go, foi trocado por um equivalente em Python.
+- Ficam de fora: a linguagem em que o Hadoop é escrito (os materiais não citam Java), a tabela 14-1 (armazenamento em 2001), a seção *Cloudera*, Hive, Mahout e os formatos de arquivo, *So How to Get Started with Hadoop?*, os modelos "Rube Goldberg", as estruturas de dados (*heaps*, CountSketch) e os casos da NSA e da Acxiom.
+- Diferenças em relação ao livro:
+  - o prêmio do avião movido a força humana é de 1959 e foi ganho em 1977 (<https://en.wikipedia.org/wiki/Kremer_prize>), e não de 1950, com dez anos de espera;
+  - o estudo dos celulares saiu na *Scientific Reports*, do grupo *Nature* (<https://pmc.ncbi.nlm.nih.gov/articles/PMC3607247>);
+  - os slides avisam que o Google já não usava o MapReduce em 2014.
+- Exemplos criados para a disciplina estão identificados nos slides.
+- "Privacidade" entrou no conteúdo da aula 20, e a divisão do trabalho entre máquinas, no da aula 30 (página da aula e cronograma).
+- A leitura do cap. 14 continua no Estudo da semana 16, agora com a indicação das seções a ler.
+- As aulas 31 e 32 continuam em construção no restante.
