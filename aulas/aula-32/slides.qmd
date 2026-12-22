@@ -48,13 +48,271 @@ O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 9, 14 e 16
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
-## Demanda por profissionais de TIC no Brasil
+# Demanda por profissionais de TIC no Brasil
 
-*Em construção.*
+::: {.secao-livro}
+Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+:::
 
-## Profissões em alta
+## Quem fez o relatório
 
-*Em construção.*
+::: {.secao-livro}
+Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+:::
+
+- A **Brasscom** é a associação das empresas de tecnologia da informação e comunicação (**TIC**).
+- O relatório junta dados públicos de emprego e de ensino (Caged, RAIS, IBGE, Inep) com pesquisas feitas com empresas e com jovens.
+- Ele traz também a opinião da associação, por exemplo sobre os impostos da folha de pagamento.
+
+Quem publica um dado também tem **interesses**. Isso não invalida o relatório, mas pede leitura atenta: o que é dado, o que é projeção e o que é opinião?
+
+::: {.legenda-figura}
+Fonte dos números desta parte: [relatório da Brasscom, 2026](https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf). As perguntas e os comentários são meus.
+:::
+
+## Onde estão os empregos com carteira
+
+::: {.secao-livro}
+Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+:::
+
+Projeção de empregos CLT em dezembro de 2026:
+
+| Setor | O que reúne | Empregos CLT | Parcela |
+|---|------|:-:|:-:|
+| **TIC** | Empresas de *software*, serviços, nuvem e *hardware* | 1.262 mil | 58% |
+| **TI *in house*** | Profissionais de tecnologia em empresas de outros ramos | 561 mil | 26% |
+| **Telecom** | Voz, celular e dados | 336 mil | 16% |
+| **Total** | | **2.159 mil** | **100%** |
+
+Cerca de **um em cada quatro** desses empregos está fora das empresas de tecnologia: pense num banco, num hospital ou numa cooperativa de café.
+
+::: {.legenda-figura}
+Calculei as parcelas a partir dos números do relatório. Os exemplos de empresas são meus.
+:::
+
+## O crescimento está fora da CLT
+
+::: {.secao-livro}
+Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+:::
+
+De setembro de 2024 a dezembro de 2025, o setor ganhou **125,4 mil** pessoas:
+
+![](imagens/novos-profissionais-tic.svg){.figura-livro .figura-larga style="max-height: 190px;" fig-alt="Gráfico de barras com o aumento de profissionais por tipo de vínculo: MEI ou PJ, 88,5 mil; CLT, 23,7 mil; informal, 13,3 mil"}
+
+- **CLT:** carteira assinada, com férias, 13º e FGTS. **MEI / PJ:** presta serviço como empresa.
+- De cada dez profissionais a mais, **sete** são MEI ou PJ. Ao comparar propostas, olhe o vínculo, e não só o valor.
+
+## Mais gente formada a cada ano
+
+::: {.secao-livro}
+Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+:::
+
+:::: {.columns}
+::: {.column width="46%"}
+| Ano | Formados em cursos superiores de TIC |
+|:-:|:-:|
+| 2022 | 69.750 |
+| 2023 | 89.696 |
+| 2024 | 110.960 |
+:::
+::: {.column width="54%"}
+- Em dois anos, o número de formados cresceu **59%**.
+- As mulheres são só **19,2%** dos formados de 2024.
+- Para 2026, a projeção é de **33 mil** empregos CLT **a mais**.
+:::
+::::
+
+Dá para dizer que sobram 78 mil formados? **Não.** Os 33 mil são o **saldo**: contratações menos desligamentos. Quem ocupa o lugar de quem saiu, vira MEI ou já trabalhava na área não aparece nessa conta.
+
+::: {.legenda-figura}
+78 mil é a diferença, arredondada, entre 110.960 e 33 mil. A comparação é minha, para discutir em sala.
+:::
+
+## A porta de entrada
+
+::: {.secao-livro}
+Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+:::
+
+| O que o relatório mostra | Quem respondeu |
+|------|---|
+| **82%** esperam ter mais profissionais de TI nos próximos dois anos | Empresas |
+| **46%** estimam que a maior parte das novas vagas será de nível de entrada | Empresas |
+| **54%** dizem que o mais difícil é conseguir a entrevista | Jovens |
+
+- **Nível de entrada:** estágio, trainee e júnior. Depois vêm pleno e sênior.
+- As empresas se dividem: o relatório também diz que mais da metade das novas vagas será de nível **pleno ou acima**.
+
+O que você poderia ter para mostrar, já no fim do 1º ano, para **chegar à entrevista**?
+
+::: {.legenda-figura}
+Não encontrei no relatório quantas empresas e quantos jovens responderam. A explicação dos níveis é minha.
+:::
+
+## O que as empresas mais procuram
+
+::: {.secao-livro}
+Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+:::
+
+As competências técnicas que aparecem como prioridade:
+
+| | Competência | O que é | Um primeiro passo |
+|:-:|---|-----|-----|
+| 1º | **Computação em nuvem** | Usar computadores de outra empresa pela internet | Você já usa: o Colab roda na nuvem |
+| 2º | **Cibersegurança** | Proteger sistemas e dados | Senhas fortes e verificação em duas etapas |
+| 3º | **Inteligência artificial** | Sistemas que aprendem com dados | Os modelos das aulas 10 e 23 |
+| 4º | **Inglês** | Ler documentação e conversar com equipes | Ler um texto curto da área por semana |
+
+Os dados não aparecem com nome próprio, mas estão **por trás** da IA e dependem da nuvem.
+
+::: {.legenda-figura}
+A ordem é do relatório. As explicações e os primeiros passos são meus.
+:::
+
+# Profissões em alta
+
+::: {.secao-livro}
+LinkedIn · *Empregos em Alta 2026*
+:::
+
+## Como a lista é feita
+
+::: {.secao-livro}
+LinkedIn · *Empregos em Alta 2026*
+:::
+
+- O LinkedIn analisou milhões de vagas ocupadas por seus usuários, de janeiro de 2023 a julho de 2025, e calculou a **taxa de crescimento** de cada cargo.
+- Entram os 25 cargos com crescimento constante e com anúncios suficientes no último ano.
+- Ficam de fora estágios, trabalho voluntário e temporário, e cargos concentrados em poucas empresas.
+
+A lista só enxerga **quem está no LinkedIn**. Que profissões ficam pouco representadas ali?
+
+::: {.legenda-figura}
+Fonte: [resumo da lista na Forbes Brasil, jan. 2026](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/). A pergunta é minha.
+:::
+
+## Crescer rápido não é ser grande
+
+::: {.secao-livro}
+LinkedIn · *Empregos em Alta 2026*
+:::
+
+Um exemplo inventado, com dois cargos:
+
+| Cargo | Antes | Depois | Pessoas a mais | Crescimento |
+|---|:-:|:-:|:-:|:-:|
+| A | 100 | 300 | 200 | **200%** |
+| B | 10.000 | 12.000 | **2.000** | 20% |
+
+- Numa lista por taxa de crescimento, o cargo **A** fica na frente.
+- Mas o cargo **B** abriu dez vezes mais lugares.
+
+“Em alta” responde **o que cresce mais rápido**, e não **onde há mais vagas**.
+
+::: {.legenda-figura}
+O exemplo e os números são meus.
+:::
+
+## Duas profissões de dados entre as 25
+
+::: {.secao-livro}
+LinkedIn · *Empregos em Alta 2026*
+:::
+
+| | Engenheiro(a) de IA | Assistente de dados |
+|---|-----|-----|
+| **Posição** | 1º | 11º |
+| **O que faz** | Projeta e constrói sistemas de IA que analisam dados e fazem previsões | Coleta, organiza, limpa e atualiza bases de dados para análises e relatórios |
+| **Experiência anterior** | 3,6 anos, em média | Não informada no resumo |
+| **De onde vem** | Engenharia de *software*, ciência de dados, engenharia de dados | Não informado no resumo |
+
+- A primeira raramente é o **primeiro emprego**. A segunda se parece mais com uma porta de entrada.
+- Limpar e organizar dados aparece desde as primeiras aulas. É trabalho de verdade, e está em alta.
+
+::: {.legenda-figura}
+Fontes: [Forbes Brasil](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/) e [Correio](https://www.correio24horas.com.br/economia/empregos/linkedin-revela-os-25-empregos-em-alta-para-este-ano-confira-0126), jan. 2026. Os dois comentários são meus.
+:::
+
+## Engenheiro(a) de IA, mais de perto
+
+::: {.secao-livro}
+LinkedIn · *Empregos em Alta 2026*
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+**O que a lista mostra**
+
+- Mais vagas: São Paulo, Florianópolis e Recife
+- **64%** das vagas remotas e 14% híbridas
+- Só **11%** de mulheres entre os contratados em 2025
+:::
+::: {.column width="50%"}
+**As siglas que aparecem nas vagas**
+
+- **LLM:** modelo de linguagem, como o do ChatGPT
+- **RAG:** o LLM consulta textos antes de responder
+- **LangChain:** ferramenta para criar programas com LLMs
+:::
+::::
+
+A base de tudo isso: programação, estatística e dados bem cuidados.
+
+::: {.legenda-figura}
+Fonte: [Forbes Brasil, jan. 2026](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/). A explicação das siglas é minha.
+:::
+
+## Dados em cargos que não têm “dados” no nome
+
+::: {.secao-livro}
+LinkedIn · *Empregos em Alta 2026*
+:::
+
+| Posição | Cargo | O que faz com dados |
+|:-:|---|------|
+| 22º | **Analista de energia** | Analisa consumo e contratos e procura onde economizar |
+| 25º | **Analista de orçamento** | Acompanha gastos, analisa desvios e orienta o uso dos recursos |
+
+- Ao procurar vagas, não busque só por “cientista de dados”. Leia **o que a pessoa vai fazer**.
+- Conhecer uma área, como energia, saúde, finanças ou agro, vale tanto quanto conhecer a ferramenta.
+
+::: {.legenda-figura}
+Fonte: [Correio, jan. 2026](https://www.correio24horas.com.br/economia/empregos/linkedin-revela-os-25-empregos-em-alta-para-este-ano-confira-0126). A escolha dos dois cargos e os conselhos são meus.
+:::
+
+## As duas fontes, lado a lado
+
+| | Brasscom | LinkedIn |
+|---|-----|-----|
+| **Mede** | Quantidade de profissionais e de formados | Velocidade de crescimento de cada cargo |
+| **Olha para** | O setor de tecnologia | Todas as áreas |
+| **Vem de** | Dados públicos e pesquisas | Perfis e vagas da própria rede |
+| **Não mostra** | Números para as profissões de dados | O tamanho de cada cargo |
+
+Em duplas: um colega diz “vou fazer Ciência de Dados porque **sobram vagas**”. O que estas fontes confirmam? O que elas **não** permitem afirmar?
+
+::: {.legenda-figura}
+A comparação e a atividade são minhas.
+:::
+
+## Para o estudo da semana
+
+Leia o [relatório da Brasscom](https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf) e a [lista do LinkedIn](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/) e escolha **duas profissões** que trabalham com dados. Para cada uma, anote:
+
+| O que anotar | Profissão 1 | Profissão 2 |
+|------|:-:|:-:|
+| O que a pessoa faz no dia a dia | | |
+| Três competências pedidas | | |
+| Onde trabalha: setor e cidade | | |
+| Dá para começar por ela? | | |
+| O que já tenho no meu perfil da aula 6 | | |
+| O que preciso aprender primeiro | | |
+
+No relatório, dê atenção às partes de emprego, formação e vagas de entrada. A parte de impostos pode ficar para depois.
 
 ## Ler uma vaga real e comparar com o próprio perfil de competências
 

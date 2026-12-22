@@ -443,6 +443,16 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Exemplos criados para a disciplina estão identificados nos slides. O prazo de 80 dias do Pix é o que valia em dezembro de 2026 e deve ser conferido antes da aula.
 - As aulas 27, 30, 32 e 36 continuam em construção no restante. A leitura do cap. 9 continua no Estudo da semana 14.
 
+## 2026-12-22 · Brasscom e LinkedIn nos slides da aula 32
+
+**Decidido.** O relatório *Perspectivas do Mercado de Trabalho do Macrossetor TIC* (Brasscom, 2026) e a lista Empregos em Alta 2026 (LinkedIn) são a base das seções "Demanda por profissionais de TIC no Brasil" e "Profissões em alta" da aula 32. Os slides trazem só uma seleção, e a leitura das duas fontes continua no Estudo da semana 17.
+
+- Da Brasscom: onde estão os empregos CLT, vínculos dos novos profissionais, formados por ano, vagas de entrada e competências mais procuradas. Ficam de fora a reoneração da folha, a evasão, os cursos técnicos e a metodologia da projeção.
+- Do LinkedIn: como a lista é feita, as duas profissões de dados (engenheiro de IA, 1º, e assistente de dados, 11º) e dois cargos que usam dados (analista de energia e analista de orçamento). A lista vem dos resumos da Forbes Brasil e do Correio.
+- O relatório traz também a proporção de 44,4% CLT e 55,6% MEI ou informal, em outro recorte. Os slides usam só os números de setembro de 2024 a dezembro de 2025, que somam 125,4 mil.
+- Exemplos, comentários e atividades criados para a disciplina estão identificados nos slides.
+- "Ler uma vaga real" continua em construção.
+
 ## 2026-12-22 · Caps. 11, 12 e 13 de O'Neil e Schutt nas aulas 28, 29 e 31
 
 **Decidido.** Os três capítulos completam as aulas 28 e 29, sem fórmulas, e um trecho vai para a aula 31, sem repetir conteúdo:
