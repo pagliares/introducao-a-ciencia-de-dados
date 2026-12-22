@@ -25,10 +25,106 @@ Aula 25
 
 ## Roteiro da aula
 
+:::: {.columns}
+::: {.column width="74%"}
 - Como plataformas recomendam filmes, músicas e produtos
+  - Pessoas e programas ligados numa rede: o GetGlue\
+    [cap. 6, *Kyle Teague and GetGlue*]{.secao-inline}
 - Produtos de dados em grande escala
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 6
+:::
+:::
+::::
+
+## O que está passando na TV?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
+:::
+
+- Nos anos 1950, bastava olhar a grade de programação. Com **milhares de canais**, achar algo bom ficou difícil.
+- O **GetGlue**, uma *startup* de Nova York, queria resolver isso com um guia **personalizado** de filmes e programas de TV.
+- Quem contou foi **Kyle Teague**, vice-presidente de ciência e engenharia de dados: formado em engenharia elétrica, programa desde criança e usa Python.
+
+Como você escolhe o que assistir hoje? Quem escolhe primeiro: você ou o aplicativo?
+
+## Três informações para começar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
+:::
+
+As pessoas avisavam no aplicativo o que estavam vendo, curtiam e comentavam. Cada ação era guardada assim:
+
+| Pessoa | Ação | Item |
+|---|---|---|
+| Ana | curtiu | *True Blood* |
+| Ana | está assistindo | *Buffy* |
+| Beto | curtiu | *Buffy* |
+
+A **data e a hora** também são guardadas, como nos eventos da aula 24. Com elas, dá para ver como a influência de uma pessoa **se espalha** entre as outras.
+
+::: {.legenda-figura}
+As linhas da tabela são exemplos meus.
+:::
+
+## Figura 6-1: a tabela vira uma rede
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
+:::
+
+:::: {.columns}
+::: {.column width="40%"}
+![](imagens/fig-6-1-grafo-bipartido.png){.figura-livro fig-alt="Duas colunas de círculos: à esquerda os usuários, à direita os programas. Linhas ligam usuários a programas; os primeiros programas recebem muitas linhas e outros não recebem nenhuma"}
+:::
+::: {.column width="60%"}
+- Cada círculo é um **nó**: pessoas de um lado, programas do outro.
+- Cada linha é uma **aresta**: aquela pessoa curtiu aquele programa.
+- Não há linhas entre duas pessoas nem entre dois programas. É um **grafo bipartido**.
+
+Quais são os programas mais populares?
+
+::: {.legenda-figura}
+Figura 6-1. Usuários e itens (programas) como nós.
+:::
+:::
+::::
+
+## Novas ligações
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
+:::
+
+O GetGlue enriquecia a rede com outros tipos de linha:
+
+| Ligação | De onde vem | Tem direção? |
+|---|---|---|
+| Pessoa **segue** pessoa | Do próprio aplicativo | Sim: você pode seguir quem não segue você |
+| Pessoas de **gosto parecido** | Calculada pelas preferências | Provavelmente não |
+| Programas **parecidos** | De avaliadores humanos | Às vezes |
+
+Se alguém com o seu gosto adorou um programa que você ainda não viu, já existe um caminho na rede até a **recomendação**.
+
+## Parecido nos dois sentidos?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
+:::
+
+- Pessoas contratadas ligavam programas semelhantes, como *Buffy, a Caça-Vampiros* e *True Blood*, duas séries de vampiros.
+- A seta podia ir de *Buffy* para *True Blood* e **não** voltar. Para eles, “parecido” misturava o **conteúdo** e a **popularidade**.
+- Repare: por trás de um algoritmo de recomendação pode haver **trabalho e opinião de gente**.
+
+Pense num filme famoso e num pouco conhecido, do mesmo gênero. Você indicaria um a quem gosta do outro? E o contrário?
+
+<!-- Slides em construção: o restante virá do cap. 8. -->
 
 ## Como plataformas recomendam filmes, músicas e produtos
 

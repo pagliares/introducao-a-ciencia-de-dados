@@ -25,15 +25,764 @@ Aula 24
 
 ## Roteiro da aula
 
-- Séries temporais e decisões financeiras
-- Cuidado com o futuro “vazando” para o passado
+:::: {.columns}
+::: {.column width="74%"}
+- Dados com data e hora [cap. 6, *Timestamps*]{.secao-inline}
+- Primeiro olhar, depois modelar\
+  [cap. 6, *Exploratory Data Analysis (EDA)* · *Metrics and New Variables…*]{.secao-inline}
+- O que se perde sem o tempo [cap. 6, *Thought Experiment*]{.secao-inline}
+- Séries temporais e decisões financeiras\
+  [cap. 6, *Financial Modeling*]{.secao-inline}
+- Cuidado com o futuro “vazando” para o passado\
+  [cap. 6, *In-Sample, Out-of-Sample, and Causality*]{.secao-inline}
+- Por que é tão difícil prever o mercado\
+  [cap. 6, *The Financial Modeling Feedback Loop*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 6
+:::
+:::
+::::
 
-## Séries temporais e decisões financeiras
+# Dados com data e hora
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps*
+:::
 
-## Cuidado com o futuro “vazando” para o passado
+## Cada toque tem data e hora
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps*
+:::
+
+- Você abre um aplicativo, toca numa música, curte uma foto. Cada ação pode virar um **registro com data e hora** (*timestamp*).
+- Uma única pessoa pode gerar **milhares** desses registros num só dia. É uma das causas do Big Data.
+- Isso não acontece sozinho: quando uma função nova é criada, alguém escreve o código que registra o seu uso. **Registrar faz parte do produto.**
+
+Quantos registros você já gerou hoje, até chegar a esta aula?
+
+## O que um jornal *online* registra
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps*
+:::
+
+Alguém abre a página inicial do *New York Times*. O *site* guarda:
+
+1. **quais notícias** foram mostradas para aquela pessoa;
+2. **em quais** ela clicou;
+3. **quando** cada coisa aconteceu.
+
+Esse diário de acontecimentos é um ***log* de eventos**. Cada linha é um **evento**: algo que ocorreu entre uma pessoa e o *site* ou aplicativo.
+
+## Um evento de verdade {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps*
+:::
+
+No GetGlue, as pessoas avisavam a que filme ou programa estavam assistindo. Este é um pedaço de um registro real, da própria autora Rachel Schutt:
+
+```python
+evento = {
+    "userId": "rachelschutt",
+    "modelName": "movies",
+    "title": "Collaborator",
+    "numReplies": "0",
+    "timestamp": "2012-05-18T14:15:40Z",
+    "director": "martin donovan",
+    "action": "watching",
+}
+```
+
+Você já conhece essa estrutura: é um **dicionário**, da aula 14.
+
+## Quatro campos contam a história {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps*
+:::
+
+```python
+for campo in ["userId", "action", "title", "timestamp"]:
+    print(evento[campo])
+```
+
+```
+rachelschutt
+watching
+Collaborator
+2012-05-18T14:15:40Z
+```
+
+- **Quem** fez, **o que** fez, **com o quê** e **quando**.
+- Leia a data da esquerda para a direita: ano, mês, dia, a letra T, hora, minuto e segundo. O Z diz que a hora é a de referência mundial (UTC), e não a de Varginha.
+
+::: {.legenda-figura}
+O código é meu; os dados são do livro.
+:::
+
+## Afinal, o que há de novo nisso?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Historical Perspective: What's New About This?*
+:::
+
+Dados com data existem há muito tempo: preços de ações, compras no cartão, ligações telefônicas, empréstimos da biblioteca. O que mudou:
+
+- **A escala.** Carregamos no bolso um aparelho que registra o que fazemos ao longo do dia.
+- **A precisão.** Não dependemos mais de perguntar às pessoas o que elas fizeram, e a memória delas falha.
+- **O computador.** Ficou possível guardar tudo isso e processar rápido.
+
+# Primeiro olhar, depois modelar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Exploratory Data Analysis (EDA)*
+:::
+
+## Comece com cem pessoas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Exploratory Data Analysis (EDA)*
+:::
+
+- Você tem milhões de usuários. Por onde começar? Sorteie uns **cem** e olhe para eles, **um por um**.
+- Ninguém consegue olhar milhões de pontos. Cem bastam para começar a entender os dados e ver se estão **limpos**.
+- Cem **não** bastam para tirar conclusões sobre todos os usuários.
+
+É a análise exploratória da aula 8, agora com o tempo no eixo horizontal.
+
+## Figura 6-2: que história há aqui?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Exploratory Data Analysis (EDA)*
+:::
+
+![](imagens/fig-6-2-usuarios-no-tempo.png){.figura-livro .figura-larga fig-alt="Quatro linhas do tempo, uma por usuário, de segunda a sexta. O usuário 1 tem um ponto por dia; o usuário 2 tem muitos pontos na segunda e na terça e poucos depois; o usuário 3 tem um único ponto; o usuário 4 tem alguns pontos espalhados"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 6-2. Cada ponto é uma ação. *User*: usuário · *Time*: tempo · *Midnight*: meia-noite · *Monday* a *Friday*: segunda a sexta
+:::
+
+## Uma leitura possível
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Exploratory Data Analysis (EDA)*
+:::
+
+| Usuário | História |
+|:-:|---|
+| 1 | Aparece todo dia, sempre mais ou menos na mesma hora |
+| 2 | Começou muito ativo e foi sumindo |
+| 3 | Apareceu uma vez só. É preciso observar por mais tempo |
+| 4 | Parece “normal”, seja lá o que isso queira dizer |
+
+Das histórias nascem as **perguntas**:
+
+- O que faz um usuário **típico**? Quanto os outros variam em torno dele?
+- Dá para separar as pessoas em **grupos** pelo comportamento no tempo?
+- Como **medir** a diferença entre duas pessoas?
+
+## Figura 6-3: uma cor para cada ação
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Exploratory Data Analysis (EDA)*
+:::
+
+![](imagens/fig-6-3-acoes-por-cor.png){.figura-livro .figura-larga fig-alt="Quatro linhas do tempo com pontos pretos e vermelhos. O usuário 1 mistura as duas cores, os usuários 2 e 3 só têm pontos vermelhos e o usuário 4 tem quase todos pretos. Todos têm um ponto vermelho perto do fim"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 6-3. As duas cores são dois tipos de ação: “gostei” e “não gostei”. *User*: usuário · *Time*: tempo
+:::
+
+Olhe para o lado direito. O que há de estranho?
+
+## Aconteceu mesmo ou é defeito?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Exploratory Data Analysis (EDA)*
+:::
+
+- Perto do fim, **todos** fizeram a mesma coisa quase ao mesmo tempo.
+- Pode ser um acontecimento real, como o final de uma novela. Ou pode ser um **erro do sistema**. Como você descobriria?
+- E há mais perguntas: algumas pessoas gostam de tudo? Outras não gostam de nada? Quem faz um pouco dos dois é “misto” a partir de quanto?
+
+::: {.legenda-figura}
+O exemplo da novela é meu.
+:::
+
+## Figura 6-4: de pessoas a contagens
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Exploratory Data Analysis (EDA)*
+:::
+
+![](imagens/fig-6-4-contagens.png){.figura-livro .figura-larga fig-alt="Três linhas do tempo de usuários, divididas em intervalos iguais; setas levam os pontos de cada intervalo para uma quarta linha, a das contagens"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 6-4. Somar as ações de todos os usuários em cada intervalo. *Total/all users*: total de todos os usuários · *Counts*: contagens · *Time*: tempo
+:::
+
+## Contar é fazer escolhas {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Exploratory Data Analysis (EDA)*
+:::
+
+Que dia teve mais movimento? Depende do que você conta:
+
+```python
+from collections import Counter
+
+eventos = [("Ana", "seg"), ("Ana", "seg"), ("Ana", "seg"), ("Beto", "seg"),
+           ("Ana", "ter"), ("Beto", "ter"), ("Caio", "ter")]
+
+print(Counter(dia for pessoa, dia in eventos))       # ações
+print(Counter(dia for pessoa, dia in set(eventos)))  # pessoas diferentes
+```
+
+```
+Counter({'seg': 4, 'ter': 3})
+Counter({'ter': 3, 'seg': 2})
+```
+
+Segunda ganha em **ações**; terça ganha em **pessoas**. As duas respostas estão certas.
+
+::: {.legenda-figura}
+O exemplo é meu. A pergunta “usuários ou acessos?” é do livro.
+:::
+
+## De quanto em quanto tempo?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Exploratory Data Analysis (EDA)*
+:::
+
+- Contar por segundo, minuto, hora, dia ou semana? Cada escolha mostra um gráfico **diferente**.
+- Por hora, aparece o ritmo do dia. Por semana, ele some e aparece o crescimento.
+- Padrões que se repetem em ciclos têm nome: **sazonalidade**. Às vezes ela é o que você procura. Às vezes ela **esconde** o que você procura.
+
+Toda vez que fizer um gráfico no tempo, saiba dizer **por que** escolheu aquele intervalo.
+
+## Sete da manhã para quem?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Exploratory Data Analysis (EDA)*
+:::
+
+- Quando são 7h em Nova York, é **meio-dia em Londres**.
+- “30 mil usuários fizeram isso de manhã” é enganoso se parte deles estava almoçando.
+- Dá para acertar tudo pela hora **local** de cada pessoa. Mas aí ações simultâneas ficam em lugares diferentes do gráfico.
+- Não há resposta única. É uma decisão que você **toma e justifica**.
+
+::: {.legenda-figura}
+No Brasil também há mais de um fuso: quando são 19h em Varginha, são 18h em Manaus.
+:::
+
+## Horas são traiçoeiras
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Timestamps Are Tricky*
+:::
+
+- As autoras admitem: data e hora estão entre as coisas **mais difíceis** de acertar, principalmente quando o relógio muda, como no horário de verão.
+- Um truque comum: transformar tudo em **segundos contados desde um mesmo instante**, o início de 1970. É a *epoch time*.
+- O evento de Rachel, em 18/05/2012 às 14:15:40 (UTC), vira o número **1337350540**.
+- Fica feio de ler, mas fácil de ordenar e de subtrair.
+
+## Das histórias às medidas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · Metrics and New Variables or Features*
+:::
+
+Depois de olhar, você já sabe o que vale a pena **medir** em cada pessoa:
+
+- **quantas vezes** ela fez cada ação;
+- **quanto tempo** levou até a primeira ação;
+- se fez a ação **ao menos uma vez**: sim ou não;
+- quanto **gastou**, somando desde o início;
+- o quanto ela se **parece** com outra pessoa.
+
+Uma medida pode ser qualquer conta com os dados, desde que você tenha um **motivo** para criá-la e saiba **interpretá-la**.
+
+## E depois?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Timestamps · What's Next?*
+:::
+
+O próximo passo depende do problema:
+
+| Se você quer… | O caminho é… |
+|---|---|
+| prever o que vem a seguir | séries temporais (hoje) |
+| formar grupos de pessoas parecidas | agrupamento, como o k-médias (aula 10) |
+| sugerir algo a cada pessoa | sistema de recomendação (aula 25) |
+| ser avisado quando algo muda | detecção de mudanças |
+| saber o que causou o quê | experimentos e causalidade (aula 28) |
+
+# O que se perde sem o tempo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Thought Experiment*
+:::
+
+## Experimento mental
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Thought Experiment*
+:::
+
+> O que você perde quando trata os seus dados como uma grande pilha e ignora a data e a hora?
+
+Pense num exemplo: as suas notas, os seus gastos, as suas músicas. Embaralhe tudo. O que não dá mais para saber?
+
+## Sem ordem, não há antes e depois
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Thought Experiment*
+:::
+
+- O ponto principal: sem noção de tempo, **não dá para separar causa e efeito**. A causa precisa vir antes.
+- E se guardássemos só os **intervalos**, como “tempo desde o último clique” ou “tempo desde a última dose de insulina”?
+- Ainda seria pouco. Você notaria que o açúcar no sangue cai 15 minutos depois de cada dose.
+- Mas talvez **não** notasse que ele vem **subindo há meses**.
+
+## Figura 6-6
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Thought Experiment*
+:::
+
+:::: {.columns}
+::: {.column width="60%"}
+![](imagens/fig-6-6-sazonalidade.png){.figura-livro fig-alt="Gráfico de linha irregular que sobe e desce em ondas largas, entre menos 6 e 6, ao longo de 300 pontos no tempo"}
+
+::: {.legenda-figura}
+Figura 6-6. *Seasonal data*: dados sazonais. Sem a data, este padrão desaparece.
+:::
+:::
+::: {.column width="40%"}
+- De perto, um **sobe e desce** nervoso.
+- De longe, **ondas** que se repetem.
+- Se você embaralhar os pontos, sobra só o nervosismo.
+:::
+::::
+
+## Três coisas para procurar numa série
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Thought Experiment*
+:::
+
+Uma **série temporal** é uma sequência de valores em ordem no tempo. Olhando para ela, separe:
+
+| | Pergunta | Numa sorveteria |
+|---|---|---|
+| **Tendência** | Sobe ou desce no longo prazo? | As vendas crescem de um ano para o outro |
+| **Sazonalidade** | O que se repete em ciclos? | Todo verão vende mais |
+| **Ruído** | O que sobra, sem padrão? | Uma terça-feira qualquer com mais fregueses |
+
+::: {.legenda-figura}
+O livro fala de tendência e sazonalidade aqui, e de sinal e ruído mais adiante. A sorveteria é exemplo meu.
+:::
+
+# Séries temporais e decisões financeiras
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling*
+:::
+
+## Quem conta esta parte
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Cathy O'Neil*
+:::
+
+:::: {.columns}
+::: {.column width="56%"}
+![](imagens/fig-6-5-perfil-cathy.png){.figura-livro fig-alt="Gráfico de barras com o perfil de Cathy O'Neil: visualização perto de 40, computação 25, matemática 100, estatística 90, aprendizado de máquina 80, domínio 70 e comunicação 100"}
+
+::: {.legenda-figura}
+Figura 6-5. O perfil de Cathy. *viz*: visualização · *CS*: computação · *math*: matemática · *stats*: estatística · *ML*: aprendizado de máquina · *domain*: domínio · *comm*: comunicação
+:::
+:::
+::: {.column width="44%"}
+- **Cathy O'Neil**, uma das autoras.
+- Programa bem em Python, mas **computação** é o seu ponto fraco.
+- Em **visualização**, sabe o bastante para se fazer entender.
+
+O que isso diz sobre o **seu** perfil?
+:::
+::::
+
+## Antes do cientista de dados, o *quant*
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling*
+:::
+
+- Antes de existir o termo “cientista de dados”, já havia nas finanças os ***quants***: gente que usa matemática e programação para decidir o que comprar e vender.
+- Os dois trabalhos têm muito em comum. Duas diferenças, segundo o livro:
+  - os *quants* são **obcecados por data e hora**;
+  - eles não se importam muito com **por que** algo funciona, só com **se** funciona.
+
+Em que situações não saber o “porquê” seria um problema?
+
+## Figura 6-9: os preços
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Example: The S&P Index*
+:::
+
+![](imagens/fig-6-9-fechamentos-sp.png){.figura-livro .figura-larga fig-alt="Gráfico de linha do índice S&P de 2001 a 2012: cai até cerca de 800 em 2002 e 2003, sobe até mais de 1.500 em 2007, despenca para menos de 700 no início de 2009 e volta a subir até mais de 1.400"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 6-9. *S&P closes*: valor de fechamento do S&P, índice que resume os preços das ações de grandes empresas dos Estados Unidos, dia a dia
+:::
+
+Que acontecimento explica a queda entre 2008 e 2009?
+
+## O que importa é a mudança
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Log Returns*
+:::
+
+Em finanças, olha-se menos para o preço e mais para o **retorno**: quanto ele mudou de um dia para o outro.
+
+| Dia | Preço no fechamento | Retorno |
+|:-:|:-:|:-:|
+| segunda | 100 | |
+| terça | 104 | +4% |
+| quarta | 78 | −25% |
+| quinta | 78 | 0% |
+| sexta | 117 | +50% |
+
+O padrão é comparar o **fechamento** de um dia com o do dia de negociação anterior.
+
+::: {.legenda-figura}
+Os números são inventados por mim.
+:::
+
+## Cair 50% e subir 50% não empata
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Log Returns*
+:::
+
+- Uma ação de **R\$ 100** cai 50%: vale **R\$ 50**.
+- Depois sobe 50%: vale **R\$ 75**, e não R\$ 100.
+- Para voltar ao início, ela precisa subir **100%**.
+- Porcentagens não se somam, porque cada uma é calculada sobre um valor **diferente**.
+
+Por isso os *quants* usam outra medida, o **retorno logarítmico**, em que perdas e ganhos ficam simétricos e podem ser somados. Para mudanças pequenas, de um dia, ele é quase igual à porcentagem.
+
+## Figura 6-10: as mudanças
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Example: The S&P Index*
+:::
+
+![](imagens/fig-6-10-retornos-sp.png){.figura-livro .figura-larga fig-alt="Gráfico dos retornos diários do S&P de 2001 a 2012: oscilam em torno de zero, quase sempre entre menos 3% e 3%, com uma explosão de altas e baixas de até mais de 10% no fim de 2008"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 6-10. *S&P log returns*: retornos logarítmicos do S&P. Leia 0,05 como “cerca de 5% num dia”
+:::
+
+São os mesmos dados da figura 6-9. O que ficou visível agora?
+
+## Volatilidade: o tamanho da agitação
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Working out a Volatility Measurement*
+:::
+
+- Há períodos **calmos**, em que quase nada muda de um dia para o outro, e períodos **agitados**, como o fim de 2008.
+- **Volatilidade** é a medida dessa agitação. Quanto maior, mais difícil saber onde o preço estará amanhã.
+- Ela muda com o tempo. Por isso é recalculada **todo dia**, olhando para o passado recente.
+
+Uma queda de 3% num mês calmo assusta. No fim de 2008, era um dia comum.
+
+## Quanto do passado olhar?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Working out a Volatility Measurement*
+:::
+
+A **janela** é o pedaço do passado que entra na conta:
+
+| Janela | Vantagem | Desvantagem |
+|---|---|---|
+| **Longa** (meses) | Usa mais informação | Demora a perceber que algo mudou |
+| **Curta** (dias) | Reage rápido | Usa pouca informação |
+
+- Uma pergunta que ajuda: depois de um grande susto, quanto tempo o mercado leva para **esquecer**?
+- O palpite do livro: mais de uma semana e, às vezes, menos de quatro meses.
+
+## Esquecer aos poucos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Working out a Volatility Measurement*
+:::
+
+- Com uma janela fixa, um grande susto pesa igual todo dia e, de repente, **some**. Ninguém esquece assim.
+- Melhor é dar cada vez **menos peso** ao que é mais antigo. No exemplo do livro, cada dia guarda **97%** do peso do dia seguinte:
+
+| Há quantos dias | hoje | 1 | 5 | 23 | 100 |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Peso | 100% | 97% | 86% | 50% | 5% |
+
+- Em 23 dias o peso cai pela **metade**. É a “meia-vida” do dado.
+- Um bônus: não é preciso guardar o passado inteiro, só **um número**, atualizado a cada dia.
+
+## Figura 6-12: escolhas pesam
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Exponential Downweighting*
+:::
+
+:::: {.columns}
+::: {.column width="58%"}
+![](imagens/fig-6-12-volatilidade.png){.figura-livro fig-alt="Volatilidade do S&P de 2001 a 2012 em três curvas. A azul reage rápido e tem picos altos; a verde fica no meio; a vermelha é suave, sobe menos e demora a cair depois da crise de 2008"}
+
+::: {.legenda-figura}
+Figura 6-12. Volatilidade do S&P. *Decay factor*: quanto do peso cada dia guarda (90%, 97% e 99%)
+:::
+:::
+::: {.column width="42%"}
+- **Azul** (90%): esquece rápido.
+- **Vermelha** (99%): memória longa, reage devagar.
+- Mesmos dados, **riscos diferentes** no papel.
+- O livro alerta: há quem **trapaceie**, escolhendo o valor que faz o risco parecer menor.
+:::
+::::
+
+# Cuidado com o futuro “vazando” para o passado
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · In-Sample, Out-of-Sample, and Causality*
+:::
+
+## A regra de ouro
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · In-Sample, Out-of-Sample, and Causality*
+:::
+
+> Nunca use informação do futuro para prever algo agora.
+
+- Parece óbvio. Quem faria isso?
+- **Quase todo mundo, sem querer.** Quando você analisa dados antigos, o “futuro” já está na tabela, ao lado do passado.
+- Um modelo que espiou o futuro parece ótimo no teste e **fracassa** quando é usado de verdade.
+
+::: {.legenda-figura}
+O livro chama de “causal” o modelo que só usa o passado e avisa que, na estatística, a palavra tem outro sentido.
+:::
+
+## Toda informação tem duas datas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · In-Sample, Out-of-Sample, and Causality*
+:::
+
+| Data | Pergunta |
+|---|---|
+| **De referência** | A que período o dado se refere? |
+| **De disponibilidade** | Quando alguém pôde conhecê-lo? |
+
+- O PIB do primeiro trimestre se refere a janeiro, fevereiro e março, mas só é divulgado **semanas depois** de março acabar.
+- Um modelo que “prevê” o mês de abril usando esse PIB está **trapaceando**: em abril, ninguém tinha esse número.
+- O livro alerta que esse cuidado é enorme com dados do **governo**, que saem com atraso.
+
+::: {.legenda-figura}
+O exemplo do PIB é meu.
+:::
+
+## Figura 6-7: aprender, depois conferir
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · In-Sample, Out-of-Sample, and Causality*
+:::
+
+:::: {.columns}
+::: {.column width="56%"}
+![](imagens/fig-6-7-dentro-e-fora-da-amostra.png){.figura-livro fig-alt="Série temporal com 3.000 pontos oscilando em torno de zero e uma linha vertical vermelha no ponto 2.000, separando os dados de dentro e de fora da amostra"}
+
+::: {.legenda-figura}
+Figura 6-7. *In-sample vs. out-of-sample*: dentro e fora da amostra
+:::
+:::
+::: {.column width="44%"}
+- **À esquerda**: dados para criar o modelo.
+- **À direita**: dados guardados, para conferir o modelo **pronto**.
+- O corte segue o **tempo**. Um sorteio misturaria passado e futuro.
+- À direita, o resultado costuma ser **pior**, mas é honesto.
+:::
+::::
+
+## O vazamento escondido numa média
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Preparing Financial Data*
+:::
+
+No **dia 4**, o preço está alto ou baixo em relação à média?
+
+| Dia | 1 | 2 | 3 | **4** | 5 | 6 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Preço | 100 | 102 | 101 | **103** | 60 | 62 |
+| Média de **todos** os dias | 88 | 88 | 88 | **88** | 88 | 88 |
+| Média **até aquele dia** | 100 | 101 | 101 | **101,5** | 93,2 | 88 |
+
+- Pela média de todos os dias, 103 é **muito alto**: “vai cair!”. E cai.
+- Mas essa média só é 88 **por causa da queda**, que ainda não aconteceu.
+- No dia 4, a única média honesta é 101,5.
+
+::: {.legenda-figura}
+Os números são meus. A ideia, uma quebra do mercado no meio dos dados, é do livro.
+:::
+
+## A média honesta em Python {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Preparing Financial Data*
+:::
+
+```python
+precos = [100, 102, 101, 103, 60, 62]
+
+for i in range(len(precos)):
+    ate_agora = precos[:i + 1]          # só o que já aconteceu
+    media = sum(ate_agora) / len(ate_agora)
+    print(i + 1, round(media, 1))
+```
+
+```
+1 100.0
+2 101.0
+3 101.0
+4 101.5
+5 93.2
+6 88.0
+```
+
+O segredo está na fatia `precos[:i + 1]`: ela nunca olha para a frente.
+
+::: {.legenda-figura}
+O código é meu.
+:::
+
+## Por que isso é tão perigoso
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Preparing Financial Data*
+:::
+
+- O vazamento quase sempre **ajuda** o modelo no teste. Nada quebra, nenhum erro aparece.
+- Um modelo ruim parece bom. Pior: um modelo que é **puro ruído** parece bom.
+- Você só descobre depois, com dinheiro ou decisões de verdade.
+
+Diante de um resultado bom demais, pergunte: **eu saberia disso naquele dia?**
+
+::: {.legenda-figura}
+Vazamento não acontece só com o tempo. Na aula 29 há outro caso, numa competição de dados.
+:::
+
+## Um modelo é um organismo vivo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · In-Sample, Out-of-Sample, and Causality*
+:::
+
+- Em uso, o modelo decide sobre o futuro só com o que se sabe **hoje**. Quando chegam dados novos, ele é **atualizado**.
+- O que ele aprendeu muda com o tempo, e deve mudar mesmo: **o mundo muda**.
+- Acompanhar essa mudança também ensina. Se o modelo ora diz que um fator faz o preço subir, ora diz que faz cair, provavelmente esse fator **não importa**.
+
+# Por que é tão difícil prever o mercado
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · The Financial Modeling Feedback Loop*
+:::
+
+## O mercado aprende
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · The Financial Modeling Feedback Loop*
+:::
+
+1. O seu modelo descobre que um preço **vai subir**.
+2. Você **compra** antes da alta.
+3. A sua compra já **empurra** o preço para cima.
+4. Se der certo, você aposta mais, e empurra mais.
+5. Outros descobrem o mesmo padrão. A oportunidade **some**.
+
+É o ciclo de retroalimentação que vimos nas aulas 4 e 9: o modelo muda aquilo que tenta prever. Padrões visíveis a olho nu nos anos 1970 já não existem.
+
+## Pouco sinal, muito ruído
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · The Financial Modeling Feedback Loop*
+:::
+
+- **Sinal** é a parte que dá para prever. **Ruído** é o resto.
+- No mercado, o sinal é muito fraco. Um modelo cuja previsão para o dia seguinte tem **3% de correlação** com o que acontece já deixa um *quant* satisfeito.
+- Dá para ganhar dinheiro com tão pouco, se os **custos** de cada operação forem baixos.
+
+Desconfie de quem promete lucro certo na bolsa. Se o padrão fosse fácil, já teria sumido.
+
+::: {.legenda-figura}
+Correlação, aqui, mede o quanto a previsão acompanha a realidade: 100% seria perfeito e 0%, nenhuma relação. O alerta final é meu.
+:::
+
+## Figura 6-13: qual você prefere?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · The Financial Modeling Feedback Loop*
+:::
+
+:::: {.columns}
+::: {.column width="58%"}
+![](imagens/fig-6-13-ganho-acumulado.png){.figura-livro fig-alt="Duas curvas de ganho acumulado ao longo de 300 dias. A azul sobe devagar e com pouca oscilação, de 0 até cerca de 13; a verde oscila muito, entre menos 5 e 21, com uma leve subida"}
+
+::: {.legenda-figura}
+Figura 6-13. Ganho acumulado de dois modelos teóricos. Azul: apostas pequenas, boas e constantes. Verde: apostas grandes e razoáveis
+:::
+:::
+::: {.column width="42%"}
+- Em vez da acurácia, desenha-se o **ganho somado** dia após dia.
+- Subir para a direita é **bom**.
+- Muito serrilhado é sinal de apostas grandes: o modelo é **instável**.
+- Com qual deles você dormiria tranquilo?
+:::
+::::
+
+## Com tanto ruído, prefira o simples
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · Why Regression? · Adding Priors*
+:::
+
+- Pode haver uma relação complicada por trás dos preços, mas o ruído **não deixa vê-la**. Um modelo complicado acabaria decorando o ruído.
+- Por isso Cathy defende a **regressão linear**, da aula 10.
+- Prever só “sobe” ou “desce” seria pior: jogaria fora o **tamanho** da mudança, e subir 2% é bem diferente de subir 0,01%.
+- Também ajuda dar **opiniões** ao modelo. Você já viu uma hoje: “o que é recente vale mais do que o que é antigo”. O nome técnico é ***prior***.
+
+## Para conversar em sala
+
+1. Um aplicativo quer prever quais alunos vão abandonar um curso. Que informações da tabela só existiriam **depois** do abandono?
+2. Que dado sobre você, com data e hora, contaria a história mais **enganosa** da sua semana?
+3. Um banco escolhe a conta que faz o seu risco parecer menor. Isso é mentira, erro ou só uma escolha? Quem deveria fiscalizar?
+
+## Resumo
+
+- Cada evento diz **quem, o quê, com o quê e quando**. Sem o “quando”, somem a ordem, a tendência e a sazonalidade.
+- Antes de modelar, **olhe** algumas pessoas uma a uma. Depois, conte, sabendo o que escolheu contar.
+- Em finanças, importam as **mudanças** e a **agitação** delas, e o passado recente pesa mais.
+- **Nunca** use o que ainda não se sabia. Treine no passado e confira no futuro.
+- Mercados têm pouco sinal e **aprendem**: um bom modelo é simples, estável e sempre atualizado.
