@@ -24,7 +24,7 @@
 | 22 | Qui 13/05 · 19h | [Prova 1](aulas/aula-22/index.qmd) | Avaliação | Conteúdo das aulas 2 a 20 | Prova 1 |
 | 23 | Seg 17/05 · 21h | [Contexto: filtros de spam](aulas/aula-23/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Como um classificador decide o que é spam; dados de texto; limpeza de dados | Lançamento do [projeto final](projeto/index.qmd) (seminário em grupo) |
 | 24 | Qui 20/05 · 19h | [Contexto: finanças e dados no tempo](aulas/aula-24/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Séries temporais e decisões financeiras; cuidado com o futuro “vazando” para o passado | — |
-| 25 | Seg 24/05 · 21h | [Contexto: sistemas de recomendação](aulas/aula-25/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Como plataformas recomendam filmes, músicas e produtos; produtos de dados em grande escala | — |
+| 25 | Seg 24/05 · 21h | [Contexto: sistemas de recomendação](aulas/aula-25/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Como plataformas recomendam filmes, músicas e produtos; produtos de dados em grande escala; bolhas de filtro | — |
 |  | Qui 27/05 | *Corpus Christi: sem aula* |  |  |  |
 | 26 | Seg 31/05 · 21h | [Contexto: visualização e detecção de fraudes](aulas/aula-26/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Gráficos para entender dados; como bancos e empresas detectam fraudes | Entrega do exercício 3 |
 | 27 | Qui 03/06 · 19h | [Contexto: redes sociais e jornalismo de dados](aulas/aula-27/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Redes de relacionamento como dados; o jornalismo que investiga com dados; como conseguir dados na web: APIs e raspagem | — |

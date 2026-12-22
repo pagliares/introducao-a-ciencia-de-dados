@@ -409,3 +409,17 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Sem hifenização: o Chromium que gera o PDF não separa sílabas em português, e a tela e o PDF ficariam diferentes. Palavras inteiras também são mais fáceis de ler na projeção.
 - Para usar outro alinhamento num trecho: `::: {style="text-align: center;"}`.
 - Arquivos: `recursos/slides-alinhamento.html` (estilo e script) e `recursos/slides-alinhamento.lua`, ligado em `filters` no `_quarto.yml`. O filtro inclui a regra dentro de cada deck, inclusive nos futuros, sem depender de um `slides.css` antigo no cache do navegador.
+
+## 2026-12-22 · Cap. 8 de O'Neil e Schutt nas aulas 25 e 36
+
+**Decidido.** O cap. 8 de *Doing Data Science* (*Recommendation Engines: Building a User-Facing Data Product at Scale*) completa a aula 25, sem fórmulas, e um trecho vai para a aula 36, sem repetir conteúdo:
+
+- Aula 25 · Sistemas de recomendação: a abertura do capítulo (com o caso Hunch), *A Real-World Recommendation Engine*, *Nearest Neighbor Algorithm Review*, *Some Problems with Nearest Neighbors*, *Beyond Nearest Neighbor: Machine Learning Classification*, *The Dimensionality Problem*, *Last Thoughts on These Algorithms* e *Thought Experiment: Filter Bubbles*. De *Singular Value Decomposition (SVD)*, *Important Properties of SVD*, *Principal Component Analysis (PCA)*, *Alternating Least Squares* e *Fix V and Update U*, só as ideias.
+- Aula 36 · Retrospectiva: o quadro *Time to Brush Up on Your Linear Algebra if You Haven't Already*, em "Próximos passos no curso".
+
+- Os 5 slides do GetGlue (cap. 6) continuam na aula 25, sem mudança no texto. A figura 8-1 é a mesma figura 6-1 e não foi repetida.
+- Ficam de fora todas as fórmulas, as demonstrações, a notação de matrizes, os nomes SVD e PCA no texto (aparecem só na indicação da seção) e o exercício com o código em Python 2.
+- O livro diz que usar 5 vizinhos em vez de 1 "aumenta o ruído". É o contrário: a média de vários vizinhos reduz o efeito do acaso, e é isso que está nos slides.
+- "Bolhas de filtro" entrou no conteúdo da aula 25 (página da aula e cronograma).
+- Exemplos criados para a disciplina estão identificados nos slides (filmes e pessoas, distância em Python, humor e ação, simulação das músicas, ideias para corrigir as bolhas).
+- A leitura do cap. 8 continua no Estudo da semana 13.
