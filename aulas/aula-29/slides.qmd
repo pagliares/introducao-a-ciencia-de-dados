@@ -32,12 +32,14 @@ Aula 29
 - Vazamento de dados: o número do paciente\
   [cap. 15, *Your Mileage May Vary*]{.secao-inline}
 - Avaliação de modelos
+  - Quantas vezes dá para espiar?\
+    [cap. 6, *In-Sample, Out-of-Sample, and Causality*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 15
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 6 e 15
 :::
 :::
 ::::
@@ -112,3 +114,18 @@ O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
 ## Avaliação de modelos
 
 *Em construção.*
+
+## Quantas vezes dá para espiar?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 6 · *Financial Modeling · In-Sample, Out-of-Sample, and Causality*
+:::
+
+- Na aula 24, guardamos dados que o modelo nunca viu, para uma conferência honesta no fim.
+- Mas, a **cada** conferência, você aprende algo sobre esses dados e ajusta o próximo modelo a eles, mesmo sem perceber.
+- Depois de muitas, eles já não são novidade: é **sobreajuste**, só que feito por você. O livro recomenda **limitar** o número de vezes.
+- Numa competição com placar, cada envio é uma espiada. Quem está em primeiro tem o melhor modelo ou espiou mais?
+
+::: {.legenda-figura}
+A comparação com o placar é minha.
+:::

@@ -384,3 +384,18 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Ficam de fora os detalhes da política americana em *Data & Hubris* (artigo de Peggy Noonan, anúncios de vagas das campanhas, segmentação de eleitores), a citação de Peter Huber e a menção ao RunMyCode. A lista de atividades da aula 36 é uma seleção, sem os nomes de linguagens e ferramentas, porque os materiais não citam Java.
 - Exemplos e notas criados para a disciplina estão identificados nos slides (o bairro sem crédito, o sorvete, a tabela de pesos, a divisão da lista de Rachel, as ressalvas sobre Dunning-Kruger). Os slides "Para conversar em sala" e o resumo final da aula 20 também são da disciplina e não trazem seção no canto.
 - As aulas 28, 32 e 36 continuam em construção no restante. A leitura do capítulo inteiro continua no Estudo da semana 10.
+
+## 2026-12-22 · Cap. 6 de O'Neil e Schutt nas aulas 24, 25 e 29
+
+**Decidido.** O cap. 6 de *Doing Data Science* (*Time Stamps and Financial Modeling*) é a base da aula 24, sem fórmulas, e dois trechos vão para as aulas em que o tema é tratado, sem repetir conteúdo:
+
+- Aula 24 · Finanças e dados no tempo: *Timestamps* (com *Exploratory Data Analysis*, *Metrics and New Variables or Features*, *What's Next?* e os quadros), *Cathy O'Neil*, *Thought Experiment* e, de *Financial Modeling*, as ideias de cada seção, exceto *A Baby Model*. Figuras 6-2 a 6-7, 6-9, 6-10, 6-12 e 6-13.
+- Aula 25 · Sistemas de recomendação: *Kyle Teague and GetGlue* (figura 6-1).
+- Aula 29 · Competições de dados: de *In-Sample, Out-of-Sample, and Causality*, o limite de vezes que se confere um modelo nos dados guardados.
+
+- O texto é uma síntese em português, como nos caps. 4, 15 e 16. Retornos, volatilidade, peso decrescente do passado e vazamento são explicados com tabelas, porcentagens e exemplos.
+- Ficam de fora todas as fórmulas, a definição matemática do retorno logarítmico (figura 6-8), a normalização pela volatilidade (figura 6-11), *A Baby Model* (autocorrelação, penalidades e matrizes, figura 6-14), o código em R e os dois exercícios (GetGlue e dados financeiros), que pedem ferramentas que a turma ainda não tem.
+- O vazamento do futuro vem depois das finanças, e não no começo delas, como no livro, para fechar a ordem anunciada no cronograma.
+- O livro diz que uma ação que cai 50% e depois sobe 200% volta ao ponto de partida. O correto é subir 100%, e é esse o valor nos slides.
+- Exemplos criados para a disciplina estão identificados nos slides. Os trechos em Python usam só o que apareceu nos laboratórios.
+- As aulas 25 e 29 continuam em construção no restante. A leitura do cap. 6 continua no Estudo da semana 12.
