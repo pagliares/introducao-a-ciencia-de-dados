@@ -36,12 +36,14 @@ Aula 19
   [cap. 2, das seções *Automated Testing and assert* a *Type Annotations*]{.secao-inline}
 - Como continuar estudando Python\
   [cap. 2, *Welcome to DataSciencester!* e *For Further Exploration*]{.secao-inline}
+  - Escrever para quem vai ler e programar em dupla\
+    [O'Neil e Schutt cap. 9, *Code readability and reusability* · *Get a pair!*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
 
 ::: {.credito-capa}
-Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 2. Seções com os nomes do original, *Data Science from Scratch*
+Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 2. Seções com os nomes do original, *Data Science from Scratch*. No fim, O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 9
 :::
 :::
 ::::
@@ -362,6 +364,52 @@ As sugestões de Grus:
 E a minha, para os próximos períodos:
 
 - VanderPlas, *Guia do Python para data science*, da bibliografia básica.
+
+## Escreva para quem vai ler {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Code readability and reusability*
+:::
+
+Um código é escrito uma vez e **lido muitas**, por outras pessoas e por você daqui a um mês. As duas funções fazem a mesma conta:
+
+```python
+def f(l):
+    return len([x for x in l if x >= 6])
+```
+
+```python
+def contar_aprovados(notas, nota_minima=6):
+    """Conta quantas notas são iguais ou maiores que a nota mínima."""
+    return len([nota for nota in notas if nota >= nota_minima])
+```
+
+- **Nomes** que contam o que cada coisa é.
+- O 6 virou um **parâmetro**: se a regra mudar, ninguém precisa mexer na função.
+
+Para o livro, código limpo e pensamento claro andam juntos.
+
+::: {.legenda-figura}
+O conselho é do livro; as funções são minhas.
+:::
+
+## Arrume um par
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Get a pair!*
+:::
+
+Aprender a programar sozinho é como aprender uma língua sem ter com quem conversar. O livro sugere a **programação em par**: duas pessoas, **um** computador.
+
+| Quem **dirige** | Quem **observa** |
+|---|------|
+| Escreve o código | Lê cada linha e pensa no próximo passo |
+| Conta o que está fazendo | Pergunta: “eu entendi isto?”, “dá para ficar mais claro?” |
+
+- Combinem a **estratégia** antes de digitar, e **troquem de papel** de tempos em tempos.
+- Travaram? Parem e resolvam a dúvida **juntos**.
+
+Quem vai ser o seu par no notebook de hoje?
 
 ## Mão na massa
 
