@@ -138,13 +138,13 @@ Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
 | O que o relatório mostra | Quem respondeu |
 |------|---|
 | **82%** esperam ter mais profissionais de TI nos próximos dois anos | Empresas |
-| **46%** das novas vagas seriam de nível de entrada, e mais da metade, de nível pleno ou acima | Empresas |
+| **46%** estimam que a maior parte das novas vagas será de nível de entrada | Empresas |
 | **54%** dizem que o mais difícil é conseguir a entrevista | Jovens |
 
 - **Nível de entrada:** estágio, trainee e júnior. Depois vêm pleno e sênior.
-- Há vagas para começar. O gargalo vem **antes** da entrevista.
+- As empresas se dividem: o relatório também diz que mais da metade das novas vagas será de nível **pleno ou acima**.
 
-O que você poderia ter para mostrar, já no fim do 1º ano, que ajudaria a passar dessa etapa?
+O que você poderia ter para mostrar, já no fim do 1º ano, para **chegar à entrevista**?
 
 ::: {.legenda-figura}
 Não encontrei no relatório quantas empresas e quantos jovens responderam. A explicação dos níveis é minha.
