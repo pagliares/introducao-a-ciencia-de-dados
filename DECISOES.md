@@ -423,3 +423,22 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - "Bolhas de filtro" entrou no conteúdo da aula 25 (página da aula e cronograma).
 - Exemplos criados para a disciplina estão identificados nos slides (filmes e pessoas, distância em Python, humor e ação, simulação das músicas, ideias para corrigir as bolhas).
 - A leitura do cap. 8 continua no Estudo da semana 13.
+
+## 2026-12-22 · Cap. 9 de O'Neil e Schutt nas aulas 19, 26, 27, 30, 32 e 36
+
+**Decidido.** O cap. 9 de *Doing Data Science* (*Data Visualization and Fraud Detection*) completa a aula 26, sem fórmulas, e cinco trechos vão para as aulas em que o tema é tratado, sem repetir conteúdo:
+
+- Aula 26 · Visualização e detecção de fraudes: *A Sample of Data Visualization Projects* (figuras 9-1 a 9-3), *Goals of These Exhibits*, *Data Visualization for the Rest of Us*, *Data Visualization Exercise* (figura 9-17), *Data Science and Risk* (figuras 9-13 a 9-16), de *About Square* a *Model Building Tips*, *Data Visualization at Square* e *Ian's Thought Experiment*.
+- Aula 19 · Python VI: *Code readability and reusability* e *Get a pair!*, em "Como continuar estudando Python".
+- Aula 27 · Redes sociais e jornalismo de dados: *Gabriel Tarde*, *Mark's Thought Experiment*, *Project Cascade* (figura 9-8), *Moveable Type* (figura 9-6), *Million Dollar Blocks* (figura 9-5) e o conselho de Mark Hansen sobre como pedir dados.
+- Aula 30 · Engenharia de dados: *Productionizing machine learning models*.
+- Aula 32 · Demanda, vagas e como se preparar: os conselhos finais de Ian Wong, em *Data Visualization at Square*.
+- Aula 36 · Retrospectiva: *What Is Data Science, Redux?*.
+
+- Acurácia, precisão e revocação são explicadas com **contagens** (8 fraudes em 20 acusações), e não com as fórmulas do livro.
+- Ficam de fora as fórmulas, *Processing* (linguagem baseada em Java, que os materiais não citam), *Franco Moretti*, *Project Reveal* (figura 9-4), as figuras 9-7 e 9-9 a 9-12 (*Cronkite Plaza*, eBay e Shakespeare), os nomes de pacotes, a estrutura de pastas da Square, os detalhes técnicos de produção (SVD, Poisson, Fourier, MapReduce) e a lista de tutoriais e livros de visualização.
+- A tabela 9-1 do livro troca rótulos: a linha "previsto falso" deveria trazer falso negativo e verdadeiro negativo. Os slides usam a versão correta, em outra tabela.
+- O livro dá a entender que a nuvem da figura 9-1 cresce com o consumo de energia. Em Helsinque era o contrário (<https://rhizome.org/editorial/2008/jan/24/nuage-vert-2008-by-hehe>), e o slide avisa.
+- "Visualização entre a arte e a informação" e "como avaliar um detector" entraram no conteúdo da aula 26 (página da aula e cronograma).
+- Exemplos criados para a disciplina estão identificados nos slides. O prazo de 80 dias do Pix é o que valia em dezembro de 2026 e deve ser conferido antes da aula.
+- As aulas 27, 30, 32 e 36 continuam em construção no restante. A leitura do cap. 9 continua no Estudo da semana 14.

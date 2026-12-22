@@ -28,7 +28,11 @@ Aula 27
 :::: {.columns}
 ::: {.column width="74%"}
 - Redes de relacionamento como dados
+  - Dos números gerais a cada pessoa\
+    [cap. 9, *Gabriel Tarde* · *Project Cascade*]{.secao-inline}
 - O jornalismo que investiga com dados
+  - Notícias que viram dados, dados que viram notícia\
+    [cap. 9, *Moveable Type* · *A Sample of Data Visualization Projects*]{.secao-inline}
   - Como conseguir os dados: APIs e raspagem da *web*\
     [cap. 4, *Scraping the Web: APIs and Other Tools*]{.secao-inline}
 :::
@@ -36,7 +40,7 @@ Aula 27
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 4
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 4 e 9
 :::
 :::
 ::::
@@ -47,9 +51,143 @@ O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 4
 
 *Em construção.*
 
+## Uma previsão de 1903
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Gabriel Tarde*
+:::
+
+O sociólogo francês **Gabriel Tarde** imaginou o futuro da estatística:
+
+> […] pode chegar um tempo em que, a cada acontecimento social, um número saia na mesma hora, automaticamente, por assim dizer, para ocupar o seu lugar nos registros estatísticos, comunicados sem parar ao público e difundidos em imagens pela imprensa diária.
+
+Para as autoras, é o **Facebook** previsto um século antes. O que ele acertou? E o que não previu?
+
+## Da média a cada pessoa
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Gabriel Tarde* · *Mark's Thought Experiment*
+:::
+
+- Antes, só dava para trabalhar com **resumos**: médias e amostras.
+- Tarde queria o contrário: acompanhar **cada indivíduo**. As redes sociais tornaram isso possível.
+- O risco é ver as árvores e perder a **floresta**: o que as pessoas fazem juntas.
+
+> Mude os instrumentos e você mudará toda a teoria social que os acompanha. (Bruno Latour)
+
+Você **gostaria de viver** num lugar que acompanhasse a opinião de cada um?
+
+## Uma notícia se espalha
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Project Cascade: Lives on a Screen*
+:::
+
+:::: {.columns}
+::: {.column width="56%"}
+![](imagens/fig-9-8-cascade.png){.figura-livro fig-alt="Visualização em fundo escuro: pontos amarelos e rosa, ligados por linhas, saem de um centro com círculos e se espalham conforme a notícia é compartilhada"}
+
+::: {.legenda-figura}
+Figura 9-8. *Project Cascade*, de Jer Thorp e Mark Hansen, feito para o *New York Times*
+:::
+:::
+::: {.column width="44%"}
+O projeto acompanha uma notícia do jornal no Twitter (hoje X):
+
+1. alguém **lê** a notícia;
+2. **publica** o *link*;
+3. outra pessoa **clica**;
+4. lê e publica **de novo**.
+
+As ligações formam a **rede**.
+:::
+::::
+
+## Quem trouxe quem?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Project Cascade: Lives on a Screen*
+:::
+
+Você clica num *link* que **17 pessoas** publicaram. Qual delas trouxe você?
+
+- Os dados não dizem. A equipe **estimou**, comparando os **horários** das publicações e dos cliques.
+- Outra decisão: se alguém que você segue publicou **antes** de você, a sua publicação conta como repasse da dele.
+
+E se você viu a notícia na TV e publicou por conta própria? Para o sistema, foi influência. Uma rede desenhada na tela também traz **escolhas** de quem a desenhou.
+
+::: {.legenda-figura}
+O exemplo da TV é meu.
+:::
+
 ## O jornalismo que investiga com dados
 
 *Em construção.*
+
+## O jornal inteiro como dado
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *New York Times Lobby: Moveable Type*
+:::
+
+:::: {.columns}
+::: {.column width="54%"}
+![](imagens/fig-9-6-moveable-type.png){.figura-livro fig-alt="Uma pessoa passa em frente a uma parede alaranjada com dezenas de pequenas telas alinhadas em fileiras"}
+
+::: {.legenda-figura}
+Figura 9-6. *Moveable Type*, de Ben Rubin e Mark Hansen, na entrada do prédio do *New York Times*
+:::
+:::
+::: {.column width="46%"}
+- São **560 telas** com textos do jornal, dos *blogs* e das buscas.
+- Numa cena, o que torna cada notícia **diferente das outras**.
+- Em outra, só os **números**, como “18 gorilas”.
+:::
+::::
+
+Hansen é estatístico e professor de **jornalismo**. Que cena você criaria com as notícias de hoje?
+
+## Vire o mapa do avesso
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *A Sample of Data Visualization Projects*
+:::
+
+:::: {.columns}
+::: {.column width="52%"}
+![](imagens/fig-9-5-million-dollar-blocks.png){.figura-livro fig-alt="Dois mapas em fundo preto, com quarteirões em tons de vermelho; os mais claros indicam gasto maior com prisões"}
+
+::: {.legenda-figura}
+Figura 9-5. *Million Dollar Blocks* (“quarteirões de um milhão de dólares”), do Spatial Information Design Lab
+:::
+:::
+::: {.column width="48%"}
+- O mapa comum: **onde ocorrem os crimes**.
+- O de Laura Kurgan: **onde moravam** os presos, e quanto custa mantê-los na prisão?
+- Em alguns quarteirões, **um milhão de dólares**.
+:::
+::::
+
+**Poder** pôr algo num mapa não quer dizer que se **deva**, nem que haja uma história nova. Às vezes é preciso cavar e **virar a pergunta**.
+
+## Uma voz baixa e educada
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Public Theater Shakespeare Machine*
+:::
+
+O conselho de Mark Hansen é ser um **bom investigador**:
+
+> Uma voz baixa e educada que pede os dados geralmente consegue.
+
+- Antes de qualquer programa, **pergunte** a quem tem os dados.
+- No Brasil, a **Lei de Acesso à Informação** permite que qualquer pessoa peça informações a órgãos públicos.
+
+O que você perguntaria à prefeitura da sua cidade?
+
+::: {.legenda-figura}
+A observação sobre a lei brasileira (Lei nº 12.527, de 2011) é minha.
+:::
 
 ## Nem sempre alguém entrega os dados
 

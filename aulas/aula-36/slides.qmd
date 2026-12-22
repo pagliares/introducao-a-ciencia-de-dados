@@ -30,6 +30,7 @@ Aula 36
 - Revisão do semestre
   - O que é ciência de dados (de novo)?\
     [cap. 16, *What Just Happened?* · *What Is Data Science (Again)?*]{.secao-inline}
+  - No quintal dos outros [cap. 9, *What Is Data Science, Redux?*]{.secao-inline}
   - Experimento mental: um livro da área\
     [cap. 16, *Thought Experiment: Teaching Data Science*]{.secao-inline}
 - Perfil de competências refeito e comparado ao da aula 6
@@ -41,7 +42,7 @@ Aula 36
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 8 e 16
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 8, 9 e 16
 :::
 :::
 ::::
@@ -108,6 +109,20 @@ O'Neil e Schutt cap. 16 · *What Is Data Science (Again)?*
 - O livro começou definindo ciência de dados como um conjunto de **boas práticas** das empresas de tecnologia.
 - No fim, amplia a definição para outros domínios: neurociência, saúde, direito, ciências sociais, humanidades digitais, genômica, políticas públicas.
 - O que define a área não é **onde** ela acontece, na indústria ou na academia. É um **espaço de problemas** que podem ser resolvidos com dados e um **espaço de soluções** em algoritmos, código e dados.
+
+## No quintal dos outros
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *What Is Data Science, Redux?*
+:::
+
+> A melhor coisa de ser estatístico é poder brincar no quintal de todo mundo. (John Tukey)
+
+- Mark Hansen, da aula 27, **desconfia** da frase. Ela separa “nós” de “todo o resto” e soa arrogante.
+- Muita técnica **nasceu** no quintal dos outros: mapas digitais vieram da geografia; mineração de textos, das humanidades.
+- A proposta dele: primeiro **veja como eles brincam**. Depois, ajude com as suas ferramentas.
+
+Que “quintal” você visitou no seminário? O que aprendeu lá?
 
 ## Ciência ou *hype*?
 

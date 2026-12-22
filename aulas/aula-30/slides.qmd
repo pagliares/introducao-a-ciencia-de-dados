@@ -25,8 +25,21 @@ Aula 30
 
 ## Roteiro da aula
 
+:::: {.columns}
+::: {.column width="74%"}
 - Quando os dados não cabem num computador
 - O papel do engenheiro de dados
+  - Levar um modelo para o mundo real\
+    [cap. 9, *Productionizing machine learning models*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 9
+:::
+:::
+::::
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
@@ -37,3 +50,56 @@ Aula 30
 ## O papel do engenheiro de dados
 
 *Em construção.*
+
+## Do exercício ao mundo real
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Productionizing machine learning models*
+:::
+
+O detector de fraudes da aula 26 funciona no notebook. Como fazê-lo funcionar **para todos os clientes, o dia inteiro**? Isso se chama **pôr em produção**.
+
+| | Na aula ou na competição | No mundo real |
+|--|-----|-----|
+| **Dados** | Um arquivo pronto, que não muda | Não param de chegar |
+| **Tamanho** | Cabe na memória do computador | Cresce sempre |
+| **Tempo** | O modelo pode demorar | Às vezes, a resposta precisa sair em **milissegundos** |
+
+Todo o trabalho no modelo se perde se ele não aguentar o **movimento**.
+
+## Calcular antes ou na hora?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Productionizing machine learning models*
+:::
+
+Em muitos modelos, a conta final é rápida. O difícil é calcular as **características** que entram nela.
+
+| | Em lote | Em tempo real |
+|--|-----|-----|
+| **Quando** | De tempos em tempos, tudo de uma vez | No momento em que o dado chega |
+| **Exemplo** | Média de vendas do John no mês passado | Quantas vendas ele fez nos últimos 5 minutos |
+| **Vantagem** | Mais simples, e aguenta contas pesadas | Usa o que **acabou** de acontecer |
+
+Alguns sistemas usam **os dois**. É como cozinhar: o molho fica pronto de véspera, e o macarrão se faz na hora.
+
+::: {.legenda-figura}
+Os exemplos do John e a comparação com a cozinha são meus.
+:::
+
+## A mesma conta nos dois lugares
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Productionizing machine learning models*
+:::
+
+- O modelo **aprendeu** com características calculadas no passado e **trabalha** com as calculadas agora.
+- As duas precisam ser feitas **do mesmo jeito**. Senão, ele vai pior na vida real do que no teste.
+
+Um exemplo: no treino, o valor da venda estava em **reais**. No sistema ao vivo, alguém o gravou em **centavos**. Uma venda de R\$ 50 vira 5.000. O que o detector vai achar?
+
+Garantir que isso não aconteça é trabalho de **equipe**: de quem faz o modelo e de quem cuida dos dados.
+
+::: {.legenda-figura}
+O exemplo dos centavos é meu.
+:::

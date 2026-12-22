@@ -5,7 +5,7 @@ subtitle: "Seg 31/05/2027 · 21h · Unidade V · Contextos de aplicação de Ci�
 
 ## Conteúdo
 
-Gráficos para entender dados; como bancos e empresas detectam fraudes.
+Gráficos para entender dados; visualização entre a arte e a informação; como bancos e empresas detectam fraudes e como avaliar um detector.
 
 ## Materiais
 

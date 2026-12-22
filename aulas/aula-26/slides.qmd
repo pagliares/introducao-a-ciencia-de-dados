@@ -29,20 +29,27 @@ Aula 26
 :::: {.columns}
 ::: {.column width="74%"}
 - Gráficos para entender dados\
-  [cap. 3, *Visualizing Data*]{.secao-inline}
-  - A matplotlib\
-    [cap. 3, *matplotlib*]{.secao-inline}
-  - Gráficos de barras, de linhas e de dispersão\
-    [cap. 3, *Bar Charts* · *Line Charts* · *Scatterplots*]{.secao-inline}
-  - Para ir além\
-    [cap. 3, *For Further Exploration*]{.secao-inline}
-- Como bancos e empresas detectam fraudes
+  [Grus cap. 3, *Visualizing Data*, da matplotlib a *For Further Exploration*]{.secao-inline}
+- Isto é visualização de dados?\
+  [O'Neil e Schutt cap. 9, *A Sample of Data Visualization Projects*]{.secao-inline}
+- Como bancos e empresas detectam fraudes\
+  [O'Neil e Schutt cap. 9, *Data Science and Risk*]{.secao-inline}
+  - O detector funciona? [*The Trouble with Performance Estimation*]{.secao-inline}
+  - Por que é tão difícil [*Defining the labels* · *Challenges in features…*]{.secao-inline}
+- Gráficos que ajudam a pegar fraudes\
+  [O'Neil e Schutt cap. 9, *Data Visualization at Square*]{.secao-inline}
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
+![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro style="max-height: 185px;" fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
 
 ::: {.credito-capa}
 Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 3. Seções com os nomes do original, *Data Science from Scratch*
+:::
+
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro style="max-height: 185px;" fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 9
 :::
 :::
 ::::
@@ -538,6 +545,485 @@ Grus cap. 3 · *For Further Exploration*
 - A [D3.js](https://d3js.org) é uma biblioteca JavaScript para produzir visualizações interativas sofisticadas para a web. Não é em Python, mas é muito usada e vale a pena conhecê-la.
 - A [Bokeh](https://bokeh.org) é uma biblioteca que traz visualizações no estilo da D3 para o Python.
 
-## Como bancos e empresas detectam fraudes
+# Isto é visualização de dados?
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *A Sample of Data Visualization Projects*
+:::
+
+## Um gráfico feito de vapor
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *A Sample of Data Visualization Projects*
+:::
+
+:::: {.columns}
+::: {.column width="56%"}
+![](imagens/fig-9-1-nuage-vert.png){.figura-livro style="max-height: 420px;" fig-alt="Foto noturna de uma usina: a nuvem de vapor que sai da chaminé está contornada por uma luz verde"}
+
+::: {.legenda-figura}
+Figura 9-1. *Nuage Vert* (“nuvem verde”), de Helen Evans e Heiko Hansen
+:::
+:::
+::: {.column width="44%"}
+- Uma luz verde contorna a nuvem de vapor de uma **usina de energia**.
+- O **tamanho** do desenho verde depende do consumo de energia da cidade.
+
+Compare com um gráfico de barras: qual informa melhor? Qual faz mais gente **reparar**?
+
+::: {.legenda-figura}
+A obra foi feita em Helsinque, em 2008. Lá a nuvem crescia quando a cidade gastava **menos** energia. O livro dá a entender o contrário.
+:::
+:::
+::::
+
+## Árvores e poeira também contam
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *A Sample of Data Visualization Projects*
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+![](imagens/fig-9-2-one-tree.png){.figura-livro style="max-height: 270px;" fig-alt="Três fotos de árvores jovens plantadas em lugares diferentes da cidade, com formas e tamanhos diferentes"}
+
+::: {.legenda-figura}
+Figura 9-2. *One Tree*, de Natalie Jeremijenko. Árvores **geneticamente iguais**, plantadas em lugares diferentes. O que muda entre elas mostra o ambiente.
+:::
+:::
+::: {.column width="50%"}
+![](imagens/fig-9-3-dusty-relief.png){.figura-livro style="max-height: 270px;" fig-alt="Imagem de um prédio de forma irregular, coberto por uma camada cinza de poeira, numa avenida com carros"}
+
+::: {.legenda-figura}
+Figura 9-3. *Dusty Relief*, do escritório New Territories. O prédio **junta a poluição** em volta dele, que aparece como poeira.
+:::
+:::
+::::
+
+Quem mostra essas obras no livro pergunta, a cada uma: **isto é a sua ideia de visualização de dados? E o que é dado?**
+
+## E para nós, que não somos artistas?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Goals of These Exhibits* · *Data Visualization for the Rest of Us*
+:::
+
+- As obras querem ser bonitas, mas também **ensinar algo ou contar uma história**, sem dar lição de moral. Ficam entre a arte e a informação.
+- Nem todo mundo vai expor num museu. Vale a pena, mesmo assim, aprender a **comunicar e contar histórias** com dados.
+- Primeiro vem a **técnica**, como na primeira parte da aula. Mas aprender só as ferramentas é ver **metade** do assunto. A outra metade é *design*, jornalismo e a forma como as pessoas **enxergam**.
+- Um conselho prático do livro: trabalhe com um artista ou um *designer*.
+
+## Feito por alunos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Data Visualization Exercise*
+:::
+
+:::: {.columns}
+::: {.column width="38%"}
+![](imagens/fig-9-17-hubway.png){.figura-livro style="max-height: 480px;" fig-alt="Cartaz com mapas de Boston e vários gráficos sobre o uso das bicicletas compartilhadas"}
+:::
+::: {.column width="62%"}
+- O Hubway, das **bicicletas compartilhadas** de Boston, abriu os dados e fez um concurso.
+- Dois alunos de Rachel ganharam como **melhor narrativa com dados**.
+- A ideia: contar as primeiras **500 mil viagens** como um **namoro** entre a cidade e as bicicletas.
+
+Que dados de Varginha dariam uma boa história?
+
+::: {.legenda-figura}
+Figura 9-17. Cartaz de Eurry Kim e Kaz Sakamoto sobre o Hubway
+:::
+:::
+::::
+
+# Como bancos e empresas detectam fraudes
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Data Science and Risk*
+:::
+
+## Pagar tem de ser fácil. Até para o golpista?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *About Square*
+:::
+
+- Quem conta esta parte é **Ian Wong**, que trabalhava com risco na **Square**, empresa americana de pagamentos criada em 2009.
+- A ideia da empresa: o vendedor baixa um aplicativo, recebe um **leitor de cartão** pelo correio, encaixa no celular e começa a vender.
+- Cadastrar-se é fácil para o dono do café. E também para quem quer **abusar** do serviço.
+
+Se a empresa pedir muitos documentos, perde clientes. Se pedir poucos, atrai golpistas. O que você faria?
+
+::: {.legenda-figura}
+A empresa mudou de nome para Block em 2021, e Square continua sendo a marca do serviço para vendedores.
+:::
+
+## O *food truck* do John
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *The Risk Challenge*
+:::
+
+John abre um *food truck* e cadastra-se na Square. Poucas semanas depois, começa a passar vendas de **mil dólares**.
+
+Talvez ele ponha **folha de ouro** no hambúrguer. Talvez seja **fraude**.
+
+O que costuma levantar suspeita:
+
+1. muitas vendas **minúsculas**;
+2. um **salto repentino** no número de vendas;
+3. um **ritmo irregular** de vendas.
+
+Você libera ou segura o dinheiro do John?
+
+## Dois erros, dois prejuízos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Detecting suspicious activity using machine learning*
+:::
+
+| | O pagamento era honesto | O pagamento era fraude |
+|--|-----|-----|
+| **A empresa segurou** | **Falso positivo.** John fica furioso, reclama em público, e a confiança acaba | Acerto |
+| **A empresa liberou** | Acerto | **Falso negativo.** O golpista some, e a Square paga a conta |
+
+- “Positivo”, aqui, quer dizer **suspeito**. Não é elogio.
+- Um erro custa **confiança**. O outro custa **dinheiro**.
+- Com milhões de dólares por dia, ninguém consegue olhar venda por venda: é preciso uma triagem **automática**.
+
+## Três tabelas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Detecting suspicious activity using machine learning*
+:::
+
+:::: {.columns}
+::: {.column width="33%"}
+![](imagens/fig-9-13-pagamento.png){.figura-livro style="max-height: 260px;" fig-alt="Tabela Payment, com os campos payment_id, seller_id, buyer_id, amount, success e timestamp"}
+
+::: {.legenda-figura}
+Figura 9-13. **Pagamento**: quem vendeu, quem comprou, valor, se deu certo, data e hora
+:::
+:::
+::: {.column width="33%"}
+![](imagens/fig-9-14-vendedor.png){.figura-livro style="max-height: 260px;" fig-alt="Tabela Seller, com os campos seller_id, sign_up_date, business_name, business_type e business_location"}
+
+::: {.legenda-figura}
+Figura 9-14. **Vendedor**: data de cadastro, nome, tipo e local do negócio
+:::
+:::
+::: {.column width="33%"}
+![](imagens/fig-9-15-acerto.png){.figura-livro style="max-height: 260px;" fig-alt="Tabela Settlement, com os campos ach_entry_id, state e timestamp"}
+
+::: {.legenda-figura}
+Figura 9-15. **Repasse** do dinheiro ao vendedor: situação, data e hora
+:::
+:::
+::::
+
+Que campos você cruzaria para desconfiar do John? E que informação **falta** aqui?
+
+## O caminho de um pagamento
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Detecting suspicious activity using machine learning*
+:::
+
+![](imagens/fig-9-16-motor-de-risco.png){.figura-livro style="max-height: 270px;" fig-alt="Diagrama: o pagamento passa pelos modelos, que dão uma nota de risco. Os liberados automaticamente viram depósito na conta. Os demais vão para revisão manual, que libera ou congela; os congelados seguem para investigação"}
+
+::: {.legenda-figura}
+Figura 9-16. O motor de risco. *Models, scored for risk*: modelos dão uma nota de risco · *Automatic clear*: liberação automática · *Manual review*: revisão por pessoas · *Freeze*: congelar · *Further investigation*: mais investigação
+:::
+
+- O modelo não condena: **escolhe os casos** que uma pessoa vai olhar.
+- O repasse sai **um dia depois** da venda. Dá tempo até de telefonar.
+
+# O detector funciona?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *The Trouble with Performance Estimation*
+:::
+
+## A receita da escola, fora de ordem
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Detecting suspicious activity using machine learning*
+:::
+
+A receita que se costuma ensinar:
+
+1. Consiga os dados.
+2. Crie as características.
+3. Treine o modelo.
+4. **Avalie o resultado.**
+5. Publique!
+
+Para Ian, na vida real nem a **ordem** está certa. Ele começa pelo passo 4: **o que queremos conseguir, e como saberemos que deu certo?**
+
+No seminário do seu grupo, qual seria a resposta?
+
+## O detector que acerta 99%
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Defining the error metric*
+:::
+
+De cada **1.000** pagamentos, suponha que **10** sejam fraude. Um programa de uma linha:
+
+```python
+def e_fraude(pagamento):
+    return False      # "está tudo bem"
+```
+
+- Ele acerta os 990 honestos e erra as 10 fraudes: **99% de acurácia**.
+- E não pega **nenhuma** fraude.
+
+É o “filtro” da aula 23, que nunca acusava *spam*. Quando o que se procura é **raro**, a acurácia engana.
+
+::: {.legenda-figura}
+Os números e o código são meus. O livro chama esse modelo de burro, mas com boa acurácia.
+:::
+
+## Duas perguntas melhores
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Defining the error metric*
+:::
+
+Outro detector vê os mesmos 1.000 pagamentos e acusa **20**:
+
+| | Era fraude | Era honesto | Total |
+|---|:-:|:-:|:-:|
+| **Acusou** | 8 | 12 | **20** |
+| **Não acusou** | 2 | 978 | **980** |
+| **Total** | **10** | **990** | **1.000** |
+
+- **Precisão:** dos 20 acusados, quantos eram fraude? 8 em 20: **40%**.
+- **Revocação** (*recall*): das 10 fraudes, quantas pegou? 8 em 10: **80%**.
+- A acurácia é de 98,6%, **menor** que a do detector que não faz nada.
+
+::: {.legenda-figura}
+Os números são inventados por mim.
+:::
+
+## Onde passar a linha? {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Defining the error metric*
+:::
+
+Cada pagamento recebe uma **nota de risco**. A partir de que nota segurar?
+
+```python
+# (nota de risco, era fraude?)
+pagamentos = [(95, True), (90, True), (85, False), (80, True), (60, False),
+              (55, False), (50, True), (30, False), (20, False), (10, False)]
+
+for limite in [88, 70, 40]:
+    segurados = [fraude for nota, fraude in pagamentos if nota >= limite]
+    pegas = segurados.count(True)
+    honestos = segurados.count(False)
+    print(limite, "| fraudes pegas:", pegas, "de 4 | honestos barrados:", honestos)
+```
+
+```
+88 | fraudes pegas: 2 de 4 | honestos barrados: 0
+70 | fraudes pegas: 3 de 4 | honestos barrados: 1
+40 | fraudes pegas: 4 de 4 | honestos barrados: 3
+```
+
+Pegar mais fraudes custa barrar mais gente honesta. Que limite você escolheria?
+
+::: {.legenda-figura}
+O código e os números são meus.
+:::
+
+## Depende do custo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Defining the error metric*
+:::
+
+| Erro | Quanto custou? |
+|---|------|
+| Fraude que passou | **Fácil** de medir: o valor que a empresa perdeu |
+| Cliente honesto barrado | **Muito mais difícil** de medir: quem vai embora nem sempre avisa |
+
+- Escolher entre precisão e revocação depende desses custos.
+- O perigo é otimizar só o que é **fácil de medir** e esquecer o outro lado.
+
+O banco bloqueia o seu cartão no meio de uma viagem. Em que lugar da conta dele aparece o seu aborrecimento?
+
+::: {.legenda-figura}
+O alerta e o exemplo da viagem são meus.
+:::
+
+# Por que é tão difícil
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Defining the labels* · *Challenges in features and learning*
+:::
+
+## O que é “suspeito”?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Defining the labels*
+:::
+
+O **rótulo** é a resposta certa que o modelo aprende a prever. No filtro de *spam*, bastava alguém ler a mensagem. Aqui, é preciso decidir:
+
+1. O que **conta** como suspeito?
+2. Suspeito é o **pagamento**, o **vendedor**, ou os dois?
+3. Dá para obter essa resposta de forma **confiável**? De que sistema ela vem?
+
+Nos exercícios e nas competições, os rótulos chegam prontos. Para Ian, eles são a metade **esquecida** dos dados.
+
+## A resposta certa muda com o tempo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Detecting suspicious activity using machine learning*
+:::
+
+O mesmo pagamento pode ser:
+
+- segurado e, depois da revisão, **liberado**;
+- liberado e, mais tarde, visto como **duvidoso**;
+- **confirmado** como fraude, ou como honesto.
+
+A certeza só chega **meses depois**, quando a maioria das vítimas já contestou a cobrança. Por isso, a equipe aprende com dados mais **antigos** e desconfia dos rótulos recentes.
+
+::: {.legenda-figura}
+No Brasil, quem cai num golpe do Pix tem até 80 dias para pedir a devolução (regra do Banco Central, em dezembro de 2026).
+:::
+
+## E o que é um usuário “engajado”?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *What's the Label?*
+:::
+
+- O primeiro cientista de dados do Facebook, Itamar Rosenn, contou um problema parecido: prever quem é um **usuário engajado**.
+- É quem entra **todo dia**? Quem **publica**? Quem só **lê**, mas por horas?
+- Não há resposta certa escondida em algum lugar. Várias definições funcionam, conforme o **contexto**.
+
+Quando alguém disser “o nosso modelo prevê engajamento”, pergunte primeiro: **engajamento é o quê?**
+
+## Boas pistas vêm de quem conhece o assunto
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Challenges in features and learning*
+:::
+
+Com o sistema de pé, a maior parte do esforço vai para achar **pistas melhores**. Elas são o conhecimento do domínio transformado em dados. Mas há armadilhas:
+
+| Armadilha | Exemplo |
+|---|---------|
+| **Poucos casos** | Quase nenhum golpista divide o mesmo CEP com outro. O CEP sozinho não ensina nada |
+| **Uma saída** | Juntar CEPs parecidos em **grupos** maiores |
+| **Cliente novo** | Sem histórico, não há pistas. E rigor demais já começa mal a relação |
+
+Achar fraude é procurar uma **agulha no palheiro**: com poucas agulhas, é fácil decorar as que você já viu (o **sobreajuste**, da aula 8).
+
+## Do outro lado há alguém pensando {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Challenges in features and learning*
+:::
+
+Uma empresa bloqueia contas com endereço **igual** ao de um golpista:
+
+```python
+bloqueados = {"Rua das Flores, 10"}
+
+enderecos = ["Rua das Flores, 10", "R. das Flores, 10", "Rua das Flôres, 10"]
+for endereco in enderecos:
+    print(endereco, endereco in bloqueados)
+```
+
+```
+Rua das Flores, 10 True
+R. das Flores, 10 False
+Rua das Flôres, 10 False
+```
+
+- O golpista descobre e abre dez contas, cada uma com um **errinho** no endereço.
+- A chuva não muda porque você a previu. O golpista, sim. Por isso o modelo **envelhece**: é preciso acompanhar e treinar de novo.
+
+::: {.legenda-figura}
+O caso é do livro; o código, os endereços e a chuva são meus.
+:::
+
+## Três conselhos para quem constrói modelos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Model Building Tips*
+:::
+
+1. **Modelo não é caixa-preta.** Descubra **por que** ele errou com certas pessoas. Abra os casos e conte a história de cada erro.
+2. **Teste rápido.** Na dúvida entre A e B, experimente os dois. Quase todo mundo experimenta de menos.
+3. **Ferramenta não é poção mágica.** Quem só pergunta “que modelo você usa?” ainda não entendeu o problema.
+
+O John foi barrado por engano. Que história os dados dele contariam?
+
+# Gráficos que ajudam a pegar fraudes
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Data Visualization at Square*
+:::
+
+## Um exoesqueleto para a equipe
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Data Visualization at Square*
+:::
+
+- Quem revisa os casos suspeitos tem **pouco tempo**. Uma tela reúne o histórico de vendas, o mapa, as avaliações e os contatos do vendedor.
+- Ian compara isso a um **exoesqueleto**: a pessoa continua decidindo, mas enxerga mais longe.
+- Para ele, visualizar não é “fazer um gráfico bonito”. O gráfico faz parte do trabalho e precisa levar a uma **ação**.
+
+| O modelo | A pessoa |
+|---|---|
+| Olha milhões de casos e não se cansa | Entende o contexto e pode telefonar |
+| Só conhece os padrões que já viu | Estranha o que **nunca** viu |
+
+::: {.legenda-figura}
+A tabela é minha.
+:::
+
+## Dados na parede
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Data Visualization at Square*
+:::
+
+- No escritório, **telas de TV** mostravam os números do dia: quantos pagamentos foram liberados, quantos foram congelados, quanto demorou cada revisão.
+- Elas não preveem fraude. Servem para a equipe **conviver** com os dados até sentir quando algo está **fora do normal**.
+- É a análise exploratória, da aula 8, feita **todo dia**. O lema da equipe: “o que é medido é administrado”.
+
+O sistema também mostrava **qual analista** congelou mais contas. Isso ajuda ou atrapalha o trabalho? Por quê?
+
+## Experimento mental
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 9 · *Ian's Thought Experiment*
+:::
+
+> Suponha que você conheça **todas as transações do mundo**, no instante em que acontecem. Como usaria esses dados?
+
+- O que daria para fazer de **bom**?
+- O que daria para fazer de **ruim**?
+- **Quem** você deixaria ter esse acesso?
+
+## Para conversar em sala
+
+1. O banco já bloqueou uma compra sua, ou de alguém da sua família? Era falso positivo? Como foi resolvido?
+2. Uma pessoa é barrada pelo sistema e pergunta o motivo. A empresa deve explicar, mesmo que isso ajude os golpistas?
+3. Se o sistema barra mais as pessoas de um certo bairro, de quem é a responsabilidade?
+
+## Resumo
+
+- Um gráfico serve para **explorar** e para **comunicar**. E dado pode virar vapor, árvore ou poeira.
+- Num detector de fraudes, um erro custa **dinheiro** e o outro custa **confiança**.
+- Quando o que se procura é raro, a acurácia engana. Pergunte pela **precisão** e pela **revocação**.
+- Definir o **rótulo** é parte difícil do trabalho, e a resposta pode chegar meses depois.
+- O golpista **reage**. Modelo, gráficos e pessoas trabalham juntos, e o trabalho não acaba.
