@@ -622,7 +622,7 @@ Figura 6-7. *In-sample vs. out-of-sample*: dentro e fora da amostra
 - **À esquerda**: dados para criar o modelo.
 - **À direita**: dados guardados, para conferir o modelo **pronto**.
 - O corte segue o **tempo**. Um sorteio misturaria passado e futuro.
-- À direita, o resultado costuma ser **pior**, mas é honesto.
+- À direita, o resultado costuma **piorar**.
 :::
 ::::
 
