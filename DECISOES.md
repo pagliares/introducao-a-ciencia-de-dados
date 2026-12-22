@@ -357,3 +357,17 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Os slides "Para conversar em sala" (aulas 16 e 20) e o desenho das duas redes da aula 16 foram criados para a disciplina, não vêm do livro. Os primeiros não trazem seção no canto.
 - As aulas 20, 28 e 29 continuam em construção: o restante virá dos caps. 16, 11, 12 e 13.
 - A leitura do capítulo inteiro continua no Estudo da semana 8.
+
+## 2026-12-22 · Cap. 16 de O'Neil e Schutt nas aulas 20, 28, 32 e 36
+
+**Decidido.** O cap. 16 de *Doing Data Science* (*Next-Generation Data Scientists, Hubris, and Ethics*) é a base da aula 20, e três trechos vão para as aulas em que o tema é tratado, sem repetir conteúdo entre elas:
+
+- Aula 20 · Ética e a próxima geração: *What Are Next-Gen Data Scientists?*, *Being Problem Solvers*, *Cultivating Soft Skills* (com o quadro *Thought Experiment Revisited: Teaching Data Science*), *Being Question Askers*, *Being an Ethical Data Scientist* e *Data & Hubris*. O trecho do cap. 15 que já estava na aula fica logo depois da abertura.
+- Aula 28 · Causalidade e saúde: de *Being Question Askers*, o cuidado com correlação e causa.
+- Aula 32 · Demanda, vagas e como se preparar: *Career Advice*.
+- Aula 36 · Retrospectiva: *What Just Happened?*, *Thought Experiment: Teaching Data Science* e *What Is Data Science (Again)?*.
+
+- O texto é uma síntese em português, como no cap. 15.
+- Ficam de fora os detalhes da política americana em *Data & Hubris* (artigo de Peggy Noonan, anúncios de vagas das campanhas, segmentação de eleitores), a citação de Peter Huber e a menção ao RunMyCode. A lista de atividades da aula 36 é uma seleção, sem os nomes de linguagens e ferramentas, porque os materiais não citam Java.
+- Exemplos e notas criados para a disciplina estão identificados nos slides (o bairro sem crédito, o sorvete, a tabela de pesos, a divisão da lista de Rachel, as ressalvas sobre Dunning-Kruger). Os slides "Para conversar em sala" e o resumo final da aula 20 também são da disciplina e não trazem seção no canto.
+- As aulas 28, 32 e 36 continuam em construção no restante. A leitura do capítulo inteiro continua no Estudo da semana 10.
