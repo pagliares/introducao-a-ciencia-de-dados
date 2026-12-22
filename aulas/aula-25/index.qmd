@@ -5,7 +5,7 @@ subtitle: "Seg 24/05/2027 · 21h · Unidade V · Contextos de aplicação de Ci�
 
 ## Conteúdo
 
-Como plataformas recomendam filmes, músicas e produtos; produtos de dados em grande escala.
+Como plataformas recomendam filmes, músicas e produtos; produtos de dados em grande escala; bolhas de filtro.
 
 ## Materiais
 

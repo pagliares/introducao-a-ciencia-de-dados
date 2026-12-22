@@ -34,12 +34,14 @@ Aula 36
     [cap. 16, *Thought Experiment: Teaching Data Science*]{.secao-inline}
 - Perfil de competências refeito e comparado ao da aula 6
 - Próximos passos no curso
+  - Por que estudar álgebra linear?\
+    [cap. 8, *Time to Brush Up on Your Linear Algebra…*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 16
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 8 e 16
 :::
 :::
 ::::
@@ -138,3 +140,15 @@ Como você mediria se **esta disciplina** fez diferença para você?
 ## Próximos passos no curso
 
 *Em construção.*
+
+## Por que estudar álgebra linear?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 8 · *Time to Brush Up on Your Linear Algebra if You Haven't Already*
+:::
+
+- Na aula 25, descobrimos o gosto das pessoas a partir de uma tabela de notas, **sem fórmulas**. A matemática por trás daquilo é a **álgebra linear**.
+- Ela trata uma tabela como **pontos no espaço**: cada linha é um ponto, e pessoas de gosto parecido ficam perto.
+- Pensar assim ajuda a entender **por que** um modelo falha e a deixar o código mais rápido.
+
+O livro brinca: isso pode ser a diferença entre uma *startup* que quebra e uma que o eBay compra. Para quem quiser se adiantar, ele indica o curso gratuito da **Khan Academy**.
