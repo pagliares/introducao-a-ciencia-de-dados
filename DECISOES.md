@@ -399,3 +399,13 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - O livro diz que uma ação que cai 50% e depois sobe 200% volta ao ponto de partida. O correto é subir 100%, e é esse o valor nos slides.
 - Exemplos criados para a disciplina estão identificados nos slides. Os trechos em Python usam só o que apareceu nos laboratórios.
 - As aulas 25 e 29 continuam em construção no restante. A leitura do cap. 6 continua no Estudo da semana 12.
+
+## 2026-12-22 · Texto justificado nos slides
+
+**Decidido.** O texto dos slides de conteúdo passa a ser justificado, em todas as aulas, na tela e no PDF. A mesma regra vale no site de Visualização de Dados.
+
+- Ficam à esquerda: títulos, tabelas (que mantêm o alinhamento definido em cada coluna), código, citações em destaque, slides de frase única, legendas de figura, créditos de capa, indicação da seção do livro, capa e aberturas de seção.
+- Um parágrafo ou item volta sozinho para a esquerda quando justificar abriria vãos grandes entre as palavras, o que é comum em colunas estreitas. Se isso acontece com pelo menos metade dos textos de uma coluna, a coluna inteira fica à esquerda.
+- Sem hifenização: o Chromium que gera o PDF não separa sílabas em português, e a tela e o PDF ficariam diferentes. Palavras inteiras também são mais fáceis de ler na projeção.
+- Para usar outro alinhamento num trecho: `::: {style="text-align: center;"}`.
+- Arquivos: `recursos/slides-alinhamento.html` (estilo e script) e `recursos/slides-alinhamento.lua`, ligado em `filters` no `_quarto.yml`. O filtro inclui a regra dentro de cada deck, inclusive nos futuros, sem depender de um `slides.css` antigo no cache do navegador.
