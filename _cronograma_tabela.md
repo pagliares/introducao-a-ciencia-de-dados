@@ -28,7 +28,7 @@
 |  | Qui 27/05 | *Corpus Christi: sem aula* |  |  |  |
 | 26 | Seg 31/05 · 21h | [Contexto: visualização e detecção de fraudes](aulas/aula-26/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Gráficos para entender dados; visualização entre a arte e a informação; como bancos e empresas detectam fraudes e como avaliar um detector | Entrega do exercício 3 |
 | 27 | Qui 03/06 · 19h | [Contexto: redes sociais e jornalismo de dados](aulas/aula-27/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Redes de relacionamento como dados; o jornalismo que investiga com dados; como conseguir dados na web: APIs e raspagem | — |
-| 28 | Seg 07/06 · 21h | [Contexto: causalidade e saúde](aulas/aula-28/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Correlação não é causa; experimentos e estudos observacionais; epidemiologia | — |
+| 28 | Seg 07/06 · 21h | [Contexto: causalidade e saúde](aulas/aula-28/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Correlação não é causa; experimentos, testes A/B e estudos observacionais; paradoxo de Simpson; epidemiologia | — |
 | 29 | Qui 10/06 · 19h | [Contexto: competições de dados](aulas/aula-29/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Lições de competições de dados: vazamento de dados e avaliação de modelos | — |
 | 30 | Seg 14/06 · 21h | [Contexto: engenharia de dados](aulas/aula-30/index.qmd) | V. Contextos de aplicação de Ciência de Dados | Quando os dados não cabem num computador; o papel do engenheiro de dados | — |
 | 31 | Qui 17/06 · 19h | [O mercado de dados no Brasil](aulas/aula-31/index.qmd) | VI. Interação com o mercado de trabalho e fechamento | Cargos (analista, cientista, engenheiro de dados), níveis, salários, modelos de trabalho e uso de IA | — |

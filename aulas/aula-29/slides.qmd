@@ -27,22 +27,85 @@ Aula 29
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Uma competição dentro da turma: o Kaggle de Rachel\
-  [cap. 15, *Naive No Longer*]{.secao-inline}
-- Vazamento de dados: o número do paciente\
-  [cap. 15, *Your Mileage May Vary*]{.secao-inline}
-- Avaliação de modelos
-  - Quantas vezes dá para espiar?\
-    [cap. 6, *In-Sample, Out-of-Sample, and Causality*]{.secao-inline}
+- Aprender competindo\
+  [cap. 13, *Data Mining Competitions* · cap. 15, *Naive No Longer*]{.secao-inline}
+- Vazamento de dados: bom demais para ser verdade\
+  [cap. 13, *Data Leakage* · cap. 15, *Your Mileage May Vary*]{.secao-inline}
+- O modelo é bom mesmo?\
+  [cap. 13, *Evaluating Models* · cap. 6, *Financial Modeling*]{.secao-inline}
+- A carta que pede doações\
+  [cap. 13, *A Final Example*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 6 e 15
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 6, 13 e 15
 :::
 :::
 ::::
+
+# Aprender competindo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Mining Competitions*
+:::
+
+## Quem conta este capítulo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Claudia's Data Scientist Profile*
+:::
+
+**Claudia Perlich**, cientista-chefe de uma empresa de publicidade, venceu a competição **KDD Cup** em 2003, 2007, 2008 e 2009. O perfil dela, no formato da aula 6:
+
+| | Razoável | Forte | Muito forte | O que ela diz |
+|-----|:--:|:--:|:---:|------|
+| Visualização | ● | | | “Não acredito nisso” |
+| Computação | ● | | | “Tenho dois mestrados” |
+| Matemática | ● | | | “Faz muito tempo” |
+| Estatística | | ● | | “Pouca formação, boa intuição” |
+| Aprendizado de máquina | | | ● | |
+| Comunicação | | | ● | |
+| **Dados** | | | ● | |
+
+A última linha **não existia** na ficha. Para ela, é a mais importante.
+
+## Dois tipos de competição
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Mining Competitions*
+:::
+
+| | Competição “limpa” | Competição “do mundo real” |
+|--|-----|-----|
+| **O que você recebe** | Uma tabela pronta, às vezes com colunas sem nome | Dados crus, em muitas tabelas difíceis de juntar |
+| **O que decide** | Algoritmos e computadores potentes | Entender o **assunto** e a pergunta |
+| **Exemplos** | Prêmio Netflix, muitas do Kaggle | KDD Cup de 2007, 2008 e 2010 |
+
+- Claudia prefere a segunda: é mais parecida com o **trabalho de verdade**.
+- É a experiência do **caos** da aula 9: só se aprende a lidar com a bagunça praticando.
+
+Em qual das duas você se sairia melhor hoje?
+
+## De cartas a câncer de mama
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Mining Competitions* · *KDD Cups*
+:::
+
+Uma amostra dos desafios da KDD Cup, que existe desde 1997:
+
+| Ano | Desafio |
+|:-:|---|
+| 1998 | A quem enviar cartas para arrecadar mais? |
+| 1999 | Detectar invasões em redes de computadores |
+| 2005 | Classificar o que as pessoas buscam na internet |
+| 2007 | O que os consumidores vão avaliar? |
+| 2008 | Câncer de mama |
+| 2010 | Como o aluno vai se sair? |
+
+Quais desses contextos já apareceram nas nossas aulas?
 
 ## Uma competição dentro da turma
 
@@ -77,15 +140,132 @@ O'Neil e Schutt cap. 15 · *Naive No Longer*
 - O veredito do próprio autor: funcionou “**OK**”.
 - O que essa história diz sobre a relação entre esforço de computação e resultado?
 
-## O número do paciente
+## O que a competição ensina, e a escola não
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *How to Be a Good Modeler*
+:::
+
+Para Claudia, o mais importante é entender os **dados** e o **assunto**. Isso não se ensina: **se cultiva**. Três lições das competições:
+
+| Lição | Em outras palavras |
+|---|------|
+| **Vazamento** | Sempre há algo errado nos dados. Descubra o que é |
+| **Medidas da vida real** | A medida certa pode ser o **lucro**, e não a taxa de acerto |
+| **Construir características** | Os dados reais não chegam numa tabela bonita |
+
+O vazamento é o **melhor amigo** de quem compete e o **pior pesadelo** de quem organiza. Vamos a ele.
+
+# Vazamento de dados: bom demais para ser verdade
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage*
+:::
+
+## O que é vazamento
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage* · *Market Predictions*
+:::
+
+> **Vazamento de dados** (*data leakage*): uma informação ajuda a prever, mas usá-la **não é justo**.
+
+- Na aula 24, o futuro vazou para o passado numa série de preços. Hoje veremos que há **muitos outros** jeitos.
+- Numa competição, era preciso prever se a bolsa iria subir ou cair. O modelo vencedor acertou quase **tudo**.
+- A bolsa é quase puro acaso. Ou alguém ficou muito rico, ou **há algo errado**. (Dica: há algo errado.)
+
+Nos próximos casos, tente descobrir o que vazou **antes** de eu contar.
+
+## Caso 1: o frete grátis
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage · Amazon Case Study: Big Spenders*
+:::
+
+**O desafio:** prever quais clientes de uma loja *online* vão **gastar muito**.
+
+**A descoberta:** a coluna “frete grátis = sim” prevê isso muito bem. **O que aconteceu?**
+
+. . .
+
+- Só ganha frete grátis quem **já gastou** acima de certo valor.
+- O frete não causa o gasto: é **consequência** dele.
+- Para um cliente que acabou de entrar na loja, essa coluna ainda está **vazia**.
+
+Quem não pensa em vazamento põe a coluna no modelo e comemora.
+
+## Caso 2: a loja de joias
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage · A Jewelry Sampling Problem*
+:::
+
+**O desafio:** prever quem compra **joias**, a partir das compras em outras categorias.
+
+**A descoberta:** quem tem total de compras **zero** quase sempre compra joias. **O que aconteceu?**
+
+. . .
+
+| Cliente | Livros | Roupas | Joias (escondido) | Total visível |
+|---|:-:|:-:|:-:|:-:|
+| Ana | 80 | 0 | 0 | 80 |
+| Bia | 0 | 0 | 900 | **0** |
+
+- Os organizadores **apagaram** as joias, mas só deixaram na tabela quem comprou **alguma coisa**.
+- Quem está na tabela com zero só pode ter comprado joias.
+
+::: {.legenda-figura}
+A tabela é minha.
+:::
+
+## Quem entrou na tabela?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage · Warning: Sampling Users*
+:::
+
+Um *site* tem **80** usuários. Você analisa os dados de **um dia**:
+
+| | No *site* | Num dia qualquer |
+|---|:-:|:-:|
+| Vêm **todo dia** | 10 (12,5%) | 10 (**50%**) |
+| Vêm **uma vez por semana** | 70 (87,5%) | 10 (50%) |
+| **Total** | **80** | **20** |
+
+- Os 70 se dividem pelos 7 dias: aparecem só **10 por dia**.
+- Os frequentadores são **um oitavo** do público e viram **metade** dos seus dados.
+
+Para saber o que os alunos acham da biblioteca, você entrevista quem está **na biblioteca**. Qual é o problema?
+
+::: {.legenda-figura}
+A pergunta da biblioteca é minha.
+:::
+
+## Caso 3: a palavra no *site*
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage · IBM Customer Targeting*
+:::
+
+**O desafio:** a IBM queria prever que empresas comprariam o **WebSphere**, um dos seus programas. Os dados incluíam o *site* de cada empresa.
+
+**A descoberta:** se a palavra “websphere” aparece no *site*, a empresa é ótima candidata. **O que aconteceu?**
+
+. . .
+
+- A palavra está lá porque a empresa **já comprou**.
+- Um cliente **em potencial**, por definição, ainda não tem o programa, nem a palavra.
+
+A lição: uma conferência simples pode valer mais do que um algoritmo sofisticado.
+
+## Caso 4: o número do paciente
 
 ::: {.secao-livro}
 O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
 :::
 
-- Claudia Perlich, então na Media 6 Degrees, venceu a KDD Cup em 2003, 2007, 2008 e 2009. Depois passou a ajudar a organizar competições.
-- Numa delas, era preciso **prever o resultado de tratamentos** em hospitais.
-- Ela percebeu que o número de identificação do paciente, que não deveria dizer nada, previa muito bem o resultado. **Como isso é possível?**
+- Em outra competição, era preciso **prever o resultado de tratamentos** em hospitais.
+- Claudia percebeu que o número de identificação do paciente, que não deveria dizer nada, previa muito bem o resultado. **Como isso é possível?**
 
 ## O que aconteceu
 
@@ -97,7 +277,43 @@ O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
 2. Cada clínica tratava casos de **gravidade diferente**.
 3. Logo, o número revelava a clínica, e a clínica revelava a gravidade.
 
-Isso é um **vazamento de dados** (*data leakage*): uma informação que não deveria estar ali entrega a resposta. Foi sem querer, e tornou a competição trivial.
+Uma informação que não deveria estar ali entregava a resposta. Foi sem querer, e tornou a competição trivial.
+
+## Dá para ver o vazamento
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage · Breast Cancer Detection*
+:::
+
+![](imagens/fig-13-1-identificador.png){.figura-livro .figura-larga style="max-height: 240px;" fig-alt="Gráfico com pacientes ordenados pelo número de identificação, em três blocos separados. No primeiro bloco há muitos pontos vermelhos, de câncer; no segundo, quase só verdes, de pessoas saudáveis; no terceiro, uma faixa vermelha seguida de verdes"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 13-1. *Patient identifier*: número do paciente, na horizontal. *Cancer*: câncer (vermelho) · *Healthy*: saudável (verde)
+:::
+
+- Os números formam **blocos** separados, um para cada origem dos dados.
+- No primeiro há muito vermelho. No segundo, quase nenhum.
+
+Alguém da turma propôs trocar os números por outros, **sorteados**. Resolve?
+
+## Trocar os números resolve?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage · Breast Cancer Detection*
+:::
+
+A conversa na turma de Rachel, em resumo:
+
+- **Uma pessoa da turma:** era só embaralhar os números dos pacientes.
+- **Claudia:** será que resolve? Pode haver **outras coisas** em comum.
+- **Outra pessoa:** o importante é saber se dá para descobrir a origem **sem** o número.
+- **Claudia:** pense antes em **para que** queremos esses modelos.
+
+A máquina de cada hospital pode deixar a imagem mais clara ou mais escura. Isso também entregaria a clínica?
+
+::: {.legenda-figura}
+O exemplo da máquina é meu.
+:::
 
 ## Vazamento ou informação útil?
 
@@ -109,11 +325,132 @@ O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
 - Decidir se ela entra ou não é uma escolha de quem analisa.
 - Para decidir, pergunte: no momento de fazer a previsão, eu **teria** essa informação? Ela continuaria valendo para um paciente novo?
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+## Caso 5: o código que sumiu
 
-## Avaliação de modelos
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage · Pneumonia Prediction*
+:::
 
-*Em construção.*
+![](imagens/fig-13-2-pneumonia.png){.figura-livro .figura-larga style="max-height: 270px;" fig-alt="Duas tabelas de códigos de diagnóstico, uma linha por paciente. Na da esquerda, o código 486 aparece em vermelho em duas linhas. Na da direita ele foi retirado, os códigos seguintes andaram para a esquerda e os espaços viraram menos 1"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 13-2. Cada linha é um paciente, com até quatro diagnósticos em código. O −1 quer dizer “vazio”
+:::
+
+**O desafio:** prever quem tem **pneumonia**, código **486**. Para esconder a resposta, apagaram o 486 e empurraram os outros códigos para a esquerda.
+
+O que sobrou na tabela que ainda **entrega** a resposta?
+
+## A pista está no vazio {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage · Pneumonia Prediction*
+:::
+
+```python
+def esconder(codigos):
+    outros = [c for c in codigos if c != "486"]
+    return outros + ["-1"] * (4 - len(outros))
+
+print(esconder(["401", "486", "780"]))
+print(esconder(["486"]))
+print(esconder(["786", "493", "285", "459"]))
+```
+
+```
+['401', '780', '-1', '-1']
+['-1', '-1', '-1', '-1']
+['786', '493', '285', '459']
+```
+
+- **Só −1:** o único diagnóstico era **pneumonia**.
+- **Nenhum −1:** nada foi apagado. Quase certo que **não** era.
+
+Bastava isso para vencer. [(O caso é do livro; o código é meu.)]{.secao-inline}
+
+## O modelo trapaceia por você
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Data Leakage · Leakage Happens*
+:::
+
+- Vencer explorando um vazamento é **mais fácil** do que construir um bom modelo.
+- E você nem precisa perceber. O modelo procura **qualquer** pista que ajude a acertar. Se houver um vazamento, ele acha.
+
+| Sinal de alerta | Pergunta |
+|---|---|
+| O resultado é **bom demais** | O que o modelo sabe que não deveria saber? |
+| **Uma coluna** sozinha acerta quase tudo | Ela é causa ou **consequência** do que quero prever? |
+| Um campo **sem sentido** (número, vazio) ajuda | Como esse campo foi preenchido? |
+
+::: {.legenda-figura}
+A tabela resume os casos anteriores e é minha.
+:::
+
+## Como evitar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *How to Avoid Leakage*
+:::
+
+O perigo aparece **sempre que você prepara dados**. Os conselhos de Claudia:
+
+1. **Corte no tempo.** Use só o que se sabia **antes** do que quer prever, como antes de o paciente ser internado.
+2. **Anote quando soube**, e não só quando aconteceu. São as duas datas da aula 24.
+3. **Cuidado ao apagar** linhas e colunas. O melhor é recomeçar dos **dados crus**.
+4. O mais importante: saiba **como os dados foram criados**.
+
+No seminário do seu grupo, quem criou os dados, e para quê?
+
+# O modelo é bom mesmo?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Evaluating Models*
+:::
+
+## Quem procura, acha
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Evaluating Models*
+:::
+
+![](imagens/fig-13-3-tres-ajustes.png){.figura-livro .figura-larga style="max-height: 260px;" fig-alt="Três vezes os mesmos pontos laranja e azuis. À esquerda, uma reta os separa mal. No meio, uma curva suave. À direita, um contorno recortado, com ilhas em volta de pontos isolados"}
+
+::: {.legenda-figura .legenda-abaixo}
+Figura 13-3. Os mesmos pontos, separados por uma reta, pelos 15 vizinhos mais próximos e pelo vizinho mais próximo
+:::
+
+| Esquerda | Meio | Direita |
+|:-:|:-:|:-:|
+| Simples demais | Na medida | **Sobreajuste**: decorou cada ponto |
+
+“Se você procurar bastante, vai achar **alguma coisa**”, mesmo que ela só exista nesses dados.
+
+## Decorou ou aprendeu?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Evaluating Models*
+:::
+
+:::: {.columns}
+::: {.column width="60%"}
+![](imagens/fig-13-4-treino-e-teste.png){.figura-livro style="max-height: 380px;" fig-alt="Gráfico de barras com a acurácia de sete modelos no treino e no teste. No teste, todos ficam entre 0,6 e 0,7. No treino, a árvore sem poda passa de 0,9, e a árvore e a rede neural passam de 0,8"}
+
+::: {.legenda-figura}
+Figura 13-4. Acurácia de sete modelos. *Training ACC* (rosa): nos dados de treino · *Test ACC* (azul): em dados novos
+:::
+:::
+::: {.column width="40%"}
+- No **treino**, a última árvore (*unpruned decision tree*) parece excelente: mais de **90%**.
+- Em **dados novos**, ela fica igual aos outros: pouco mais de **60%**.
+
+É o aluno que decorou a lista de exercícios. Como ele vai na prova?
+:::
+::::
+
+::: {.legenda-figura}
+A comparação com o aluno é minha.
+:::
 
 ## Quantas vezes dá para espiar?
 
@@ -129,3 +466,202 @@ O'Neil e Schutt cap. 6 · *Financial Modeling · In-Sample, Out-of-Sample, and C
 ::: {.legenda-figura}
 A comparação com o placar é minha.
 :::
+
+## “Sim” ou “não” é pouco
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Evaluating Models · Accuracy: Meh* · *Probabilities Matter, Not 0s and 1s*
+:::
+
+- Claudia **descarta a acurácia**, pelo motivo da aula 26: com quase tudo “não”, responder sempre “não” acerta muito.
+- E um “sim” ou “não” seco ajuda pouco a decidir. **Qual** destas frases você preferiria ouvir?
+
+| Resposta do modelo | O que dá para fazer com ela |
+|---|---|
+| “Você terá câncer: **não**” | Quase nada |
+| “A sua chance é de **2%**” | Seguir a rotina |
+| “A sua chance é de **40%**” | Procurar um médico já |
+
+Se o modelo dá **chances**, há duas perguntas a fazer: ele **ordena** bem as pessoas? E os **números** são verdadeiros?
+
+::: {.legenda-figura}
+As frases e as porcentagens são minhas.
+:::
+
+## Pergunta 1: ele ordena bem?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Evaluating Models · Probabilities Matter, Not 0s and 1s*
+:::
+
+Seis pacientes, do maior para o menor risco dado pelo modelo:
+
+| Paciente | A | B | C | D | E | F |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Risco | 90% | 70% | 60% | 40% | 20% | 10% |
+| Estava doente? | **sim** | não | **sim** | não | não | não |
+
+- Forme pares de **um doente e um saudável**: são 8 (2 doentes × 4 saudáveis).
+- Em quantos o doente está **na frente**? Em **7**. Só C ficou atrás de B.
+- **7 em 8** é 0,875. Essa medida se chama **AUC**.
+- **1** é a ordem perfeita. **0,5** é **cara ou coroa**. No caso da bolsa, era **0,999**.
+
+::: {.legenda-figura}
+Os números são meus.
+:::
+
+## Quanto melhor do que o acaso?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Evaluating Models · Probabilities Matter, Not 0s and 1s*
+:::
+
+Uma loja tem **1.000** clientes e só pode mostrar um anúncio a **100**. No geral, 50 dos 1.000 clicariam.
+
+| A quem mostrar | Cliques esperados |
+|---|:-:|
+| 100 clientes **sorteados** | 5 |
+| Os 100 **primeiros** da lista do modelo | 15 |
+
+- O modelo conseguiu **3 vezes mais** cliques do que o sorteio. Essa razão se chama ***lift***.
+- Repare: a medida só faz sentido **em comparação** com algo simples.
+
+Que comparação simples você usaria para julgar um aplicativo de previsão do tempo?
+
+::: {.legenda-figura}
+O *lift* de 3 é do livro; a loja, os números e a pergunta são meus.
+:::
+
+## Pergunta 2: os números são verdadeiros?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Evaluating Models · Probabilities Matter, Not 0s and 1s*
+:::
+
+O aplicativo diz: “**70%** de chance de chuva”. Choveu. Ele acertou?
+
+- Com **um** dia, não dá para saber. Junte **todos** os dias em que ele disse 70%: choveu em cerca de 70% deles?
+
+| O aplicativo disse | Dias | Choveu em | Na prática |
+|:-:|:-:|:-:|:-:|
+| 10% | 50 | 5 | 10% |
+| 40% | 50 | 21 | 42% |
+| 70% | 50 | 34 | 68% |
+
+Um modelo assim está bem **calibrado**. Dá para ordenar muito bem e, mesmo assim, errar os números?
+
+::: {.legenda-figura}
+A previsão do tempo e a tabela são minhas. O livro usa a chance de ter câncer.
+:::
+
+## Dois modelos, duas calibrações
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Evaluating Models · Probabilities Matter, Not 0s and 1s*
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+![](imagens/fig-13-7-calibracao-arvore.png){.figura-livro style="max-height: 215px;" fig-alt="Gráfico de pontos espalhados, da chance prevista contra a observada, de uma árvore de decisão: as previsões vão de quase 0 a quase 1, e as chances observadas ficam entre 0,2 e 0,85"}
+
+::: {.legenda-figura}
+Figura 13-7. Árvore de decisão
+:::
+:::
+::: {.column width="50%"}
+![](imagens/fig-13-8-calibracao-logistica.png){.figura-livro style="max-height: 215px;" fig-alt="O mesmo gráfico para a regressão logística: os pontos formam uma faixa mais estreita"}
+
+::: {.legenda-figura}
+Figura 13-8. Regressão logística
+:::
+:::
+::::
+
+::: {.legenda-figura}
+Cada ponto é um grupo de pessoas. *Predicted probability*, na vertical: o que o modelo disse. *Empirical probability*, na horizontal: o que aconteceu
+:::
+
+- O ideal seria uma **diagonal**: disse 30%, aconteceu 30%.
+- A árvore **exagera**: diz “quase zero” onde a chance real é de 20% ou mais.
+- A outra forma uma faixa mais estreita, embora ainda longe da diagonal.
+
+# A carta que pede doações
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *A Final Example*
+:::
+
+## A quem escrever?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *A Final Example*
+:::
+
+Uma instituição de caridade manda cartas pedindo doações. Só **5%** das pessoas doam, e cada carta **custa** dinheiro.
+
+| Estratégia | Quanto sobra |
+|---|:-:|
+| Escrever para **todo mundo** | US\$ 9.000 |
+| Modelo 1: “Esta pessoa vai doar? Sim ou não?” | **US\$ 0** |
+| Modelo 2, mais complexo: “Quanto ela vai render?” | US\$ 7.500 |
+
+- O modelo 1 nunca encontra um grupo em que **a maioria** doa. Responde “não” para todos, e nenhuma carta sai.
+- Mesmo o modelo complexo perde para a estratégia de **não pensar**.
+
+O que você tentaria?
+
+::: {.legenda-figura}
+O modelo 1 é uma árvore de decisão, e o 2, uma rede neural.
+:::
+
+## Duas perguntas em vez de uma
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *A Final Example*
+:::
+
+Quem recebe a carta toma **duas** decisões: **se** doa e **quanto** doa. Um modelo para cada uma:
+
+| | Chance de doar | Se doar, quanto? | Em 100 cartas, espera-se |
+|---|:-:|:-:|:-:|
+| Ana | 10% | R\$ 20 | 10 doações de R\$ 20: **R\$ 200** |
+| Bruno | 2% | R\$ 300 | 2 doações de R\$ 300: **R\$ 600** |
+| Caio | 1% | R\$ 30 | 1 doação de R\$ 30: **R\$ 30** |
+
+- Se cada carta custa R\$ 1, vale escrever para **Ana** e **Bruno**. Para isso, as chances precisam estar **calibradas**.
+- Resultado no livro: **US\$ 15.000**, contra 9.000 de escrever para todos.
+
+::: {.legenda-figura}
+As pessoas e os valores em reais são meus. Leia “em 100 cartas” como 100 pessoas parecidas com cada uma.
+:::
+
+## Não nascemos para entender dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *Parting Thoughts*
+:::
+
+As palavras finais de Claudia:
+
+- Fomos feitos para entender **linguagem**, e não **dados** nem **incerteza**.
+- Mesmo assim, fazemos o melhor possível:
+
+1. cuidar de **como os dados são gerados**;
+2. pensar bem em **qual é o problema**;
+3. treinar com dados parecidos com os do **uso real**;
+4. otimizar o que **realmente queremos**;
+5. estudar que algoritmo serve para cada tarefa.
+
+## Para conversar em sala
+
+- Você quer prever quem vai **reprovar** numa disciplina. Quais destas colunas vazam: faltas até março, nota da prova final, ter feito o exame de recuperação, curso de origem?
+- Uma competição premia o modelo que mais acerta. Que coisas importantes ela **deixa de medir**?
+- Um colega mostra um modelo com 99% de acerto. Quais são as suas **três primeiras perguntas**?
+
+## Resumo
+
+- Competições ensinam a lidar com dados. As mais parecidas com o trabalho real são as **bagunçadas**.
+- **Vazamento** é uma pista que não estará disponível na hora de usar o modelo. Bom demais? Desconfie.
+- Avalie em **dados novos**, e poucas vezes.
+- Não basta o “sim” ou “não”: veja se o modelo **ordena** bem e se os **números** dele são honestos.
+- Às vezes, **dividir a pergunta** vale mais do que trocar de algoritmo.

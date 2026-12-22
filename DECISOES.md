@@ -442,3 +442,21 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - "Visualização entre a arte e a informação" e "como avaliar um detector" entraram no conteúdo da aula 26 (página da aula e cronograma).
 - Exemplos criados para a disciplina estão identificados nos slides. O prazo de 80 dias do Pix é o que valia em dezembro de 2026 e deve ser conferido antes da aula.
 - As aulas 27, 30, 32 e 36 continuam em construção no restante. A leitura do cap. 9 continua no Estudo da semana 14.
+
+## 2026-12-22 · Caps. 11, 12 e 13 de O'Neil e Schutt nas aulas 28, 29 e 31
+
+**Decidido.** Os três capítulos completam as aulas 28 e 29, sem fórmulas, e um trecho vai para a aula 31, sem repetir conteúdo:
+
+- Aula 28 · Causalidade e saúde: do cap. 11 (*Causality*), a abertura, de *Correlation Doesn't Imply Causation* a *A/B Tests*, *Second Best: Observational Studies* e *Three Pieces of Advice* (figuras 11-1 a 11-5); do cap. 12 (*Epidemiology*), *Madigan's Background*, *Thought Experiment*, *Medical Literature and Observational Studies*, *Stratification Does Not Solve the Confounder Problem*, *What Do People Do About Confounding Things in Practice?*, *Is There a Better Way?* (figura 12-1) e *Research Experiment*.
+- Aula 29 · Competições de dados: do cap. 13 (*Lessons Learned from Data Competitions*), *Claudia's Data Scientist Profile*, *Data Mining Competitions*, *How to Be a Good Modeler*, *Data Leakage*, *How to Avoid Leakage*, *Evaluating Models*, *A Final Example* e *Parting Thoughts* (figuras 13-1 a 13-4, 13-7 e 13-8).
+- Aula 31 · O mercado de dados no Brasil: do cap. 13, *The Life of a Chief Data Scientist*. O restante da aula continua em construção.
+
+- Os trechos dos caps. 6, 15 e 16 que já estavam nas aulas 28 e 29 continuam, encaixados na nova ordem. O exemplo do sorvete e dos afogamentos saiu, porque o cap. 11 traz o do sorvete e dos biquínis; entraram os dos bombeiros e dos sapatos.
+- Efeito causal, risco, ordenação (AUC), *lift* e calibração são explicados com **contagens e tabelas**.
+- Ficam de fora: a notação do modelo de Rubin, a regressão logística do pareamento, o quadro do Google sobre experimentos, *Modern Academic Statistics*, as curvas ROC (figuras 12-2, 12-3 e 13-5), a figura 13-6, *On Being a Female Data Scientist*, *Choosing an Algorithm* e *Closing Thought Experiment*.
+- Diferenças em relação ao livro:
+  - as colunas hipotéticas das tabelas 12-2 e 12-3 têm totais incompatíveis com os das colunas observadas; os slides usam só as observadas;
+  - o estudo do *JAMA* sobre bisfosfonatos saiu em agosto de 2010, antes do estudo do *BMJ*, de setembro, e não duas semanas depois (<https://www.medicalnewstoday.com/articles/199896.php?sr>);
+  - o "inchaço do coração" da figura 12-1 é angioedema (sigla ANG), inchaço da pele e das mucosas.
+- Exemplos criados para a disciplina estão identificados nos slides. O das pedras nos rins é real (Charig e outros, 1986).
+- "Testes A/B" e "paradoxo de Simpson" entraram no conteúdo da aula 28 (página da aula e cronograma). A leitura dos três capítulos continua no Estudo da semana 15.

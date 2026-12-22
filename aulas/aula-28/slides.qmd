@@ -27,28 +27,175 @@ Aula 28
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Correlação não é causa
-  - Na dúvida, é só correlação\
-    [cap. 16, *Being Question Askers*]{.secao-inline}
-- Experimentos e estudos observacionais
-  - Estudos observacionais que discordam\
-    [cap. 15, *Your Mileage May Vary*]{.secao-inline}
-- Epidemiologia
+- Correlação não é causa\
+  [cap. 11, *Correlation Doesn't Imply Causation* · cap. 16]{.secao-inline}
+- Experimentos: sortear para comparar\
+  [cap. 11, *The Gold Standard…* · *A/B Tests*]{.secao-inline}
+- Estudos observacionais: quando não dá para sortear\
+  [cap. 11, *Second Best: Observational Studies*]{.secao-inline}
+- Epidemiologia: a saúde de milhões de pessoas\
+  [cap. 12, *Epidemiology* · cap. 15]{.secao-inline}
+- Três conselhos [cap. 11, *Three Pieces of Advice*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 15 e 16
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 11, 12, 15 e 16
 :::
 :::
 ::::
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+# Correlação não é causa
 
-## Correlação não é causa
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Correlation Doesn't Imply Causation*
+:::
 
-*Em construção.*
+## Prever ou explicar?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Causality*
+:::
+
+Até aqui, quase sempre quisemos **prever**. Hoje a pergunta é outra: **o que causa o quê?**
+
+| | Prever | Explicar a causa |
+|--|-----|-----|
+| **Pergunta** | Quem vai comprar este livro? | O anúncio **fez** a pessoa comprar? |
+| **O que importa** | Acertar | Isolar o motivo |
+| **Uma pista serve se…** | …ajuda a acertar | …muda o resultado quando **mexemos** nela |
+
+Quem leu um livro de Python talvez compre um de ciência de dados. É uma ótima pista, mas ler o primeiro não **causou** a compra do segundo.
+
+## Sorvetes e biquínis
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Correlation Doesn't Imply Causation*
+:::
+
+:::: {.columns}
+::: {.column width="56%"}
+![](imagens/fig-11-1-sorvete-e-biquini.png){.figura-livro fig-alt="Duas linhas ao longo do tempo, uma com desenhos de sorvetes e outra com desenhos de biquínis, que sobem e descem juntas"}
+
+::: {.legenda-figura}
+Figura 11-1. *Ice cream sales and bikini sales*: vendas de sorvete e de biquíni. A frase em vermelho é uma piada: “Dica: vender mais sorvete aumenta a venda de biquínis”
+:::
+:::
+::: {.column width="44%"}
+As duas vendas sobem e descem **juntas**. Por quê?
+
+- Quem toma sorvete corre para comprar biquíni?
+- Quem veste biquíni fica com vontade de sorvete?
+- Ou existe uma **terceira coisa** por trás das duas?
+:::
+::::
+
+## A forma de uma pergunta causal
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Asking Causal Questions*
+:::
+
+> Qual é o efeito de **X** sobre **Y**?
+
+| X: o tratamento | Y: o resultado |
+|---|---|
+| Um anúncio | O cliente compra |
+| Um remédio | Quanto tempo a doença fica controlada |
+| Uma bolsa de estudos | O aluno conclui o curso |
+
+- Os nomes vêm da medicina: quem recebe X é o grupo **tratado**; quem não recebe é o grupo de **controle**.
+- Medir isso é difícil, e muita gente mede o que é fácil. Há publicitário premiado por vender a quem **já ia comprar**.
+
+::: {.legenda-figura}
+O exemplo da bolsa é meu.
+:::
+
+## A mensagem de Frank
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Confounders: A Dating Example*
+:::
+
+Frank usa um *site* de namoro e quer escrever para uma mulher. Deve dizer que ela é **bonita**?
+
+| Parte da pergunta | No caso de Frank |
+|---|------|
+| **Tratamento** | A mensagem diz “você é bonita” |
+| **Controle** | A mensagem não diz isso |
+| **Resultado** | Ela responde com interesse, ou não |
+
+O ideal seria ver **dois mundos**: um em que ele escreve “bonita” e outro em que não escreve, para a mesma pessoa. Só um deles acontece.
+
+Como você responderia à pergunta de Frank usando dados?
+
+## O que o OkCupid fez
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *OK Cupid's Attempt*
+:::
+
+:::: {.columns}
+::: {.column width="54%"}
+![](imagens/fig-11-2-okcupid.png){.figura-livro style="max-height: 400px;" fig-alt="Gráfico de barras em torno da linha de 32%: sexy perto de 18%, beautiful 21%, hot 25% e cutie 28% ficam abaixo; cool, it's nice that, fascinating e awesome ficam acima, até 39%"}
+
+::: {.legenda-figura}
+Figura 11-2. Taxa de resposta por palavra. Em vermelho: *sexy*, *beautiful* (bonita), *hot* (atraente), *cutie* (fofa). Em verde: *cool* (legal), *it's nice that* (que bom que), *fascinating* (fascinante), *awesome* (incrível)
+:::
+:::
+::: {.column width="46%"}
+- O *site* analisou mais de **500 mil** primeiras mensagens.
+- Em média, **32%** recebiam resposta. Com “bonita”, só cerca de 22%.
+- A empresa publicou a regra: **evite elogios à aparência**.
+
+O gráfico prova que a palavra “bonita” **atrapalha**?
+:::
+::::
+
+## Três motivos para desconfiar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *OK Cupid's Attempt*
+:::
+
+1. **Quem escreve.** Talvez quem diz “bonita” seja meloso no resto da mensagem também.
+2. **O sentido da palavra.** “Bonita” pode falar da paisagem, ou de quem escreveu.
+3. **Quem recebe.** Uma mulher muito bonita talvez receba dezenas de mensagens por dia e responda a **poucas**, digam o que disserem.
+
+O terceiro é o mais sério. A beleza dela muda **as duas coisas**: a chance de Frank usar a palavra e a chance de ele ter resposta.
+
+O conselho do *site* pode até estar certo. Mas **este gráfico não o prova**.
+
+## O fator de confusão
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Visualizing Causality*
+:::
+
+:::: {.columns}
+::: {.column width="36%"}
+![](imagens/fig-11-5-grafo-causal.png){.figura-livro style="max-height: 330px;" fig-alt="Grafo com três círculos: uma seta vai de W para A, outra de W para Y e outra de A para Y"}
+
+::: {.legenda-figura}
+Figura 11-5. Um grafo causal. Cada seta quer dizer “influencia”
+:::
+:::
+::: {.column width="64%"}
+| | Papel | Frank | Biquínis |
+|:-:|---|---|---|
+| **A** | Tratamento | Dizer “bonita” | Vender sorvete |
+| **Y** | Resultado | Ter resposta | Vender biquíni |
+| **W** | **Fator de confusão** | Ela é bonita | Faz calor |
+
+- O **fator de confusão** (*confounder*) influencia **ao mesmo tempo** o tratamento e o resultado.
+- Nos biquínis, a seta de A para Y nem existe: o calor explica tudo.
+:::
+::::
+
+::: {.legenda-figura}
+A coluna dos biquínis é minha.
+:::
 
 ## Na dúvida, é só correlação
 
@@ -56,17 +203,344 @@ O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 15 e 16
 O'Neil e Schutt cap. 16 · *Being Question Askers*
 :::
 
-- As autoras fecham a lista de perguntas de um bom cientista de dados com um cuidado clássico da estatística: **não confundir correlação com causa**.
+- Um cuidado clássico da estatística, que as autoras retomam no fim do livro: **não confundir correlação com causa**.
 - A regra prática delas: se for para errar, erre supondo que você está vendo **apenas uma correlação**.
-- Um exemplo: nos meses em que se vende mais sorvete, há mais afogamentos. O sorvete causa afogamentos? O que mais muda nesses meses?
+
+Encontre o fator de confusão:
+
+- Quanto **mais bombeiros** num incêndio, **maior o prejuízo**. Os bombeiros causam o prejuízo?
+- Crianças que **calçam mais** leem melhor. Sapato grande ensina a ler?
 
 ::: {.legenda-figura}
-O exemplo do sorvete é meu, não do livro.
+Os exemplos dos bombeiros e dos sapatos são clássicos da estatística, não do livro.
 :::
 
-## Experimentos e estudos observacionais
+# Experimentos: sortear para comparar
 
-*Em construção.*
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *The Gold Standard: Randomized Clinical Trials*
+:::
+
+## Dois mundos, e só vemos um
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *The Rubin Causal Model*
+:::
+
+“Tive câncer de pulmão **porque** fumei.” Para ter certeza, seria preciso saber o que teria acontecido **sem** o cigarro.
+
+| A mesma pessoa | Se fumar | Se não fumar | O cigarro causou? |
+|---|:-:|:-:|---|
+| Caso 1 | adoece | não adoece | **Sim** |
+| Caso 2 | adoece | adoece | Não: adoeceria de qualquer jeito |
+| Caso 3 | não adoece | não adoece | Não houve doença |
+
+- Quem fumou só conhece a **primeira** coluna. A outra nunca aconteceu.
+- Este é o **problema fundamental** da causalidade: para uma pessoa, nunca saberemos. Para um **grupo**, dá para estimar.
+
+## Comparado com quem?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Definition: The Causal Effect*
+:::
+
+Cem pessoas tomam um remédio, e **30** têm câncer. O remédio é o culpado?
+
+| Comparação | Casos em 100 | Diferença |
+|---|:-:|:-:|
+| Tomaram o remédio | 30 | |
+| **As mesmas pessoas**, num mundo sem o remédio | 20 | **10 a mais** |
+| **Outras pessoas**, que não tomaram | 10 | **20 a mais** |
+
+- O efeito verdadeiro é 10 a mais. Só que essa linha **ninguém consegue ver**.
+- Com o outro grupo, o efeito **dobrou**, porque aquelas pessoas já eram diferentes: mais jovens, talvez, ou mais saudáveis.
+
+Como conseguir um grupo de comparação **igual** ao primeiro?
+
+## A resposta: o sorteio
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *The Gold Standard: Randomized Clinical Trials*
+:::
+
+O **experimento aleatorizado** é o padrão-ouro para descobrir causas:
+
+1. Reúna as pessoas.
+2. **Sorteie** quem recebe o tratamento e quem fica no controle.
+3. Meça o resultado nos dois grupos. A diferença é o efeito.
+
+- Com gente suficiente, o sorteio espalha **por igual** os fumantes, os idosos e os atletas.
+- O brilhante é que ele equilibra os fatores em que pensamos **e os 50 milhões em que não pensamos**.
+
+Por que não deixar cada pessoa **escolher** o seu grupo?
+
+## O sorteio em Python {.codigo-compacto}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *The Gold Standard: Randomized Clinical Trials*
+:::
+
+Mil pessoas, 300 delas fumantes. Ninguém conta ao programa que o cigarro importa:
+
+```python
+import random
+
+random.seed(10)
+pessoas = ["fumante"] * 300 + ["não fumante"] * 700
+random.shuffle(pessoas)       # embaralha, como um baralho
+
+tratamento = pessoas[:500]
+controle = pessoas[500:]
+
+print("tratamento:", tratamento.count("fumante"), "fumantes em 500")
+print("controle:", controle.count("fumante"), "fumantes em 500")
+```
+
+```
+tratamento: 157 fumantes em 500
+controle: 143 fumantes em 500
+```
+
+Quase meio a meio, só com a sorte. O que aconteceria com 10 pessoas em vez de mil?
+
+::: {.legenda-figura}
+O código e os números são meus.
+:::
+
+## Quando não dá para sortear
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *The Gold Standard: Randomized Clinical Trials*
+:::
+
+| Obstáculo | Exemplo |
+|---|------|
+| **Ética** | Ninguém pode sortear pessoas para **fumar**: já sabemos que faz mal |
+| **Custo e tempo** | Muita gente, acompanhada por anos |
+| **É inviável** | O OkCupid não pode mandar mensagens falsas aos seus clientes |
+
+- Só é ético sortear quando os médicos **não sabem** qual tratamento é melhor. É a **equipolência clínica** (*clinical equipoise*).
+- Não fazer o experimento também sai caro: decisões erradas custam dinheiro e vidas.
+
+Você quer saber se trabalhar de dia prejudica as notas de quem estuda à noite. Dá para sortear?
+
+::: {.legenda-figura}
+A pergunta sobre trabalho e notas é minha.
+:::
+
+## A média não é você
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Average Versus the Individual*
+:::
+
+Um remédio testado em 100 pessoas pode ter este resultado:
+
+| Pessoas | Efeito |
+|:-:|---|
+| 60 | Melhoram muito |
+| 30 | Não sentem nada |
+| 10 | Pioram |
+
+- Na **média**, o remédio funciona. E para **você**?
+- Separar por sexo ou idade ajuda, mas continua sendo a média de um grupo menor.
+- A **medicina personalizada** tenta usar dados genéticos para chegar mais perto de cada pessoa.
+
+::: {.legenda-figura}
+Os números são inventados por mim.
+:::
+
+## Testes A/B: experimentos na internet
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *A/B Tests*
+:::
+
+Metade dos visitantes, sorteada, vê a versão **A** do *site*. A outra metade vê a **B**. Qual vende mais?
+
+| | Estudo com remédios | Teste A/B |
+|--|-----|-----|
+| **Montar** | Meses ou anos | Às vezes, mudar uma linha de configuração |
+| **Quem segue o combinado?** | A pessoa pode não tomar o remédio | A empresa controla o que cada um vê |
+| **O que está em jogo** | Vidas | Em geral, cliques e vendas |
+
+Você provavelmente está em vários testes A/B **agora**, sem saber. Isso incomoda você?
+
+::: {.legenda-figura}
+A pergunta final é minha.
+:::
+
+## Fácil de montar, fácil de estragar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *A/B Tests*
+:::
+
+**Mudanças ao mesmo tempo.** Uma equipe muda a cor, outra muda as recomendações e uma terceira muda os anúncios. O usuário volta mais ao *site*. Graças a **qual** delas? Se as equipes não conversam, cada uma fica com o mérito.
+
+**Pessoas que se influenciam.** Rachel, do grupo tratado, ganha um tipo novo de postagem. Cathy, do controle, **vê** a postagem de Rachel. Ela ainda é controle?
+
+- O sorteio supõe que uma pessoa não afeta a outra. Numa **rede social**, isso é falso.
+- Por isso há equipes inteiras só para cuidar dos experimentos.
+
+# Estudos observacionais: quando não dá para sortear
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Second Best: Observational Studies*
+:::
+
+## A segunda melhor opção
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Second Best: Observational Studies*
+:::
+
+> **Estudo observacional:** queremos descobrir causa e efeito, mas não é possível controlar quem recebe o tratamento.
+
+| | Experimento | Estudo observacional |
+|--|-----|-----|
+| **Quem decide o tratamento** | O sorteio | A vida: a pessoa, o médico, o acaso |
+| **Fatores de confusão** | O sorteio equilibra | **Ficam todos lá** |
+
+- Quase todo o trabalho em ciência de dados usa dados assim: **eles são o que são**.
+- O gráfico do OkCupid era um estudo observacional.
+
+## Um remédio que protege?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Simpson's Paradox*
+:::
+
+:::: {.columns}
+::: {.column width="56%"}
+![](imagens/fig-11-3-dose-e-infarto.png){.figura-livro style="max-height: 400px;" fig-alt="Gráfico de dispersão com duas nuvens de pontos e uma reta tracejada vermelha que desce da esquerda para a direita"}
+
+::: {.legenda-figura}
+Figura 11-3. Na horizontal, a dose do remédio (*“bad drug” dose*). Na vertical, a chance de infarto (*Pr(MI)*)
+:::
+:::
+::: {.column width="44%"}
+- Cada ponto é um paciente.
+- A reta **desce**: quanto maior a dose, **menos** infartos.
+
+Vamos receitar doses maiores?
+
+Antes, olhe de novo os pontos. O que há de estranho neles?
+:::
+::::
+
+## São dois grupos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Simpson's Paradox*
+:::
+
+:::: {.columns}
+::: {.column width="56%"}
+![](imagens/fig-11-4-dose-e-aspirina.png){.figura-livro style="max-height: 400px;" fig-alt="O mesmo gráfico, com as duas nuvens circuladas: a de cima, à esquerda, toma aspirina todo dia; a de baixo, à direita, não toma. Dentro de cada nuvem, os pontos sobem"}
+
+::: {.legenda-figura}
+Figura 11-4. *Daily aspirin*: toma aspirina todo dia · *no daily aspirin*: não toma
+:::
+:::
+::: {.column width="44%"}
+- **Dentro** de cada grupo, os pontos **sobem**: mais dose, mais infartos.
+- A aspirina é o fator de confusão.
+- A reta ainda serve para **prever**. Para falar de **causa**, ela engana.
+:::
+::::
+
+**Paradoxo de Simpson:** a tendência de cada grupo some, ou se inverte, no total.
+
+## Um caso real: pedras nos rins
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Simpson's Paradox*
+:::
+
+Dois tratamentos comparados num estudo inglês de 1986. Quantos pacientes ficaram bem?
+
+| | Cirurgia aberta | Técnica nova, com corte pequeno |
+|---|:-:|:-:|
+| Pedras **pequenas** | 81 de 87 (**93%**) | 234 de 270 (87%) |
+| Pedras **grandes** | 192 de 263 (**73%**) | 55 de 80 (69%) |
+| **Total** | 273 de 350 (78%) | 289 de 350 (**83%**) |
+
+- A cirurgia aberta ganha nas pequenas **e** nas grandes, mas perde no total. Como pode?
+- Ela ficou com a maioria dos **casos difíceis**. Qual você escolheria?
+
+::: {.legenda-figura}
+Exemplo clássico, que não está no livro. Dados de Charig e outros, reproduzidos em [Simpson's Paradox in Clinical Research](https://pmc.ncbi.nlm.nih.gov/articles/PMC9960320).
+:::
+
+## Procurar pessoas parecidas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Definition: The Causal Effect*
+:::
+
+Sem sorteio, dá para **imitar** um: comparar pessoas parecidas.
+
+| | Ana | Bia |
+|---|---|---|
+| Idade | 45 | 46 |
+| Os pais fumavam? | sim | sim |
+| Chance **estimada** de ser fumante | 60% | 60% |
+| **Fuma de verdade?** | **sim** | **não** |
+
+- As duas tinham a mesma chance de fumar. É **quase** como se um sorteio tivesse decidido.
+- O ponto fraco: só dá para parear pelo que foi **medido**. Nunca saberemos se faltou algum fator.
+
+::: {.legenda-figura}
+O livro chama essa técnica de *propensity score matching* (pareamento por escore de propensão). Ana e Bia são invenção minha.
+:::
+
+# Epidemiologia: a saúde de milhões de pessoas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 12 · *Epidemiology*
+:::
+
+## O que é epidemiologia?
+
+A **epidemiologia** estuda como as doenças se distribuem numa **população** e o que explica essa distribuição.
+
+- O médico pergunta: **por que este paciente** adoeceu?
+- O epidemiologista pergunta: por que há mais doentes **aqui** do que ali, **agora** do que antes?
+
+Em 1854, em Londres, o médico **John Snow** marcou num mapa as mortes por cólera e viu que elas se juntavam em volta de uma **bomba de água**. A água, e não o ar, espalhava a doença.
+
+Que fatores de confusão alguém poderia ter apontado para Snow?
+
+::: {.legenda-figura}
+A definição e o caso de Snow são meus, para apresentar a área.
+:::
+
+## Quem conta esta parte
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 12 · *Madigan's Background*
+:::
+
+- **David Madigan** era professor e chefe do departamento de estatística de Columbia.
+- Formou-se em matemática em Dublin e passou seis anos na indústria, numa seguradora e numa empresa de *software*, antes do doutorado.
+- Já professor, ainda não sabia lidar com **dados de verdade**: 50 tabelas, cada uma num formato. Aprendeu no trabalho.
+- Já foi testemunha em julgamentos sobre remédios. Explicar um modelo a um **júri** é bem diferente de explicá-lo a uma turma. **Gráficos muito simples** ajudam.
+
+## Experimento mental: 80 milhões de pacientes
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 12 · *Thought Experiment*
+:::
+
+Um banco de dados guarda cada receita, diagnóstico, consulta e exame de **80 milhões** de pessoas. O que podemos fazer com ele?
+
+| Para ajudar | Para prejudicar |
+|---|---|
+| Prever quem corre risco de ser internado e **agir antes** | Cobrar **mais caro** de quem está doente |
+| Descobrir efeitos ruins de remédios | **Expulsar** doentes do plano de saúde |
+
+O modelo pode ser **o mesmo** nas duas colunas. A pergunta do livro é o que nós, como **sociedade**, queremos fazer com ele.
 
 ## Estudos observacionais que discordam
 
@@ -74,14 +548,180 @@ O exemplo do sorvete é meu, não do livro.
 O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
 :::
 
-- David Madigan mostrou à turma de Rachel que estudos observacionais da indústria farmacêutica muitas vezes chegam a **resultados muito diferentes**.
+- Madigan mostrou à turma de Rachel que estudos observacionais da indústria farmacêutica muitas vezes chegam a **resultados muito diferentes**.
 - Parte da explicação está nas escolhas de quem analisa. Por isso, para ele, são também decisões **éticas**.
 - O conselho de Madigan: não se afastar dos **dados reais**. Não basta ajustar modelos e métodos e aplicá-los a conjuntos de dados.
 
-::: {.legenda-figura}
-Estudo observacional: quem pesquisa só observa o que aconteceu, sem decidir quem recebe o tratamento.
+## Um remédio, duas manchetes
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 12 · *Medical Literature and Observational Studies* · *Is There a Better Way?*
 :::
 
-## Epidemiologia
+Os **bisfosfonatos** são remédios para os ossos, tomados por milhões de pessoas. Em 2010, com poucas semanas de diferença:
 
-*Em construção.*
+| Revista médica | Conclusão |
+|---|---|
+| *JAMA* (agosto) | **Não** estão associados a mais câncer de esôfago |
+| *BMJ* (setembro) | Uso prolongado: **cerca do dobro** do risco |
+
+- Os dois estudos usaram o **mesmo banco de dados** britânico.
+- O que mudou foram as **escolhas**: entre outras, quem comparar e por quanto tempo acompanhar.
+
+Você toma esse remédio e lê a segunda manchete. O que faz?
+
+::: {.legenda-figura}
+O livro inverte a ordem das publicações. Datas e resultados conferidos em [Medical News Today](https://www.medicalnewstoday.com/articles/199896.php?sr).
+:::
+
+## Separar em grupos resolve?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 12 · *Stratification Does Not Solve the Confounder Problem*
+:::
+
+Separar em grupos, ou **estratificar**, desfez o paradoxo de Simpson. Mas nem sempre ajuda. Quantos adoeceram?
+
+| | Com o remédio | Sem o remédio | Diferença |
+|---|:-:|:-:|:-:|
+| **Todos** | 30 de 100 (30%) | 20 de 100 (20%) | 10 pontos |
+| **Homens** | 15 de 50 (30%) | 5 de 20 (25%) | 5 pontos |
+| **Mulheres** | 15 de 50 (30%) | 15 de 80 (19%) | 11 pontos |
+
+- A manchete: “Efeito é **duas vezes maior** em mulheres!”
+- Agora olhe os homens sem o remédio: são só **20**. Se **um** a mais tivesse adoecido, a diferença deles seria **zero**.
+
+Grupo pequeno, conclusão frágil.
+
+::: {.legenda-figura}
+Dados das tabelas 12-1 a 12-3. A conta do “um a mais” é minha: 6 de 20 são 30%.
+:::
+
+## Que fatores levar em conta?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 12 · *What Do People Do About Confounding Things in Practice?*
+:::
+
+Certas **pílulas anticoncepcionais** dão mais trombose do que outras? Dois estudos:
+
+| | O que levou em conta | Conclusão |
+|---|---|---|
+| **Estudo 1** | O tempo de uso | O **dobro** do risco |
+| **Estudo 2** | Se a mulher já teve trombose | **Diferente** da do estudo 1 |
+
+- E se os médicos receitam a pílula mais nova justamente a quem **já tem** mais risco?
+- Há centenas de casos em que duas equipes fizeram escolhas muito diferentes sobre a mesma pergunta.
+- E sempre aparece um especialista que diz saber o jeito **certo** de escolher.
+
+## Mude o banco, mude a resposta
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 12 · *Is There a Better Way?*
+:::
+
+:::: {.columns}
+::: {.column width="52%"}
+![](imagens/fig-12-1-cinquenta-pares.png){.figura-livro style="max-height: 390px;" fig-alt="Gráfico com cerca de 50 linhas, uma por par de remédio e efeito. Em cada linha, vários pontos, um por banco de dados. Em muitas linhas há pontos verdes à esquerda e vermelhos à direita da linha central"}
+
+::: {.legenda-figura}
+Figura 12-1. À direita da linha central, o remédio **aumenta** o risco (vermelho); à esquerda, **diminui** (verde). Amarelo: inconclusivo
+:::
+:::
+::: {.column width="48%"}
+- Cada linha é um **remédio** e um **efeito**. Cada ponto, um dos **nove bancos** de dados.
+- Na primeira linha, o risco **triplica** num banco e fica **seis vezes** maior em outro.
+- Em **20 dos 50** casos, basta trocar o banco para o remédio passar de **vilão a protetor**.
+:::
+::::
+
+::: {.legenda-figura}
+O livro descreve o efeito da primeira linha como inchaço do coração. A sigla ANG indica angioedema, inchaço da pele e das mucosas.
+:::
+
+## Um teste para os próprios métodos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 12 · *Research Experiment (Observational Medical Outcomes Partnership)*
+:::
+
+Madigan e colegas fizeram uma pergunta incômoda: **os métodos da epidemiologia funcionam?**
+
+1. Juntaram **10** bancos, com dados de **200 milhões** de pessoas.
+2. Escolheram casos de **resposta conhecida**: 9 em que o remédio faz mal (a varfarina causa sangramento) e 44 em que não faz.
+3. Rodaram cerca de **5.000** análises diferentes e contaram os acertos.
+
+- É a ideia do filtro de *spam* da aula 23: testar com exemplos já **rotulados**.
+- Custou **25 milhões de dólares**.
+
+## E funcionam?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 12 · *Research Experiment (Observational Medical Outcomes Partnership)*
+:::
+
+De cada **10** remédios que fazem mal e **10** que não fazem:
+
+| | Efeitos ruins descobertos | Alarmes falsos |
+|---|:-:|:-:|
+| O melhor método **único**, para tudo | **5** de 10 | **3** de 10 |
+| Um método **sob medida** para um banco e um efeito | **8** de 10 | **1** de 10 |
+
+- Um método igual para tudo é pouco melhor do que **chutar**.
+- Escolhido para cada caso, o resultado melhora muito.
+- Segundo o livro, os epidemiologistas em geral **não acreditaram** no estudo. Por que será?
+
+::: {.legenda-figura}
+O livro traz porcentagens (50% e 30%; 80% e 10%); a segunda linha é do caso de lesão renal aguda. O projeto se chamava OMOP. Quando acabou, a rede internacional [OHDSI](https://en.wikipedia.org/wiki/Observational_Health_Data_Sciences_and_Informatics) continuou o trabalho.
+:::
+
+## Então não serve para nada?
+
+Serve, e muito. Sem sortear ninguém, sabemos que **o cigarro causa câncer de pulmão**:
+
+- estudos **diferentes**, em países diferentes, com a **mesma** resposta;
+- **quanto mais** cigarros, maior o risco;
+- quem **para** de fumar passa a ter risco menor;
+- há uma **explicação** biológica.
+
+Um estudo observacional sozinho é uma **pista**. Muitos, apontando para o mesmo lado, podem convencer.
+
+::: {.legenda-figura}
+Este slide é meu, não do livro.
+:::
+
+# Três conselhos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Three Pieces of Advice*
+:::
+
+## Antes, durante e depois da análise
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 11 · *Three Pieces of Advice*
+:::
+
+**Ori Stitelman**, cientista de dados e doutor em bioestatística, preparava histórias com dados para especialistas contarem em **julgamentos**. Os conselhos dele:
+
+| Quando | Conselho |
+|---|------|
+| **Antes** | Dê um passo atrás e **escreva** o que você quer saber. No fim, volte e veja se respondeu |
+| **Durante** | Entenda **como os dados nasceram**. Isso exige conhecer o assunto |
+| **Depois** | O programa rodou, mas o resultado **faz sentido**? Conte a história e procure formas de conferi-la |
+
+Parece óbvio. Ele diz que é surpreendente a frequência com que as pessoas esquecem.
+
+## Para conversar em sala
+
+- “Alunos que sentam na frente tiram notas melhores.” Sentar na frente **causa** a nota? Que fatores de confusão você vê?
+- Como seria um experimento para descobrir? Ele seria ético?
+- Traga uma manchete com “estudo mostra que…”. Era experimento ou estudo observacional?
+
+## Resumo
+
+- Duas coisas que andam juntas podem ter uma **terceira** por trás: o fator de confusão.
+- O **sorteio** equilibra até os fatores em que ninguém pensou. Na internet, ele se chama **teste A/B**.
+- Quando não dá para sortear, sobra observar. O **paradoxo de Simpson** mostra como o total pode enganar.
+- Em saúde, bons pesquisadores chegam a respostas opostas com os mesmos dados. As **escolhas** precisam aparecer.
+- Antes de dizer “causa”, pergunte: **comparado com quem?**
