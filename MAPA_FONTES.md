@@ -61,7 +61,8 @@ Este documento cruza cada tópico da ementa com os capítulos da bibliografia b�
 
 | Livro | Onde | Observação |
 |---|---|---|
-| O'Neil & Schutt ⚠️ | Caps. 4 a 13 (spam, finanças, recomendação, fraude, redes sociais, jornalismo de dados, causalidade, epidemiologia, competições de dados) | A melhor fonte para este tópico. Cada aula pode trabalhar um contexto. |
+| O'Neil & Schutt ✅ | Cap. 4 *Spam Filters, Naive Bayes, and Wrangling* | Base dos slides da aula 23 (filtros de spam, dados de texto, limpeza e Naive Bayes por contagens, sem fórmulas), com as figuras 4-1 a 4-3. Trecho na aula 27 (APIs e raspagem da web), sem repetição. |
+| O'Neil & Schutt ⚠️ | Caps. 5 a 13 (spam, finanças, recomendação, fraude, redes sociais, jornalismo de dados, causalidade, epidemiologia, competições de dados) | A melhor fonte para este tópico. Cada aula pode trabalhar um contexto. |
 | Grus ✅ | Cap. 3 *Visualizing Data* | Base da primeira parte dos slides da aula 26 (gráficos de barras, de linhas e de dispersão, eixos que enganam), na ordem do livro, com as figuras 3-1 a 3-9 e o código do livro. |
 | Grus ⚠️ | Caps. 21 *Processamento de linguagem natural*, 22 *Análise de redes*, 23 *Sistemas de recomendação* | Usar só as introduções, como exemplos de aplicação. |
 | Zumel & Mount ⚠️ | Exemplos ao longo dos caps. 1 a 3 (crédito, seguro, evasão de clientes) | Exemplos de negócio. |

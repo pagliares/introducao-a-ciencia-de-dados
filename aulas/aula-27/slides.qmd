@@ -25,8 +25,21 @@ Aula 27
 
 ## Roteiro da aula
 
+:::: {.columns}
+::: {.column width="74%"}
 - Redes de relacionamento como dados
 - O jornalismo que investiga com dados
+  - Como conseguir os dados: APIs e raspagem da *web*\
+    [cap. 4, *Scraping the Web: APIs and Other Tools*]{.secao-inline}
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 4
+:::
+:::
+::::
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
@@ -37,3 +50,72 @@ Aula 27
 ## O jornalismo que investiga com dados
 
 *Em construção.*
+
+## Nem sempre alguém entrega os dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Scraping the Web: APIs and Other Tools*
+:::
+
+- Nos exercícios, os dados chegam prontos. No trabalho, muitas vezes é você quem precisa **descobrir como consegui-los** para responder a uma pergunta ou resolver um problema.
+- Vale para o cientista de dados e para o jornalista que investiga.
+- Dois caminhos comuns na *web*:
+  1. a **API**, quando o *site* oferece os dados;
+  2. a **raspagem** (*web scraping*), quando os dados só estão na página.
+
+## API: a porta de serviço do *site*
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Scraping the Web: APIs and Other Tools*
+:::
+
+- Uma **API** é algo que o *site* oferece para que programas baixem os dados dele com facilidade, num formato padronizado.
+- Em geral, você se cadastra e recebe uma **chave**, parecida com uma senha. O exemplo do livro é o jornal *The New York Times*.
+- O “padrão” muda de *site* para *site*. Um formato frequente é o **JSON**.
+- Leia os **termos de uso** antes. Algumas APIs limitam **quais** dados você vê e **quantas vezes** pode pedir sem pagar.
+
+::: {.legenda-figura}
+As APIs servem para muito mais do que isso, mas para nós, por enquanto, este é o uso principal.
+:::
+
+## Uma API brasileira: o IBGE {.codigo-compacto}
+
+A API de localidades do IBGE é pública e não pede chave. O endereço abaixo pergunta pelo município de código 3170701:
+
+```
+https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3170701
+```
+
+Um trecho da resposta, em JSON:
+
+```
+{"id": 3170701,
+ "nome": "Varginha",
+ "microrregiao": {"id": 31050,
+                  "nome": "Varginha", …}, …}
+```
+
+Com que estrutura do Python isso se parece?
+
+## Sem API: raspar a página
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 4 · *Scraping the Web: APIs and Other Tools*
+:::
+
+- Toda página da *web* é um texto em **HTML**. A opção “Inspecionar” do navegador mostra esse texto e serve de **mapa**: você acha onde está o dado que quer.
+- Depois, um programa baixa a página e recolhe só aquele pedaço. Em Python, uma ferramenta citada no livro é a **Beautiful Soup** (“robusta, mas meio lenta”).
+- Se o *site* muda o visual, o mapa muda e o programa quebra.
+
+::: {.legenda-figura}
+O livro usa o Firebug, uma extensão do Firefox que foi descontinuada em 2017. Hoje a função vem no próprio navegador. A observação sobre a mudança de visual é minha.
+:::
+
+## Posso baixar. Devo?
+
+- **O *site* permite?** O livro manda conferir os termos de uso antes de usar uma API. Na raspagem, o cuidado é o mesmo.
+- **Há pessoas nesses dados?** No Brasil, a Lei Geral de Proteção de Dados (LGPD) vale também para dados pessoais públicos: é preciso considerar por que eles foram publicados.
+- **Estou sobrecarregando o *site*?** Peça pouco e devagar.
+- **Já existe pronto?** Procure antes nos portais de dados abertos.
+
+Um jornalista quer raspar perfis de uma rede social para uma reportagem. O que ele deve perguntar antes?

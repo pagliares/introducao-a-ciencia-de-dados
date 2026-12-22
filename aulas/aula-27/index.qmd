@@ -5,7 +5,7 @@ subtitle: "Qui 03/06/2027 · 19h · Unidade V · Contextos de aplicação de Ci�
 
 ## Conteúdo
 
-Redes de relacionamento como dados; o jornalismo que investiga com dados.
+Redes de relacionamento como dados; o jornalismo que investiga com dados; como conseguir dados na web: APIs e raspagem.
 
 ## Materiais
 
