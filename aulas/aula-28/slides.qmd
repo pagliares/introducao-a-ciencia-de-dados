@@ -28,6 +28,8 @@ Aula 28
 :::: {.columns}
 ::: {.column width="74%"}
 - Correlação não é causa
+  - Na dúvida, é só correlação\
+    [cap. 16, *Being Question Askers*]{.secao-inline}
 - Experimentos e estudos observacionais
   - Estudos observacionais que discordam\
     [cap. 15, *Your Mileage May Vary*]{.secao-inline}
@@ -37,7 +39,7 @@ Aula 28
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 15
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 15 e 16
 :::
 :::
 ::::
@@ -47,6 +49,20 @@ O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 15
 ## Correlação não é causa
 
 *Em construção.*
+
+## Na dúvida, é só correlação
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Question Askers*
+:::
+
+- As autoras fecham a lista de perguntas de um bom cientista de dados com um cuidado clássico da estatística: **não confundir correlação com causa**.
+- A regra prática delas: se for para errar, erre supondo que você está vendo **apenas uma correlação**.
+- Um exemplo: nos meses em que se vende mais sorvete, há mais afogamentos. O sorvete causa afogamentos? O que mais muda nesses meses?
+
+::: {.legenda-figura}
+O exemplo do sorvete é meu, não do livro.
+:::
 
 ## Experimentos e estudos observacionais
 

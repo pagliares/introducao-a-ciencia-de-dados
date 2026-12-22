@@ -25,15 +25,111 @@ Aula 36
 
 ## Roteiro da aula
 
+:::: {.columns}
+::: {.column width="74%"}
 - Revisão do semestre
+  - O que é ciência de dados (de novo)?\
+    [cap. 16, *What Just Happened?* · *What Is Data Science (Again)?*]{.secao-inline}
+  - Experimento mental: um livro da área\
+    [cap. 16, *Thought Experiment: Teaching Data Science*]{.secao-inline}
 - Perfil de competências refeito e comparado ao da aula 6
 - Próximos passos no curso
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+
+::: {.credito-capa}
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 16
+:::
+:::
+::::
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
 ## Revisão do semestre
 
 *Em construção.*
+
+## O que acabou de acontecer?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *What Just Happened?*
+:::
+
+- As autoras terminam o livro conferindo se cumpriram os dois objetivos:
+  - mostrar **como é ser** cientista de dados;
+  - ensinar a **fazer parte** do que um cientista de dados faz.
+- Elas se orgulham da variedade de temas, mesmo sem ter ido tão fundo quanto gostariam.
+
+E nós? Destes dois objetivos, em qual você avançou mais neste semestre?
+
+## O que é ciência de dados (de novo)?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *What Is Data Science (Again)?*
+:::
+
+- A pergunta da nossa aula 2 é também o tema central do livro, e volta no último capítulo.
+- Uma resposta simples: ciência de dados é **o que os cientistas de dados fazem**.
+- Antes do curso, Rachel fez uma lista de tudo o que eles fazem. Não queria mostrá-la a ninguém, porque era enorme e desorganizada.
+- Dessa lista nasceram os perfis de competências da aula 6. E, no fim, as pessoas gostaram de vê-la.
+
+## A lista de Rachel
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *What Is Data Science (Again)?*
+:::
+
+| Parte do trabalho | Itens da lista |
+|-----|------------|
+| **Perguntar e investigar** | Fazer boas perguntas; trabalho de detetive; conversar com especialistas do domínio |
+| **Obter e preparar dados** | Conseguir os dados por conta própria; processar e limpar em grande escala; conferir se os números fazem sentido |
+| **Analisar e modelar** | Análise exploratória e visualização; algoritmos e modelos estatísticos; experimentos, correlação e causa |
+| **Entregar** | Produtos de dados; relatórios e apresentações; contar e interpretar histórias |
+
+::: {.legenda-figura}
+Seleção da lista original, que tem cerca de 30 itens. A divisão em quatro partes é minha.
+:::
+
+## Para conversar em sala
+
+- Quais itens da lista você **já fez** neste semestre, mesmo que em versão pequena?
+- Quais você ainda nem sabe direito o que são?
+- Qual você mais quer aprender?
+
+## Além das empresas de tecnologia
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *What Is Data Science (Again)?*
+:::
+
+- O livro começou definindo ciência de dados como um conjunto de **boas práticas** das empresas de tecnologia.
+- No fim, amplia a definição para outros domínios: neurociência, saúde, direito, ciências sociais, humanidades digitais, genômica, políticas públicas.
+- O que define a área não é **onde** ela acontece, na indústria ou na academia. É um **espaço de problemas** que podem ser resolvidos com dados e um **espaço de soluções** em algoritmos, código e dados.
+
+## Ciência ou *hype*?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *What Is Data Science (Again)?*
+:::
+
+- Para as autoras, a área às vezes merece mesmo o nome de **ciência**.
+- Outras vezes, não passa de puro ***hype***, o exagero de que falamos na aula 3. Precisamos nos proteger dele e **não contribuir para aumentá-lo**.
+
+Volte à definição de ciência de dados que você tinha na aula 2. O que você mudaria nela hoje?
+
+## Experimento mental: um livro da área
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Thought Experiment: Teaching Data Science*
+:::
+
+> Como você projetaria um livro de ciência de dados? E como mediria se ele **fez diferença**?
+
+- Seria preciso comparar quem leu com pessoas **parecidas que não leram**, ou sortear quem pode ler (causalidade, aula 28).
+- Na indústria, dizem que ciência de dados só se aprende no trabalho. As autoras duvidam.
+
+Como você mediria se **esta disciplina** fez diferença para você?
 
 ## Perfil de competências refeito e comparado ao da aula 6
 

@@ -51,7 +51,7 @@ Este documento cruza cada tópico da ementa com os capítulos da bibliografia b�
 |---|---|---|
 | O'Neil & Schutt ⚠️ | Cap. 1 (perfil de competências, "data science profile") | O perfil de competências funciona bem como atividade em sala: cada aluno monta o seu. |
 | O'Neil & Schutt ✅ | Cap. 15 *The Students Speak* | Base dos slides da aula 16 (relatos dos estudantes), com as figuras 15-1 a 15-4. Trechos curtos nas aulas 20 (para que usar os dados), 28 (estudos observacionais) e 29 (Kaggle e vazamento de dados), sem repetição. |
-| O'Neil & Schutt ⚠️ | Cap. 16 *Next-Generation Data Scientists, Hubris, and Ethics* | Formação, postura e ética. Leitura central. |
+| O'Neil & Schutt ✅ | Cap. 16 *Next-Generation Data Scientists, Hubris, and Ethics* | Base dos slides da aula 20 (formação, postura e ética). Trechos curtos nas aulas 28 (correlação e causa), 32 (conselhos de carreira) e 36 (o que é ciência de dados, de novo), sem repetição. |
 | Grus ⚠️ | Cap. 26 *Ética de dados* e Cap. 27 *Vá em frente e pratique ciência de dados* | O cap. 27 sugere caminhos de estudo depois do livro. |
 | VanderPlas ⚠️ | Prefácio (para quem é o livro, por que Python) | Apoia a discussão sobre por que aprender Python no curso. |
 | Perkovic ⚠️ | Cap. 1 | Apoia a discussão sobre pensamento computacional como base da formação. |

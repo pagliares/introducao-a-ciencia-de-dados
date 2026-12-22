@@ -27,25 +27,57 @@ Aula 20
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Arrogância, responsabilidade e ética
-  - Subir nos ombros de quem?\
-    [cap. 15, *Your Mileage May Vary*]{.secao-inline}
-- O que se espera de quem trabalha com dados
+- A próxima geração de cientistas de dados\
+  [cap. 16, *What Are Next-Gen Data Scientists?*]{.secao-inline}
+  - Subir nos ombros de quem? [cap. 15, *Your Mileage May Vary*]{.secao-inline}
+  - Resolver problemas [*Being Problem Solvers*]{.secao-inline}
+  - Cultivar bons hábitos [*Cultivating Soft Skills*]{.secao-inline}
+  - Fazer perguntas [*Being Question Askers*]{.secao-inline}
+- Agir com ética\
+  [cap. 16, *Being an Ethical Data Scientist*]{.secao-inline}
+- Dados e arrogância\
+  [cap. 16, *Data & Hubris*]{.secao-inline}
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 15
+O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 15 e 16
 :::
 :::
 ::::
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+# A próxima geração de cientistas de dados
 
-## Arrogância, responsabilidade e ética
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *What Are Next-Gen Data Scientists?*
+:::
 
-*Em construção.*
+## {.center}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *What Are Next-Gen Data Scientists?*
+:::
+
+> As melhores mentes da minha geração estão pensando em como fazer as pessoas clicarem em anúncios… Isso é péssimo.
+>
+> — Jeff Hammerbacher
+
+::: {.legenda-figura}
+Hammerbacher é um dos dois nomes por trás do cargo “cientista de dados”, que vimos na aula 5.
+:::
+
+## Mais do que um bom salário
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *What Are Next-Gen Data Scientists?*
+:::
+
+Dominar a técnica e conseguir um emprego confortável numa cidade agradável é bom. As autoras pedem mais de quem está se formando:
+
+- **resolver problemas** e **fazer perguntas**;
+- pensar a fundo sobre o projeto e o processo adequados;
+- usar os dados com **responsabilidade** e deixar o mundo melhor, não pior.
 
 ## Subir nos ombros de quem?
 
@@ -63,6 +95,348 @@ O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
 - Há algum trabalho com dados que você recusaria? Por quê?
 - Vender sapatos é, por si só, um mau uso? O que faria a sua resposta mudar?
 
+# Resolver problemas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Problem Solvers*
+:::
+
+## A base técnica
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Problem Solvers*
+:::
+
+- A próxima geração precisa de várias habilidades técnicas: programação, estatística, aprendizado de máquina, visualização, comunicação e matemática.
+- Escrever código com solidez inclui bons **hábitos de trabalho**:
+  - programar em dupla;
+  - pedir que outra pessoa revise o seu código;
+  - depurar, isto é, achar e corrigir erros;
+  - controlar versões, para saber o que mudou e quando.
+
+## A arte da ciência de dados
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Problem Solvers*
+:::
+
+- Antes do modelo vêm muitas escolhas: que variáveis usar, como transformá-las, como avaliar o resultado.
+- Um exemplo de variável criada por quem analisa: “esta pessoa fez a ação **cinco vezes**”, sim ou não.
+- Contar e agrupar parece trivial, e por isso costuma ser deixado de lado. Mas é uma parte **crítica** do trabalho.
+- Brian Dalessandro, um dos convidados do curso, chama isso de “a arte da ciência de dados”.
+
+Vocês já fizeram isso na aula 18: agruparam os salários em **faixas de experiência**.
+
+## Rodar o código não é a parte difícil
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Problem Solvers*
+:::
+
+- Muita gente pula direto dos dados para um algoritmo sofisticado. Entre um e outro há um espaço enorme de coisas importantes.
+- É fácil rodar um código que prevê ou classifica e declarar vitória quando ele termina.
+- **O difícil é fazer bem feito:** garantir que os resultados estejam corretos e possam ser interpretados.
+
+## O que faria a próxima geração? (1)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Problem Solvers*
+:::
+
+- **Não tenta impressionar** com algoritmos e modelos complicados que não funcionam.
+- Gasta muito mais tempo **arrumando os dados** do que se costuma admitir: talvez até 90% do tempo.
+- **Não transforma em religião** ferramentas, métodos ou departamentos. É versátil e interdisciplinar.
+
+# Cultivar bons hábitos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Cultivating Soft Skills*
+:::
+
+## Todo mundo começa mal
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Cultivating Soft Skills*
+:::
+
+- Muita gente sabe programar o k-vizinhos mais próximos (aula 10), e muita gente faz isso mal. Aliás, quase todo mundo começa fazendo mal.
+- O que importa não é onde você começa, e sim **para onde vai a partir daí**.
+- Por isso valem os bons hábitos e a disposição para continuar aprendendo.
+
+## Hábitos da mente
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Cultivating Soft Skills*
+:::
+
+Hábitos que ajudam a resolver problemas:
+
+- **persistir**;
+- **pensar sobre o próprio pensamento**;
+- pensar com **flexibilidade**;
+- buscar a **precisão**;
+- **ouvir com empatia**.
+
+::: {.legenda-figura}
+As autoras tiraram a lista de *Learning and Leading with Habits of Mind*, organizado por Arthur L. Costa e Bena Kallick (ASCD).
+:::
+
+## E quando você não sabe a resposta?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Cultivating Soft Skills*
+:::
+
+- O ensino tradicional se concentra nas **respostas**.
+- As autoras propõem olhar mais para outra coisa: como os estudantes agem **quando não sabem a resposta**.
+- São essas qualidades que nos ajudam a encontrá-la.
+
+## Por que é difícil dizer “não sei”?
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Cultivating Soft Skills*
+:::
+
+- Parte da explicação, segundo o livro, é um viés inconsciente, o **efeito Dunning-Kruger**: quem é ruim em algo não percebe e confia demais em si; quem é muito bom subestima o próprio domínio.
+- O antídoto são **choques de realidade**: conferir se você consegue **programar aquilo de que fala** e conversar sobre os métodos com outras pessoas da área.
+
+::: {.legenda-figura}
+Nota minha: estudos posteriores ao livro discutem quanto desse efeito é psicológico e quanto vem da forma de medir. O conselho vale nos dois casos.
+:::
+
+## Experimento mental: ensinar hábitos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Thought Experiment Revisited: Teaching Data Science*
+:::
+
+> Como você projetaria uma disciplina de ciência de dados em torno de **hábitos da mente**, e não de habilidades técnicas?
+
+- Como você mediria esses hábitos?
+- Como daria nota?
+- O que os alunos poderiam escrever no currículo?
+
+# Fazer perguntas
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Question Askers*
+:::
+
+## O modelo não é seu filho
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Question Askers*
+:::
+
+- Depois de meses de trabalho num modelo, é humano tratá-lo como um filho: querer que ele seja incrível, minimizar as más notícias e culpar os outros por elas.
+- Para merecer o nome “cientista”, é preciso o contrário: **testar hipóteses** e receber bem os desafios e as teorias alternativas.
+- Procure os furos nas **suas próprias** ideias, em vez de defender o modelo com retórica ou política.
+- Alguém acha que faz melhor? Deixe tentar, e combinem **antes** como o resultado será avaliado.
+
+## Perguntas para fazer a si mesmo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Question Askers*
+:::
+
+- Precisa ser assim?
+- Como posso medir isto?
+- Qual é o algoritmo adequado, e por quê?
+- Como vou avaliar o resultado?
+- Eu tenho mesmo as habilidades para isto? Se não, como aprendo? Com quem posso trabalhar? A quem posso perguntar?
+- E talvez a mais importante: **que impacto isto terá no mundo real?**
+
+## Perguntas para fazer aos outros
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Question Askers*
+:::
+
+- De onde vieram estes dados? Como serão usados?
+- Por que estes são os dados certos? Que dados estamos **ignorando**?
+- Quem vai fazer o quê? Como vamos trabalhar juntos?
+
+Parta do princípio de que você é inteligente, e não suponha que a outra pessoa sabe mais ou menos que você. O objetivo não é provar nada: é descobrir a verdade. **Tenha a curiosidade de uma criança**, sem medo de parecer bobo.
+
+## O que faria a próxima geração? (2)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being Question Askers*
+:::
+
+- Continua **cética** quanto aos próprios modelos: como podem falhar, como são usados e como podem ser mal usados.
+- Entende as **consequências** dos modelos que constrói.
+- Pensa nos ciclos de retroalimentação e em como as pessoas podem tentar **burlar** o modelo.
+
+# Agir com ética
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+:::
+
+## Não somos só nerds no canto da sala
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+:::
+
+- Quem trabalha com dados enfrenta questões éticas cada vez mais importantes.
+- Além das ferramentas, trazemos a nossa **humanidade** para interpretar os dados e tomar decisões éticas a partir deles.
+- Recomendações, *rankings* e sugestões de amigos são feitos com o comportamento dos usuários e, ao mesmo tempo, influenciam esse comportamento. O livro prevê o mesmo na educação, nas finanças, no varejo e na saúde.
+- Esses ciclos podem dar errado. O exemplo de alerta das autoras é a **crise financeira** de 2008.
+
+## Prever o futuro ou causá-lo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+:::
+
+- Na aula 9 vimos que os modelos também **causam** o futuro.
+- Aqui as autoras tiram a consequência ética: isso é o que podemos **esperar**, no melhor dos casos, e o que devemos **temer**, no pior.
+- Um modelo que nega crédito a um bairro ajuda a mantê-lo pobre. No ano seguinte, os dados parecem confirmar que o modelo tinha razão.
+
+::: {.legenda-figura}
+O exemplo do bairro é meu, não do livro.
+:::
+
+## Um juramento para quem faz modelos
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+:::
+
+O juramento de Hipócrates, dos médicos, adaptado aos modelos financeiros por Emanuel Derman:
+
+- Vou lembrar que **não fiz o mundo**, e que ele não satisfaz as minhas equações.
+- Usarei modelos com ousadia, mas sem me impressionar demais com a matemática.
+- Não trocarei a realidade pela elegância sem explicar por quê.
+
+::: {.legenda-figura}
+O juramento faz parte do *Financial Modelers' Manifesto* (2009), de Emanuel Derman e Paul Wilmott.
+:::
+
+## Um juramento para quem faz modelos (cont.)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+:::
+
+- Não darei a quem usa o meu modelo um **falso conforto** sobre a precisão dele. Deixarei claros os seus pressupostos e omissões.
+- Entendo que o meu trabalho pode ter **efeitos enormes** na sociedade e na economia, muitos além da minha compreensão.
+
+Qual destas promessas é a mais difícil de cumprir?
+
+## Um bom começo, mas não basta
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+:::
+
+- O juramento não leva em conta a **política** dentro das empresas.
+- Mesmo que você seja cético e honesto sobre o seu modelo, ele pode ser **mal usado apesar dos seus avisos**.
+
+**Há formas de fazer o bem.** As autoras sugerem ser voluntário em projetos longos (mais do que um fim de semana de *hackathon*) na DataKind, que leva ciência de dados a causas sociais.
+
+**E de ser transparente:** abrir a pesquisa, para que outras pessoas possam repeti-la.
+
+## O que faria a próxima geração? (3)
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+:::
+
+- **Não deixa o dinheiro cegá-la** a ponto de seus modelos servirem a fins antiéticos.
+- Procura oportunidades de resolver problemas de **valor social**.
+- Tenta considerar as **consequências** dos seus modelos.
+
+## Para conversar em sala
+
+- Você avisou que o modelo não serve para certo uso, e a chefia vai usá-lo assim mesmo. O que você faz?
+- Que cláusula você **acrescentaria** ao juramento?
+- Que dilema ético com dados você já viu no seu dia a dia?
+
+# Dados e arrogância
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Data & Hubris*
+:::
+
+## Quem escreve agora é um historiador
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Data & Hubris*
+:::
+
+- Matthew Jones, professor de História em Columbia e especialista em história da ciência, assistiu ao curso e escreveu esta parte.
+- O tema dele é a ***hubris***: a arrogância de quem confia demais em si.
+- O ponto de partida é a eleição presidencial de 2012 nos Estados Unidos: as previsões com dados acertaram, muitos comentaristas políticos erraram, e parecia que os dados tinham **aposentado os especialistas**.
+
+## Uma história boa demais
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Data & Hubris*
+:::
+
+- A divisão entre conhecimento “velho” e “novo” é atraente, mas engana. Bons cientistas de dados sabem do perigo de **jogar fora o conhecimento do domínio** e quem o tem.
+- Outra história do gênero: um algoritmo teria descoberto que homens que compram **fraldas** costumam levar **cerveja**.
+- Jones avisa que essa história famosa é, em parte, lenda.
+- Histórias de origem assim servem para dar **legitimidade** a um grupo de especialistas sobre outro.
+
+## Uma arrogância antiga
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Data & Hubris*
+:::
+
+Séculos antes do Big Data, a probabilidade e a estatística já desafiavam os especialistas. O matemático Augustin-Louis Cauchy (1789–1857) pedia limites:
+
+> Cultivemos com ardor as ciências matemáticas, sem querer estendê-las além do seu domínio; e não imaginemos que se possa atacar a história com fórmulas, nem dar sanção à moral por meio de teorias de álgebra ou de cálculo integral.
+
+## O antídoto: contar com o erro
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Data & Hubris*
+:::
+
+- A equipe de dados da campanha de Barack Obama atribuiu boa parte do sucesso a **levar a sério o perigo da arrogância**.
+- Ela montou o sistema para se proteger do excesso de confiança, da escolha dos algoritmos às cópias de reserva dos servidores e da rede.
+- Harper Reed, da equipe, contou que apostava muito que tudo funcionaria. Havia tempo, recursos e a melhor equipe com quem ele já tinha trabalhado. E, **ainda assim, podia ter dado errado**.
+
+## O que não cabe no algoritmo
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Data & Hubris*
+:::
+
+- A ciência de dados se apoia em algoritmos, mas **não se reduz a eles**.
+- Usá-los bem depende de **conhecimento tácito**: um saber prático, difícil ou impossível de transformar em regras.
+- O sobreajuste (aula 8) é o melhor exemplo: evitá-lo exige usar o algoritmo com reflexão.
+
+> Algoritmos são ferramentas que nos capacitam e exigem que reflitamos **mais**, não menos.
+
+## Aprender a improvisar
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Data & Hubris*
+:::
+
+- Como formar quem sabe improvisar com algoritmos? Valorizando o trabalho de **lidar com dados bagunçados**, incompletos e, muitas vezes, inconclusivos.
+- Para Jones, o melhor modelo não é um treinamento profissional estreito, e sim as **artes liberais** no sentido original: a formação de pessoas livres para refletir sobre as suas ferramentas e para **usá-las ou não**.
+
+## {.center}
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 16 · *Data & Hubris*
+:::
+
+> Nenhum cientista de dados precisa confundir a possibilidade de usar uma tecnologia com a necessidade de usá-la.
+>
+> — Matthew Jones
+
 ## O que se espera de quem trabalha com dados
 
-*Em construção.*
+- **Resolver problemas**, e não exibir algoritmos.
+- **Cultivar bons hábitos**, entre eles dizer “não sei”.
+- **Fazer perguntas**, a começar pelas incômodas sobre o próprio trabalho.
+- **Responder pelas consequências** do que constrói.
+- **Desconfiar da própria certeza**: o modelo não é o mundo.
