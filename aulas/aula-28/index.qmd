@@ -5,7 +5,7 @@ subtitle: "Seg 07/06/2027 · 21h · Unidade V · Contextos de aplicação de Ci�
 
 ## Conteúdo
 
-Correlação não é causa; experimentos e estudos observacionais; epidemiologia.
+Correlação não é causa; experimentos, testes A/B e estudos observacionais; paradoxo de Simpson; epidemiologia.
 
 ## Materiais
 

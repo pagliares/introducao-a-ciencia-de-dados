@@ -26,9 +26,30 @@ Aula 31
 ## Roteiro da aula
 
 - Cargos (analista, cientista, engenheiro de dados), níveis, salários, modelos de trabalho e uso de IA
+- Como uma cientista de dados-chefe divide o tempo\
+  [O'Neil e Schutt cap. 13, *The Life of a Chief Data Scientist*]{.secao-inline}
 
 <!-- Slides em construção: desenvolva o conteúdo abaixo. -->
 
 ## Cargos (analista, cientista, engenheiro de dados), níveis, salários, modelos de trabalho e uso de IA
 
 *Em construção.*
+
+## O tempo de uma cientista-chefe
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 13 · *The Life of a Chief Data Scientist*
+:::
+
+Claudia Perlich, da aula 29, era cientista-chefe de uma empresa. O tempo dela:
+
+| Papel | Tempo | O que faz |
+|---|:-:|------|
+| **Colaboradora** | 40% | Trabalha diretamente com os dados |
+| **Embaixadora** | 40% | Escreve e dá palestras |
+| **Líder** | 20% | Conduz a equipe de dados |
+
+- Mesmo no topo, ela **continua mexendo nos dados**. É a parte de que mais gosta.
+- E passa o mesmo tempo **se comunicando**.
+
+Olhe a sua ficha da aula 6: para qual dos três papéis o seu perfil aponta hoje?
