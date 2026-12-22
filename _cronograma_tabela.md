@@ -36,4 +36,4 @@
 | 33 | Qui 24/06 · 19h | [Seminários I](aulas/aula-33/index.qmd) | VI. Interação com o mercado de trabalho e fechamento | Apresentação dos grupos: um contexto de aplicação e o mercado para ele no Brasil | Seminário (primeira metade dos grupos) |
 | 34 | Seg 28/06 · 21h | [Seminários II](aulas/aula-34/index.qmd) | VI. Interação com o mercado de trabalho e fechamento | Apresentação dos grupos e discussão | Seminário (segunda metade dos grupos) |
 | 35 | Qui 01/07 · 19h | [Prova 2](aulas/aula-35/index.qmd) | Avaliação | Conteúdo das aulas 23 a 32 | Prova 2 |
-| 36 | Qui 08/07 · 19h | [Retrospectiva](aulas/aula-36/index.qmd) | VI. Interação com o mercado de trabalho e fechamento | Revisão do semestre; perfil de competências refeito e comparado ao da aula 8; próximos passos no curso | — |
+| 36 | Qui 08/07 · 19h | [Retrospectiva](aulas/aula-36/index.qmd) | VI. Interação com o mercado de trabalho e fechamento | Revisão do semestre; perfil de competências refeito e comparado ao da aula 6; próximos passos no curso | — |
