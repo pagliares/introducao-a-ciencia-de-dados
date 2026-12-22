@@ -13,6 +13,10 @@ project:
 
 lang: pt-BR
 
+# Texto justificado nos slides (ver recursos/slides-alinhamento.html)
+filters:
+  - recursos/slides-alinhamento.lua
+
 website:
   title: "Introdução à Ciência de Dados"
   description: "Disciplina Introdução à Ciência de Dados · Bacharelado em Ciência de Dados · Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG, campus Varginha · 2027/01"
