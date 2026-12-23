@@ -1,0 +1,12 @@
+---
+title: "5. Pensamento estatístico na era do Big Data"
+subtitle: "Unidade III · Noções de atuação do profissional"
+---
+
+[Em breve]{.selo .selo-breve} Este capítulo acompanha a aula [7](../aulas/aula-07/index.qmd).
+
+## O que vem neste capítulo
+
+- Inferência estatística
+- População e amostra
+- Vieses: quando muitos dados ainda enganam

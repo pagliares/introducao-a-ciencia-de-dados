@@ -1,0 +1,13 @@
+---
+title: "22. Causalidade e saúde"
+subtitle: "Unidade V · Contextos de aplicação de Ciência de Dados"
+---
+
+[Em breve]{.selo .selo-breve} Este capítulo acompanha a aula [28](../aulas/aula-28/index.qmd).
+
+## O que vem neste capítulo
+
+- Correlação não é causa
+- Experimentos, testes A/B e estudos observacionais
+- O paradoxo de Simpson
+- Epidemiologia

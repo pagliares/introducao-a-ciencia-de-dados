@@ -10,6 +10,7 @@ Demanda por profissionais de TIC no Brasil; profissões em alta; ler uma vaga re
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-32-slides.pdf"}
+- Livro: [capítulo 25, O mercado de dados no Brasil](../../livro/25-o-mercado-de-dados-no-brasil.qmd)
 
 ## Entregas
 

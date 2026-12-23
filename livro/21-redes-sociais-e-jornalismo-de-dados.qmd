@@ -1,0 +1,12 @@
+---
+title: "21. Redes sociais e jornalismo de dados"
+subtitle: "Unidade V · Contextos de aplicação de Ciência de Dados"
+---
+
+[Em breve]{.selo .selo-breve} Este capítulo acompanha a aula [27](../aulas/aula-27/index.qmd).
+
+## O que vem neste capítulo
+
+- Redes de relacionamento como dados
+- O jornalismo que investiga com dados
+- Como conseguir dados na web: APIs e raspagem

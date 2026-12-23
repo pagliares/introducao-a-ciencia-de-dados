@@ -2,6 +2,8 @@
 title: "Referências"
 ---
 
+Os títulos abaixo são a bibliografia da ementa. Para acompanhar os mesmos temas em português, use também o [livro da disciplina](livro/index.qmd), que escrevo e publico neste site, capítulo a capítulo.
+
 ## Básicas
 
 ::: {.livro}

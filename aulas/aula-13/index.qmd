@@ -11,6 +11,7 @@ Criar, acessar e fatiar listas; tuplas.
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-13-slides.pdf"}
 - [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-13/notebook.ipynb)
+- Livro: [capítulo 11, Listas, tuplas e dicionários](../../livro/11-listas-tuplas-e-dicionarios.qmd)
 
 ## Entregas
 

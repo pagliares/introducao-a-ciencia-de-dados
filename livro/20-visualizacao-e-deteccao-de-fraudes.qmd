@@ -1,0 +1,13 @@
+---
+title: "20. Visualização e detecção de fraudes"
+subtitle: "Unidade V · Contextos de aplicação de Ciência de Dados"
+---
+
+[Em breve]{.selo .selo-breve} Este capítulo acompanha a aula [26](../aulas/aula-26/index.qmd).
+
+## O que vem neste capítulo
+
+- Gráficos para entender dados
+- Visualização entre a arte e a informação
+- Como bancos e empresas detectam fraudes
+- Como avaliar um detector

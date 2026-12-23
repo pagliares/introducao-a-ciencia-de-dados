@@ -1,0 +1,12 @@
+---
+title: "18. Finanças e dados no tempo"
+subtitle: "Unidade V · Contextos de aplicação de Ciência de Dados"
+---
+
+[Em breve]{.selo .selo-breve} Este capítulo acompanha a aula [24](../aulas/aula-24/index.qmd).
+
+## O que vem neste capítulo
+
+- Dados com data e hora
+- Séries temporais e decisões financeiras
+- O futuro “vazando” para o passado

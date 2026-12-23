@@ -11,6 +11,7 @@ Módulos, funções, *strings* e exceções.
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-12-slides.pdf"}
 - [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-12/notebook.ipynb)
+- Livro: [capítulo 10, Funções e textos](../../livro/10-funcoes-e-textos.qmd)
 
 ## Entregas
 
