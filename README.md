@@ -19,7 +19,7 @@ estudo.qmd                regra e plano do estudo em casa (3h20 por semana)
 avaliacao.qmd             critérios de avaliação
 ambiente.qmd              como usar o Colab ou o ambiente local
 referencias.qmd           bibliografia
-professor.qmd             apresentação do professor (formação, pesquisa, contato, Lattes)
+professor.html            redireciona o endereço antigo da página "Professor" ao site pessoal
 livro/
   index.qmd               apresentação, sumário e registro de mudanças
   C-S-nome.qmd            um arquivo por seção (capítulo C, seção S)
