@@ -536,3 +536,51 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Seção 2.1: a nota fiscal eletrônica abre a seção. O exagero sobre Big Data é discutido com o Google Flu Trends, com a pesquisa da *Literary Digest* e com uma cidade simulada. O ciclo de retroalimentação usa o experimento musical de Salganik, Dodds e Watts e uma simulação em Python.
 - Seção 2.2: a história segue três linhas (estatística, computação e negócios). O papel do cientista social aparece com o emprego formal em Carmo da Cachoeira. O diagrama de Conway foi redesenhado em português. A posição de que a área é nova, com dívida para com a estatística, é apresentada como opinião do autor.
 - O arquivo `livro/dados/emprego-carmo-da-cachoeira.csv` é um recorte do Novo CAGED, tirado do site de Visualização de Dados.
+
+## 2026-12-23 · Capítulos 3 a 6 do livro: revisão em duas passagens
+
+**Decidido.** O professor faz só revisões por cima até o livro ficar pronto. Depois relê tudo com calma, desde o início, e pede as customizações. Por isso, um capítulo pode ser escrito antes da revisão detalhada do anterior.
+
+- As seções ficam com o selo "Em construção" até essa releitura.
+- Cada capítulo tem o seu script de figuras, `scripts/gerar_figuras_livro_capN.py`, que importa as cores e as funções de `gerar_figuras_livro.py`.
+
+## 2026-12-23 · Capítulo 3 do livro
+
+**Em avaliação.** Rascunho das seções 3.1 a 3.5, no tom e no formato do capítulo 1, com exemplos próprios.
+
+- Seção 3.1: as seis competências são as do exercício 1. Os três perfis da equipe são inventados.
+- Seção 3.2: a amostragem é mostrada com os óbitos de 2020 do Sul de Minas (SIM), só em contagens por idade. O caso da exportação de café de Varginha mostra que a coluna mede o domicílio fiscal da empresa, e não a lavoura.
+- Seção 3.3: o PIB por habitante de Extrema abre a seção. O sobreajuste usa oito municípios produtores de café e testa nos outros.
+- Seção 3.4: o caso do começo ao fim é a previsão de refeições de um restaurante universitário inventado, com dados simulados. A RealDirect continua só nos slides.
+- Seção 3.5: regressão linear, k-NN e k-médias respondem a três perguntas sobre os 146 municípios da região. O limite de 10% do território para chamar um município de cafeeiro é uma escolha do livro.
+
+## 2026-12-23 · Capítulo 4 do livro
+
+**Em avaliação.** Rascunho das seções 4.1 a 4.8.
+
+- Nas seções de Python (4.1 a 4.6), o código é próprio, com nomes em português. Os trechos de Grus, com nomes em inglês, continuam só nos slides e nos notebooks. Todo trecho foi executado, e as saídas do texto são as que apareceram.
+- Cada seção de Python parte de um problema e termina resolvendo-o: a conta de uma produtora de café (4.1), valores em reais escritos como texto (4.2), uma feira (4.3), as temperaturas de um posto de saúde (4.4), uma rede de caronas (4.5) e a coincidência de aniversários (4.6). As pessoas e os valores são inventados.
+- Seção 4.5: a rede de caronas tem uma ponte entre dois grupos, para mostrar o limite da contagem de contatos.
+- Seção 4.7: os conselhos de estudo se apoiam em pesquisas citadas. A orientação sobre o uso de inteligência artificial nos estudos é uma sugestão, e não uma regra da disciplina.
+- Seção 4.8: o resumo da LGPD cita os artigos da lei. A tabela de saúde do exemplo é inventada.
+
+## 2026-12-23 · Capítulo 5 do livro
+
+**Em avaliação.** Rascunho das seções 5.1 a 5.8. Todo trecho de código foi executado.
+
+- Seção 5.1: o filtro de spam aprende com dez mensagens inventadas, em português, para que cada conta possa ser conferida à mão.
+- Seção 5.2: em lugar de ações, o preço mensal da saca de café exportada por Minas (Comex Stat, 2000 a 2025). O vazamento aparece numa média centrada que "prevê" com o mês seguinte.
+- Seção 5.3: a filtragem colaborativa usa as notas inventadas de cinco amigos para filmes brasileiros.
+- Seção 5.4: a anomalia é procurada nas despesas dos 146 municípios, pela razão entre anos seguidos. O caso de Varginha já tinha aparecido na seção 1.1. As 10 mil transferências são inventadas.
+- Seção 5.5: a rede é a das divisas entre os municípios da região. O texto avisa que ela não mede a influência das cidades.
+- Seção 5.6: o fator de confusão e o paradoxo de Simpson aparecem na mortalidade de 2020 por município (SIM e Censo 2022), em duas faixas de idade. A população é a de 2022, e as taxas são aproximadas.
+- Seção 5.7: o placar com 200 modelos que só chutam é uma simulação. Os três casos de vazamento são inventados.
+- Seção 5.8: o MapReduce é mostrado com três frases. As ferramentas atuais são citadas, sem aula sobre elas.
+
+## 2026-12-23 · Capítulo 6 do livro
+
+**Em avaliação.** Rascunho da seção 6.1, que cobre as aulas 31 e 32.
+
+- Os salários aparecem em duas fontes que discordam (Novo CAGED, pelo Portal Salário, e o guia da Robert Half), para ensinar a perguntar quem está em cada tabela. A *State of Data Brazil* não publica salários por cargo na página aberta.
+- A vaga da cooperativa é inventada. O cálculo entre carteira e PJ é uma simplificação, antes dos impostos.
+- Os números são de 2025 e 2026 e precisam ser revistos a cada oferta da disciplina.

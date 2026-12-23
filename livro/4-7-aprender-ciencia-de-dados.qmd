@@ -3,10 +3,167 @@ title: "4.7 Aprender ciência de dados"
 subtitle: "Capítulo 4 · Aspectos da formação profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [16](../aulas/aula-16/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [16](../aulas/aula-16/index.qmd).
 
-## O que vem nesta seção
+Em 2006, dois pesquisadores pediram a estudantes que lessem um texto curto. Depois, uma parte releu o texto várias vezes. A outra parte fechou a página e tentou escrever tudo o que lembrava.
 
-- Dificuldades e descobertas de quem está aprendendo
-- Resultados que variam e problemas sem gabarito
-- Trabalho em equipe
+![Porcentagem do texto lembrada em cada teste. Fonte: Roediger e Karpicke (2006).](figuras/reler-ou-lembrar.svg){width=85% fig-alt="Gráfico com duas linhas. Quem só releu lembrou 81% depois de 5 minutos e 40% depois de uma semana. Quem tentou lembrar ficou com 75% e 61%."}
+
+Cinco minutos depois, reler parecia melhor. Uma semana depois, quem tinha feito força para lembrar sabia muito mais. E os que releram estavam mais **confiantes** de que iriam se lembrar.
+
+A prova não costuma ser cinco minutos depois do estudo, e o emprego muito menos. Esta seção é sobre como aprender uma área que não cabe em nenhum curso, com o que a pesquisa mostra e com alguns conselhos meus.
+
+## Uma área sem manual
+
+Em outras disciplinas, o exercício vem completo: "um trem parte às 8h a 60 km/h...". Todos os números necessários estão no enunciado, nenhum sobra e existe uma resposta no fim do livro.
+
+Na ciência de dados, a vida é outra:
+
+| No exercício de livro | No problema de verdade |
+|---|---|
+| A pergunta está pronta | A pergunta é vaga e muda no caminho |
+| Os dados são os necessários | Sobram uns e faltam outros |
+| Há uma resposta certa | Há respostas melhores e piores, e é preciso defendê-las |
+| Termina quando você acerta | Termina quando alguém consegue decidir |
+
+: {tbl-colwidths="[44,56]"}
+
+As duas colunas têm o seu lugar. O exercício treina a técnica, como a escala treina o músico. Ninguém vira músico só com escalas, e ninguém toca bem sem elas.
+
+Por isso, sentir-se perdido diante de um problema aberto não é sinal de que você escolheu o curso errado. É a sensação normal de quem está trabalhando sem gabarito.
+
+## Dois analistas, duas respostas
+
+Um grupo de pesquisadores fez a mesma pergunta a 29 equipes: juízes de futebol dão mais cartões vermelhos a jogadores de pele escura? Todas receberam **os mesmos dados**. Vinte equipes encontraram um efeito que não se explicava bem pelo acaso. Nove não encontraram.
+
+Não havia má-fé nem erro grosseiro. Cada equipe tomou dezenas de decisões razoáveis: que jogadores incluir, que outras informações levar em conta, que modelo usar. Decisões diferentes levaram a resultados diferentes.
+
+Duas lições. A primeira: ao apresentar um resultado, mostre as decisões que tomou, para que outros possam refazer o caminho. A segunda: desconfie de quem apresenta uma análise como se os dados tivessem falado sozinhos.
+
+## Estudar de um jeito que funcione
+
+Em 2013, uma equipe de psicólogos avaliou dez técnicas de estudo à luz de décadas de pesquisa. As duas mais bem avaliadas foram **testar a si mesmo** e **espalhar o estudo no tempo**. Entre as piores estavam as favoritas de muita gente: reler e grifar.
+
+Traduzindo para esta disciplina:
+
+- **Feche o livro e tente.** Leia o exemplo de Python, feche a página e escreva de novo, de memória. Vai travar. O lugar em que travou é o que falta aprender.
+- **Pouco e sempre.** As 3h20 por semana rendem mais em quatro sessões de 50 minutos do que numa madrugada de domingo.
+- **Volte ao que já passou.** Antes de começar uma seção nova, resolva um exercício de duas semanas atrás.
+- **Explique em voz alta.** Se não consegue explicar a um colega o que faz `contagem.get(cidade, 0) + 1`, você reconhece o código, mas ainda não o entende.
+
+### Digite, não copie
+
+Copiar e colar um código que funciona dá a mesma ilusão da releitura. Digitar obriga a olhar cada parêntese, e os seus erros de digitação são a melhor introdução às mensagens de erro. Depois, **mude alguma coisa** e tente prever o que vai acontecer antes de executar.
+
+## E a inteligência artificial?
+
+Hoje você pode pedir a um assistente que escreva o código inteiro. Funciona muito bem para tarefas de iniciante, e aí está o problema.
+
+Pesquisadores acompanharam quase mil estudantes de matemática do ensino médio. Um grupo pôde usar um assistente comum durante os exercícios e se saiu melhor neles. Na prova, sem o assistente, tirou notas cerca de 17% mais baixas do que os colegas que nunca o tiveram. Outro grupo usou uma versão preparada para dar pistas, em vez da resposta. Nele, o prejuízo quase desapareceu.
+
+A diferença estava em quem fazia o esforço. A minha sugestão:
+
+| Bom uso | Mau uso |
+|---|---|
+| "Explique esta mensagem de erro, sem me dar o código corrigido" | "Conserte isto" |
+| "Que outra forma haveria de fazer o que fiz?" | "Faça o exercício 3" |
+| "Crie cinco exercícios parecidos com este" | "Resuma o texto que eu deveria ler" |
+
+: {tbl-colwidths="[54,46]"}
+
+Tente primeiro, por pelo menos quinze minutos. E confira sempre, porque o assistente erra com a mesma segurança com que acerta. Para perceber o erro, você precisa saber o assunto, e só vai saber se tiver feito o esforço. No trabalho, a IA será sua ferramenta. O que as empresas pagam é a pessoa que sabe se o resultado presta.
+
+## Ninguém aprende sozinho
+
+A comunidade de dados tem um costume generoso: muita gente publica código, responde a perguntas e escreve tutoriais de graça. Boa parte do ofício é saber encontrar essa ajuda e, com o tempo, devolvê-la.
+
+### Perguntar bem
+
+Compare duas mensagens no grupo da turma:
+
+> *"Gente, meu código não funciona, alguém ajuda?"*
+
+> *"Quero somar as vendas da lista. Esperava 915 e aparece `TypeError: unsupported operand type(s) for +: 'int' and 'str'`. Já conferi que a lista tem três itens. O código é este: [...]"*
+
+A segunda recebe resposta em minutos. Ela diz **o que você queria**, **o que aconteceu**, **o que já tentou** e **mostra o código**, em texto, e não numa foto da tela. Muitas vezes, ao escrever uma pergunta assim, você acha a resposta antes de enviar.
+
+### A comparação que atrapalha
+
+Numa turma de primeiro período há quem programe desde os doze anos e quem nunca abriu um editor de código. Quem está atrás vê a velocidade dos colegas, e não os anos que eles já gastaram. Lembre-se dos perfis da seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd): o colega que voa no Python talvez trave diante de uma pergunta sobre pessoas.
+
+A comparação que ajuda é com você mesmo. Guarde o seu primeiro notebook. Abra-o em julho.
+
+E quem está na frente ganha ao ajudar. Explicar é uma das formas mais fortes de testar a si mesmo.
+
+## Aprenda fazendo coisas pequenas
+
+Um projeto próprio ensina o que nenhum exercício ensina: escolher a pergunta. Comece com algo que caiba num fim de semana e que interesse **a você**:
+
+- anote por duas semanas quanto tempo leva até o campus e descubra o melhor horário para sair;
+- baixe a produção de café do seu município e compare com a dos vizinhos;
+- conte as palavras mais comuns nas letras da sua banda favorita.
+
+Escreva o resultado em um parágrafo, como se fosse para alguém de casa. Diga também o que os dados não permitem concluir. Dois ou três trabalhos desses, bem explicados e guardados num lugar público, contam mais numa entrevista do que uma lista de cursos. Voltaremos a isso na seção [6.1](6-1-o-mercado-de-dados-no-brasil.qmd).
+
+## Uma espiada no código
+
+Espalhar o estudo é fácil de planejar. Este programa marca revisões 1, 3, 7 e 21 dias depois da aula:
+
+```python
+from datetime import date, timedelta
+
+aula = date(2027, 4, 22)
+for dias in [1, 3, 7, 21]:
+    revisao = aula + timedelta(days=dias)
+    print(revisao.strftime("%d/%m"))
+```
+
+O resultado é 23/04, 25/04, 29/04 e 13/05. A última data é o dia da Prova 1. Os intervalos são uma sugestão minha. O que a pesquisa sustenta é a ideia de espaçar, e não estes números exatos.
+
+## Pratique
+
+1. Classifique cada hábito como "testar a si mesmo", "espalhar no tempo" ou "nenhum dos dois":
+    a. Passar o texto a limpo com canetas coloridas.
+    b. Refazer, sem olhar, o exercício da semana passada.
+    c. Assistir de novo à gravação da aula na véspera da prova.
+2. Reescreva esta pergunta para que alguém consiga responder: "O Colab está com problema, não roda nada".
+3. No estudo dos cartões vermelhos, se você tivesse lido só o trabalho de uma das nove equipes, o que concluiria? O que faria falta no texto dela?
+4. Escolha um exemplo da seção [4.3](4-3-listas-tuplas-e-dicionarios.qmd), feche a página e escreva o código de memória. Onde travou?
+5. Escreva um projeto pequeno para o próximo mês, com uma pergunta, a origem dos dados e o que ficaria de fora.
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** a) Nenhum dos dois: é uma forma de releitura. b) Os dois ao mesmo tempo. c) Nenhum dos dois, e de véspera.
+
+**2.** Por exemplo: "Abri o notebook da aula 13 e executei a primeira célula com Shift+Enter. O círculo gira há cinco minutos e não aparece resultado. Já recarreguei a página. Uso o Firefox no Windows. A tela mostra 'Conectando'."
+
+**3.** Concluiria que não há efeito. Faria falta saber quais decisões a equipe tomou e se o resultado mudaria com outras escolhas igualmente razoáveis.
+
+**4.** Não há resposta única. Anote o ponto em que travou e tente de novo amanhã.
+
+**5.** Não há resposta única. Se a pergunta não couber numa frase, ela ainda está grande demais.
+:::
+
+## Resumo
+
+- Problemas reais chegam sem enunciado completo e sem gabarito. Sentir-se perdido no começo é normal.
+- Analistas competentes podem chegar a respostas diferentes com os mesmos dados. Mostre as suas decisões.
+- Testar a si mesmo e espalhar o estudo funcionam melhor do que reler e grifar.
+- Use a IA para receber pistas e explicações, e não para pular o esforço.
+- Uma boa pergunta diz o que você queria, o que aconteceu e o que já tentou.
+- Projetos pequenos, com perguntas suas, ensinam a parte que o exercício não alcança.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- ROEDIGER, Henry L.; KARPICKE, Jeffrey D. Test-enhanced learning: taking memory tests improves long-term retention. *Psychological Science*, v. 17, n. 3, p. 249–255, 2006. [Resumo da universidade, com as porcentagens](https://source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying/). (Reler ou tentar lembrar. Em inglês.)
+- DUNLOSKY, John *et al.* Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest*, v. 14, n. 1, p. 4–58, 2013. [Resumo da associação](https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html). (A avaliação das dez técnicas. Em inglês.)
+- SILBERZAHN, Raphael *et al.* Many analysts, one data set: making transparent how variations in analytic choices affect results. *Advances in Methods and Practices in Psychological Science*, v. 1, n. 3, p. 337–356, 2018. [Página do artigo](https://www.psychologicalscience.org/journals/ampps/2515245917747646/). (As 29 equipes e os cartões vermelhos. Em inglês.)
+- BASTANI, Hamsa *et al.* Generative AI without guardrails can harm learning: evidence from high school mathematics. *Proceedings of the National Academy of Sciences*, v. 122, n. 26, e2422633122, 2025. [Resumo](https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html). (O experimento com assistentes de IA. Em inglês.)
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 15. (O relato dos alunos de um dos primeiros cursos da área. É a leitura da aula 16. Em inglês.)
+- BROWN, Peter C.; ROEDIGER, Henry L.; McDANIEL, Mark A. *Fixe o conhecimento: a ciência da aprendizagem bem-sucedida*. Porto Alegre: Penso, 2018. (As técnicas de estudo explicadas para o público geral, em português.)

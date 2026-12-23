@@ -3,10 +3,167 @@ title: "5.2 Finanças e dados no tempo"
 subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [24](../aulas/aula-24/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [24](../aulas/aula-24/index.qmd).
 
-## O que vem nesta seção
+Em agosto de 2002, a saca de 60 quilos de café saía de Minas Gerais para o exterior por 46 dólares, em média. Em dezembro de 2025, saiu por 463. Um produtor do Sul de Minas que tenha vivido os dois momentos cuidou da mesma planta, na mesma serra, e viu o preço em dólares multiplicar por dez.
 
-- Dados com data e hora
-- Séries temporais e decisões financeiras
-- O futuro “vazando” para o passado
+A pergunta que ele faz todo ano é: vendo agora ou espero? Nesta seção vamos olhar para essa pergunta com dados. Já adianto que não sairemos daqui sabendo o preço do mês que vem. Sairemos sabendo desconfiar de quem diz que sabe.
+
+## Uma tabela em que a ordem importa
+
+Até aqui, quase todas as nossas tabelas podiam ser embaralhadas. Se eu trocar a ordem dos municípios, a média continua igual. Numa **série temporal** (*time series*), cada linha tem uma data, e a ordem é parte da informação.
+
+![Preço médio mensal da saca de 60 quilos de café exportada por Minas Gerais, de 2000 a 2025, e a mudança de cada mês. Fonte: MDIC, Comex Stat, posição 0901. [Baixar os dados](dados/exportacao-cafe-mg-mensal.csv).](figuras/preco-cafe.svg){fig-alt="Dois gráficos com o mesmo eixo de anos. No de cima, o preço em dólares cai até perto de 50 em 2002, chega a cerca de 310 em 2011, volta para perto de 130 em 2019 e sobe a mais de 460 no fim de 2025. No de baixo, as mudanças mensais em porcentagem ficam quase sempre entre menos 10 e mais 10, com sequências longas de meses positivos e de meses negativos."}
+
+Antes de qualquer conta, olhe. Costumo procurar três coisas numa série:
+
+- **Tendência:** para onde ela vai no longo prazo? Aqui ela sobe, cai e sobe, sem uma direção única.
+- **Repetição:** existe um desenho que volta todo ano? No preço, não vejo. Na quantidade exportada, sim: ela depende da colheita e do embarque.
+- **Quebras:** em que ponto algo mudou de repente? Compare 2023 com 2025.
+
+Uma quebra é um convite a perguntar o que aconteceu, e a resposta quase nunca está na tabela. Também pode ser um defeito, como uma mudança na forma de registrar.
+
+### A data também é um dado sujo
+
+Horas e datas enganam mais do que parecem. "03/04" é 3 de abril em Varginha e 4 de março em Nova York. Um site registra acessos no horário de Londres, e o pico das 9 da manhã aparece ao meio-dia. O horário de verão cria um dia de 23 horas e outro de 25.
+
+Há ainda uma escolha escondida: **de quanto em quanto tempo** contar. Acessos por minuto mostram ruído. Por ano, escondem o Natal. Eu usei o mês porque é assim que o governo publica o preço da exportação, e perdi tudo o que aconteceu dentro de cada mês.
+
+## O que importa é a mudança
+
+Quem tem café para vender quer saber quanto o preço **mudou**. Em finanças, quase toda análise troca o preço pela mudança em porcentagem, chamada de **retorno** (*return*). Ela permite comparar uma saca com um boi, ou 2002 com 2025: subir 10 dólares era muito em 2002 e é pouco hoje.
+
+Porcentagens têm uma pegadinha. Se o preço cai 50% e depois sobe 50%, voltou ao início? De 200 cai para 100, e 50% de 100 são 50. Ficou em 150. Para recuperar uma queda de 50% é preciso subir **100%**. Quem lê "caiu 50%, mas já subiu 50%" costuma respirar aliviado cedo demais.
+
+### Medir a agitação
+
+Em 2017, as mudanças mensais ficaram em torno de −1%, com desvio padrão de 1,6 ponto. Em 2025, ficaram em torno de 3,5%, com desvio de 5,6. Esse desvio padrão das mudanças é a **volatilidade** (*volatility*): o tamanho da agitação. Um número alto não diz que o preço vai subir nem que vai cair. Diz que o mês que vem pode ser bem diferente deste.
+
+Para o produtor, volatilidade é risco. Dois anos com o mesmo preço médio podem ser um ano tranquilo e um ano que tira o sono.
+
+## Prever o mês que vem
+
+Vamos tentar. Fiz quatro regras simples e testei cada uma em todos os meses de 2001 até novembro de 2025. O erro é a distância média entre o previsto e o real, em porcentagem.
+
+| Regra para prever o mês | Erro médio |
+|---|---|
+| Igual ao mês passado | 3,2% |
+| Média dos 3 meses anteriores | 5,3% |
+| Média dos 12 meses anteriores | 13,1% |
+| Igual ao mesmo mês do ano passado | 22,8% |
+
+: {tbl-colwidths="[70,30]"}
+
+A regra mais preguiçosa ganhou de longe. Isso acontece muito com preços: o valor de hoje já carrega quase tudo o que se sabe, e o passado mais distante só atrapalha. A regra "igual ao último" é o **ponto de comparação** (*baseline*) obrigatório de qualquer previsão. Se um modelo sofisticado errar 3,1%, ele não serve para muita coisa. Pergunte sempre qual é o erro da regra preguiçosa.
+
+E ela não ajuda o produtor. Dizer "mês que vem será parecido com este" não responde se ele deve vender ou esperar.
+
+### A regra boa demais
+
+Tentei uma quinta regra: a média de três meses, com o mês do meio no centro. O erro caiu para **0,9%**. Devo abrir uma corretora?
+
+Não. A média de março, com março no centro, usa fevereiro, março e **abril**. Para "prever" março, a regra olhou o próprio março e o mês seguinte. É como acertar a loteria com o jornal de amanhã. Chamamos isso de **vazamento** (*data leakage*): uma informação que não existia na hora da decisão entrou na conta.
+
+Aqui o truque está à vista. Em geral, ele se esconde. Muitos programas calculam médias móveis centradas, e basta esquecer uma opção. Guarde uma regra: **quando o resultado parecer bom demais, procure o futuro dentro dos seus dados**. A seção [5.7](5-7-competicoes-de-dados.qmd) mostra outros disfarces.
+
+Cada informação tem duas datas: a do fato e a da **publicação**. O preço de março só foi divulgado em abril. Se eu fingir que o conhecia no dia 31 de março, já trapaceei.
+
+### Treinar no passado, testar no depois
+
+Na seção [3.3](3-3-modelos-e-analise-exploratoria.qmd), separamos uma parte dos dados para o teste. Com séries, a separação não pode ser por sorteio, porque o modelo veria 2024 e seria testado em 2023. Corte no tempo: aprenda com tudo até uma data e teste no que veio depois.
+
+## Por que é tão difícil
+
+Prever o preço do café não é como prever a hora do nascer do sol. O sol não lê previsões. O mercado lê. Se todos souberem que o preço vai subir amanhã, compram hoje, e ele sobe hoje. A previsão que se espalha destrói a si mesma.
+
+Além disso, o sinal é pequeno e o barulho é grande. Uma geada, uma guerra ou uma mudança de imposto valem mais do que todo o histórico. Com 312 meses de dados e milhares de regras possíveis, alguma terá funcionado muito bem **por sorte**. Quem testa mil regras e mostra só a melhor não descobriu nada.
+
+Por isso prefiro modelos simples nesse terreno. Eles erram, mas dá para entender por quê. E uma decisão boa não depende só da previsão. O produtor que vende uma parte agora e outra depois não adivinhou o preço. Ele diminuiu o tamanho do arrependimento.
+
+## Uma espiada no código
+
+Estes são os preços médios dos seis últimos meses de 2025, arredondados:
+
+```python
+precos = [421, 393, 392, 421, 451, 463]
+
+print("mudanças em %:")
+for i in range(1, len(precos)):
+    print(round(100 * (precos[i] / precos[i - 1] - 1), 1))
+
+def erro_medio(prever):
+    erros = []
+    for i in range(2, len(precos) - 1):
+        previsto = prever(i)
+        erros.append(100 * abs(previsto / precos[i] - 1))
+    return round(sum(erros) / len(erros), 1)
+
+def mes_passado(i):
+    return precos[i - 1]
+
+def media_que_ve_o_futuro(i):
+    return (precos[i - 1] + precos[i] + precos[i + 1]) / 3
+
+print("honesta: ", erro_medio(mes_passado))
+print("vazada:  ", erro_medio(media_que_ve_o_futuro))
+```
+
+```
+mudanças em %:
+-6.7
+-0.3
+7.4
+7.1
+2.7
+honesta:  4.6
+vazada:   1.3
+```
+
+A função `erro_medio` recebe **outra função** como argumento. Assim a conta do erro é escrita uma vez e serve para qualquer regra. O vazamento é um `i + 1`. Dois caracteres e um sinal separam uma análise honesta de uma fantasia.
+
+## Pratique
+
+1. Quais destas tabelas são séries temporais?
+    a. A população dos 146 municípios em 2022.
+    b. A temperatura de Alfenas a cada hora de ontem.
+    c. O número de matrículas da UNIFAL-MG de 2010 a 2025.
+2. Um preço cai 20%. Quanto precisa subir para voltar ao que era?
+3. Duas cooperativas tiveram o mesmo preço médio no ano. Numa, o preço variou 1% ao mês, e na outra, 8%. O que muda para quem vende?
+4. Um colega "prevê" as vendas de cada dia usando a média da semana inteira, de segunda a domingo. Onde está o vazamento?
+5. Um site promete um robô que "teria rendido 300% nos últimos dois anos". Escreva três perguntas para o vendedor.
+6. Baixe os dados da figura, calcule o preço por saca de cada mês de 2011 e diga em que mês ele foi maior.
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** As de b e c. A de a tem uma data só, e a ordem das linhas não importa.
+
+**2.** 25%. De 100 cai para 80, e 80 × 1,25 = 100.
+
+**3.** O risco. Na segunda, o mês escolhido para vender faz muita diferença, para o bem e para o mal.
+
+**4.** Na terça-feira, a média da semana já contém quarta, quinta, sexta, sábado e domingo, que ainda não aconteceram.
+
+**5.** Por exemplo: "quantos robôs vocês testaram antes de escolher este?", "quanto teria rendido simplesmente comprar e esperar?" e "quanto ele rendeu **depois** de pronto, com dinheiro de verdade?".
+
+**6.** Divida `valor_dolares` por `peso_kg` e multiplique por 60. O maior valor de 2011 foi o de setembro, com 312 dólares por saca.
+:::
+
+## Resumo
+
+- Numa série temporal, a ordem é informação. Procure tendência, repetição e quebras.
+- Mudanças em porcentagem permitem comparar, mas uma queda de 50% pede uma alta de 100%.
+- Volatilidade mede a agitação, e não a direção.
+- Toda previsão precisa ganhar da regra "igual ao último valor".
+- Vazamento é usar o que ainda não se sabia. Resultado bom demais é o principal sintoma.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- BRASIL. Ministério do Desenvolvimento, Indústria, Comércio e Serviços. *Comex Stat*. [Documentação da API](https://api-comexstat.mdic.gov.br/docs). (Valor e peso das exportações de café, posição 0901, por Minas Gerais, de janeiro de 2000 a dezembro de 2025. O preço é o valor dividido pelo peso, em dólares da época, sem descontar a inflação.)
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 6. (Registros com data e hora e modelagem financeira, em inglês.)
+- HYNDMAN, Rob J.; ATHANASOPOULOS, George. [*Forecasting: principles and practice*](https://otexts.com/fpp3/). 3. ed. Melbourne: OTexts, 2021. (O livro de referência sobre previsão, gratuito, em inglês.)

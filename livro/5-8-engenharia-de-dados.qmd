@@ -3,11 +3,199 @@ title: "5.8 Engenharia de dados"
 subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [30](../aulas/aula-30/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [30](../aulas/aula-30/index.qmd).
 
-## O que vem nesta seção
+Em agosto de 2004, os computadores do Google executaram 29.423 grandes tarefas de processamento de dados. Cada uma ocupava, em média, 157 máquinas ao mesmo tempo. E, também em média, mais de uma máquina (1,2) morria no meio de cada tarefa.
 
-- Quando os dados não cabem num computador
-- Dividir o trabalho entre muitas máquinas
-- O que fazer quando algumas falham
-- O papel do engenheiro de dados
+O trabalho terminava mesmo assim. Quem pediu nem ficava sabendo.
+
+Até aqui, neste livro, os dados sempre estiveram à nossa espera, num arquivo que cabia no computador. Esta seção é sobre as pessoas e as ideias que fazem isso parecer fácil.
+
+## Quando não cabe
+
+Suponha que você queira a palavra mais usada em todos os textos da internet em português. Um computador bom lê um arquivo grande a uns 500 megabytes por segundo. Para 100 terabytes, seriam mais de dois dias só **lendo**. E o disco nem comporta tudo.
+
+Você tem três caminhos:
+
+1. **Pensar melhor.** Preciso de tudo? Uma amostra sorteada talvez responda, como vimos na seção [3.2](3-2-pensamento-estatistico.qmd). É o caminho mais barato e o mais esquecido.
+2. **Usar melhor uma máquina.** Ler linha por linha, guardar só as contagens, aproveitar todos os núcleos do processador.
+3. **Chamar mais máquinas.** Cem computadores leem cem pedaços ao mesmo tempo.
+
+Desconfie de quem começa pelo terceiro. Uma planilha de cinco mil linhas não precisa de cem computadores. Precisa de um notebook e de um café.
+
+## Mais máquinas, mais defeitos
+
+Um computador bom quase nunca quebra. Digamos que, num dia qualquer, a chance seja de 1 em 1.000. Com **uma** máquina, você passa anos sem susto. E com mil?
+
+A chance de **nenhuma** quebrar é 0,999 multiplicado por si mesmo mil vezes, que dá 0,37. Ou seja, em 63 de cada 100 dias, pelo menos uma quebra. Com dez mil máquinas, é praticamente certo.
+
+Isso muda o modo de pensar. Com uma máquina, o defeito é um acidente. Com milhares, ele faz parte da **rotina**, e o sistema tem de ser projetado para continuar. Em vez de comprar uma máquina que nunca quebra, guardam-se cópias de cada pedaço em lugares diferentes. Quando uma máquina some, outra refaz a parte dela.
+
+## Dividir, juntar, somar
+
+Como pôr cem computadores para contar palavras sem que um atrapalhe o outro? Em 2004, dois engenheiros do Google, Jeffrey Dean e Sanjay Ghemawat, publicaram uma receita que ficou famosa, o **MapReduce**:
+
+![Contar palavras em equipe. Cada linha da segunda coluna pode ser um computador diferente.](figuras/contar-em-equipe.svg){fig-alt="Esquema em quatro etapas. Dividir: três frases, café bom café, bom dia e café dia dia. Cada máquina conta a sua frase. Juntar por palavra: café recebe 2 e 1; bom, 1 e 1; dia, 1 e 2. Somar: café 3, bom 2, dia 3."}
+
+1. **Dividir.** Cada máquina recebe um pedaço do texto.
+2. **Mapear** (*map*). Cada uma conta as palavras do seu pedaço, sem falar com ninguém.
+3. **Juntar** (*shuffle*). Tudo o que é "café" vai para o mesmo lugar, tudo o que é "bom" para outro.
+4. **Reduzir** (*reduce*). Cada lugar soma os números que recebeu.
+
+A mágica está em que as etapas 2 e 4 são feitas em separado. Se a máquina 37 quebrar, refaz-se só o pedaço dela. Chegou o dobro de texto? Dobre as máquinas.
+
+Você já fez isso numa apuração de eleição. Cada mesa conta os seus votos, os boletins são reunidos por candidato e alguém soma. Ninguém precisa carregar todas as urnas para a mesma sala.
+
+### Nem tudo se divide
+
+A receita funciona porque **somar pode ser feito por partes**. A soma das somas é a soma. O maior dos maiores é o maior.
+
+Tente com a média. Uma máquina tem as notas 10 e 10, e a média é 10. Outra tem só um 4, e a média é 4. A média das médias é 7, e a média verdadeira das três notas é 8. Médias não se juntam. A saída é cada máquina mandar **duas** informações, a soma e a quantidade: 20 em 2 e 4 em 1. No fim, 24 ÷ 3 = 8.
+
+E a mediana? Não há resumo pequeno que resolva com exatidão. É preciso ver os valores ou aceitar uma aproximação. Antes de comprar computadores, pergunte se a sua conta se divide.
+
+Hoje quase ninguém escreve MapReduce à mão. Ferramentas mais novas, como o Spark, e os serviços de nuvem escondem essas etapas atrás de comandos parecidos com os de uma planilha. A ideia por baixo continua: **dividir, trabalhar em separado e juntar**.
+
+## Quem faz os dados chegarem
+
+O analista abre a tabela de vendas às 8 da manhã, e ela está lá: atualizada, sem linhas repetidas, com os valores em reais. Isso é trabalho de alguém. A **engenheira** ou o **engenheiro de dados** constrói e mantém o caminho entre o lugar em que o dado nasce e o lugar em que é usado. Esse caminho se chama ***pipeline***, que quer dizer "encanamento":
+
+| Etapa | O que faz | O que costuma dar errado |
+|---|---|---|
+| **Coletar** | Busca as vendas de 40 lojas | Uma loja ficou sem internet |
+| **Conferir** | Procura buracos e valores impossíveis | "R$ 5.000" que eram 5.000 centavos |
+| **Transformar** | Padroniza nomes, datas e moedas | Duas lojas com o mesmo código |
+| **Guardar** | Grava num lugar organizado | A tarefa rodou duas vezes e dobrou as vendas |
+| **Entregar** | Avisa que está pronto | Ninguém percebeu que parou há três dias |
+
+: {tbl-colwidths="[18,41,41]"}
+
+A última linha é a pior. Encanamento quebrado que faz barulho é consertado. O que quebra em silêncio alimenta decisões erradas por semanas. Por isso os bons sistemas **conferem a si mesmos**: chegaram menos linhas do que ontem? Avise alguém.
+
+### De véspera ou na hora
+
+Há duas maneiras de calcular:
+
+- **Em lote** (*batch*): de tempos em tempos, tudo de uma vez. É mais simples, mais barato e aguenta contas pesadas. Serve para o relatório do mês.
+- **Em tempo real** (*streaming*): cada dado é tratado assim que chega. É mais caro e mais difícil. Serve para a transferência suspeita da seção [5.4](5-4-visualizacao-e-deteccao-de-fraudes.qmd), que não pode esperar até amanhã.
+
+Muitos sistemas misturam. O seu padrão de gastos é calculado de madrugada, e a comparação com a compra de agora é feita na hora. Quando alguém pedir "tempo real", pergunte: que decisão você vai tomar em segundos? Se o relatório é lido às segundas-feiras, basta atualizar no domingo.
+
+### Do caderno ao serviço
+
+Um modelo que funciona no seu notebook ainda não funciona. Falta ele receber dados novos, responder rápido, aguentar mil pedidos ao mesmo tempo, registrar o que respondeu e avisar quando algo mudar. Isso se chama **pôr em produção** (*deploy*). Muitas vezes dá mais trabalho do que fazer o modelo. Foi por aí que a solução campeã da Netflix, na seção [5.7](5-7-competicoes-de-dados.qmd), ficou na gaveta.
+
+### Guardar tudo?
+
+Guardar ficou barato, e a tentação é não jogar nada fora. Só que dado guardado sem descrição vira entulho em dois anos, porque ninguém lembra o que a coluna `vlr_2` significa. E dado pessoal guardado sem necessidade é um risco: não se vaza o que não se tem. A LGPD, da seção [4.8](4-8-etica-e-responsabilidade.qmd), pede que se guarde só o necessário.
+
+## Uma espiada no código
+
+A receita inteira, com três "máquinas" de mentira:
+
+```python
+from collections import defaultdict
+
+pedacos = ["café bom café", "bom dia", "café dia dia"]
+
+def mapear(texto):
+    contagem = defaultdict(int)
+    for palavra in texto.split():
+        contagem[palavra] += 1
+    return contagem
+
+def reduzir(numeros):
+    return sum(numeros)
+
+# 1 e 2: cada pedaço é contado em separado
+parciais = [mapear(p) for p in pedacos]
+
+# 3: juntar os números de cada palavra
+juntos = defaultdict(list)
+for parcial in parciais:
+    for palavra in parcial:
+        juntos[palavra].append(parcial[palavra])
+print(dict(juntos))
+
+# 4: somar
+for palavra in juntos:
+    print(palavra, reduzir(juntos[palavra]))
+```
+
+```
+{'café': [2, 1], 'bom': [1, 1], 'dia': [1, 2]}
+café 3
+bom 2
+dia 3
+```
+
+Troque só as funções `mapear` e `reduzir`, e o mesmo esqueleto resolve outros problemas. O `defaultdict(int)` é o da seção [4.3](4-3-listas-tuplas-e-dicionarios.qmd), agora começando cada chave em zero.
+
+E a conta dos defeitos:
+
+```python
+for maquinas in [1, 10, 100, 1000, 10000]:
+    chance = 1 - 0.999 ** maquinas
+    print(maquinas, "máquinas:", round(100 * chance, 1), "%")
+```
+
+```
+1 máquinas: 0.1 %
+10 máquinas: 1.0 %
+100 máquinas: 9.5 %
+1000 máquinas: 63.2 %
+10000 máquinas: 100.0 %
+```
+
+## Pratique
+
+1. Qual destas tarefas se divide entre muitas pessoas que não conversam?
+    a. Corrigir 600 provas de múltipla escolha.
+    b. Escrever um romance.
+    c. Contar o público de um estádio.
+2. Mude `mapear` e `reduzir` para achar a palavra mais **longa** de cada pedaço e, depois, a mais longa de todas. É preciso a etapa de juntar por palavra?
+3. Três lojas enviaram a média de gasto por cliente: R$ 40, R$ 50 e R$ 90. O dono quer a média geral. O que falta pedir?
+4. Diga se é caso de lote ou de tempo real:
+    a. bloquear um cartão roubado;
+    b. calcular a folha de pagamento;
+    c. avisar que um rio está subindo.
+5. A tabela de hoje tem 200 linhas, e a de todos os outros dias, perto de 3.000. Escreva um `if` que avise. Que outras conferências você faria?
+6. Volte às vagas da seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd). O que uma engenheira de dados faz que um analista não faz?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** As de a e c. No romance, cada capítulo depende do anterior.
+
+**2.** `mapear` devolve `max(texto.split(), key=len)`, e `reduzir` faz o mesmo com as finalistas. Não é preciso juntar por palavra, porque há um resultado só.
+
+**3.** O número de clientes de cada loja. Com ele, calcula-se o gasto total e se divide pelo total de clientes.
+
+**4.** a) Tempo real. b) Lote. c) Tempo real, ou pelo menos de poucos em poucos minutos.
+
+**5.** Por exemplo: `if linhas < 1500: print("Conferir a carga de hoje")`. Outras: há datas no futuro? Valores negativos? Lojas que sumiram? Linhas repetidas?
+
+**6.** Ela constrói o caminho por onde os dados chegam, limpos e no horário. O analista parte daí para responder às perguntas. Em empresas pequenas, a mesma pessoa faz as duas coisas.
+:::
+
+## Resumo
+
+- Antes de chamar mais máquinas, tente uma amostra e um programa melhor.
+- Com muitas máquinas, a falha é rotina, e o sistema precisa contar com ela.
+- MapReduce é dividir, contar em separado, juntar e somar. Somas se juntam. Médias, só com a soma e a quantidade.
+- A engenharia de dados constrói o encanamento e verifica se ele não quebrou em silêncio.
+- Lote é mais simples. Tempo real só vale quando a decisão também é imediata.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- DEAN, Jeffrey; GHEMAWAT, Sanjay. [*MapReduce: simplified data processing on large clusters*](https://courses.cs.cornell.edu/cs5410/2008fa/Readings/mapreduce-osdi04.pdf). In: OSDI, 2004. (O artigo original, com os números de agosto de 2004.)
+
+A velocidade de leitura e a chance de defeito são valores que supus para fazer as contas.
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 14. (MapReduce e o trabalho de engenharia, em inglês.)
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 25. (MapReduce em Python, com outros exemplos.)
+- REIS, Joe; HOUSLEY, Matt. *Fundamentos de engenharia de dados*. São Paulo: Novatec, 2023. (Uma visão geral da profissão e do caminho dos dados.)

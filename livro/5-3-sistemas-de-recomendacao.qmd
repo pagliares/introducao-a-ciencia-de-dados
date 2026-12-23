@@ -3,10 +3,190 @@ title: "5.3 Sistemas de recomendação"
 subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [25](../aulas/aula-25/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [25](../aulas/aula-25/index.qmd).
 
-## O que vem nesta seção
+De cada dez horas que as pessoas passavam assistindo à Netflix, cerca de oito começavam numa sugestão do próprio serviço. Só duas vinham da busca. O número é de 2015 e foi publicado por dois diretores da empresa. Ou seja, quase ninguém chegava com o filme escolhido. Alguém escolhia, e a pessoa aceitava.
 
-- Como as plataformas recomendam filmes, músicas e produtos
-- Produtos de dados em grande escala
-- Bolhas de filtro
+Esse "alguém" é um **sistema de recomendação** (*recommender system*). Você conversa com vários deles por dia: a próxima música, o próximo vídeo, "quem comprou este produto também levou". Nesta seção vamos construir um e, depois, perguntar o que ele faz conosco.
+
+## O problema é uma tabela com buracos
+
+Cinco amigos deram notas de 1 a 5 para filmes brasileiros. As notas são inventadas:
+
+| | O Auto da Compadecida | Cidade de Deus | Tropa de Elite | Que Horas Ela Volta? | Lisbela e o Prisioneiro | Bacurau |
+|---|---|---|---|---|---|---|
+| **Ana** | 5 | 2 | 1 | 5 | ? | ? |
+| **Bruno** | 3 | 5 | 5 | | | 4 |
+| **Célia** | 5 | 1 | | 4 | 5 | |
+| **Davi** | | 5 | 4 | | 2 | 5 |
+| **Elisa** | 4 | 2 | | 5 | 4 | 2 |
+
+: {tbl-colwidths="[13,17,14,13,15,15,13]"}
+
+Recomendar um filme para Ana é **adivinhar os pontos de interrogação** e sugerir o que tiver a maior nota prevista.
+
+Aqui a tabela está quase cheia. Num serviço com milhões de pessoas e milhares de títulos, mais de 99% das casas ficam vazias. Uma casa vazia também não quer dizer "não gostou". Quase sempre quer dizer "nem sabe que existe".
+
+### O que conta como opinião?
+
+Pouca gente dá notas. Então os serviços observam o comportamento: você viu até o fim? Parou aos dez minutos? Ouviu a música cinco vezes? São as opiniões **implícitas**. Existem aos montes, e enganam. Terminar um filme pode significar que você adorou ou que dormiu com a televisão ligada. E se a sua família usa a mesma conta, o sistema tenta agradar a uma pessoa que não existe.
+
+## Primeira tentativa: o mais popular
+
+A regra mais simples é recomendar a todos o que tem a maior média. Para Ana, as médias dos dois filmes que faltam são:
+
+- *Lisbela e o Prisioneiro*: (5 + 2 + 4) ÷ 3 = 3,7
+- *Bacurau*: (4 + 5 + 2) ÷ 3 = 3,7
+
+Empate. A média não sabe nada sobre Ana. Ela é o nosso ponto de comparação, como a regra "igual ao mês passado" da seção [5.2](5-2-financas-e-dados-no-tempo.qmd). Um sistema que não ganhe do "mais popular" não vale o trabalho.
+
+## Segunda tentativa: gente parecida
+
+Olhe outra vez para a tabela. Ana adora comédia e drama e não gosta de tiroteio. Elisa e Célia são assim também. Bruno e Davi são o contrário. Faz sentido ouvir mais a opinião de quem se parece com ela.
+
+É a ideia dos vizinhos mais próximos, da seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd). Lá a distância estava no mapa. Aqui está no gosto. Para medi-la, comparo as notas dos filmes que as duas pessoas viram:
+
+| Ana e... | Filmes em comum | Diferenças | Média das diferenças |
+|---|---|---|---|
+| Elisa | Auto, Cidade, Que Horas | 1, 0, 0 | 0,33 |
+| Célia | Auto, Cidade, Que Horas | 0, 1, 1 | 0,67 |
+| Bruno | Auto, Cidade, Tropa | 2, 3, 4 | 3,00 |
+| Davi | Cidade, Tropa | 3, 3 | 3,00 |
+
+: {tbl-colwidths="[18,34,24,24]"}
+
+Diferença pequena é semelhança grande. Transformo uma na outra com 1 ÷ (1 + diferença): se duas pessoas concordam em tudo, a semelhança é 1; quanto mais discordam, mais perto de zero.
+
+A nota prevista é uma **média ponderada**: cada amigo vota, e o voto de quem é mais parecido vale mais. Esse método se chama **filtragem colaborativa** (*collaborative filtering*). Os gostos de uns ajudam a filtrar as opções dos outros, sem que ninguém precise dizer ao computador o que é uma comédia.
+
+## Uma espiada no código
+
+```python
+notas = {
+    "Ana":   {"Auto": 5, "Cidade": 2, "Tropa": 1, "Que Horas": 5},
+    "Bruno": {"Auto": 3, "Cidade": 5, "Tropa": 5, "Bacurau": 4},
+    "Célia": {"Auto": 5, "Cidade": 1, "Que Horas": 4, "Lisbela": 5},
+    "Davi":  {"Cidade": 5, "Tropa": 4, "Bacurau": 5, "Lisbela": 2},
+    "Elisa": {"Auto": 4, "Cidade": 2, "Que Horas": 5, "Lisbela": 4,
+              "Bacurau": 2},
+}
+
+def semelhanca(a, b):
+    diferencas = []
+    for filme in notas[a]:
+        if filme in notas[b]:
+            diferencas.append(abs(notas[a][filme] - notas[b][filme]))
+    if len(diferencas) == 0:
+        return 0                       # nada em comum
+    media = sum(diferencas) / len(diferencas)
+    return 1 / (1 + media)
+
+def prever(pessoa, filme):
+    soma = 0
+    pesos = 0
+    for outra in notas:
+        if outra != pessoa and filme in notas[outra]:
+            s = semelhanca(pessoa, outra)
+            soma = soma + s * notas[outra][filme]
+            pesos = pesos + s
+    return soma / pesos
+
+for outra in ["Elisa", "Célia", "Bruno", "Davi"]:
+    print(outra, round(semelhanca("Ana", outra), 2))
+
+for filme in ["Lisbela", "Bacurau"]:
+    print(filme, round(prever("Ana", filme), 1))
+```
+
+```
+Elisa 0.75
+Célia 0.6
+Bruno 0.25
+Davi 0.25
+Lisbela 4.1
+Bacurau 3.0
+```
+
+A média empatava os dois filmes em 3,7. Ouvindo mais quem se parece com Ana, *Lisbela* sobe para 4,1 e *Bacurau* cai para 3,0. A recomendação agora é **dela**.
+
+## Onde complica
+
+Meu exemplo funciona porque eu o inventei. No mundo real aparecem quatro problemas.
+
+**A chegada.** Uma pessoa nova não deu nota nenhuma, e um filme novo não recebeu nenhuma. Não há com quem comparar. É a **partida a frio** (*cold start*). As saídas são perguntar três gostos no cadastro, mostrar o mais popular ou usar o que se sabe do item, como gênero e elenco.
+
+**Poucos filmes em comum.** Se duas pessoas viram um único filme em comum e deram 5, a minha conta diz que são idênticas. É pouca prova para tanta certeza. Uma correção é exigir um mínimo de filmes em comum.
+
+**O jeito de dar nota.** Para algumas pessoas, 3 é "bom". Para outras, é ofensa. Costuma ajudar comparar cada nota com a média da própria pessoa.
+
+**O tamanho.** Com 5 pessoas há 10 pares para comparar. Com 1 milhão, são quase 500 bilhões. Ninguém faz essa conta enquanto você espera a tela abrir.
+
+Para o último problema, os sistemas grandes **dividem o trabalho**. Durante a noite, com calma, um programa pesado aprende os gostos e guarda um resumo. Quando você abre o aplicativo, outro programa, leve, só consulta o resumo pronto. A seção [5.8](5-8-engenharia-de-dados.qmd) volta a essa escolha.
+
+O resumo também pode ser mais esperto do que uma lista de semelhanças. Em vez de comparar pessoas, o computador descobre sozinho algumas **características escondidas**. Uma delas pode separar comédia de drama pesado, e outra, filme antigo de novo. Ele não dá nome a nenhuma. Cada pessoa e cada filme viram uma lista curta de números, e a nota prevista sai da combinação das duas listas.
+
+## Acertar o quê?
+
+Um sistema que prevê bem as notas ainda pode recomendar mal. Se você ouviu os cinco discos de uma banda, sugerir o sexto é um acerto fácil e quase inútil. Uma boa recomendação precisa de outras qualidades: novidade, variedade e, de vez em quando, uma surpresa.
+
+E há a pergunta de quem paga a conta. O que o sistema tenta aumentar? A sua satisfação? As horas de tela? A venda do produto que dá mais lucro? São alvos diferentes, e uma pessoa pode passar três horas no aplicativo e sair dele pior do que entrou. **O alvo é escolhido por gente**, antes da primeira linha de código.
+
+### Bolhas de filtro
+
+Na seção [2.1](2-1-big-data-e-datificacao.qmd) vimos que mostrar o que faz sucesso produz mais sucesso. A recomendação pessoal tem um círculo parecido. Ana vê comédias, o sistema sugere comédias, ela vê mais comédias, e o sistema fica mais convencido. Em pouco tempo, *Bacurau* some da tela dela. Talvez ela gostasse.
+
+A essa vizinhança cada vez mais estreita, o ativista Eli Pariser deu em 2011 o nome de **bolha de filtro** (*filter bubble*). Com filmes, o prejuízo é pequeno. Com notícias, duas pessoas da mesma rua podem receber retratos diferentes da mesma cidade e estranhar que a outra "não veja o óbvio".
+
+Vale um cuidado: o tamanho desse efeito é discutido. Também escolhemos amigos, jornais e assuntos parecidos conosco sem ajuda de algoritmo nenhum. Medir a parte que cabe ao sistema exigiria um experimento, assunto da seção [5.6](5-6-causalidade-e-saude.qmd).
+
+O que se pode fazer? Quem constrói pode reservar algumas posições para itens fora do padrão, e isso ainda ajuda o sistema a aprender. Quem usa pode buscar por conta própria, em vez de só aceitar.
+
+## Pratique
+
+1. Calcule à mão a semelhança entre Célia e Elisa.
+2. Preveja a nota de Célia para *Bacurau*. Antes da conta, diga se espera um número alto ou baixo.
+3. Seis pessoas acabaram de entrar num aplicativo de receitas. O que você mostraria a elas no primeiro dia?
+4. Diga por que cada sinal pode enganar:
+    a. assistiu ao vídeo até o fim;
+    b. clicou na notícia;
+    c. não comprou o produto sugerido.
+5. Escreva uma versão de `semelhanca` que devolva zero quando houver menos de dois filmes em comum.
+6. A biblioteca da universidade quer recomendar livros. Que alvo você daria ao sistema? Cite um risco da sua escolha.
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** Em comum: Auto (5 e 4), Cidade (1 e 2), Que Horas (4 e 5) e Lisbela (5 e 4). As quatro diferenças são 1, e a semelhança é 1 ÷ 2 = 0,5.
+
+**2.** Espera-se um número mais baixo do que a média, porque Elisa, a mais parecida, deu 2. O programa responde com `prever("Célia", "Bacurau")`, que dá 3,2, contra 3,7 da média.
+
+**3.** As receitas mais populares, com variedade: um prato rápido, um vegetariano, um doce. O que elas escolherem começa a encher a tabela.
+
+**4.** a) A pessoa pode ter saído da sala. b) Um título exagerado ganha o clique e decepciona. c) Talvez ela nem tenha visto a sugestão, ou já tivesse o produto.
+
+**5.** Troque a condição por `if len(diferencas) < 2:`.
+
+**6.** Resposta pessoal. "Livros retirados" é fácil de medir e favorece os livros obrigatórios das disciplinas. "Livros lidos até o fim" é melhor, mas a biblioteca não tem como saber, e talvez não deva.
+:::
+
+## Resumo
+
+- Recomendar é preencher os buracos de uma tabela de pessoas e itens.
+- O mais popular é o ponto de comparação. A filtragem colaborativa ouve mais quem tem gosto parecido.
+- Pessoas e itens novos não têm histórico: é a partida a frio.
+- Em grande escala, o aprendizado é feito antes, e a resposta, na hora.
+- O alvo do sistema é uma escolha humana, e o que ele mostra muda o que veremos depois.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- GOMEZ-URIBE, Carlos A.; HUNT, Neil. [*The Netflix recommender system: algorithms, business value, and innovation*](https://doi.org/10.1145/2843948). *ACM Transactions on Management Information Systems*, v. 6, n. 4, 2015. (Os 80% das horas vindas de recomendação e 20% da busca, medidos pela própria empresa.)
+- PARISER, Eli. *O filtro invisível: o que a internet está escondendo de você*. Rio de Janeiro: Zahar, 2012. (O livro que popularizou a expressão "bolha de filtro". O original é de 2011.)
+
+As notas dos cinco amigos são inventadas.
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 8. (Um sistema de recomendação contado por quem o construiu, em inglês.)
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 23. (Recomendação em Python, com notas reais de filmes.)

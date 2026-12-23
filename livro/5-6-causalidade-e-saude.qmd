@@ -3,11 +3,175 @@ title: "5.6 Causalidade e saúde"
 subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [28](../aulas/aula-28/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [28](../aulas/aula-28/index.qmd).
 
-## O que vem nesta seção
+Em 2020, morreram 9,4 de cada mil moradores de Caxambu. Em Extrema, 4,6. Menos da metade. Caxambu é conhecida pelas águas minerais, e Extrema, pelas fábricas à beira da rodovia Fernão Dias.
 
-- Correlação não é causa
-- Experimentos, testes A/B e estudos observacionais
-- O paradoxo de Simpson
-- Epidemiologia
+Devemos trocar as fontes por fábricas? Você já desconfia. Os dois números estão certos, e a conclusão é absurda. O que falta é uma pergunta: **quem mora em cada cidade?**
+
+## O fator escondido
+
+Em Caxambu, 24 de cada 100 moradores têm 60 anos ou mais. Em Extrema, são 13. A cidade industrial atrai gente jovem em idade de trabalhar. E em qualquer lugar do mundo pessoas mais velhas morrem mais.
+
+A idade está ligada às duas coisas que comparei: ao lugar em que se mora e à chance de morrer. Um fator assim se chama **fator de confusão** (*confounder*). Ele cria uma diferença que parece vir de outro lugar.
+
+A correção é comparar iguais com iguais. E se as duas cidades tivessem a mesma proporção de idosos, a da região inteira? Mantendo a mortalidade de cada faixa de idade, a taxa de Extrema subiria de 4,6 para 6,1, e a de Caxambu cairia de 9,4 para 8,1. A diferença de quase 5 pontos vira 2. Essa correção se chama **padronização por idade**.
+
+Sobrou uma diferença. Ela pode vir de renda, de hábitos, de idosos mais velhos entre os idosos, da pandemia, que chegou a cada lugar num momento, ou do acaso. A idade era um fator de confusão. Ninguém garante que era o único.
+
+### Quando a conclusão vira do avesso
+
+Agora um caso mais estranho. Compare Três Corações e Ouro Fino, no mesmo ano:
+
+![Óbitos de 2020 por mil habitantes. Fontes: Ministério da Saúde, SIM; IBGE, Censo 2022. [Baixar os dados](dados/mortalidade-por-idade-2020.csv).](figuras/simpson-idades.svg){fig-alt="Três gráficos de barras. Todas as idades: Três Corações 7,1 e Ouro Fino 7,8. Menos de 60 anos: Três Corações 2,7 e Ouro Fino 2,3. 60 anos ou mais: Três Corações 28,2 e Ouro Fino 27,5."}
+
+No total, a mortalidade é maior em Ouro Fino. Entre os mais novos, é maior em Três Corações. Entre os mais velhos, também é maior em Três Corações.
+
+Leia de novo. Três Corações tem a taxa mais alta em **cada um** dos grupos e a mais baixa no conjunto. Não há erro de conta. Ouro Fino tem mais idosos (22% contra 17%), e o grupo em que se morre mais pesa mais no total.
+
+É o **paradoxo de Simpson**. Ele pode aparecer quando a mistura de grupos muda de um lugar para o outro. As diferenças dentro de cada faixa são pequenas aqui e podem ser só acaso. O alerta vale do mesmo jeito: um total pode dizer o contrário de todas as suas partes.
+
+Então basta sempre separar em grupos? Também não. Separar pela idade faz sentido porque a idade vem **antes** e influencia a morte. Separar por algo que é consequência pode criar um erro novo. Que grupos usar é uma decisão sobre como o mundo funciona, e a tabela não a toma por você.
+
+## Uma pergunta que aponta para uma mudança
+
+"Quem toma café vive mais?" é uma pergunta sobre associação. Uma pergunta causal tem outra forma: **se eu mudar isto, o que acontece com aquilo?** Se alguém que não toma café passar a tomar, viverá mais?
+
+A dificuldade é que só temos um mundo. Quando tomo o remédio e melhoro, nunca saberei se teria melhorado sem ele. O resultado que não aconteceu é o **contrafactual** (*counterfactual*).
+
+Diante de uma relação entre A e B, quatro explicações disputam lugar:
+
+1. A causa B.
+2. B causa A. Quem está doente vai mais ao hospital. O hospital não adoeceu essas pessoas.
+3. Um terceiro fator causa os dois.
+4. Foi acaso.
+
+Quem escolhe a primeira precisa mostrar por que descartou as outras três.
+
+## O sorteio resolve
+
+Se só há um mundo por pessoa, trabalhamos com grupos. Quero dois grupos iguais em tudo, menos no remédio. Como montar grupos iguais se nem conheço todos os fatores?
+
+**Sorteando.** Uma moeda decide quem toma. A moeda não sabe a idade, a renda nem a coragem de ninguém. Com gente bastante, cada uma dessas características se divide mais ou menos por igual entre os lados, inclusive as que não medi e as que nem imagino. Se, no fim, um grupo estiver melhor, sobram duas explicações: o remédio ou o azar do sorteio. E o tamanho do azar sabemos calcular.
+
+Esse é o **experimento aleatorizado** (*randomized controlled trial*).
+
+### Duas lições de 2020
+
+Na pandemia, ninguém sabia o que funcionava contra a covid-19. No Reino Unido, um estudo chamado RECOVERY fez o que parecia frio e era o mais humano: sorteou.
+
+Entre os internados sorteados para receber **hidroxicloroquina**, morreram 27,0% em 28 dias. Entre os que receberam só o cuidado habitual, 25,0%. O remédio não ajudou.
+
+Com a **dexametasona**, um corticoide antigo e barato, morreram 22,9%, contra 25,7% no cuidado habitual. A diferença maior estava entre os pacientes em ventilação mecânica: 29,3% contra 41,4%. Já entre os que nem precisavam de oxigênio não houve benefício: 17,8% contra 14,0%.
+
+Muita gente tomou hidroxicloroquina e melhorou. É verdade, e não prova nada: a maioria das pessoas também melhorava sem ela. O que faltava era a comparação. E o resultado da dexametasona lembra outra coisa: **a média não é você**. O mesmo remédio salvou um grupo e não serviu para outro.
+
+### Sorteios na internet
+
+Os sites fazem isso o tempo todo. Metade dos visitantes vê o botão verde, e metade, o laranja. É o **teste A/B**. Fica fácil saber qual funciona melhor, e fácil de estragar: parar o teste no dia em que a versão preferida está ganhando, testar vinte coisas e contar só a que deu certo ou esquecer que ninguém perguntou às pessoas se queriam participar.
+
+## Quando não dá para sortear
+
+Não posso sortear metade da turma para fumar por vinte anos. Em muitas perguntas o sorteio é cruel, caro ou impossível. Resta observar o que as pessoas já fizeram: é o **estudo observacional**.
+
+O perigo é o fator de confusão, e o cuidado é procurar quem se pareça. Comparo cada fumante com um não fumante da mesma idade, do mesmo sexo e com a mesma renda. Isso corrige o que medi. O que não medi continua lá, escondido.
+
+Foi observando que se descobriu que o cigarro causa câncer de pulmão. Não com um estudo, mas com muitos, em países e épocas diferentes, com métodos diferentes, todos apontando para o mesmo lado: quem fuma mais adoece mais, quem para passa a adoecer menos, e a explicação biológica foi encontrada. Um estudo observacional sozinho é uma pista. Uma pilha deles, coerente, pode ser uma prova.
+
+Quando ler no jornal que "comer tal coisa reduz o risco de tal doença", pergunte: houve sorteio? Se não houve, em que mais as pessoas que comem isso são diferentes?
+
+## Uma espiada no código
+
+Num programa, posso criar um mundo em que **sei** a verdade. Neste, o remédio diminui o risco de adoecer em um quarto:
+
+```python
+import random
+
+def adoece(idoso, remedio):
+    risco = 0.20 if idoso else 0.02
+    if remedio:
+        risco = risco * 0.75           # a verdade: o remédio ajuda
+    return random.random() < risco
+
+def comparar(quem_toma):
+    doentes = {True: 0, False: 0}
+    total = {True: 0, False: 0}
+    for i in range(100000):
+        idoso = random.random() < 0.3
+        remedio = quem_toma(idoso)
+        total[remedio] += 1
+        if adoece(idoso, remedio):
+            doentes[remedio] += 1
+    com = round(100 * doentes[True] / total[True], 1)
+    sem = round(100 * doentes[False] / total[False], 1)
+    print("com:", com, " sem:", sem)
+
+def cada_um_escolhe(idoso):
+    return random.random() < (0.7 if idoso else 0.1)
+
+def sorteio(idoso):
+    return random.random() < 0.5
+
+random.seed(1)
+comparar(cada_um_escolhe)
+comparar(sorteio)
+```
+
+```
+com: 11.7  sem: 4.4
+com: 5.6  sem: 7.3
+```
+
+Quando cada um escolhe, quem toma o remédio adoece quase **três vezes mais**. Um jornal apressado escreveria "remédio faz mal". Na verdade, os idosos procuram mais o remédio, e os idosos adoecem mais.
+
+Quando a moeda decide, a verdade aparece: 5,6 contra 7,3, um quarto a menos. O remédio é o mesmo, e o mundo também. Só mudou **quem decidiu**.
+
+## Pratique
+
+1. Diga qual pode ser o fator de confusão:
+    a. nos dias em que se vende mais sorvete, há mais afogamentos;
+    b. crianças com pés maiores leem melhor;
+    c. bairros com mais farmácias têm mais doentes.
+2. Um hospital grande tem mortalidade maior do que um pequeno em cirurgias. Dê uma explicação que não seja "o hospital grande é pior".
+3. Na rede de ensino, quem faz aula de reforço tem nota menor. O reforço atrapalha?
+4. Explique a um parente por que "meu vizinho tomou e sarou" não basta.
+5. No código, mude o 0.75 para 1, de modo que o remédio não faça nada. O que cada comparação mostra?
+6. Desenhe um estudo para saber se um aplicativo de lembretes diminui as faltas nas consultas de um posto de saúde. Dá para sortear?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** a) O calor. b) A idade. c) O número de moradores, ou a presença de um hospital por perto.
+
+**2.** O hospital grande recebe os casos mais graves. É preciso comparar cirurgias parecidas em pacientes parecidos.
+
+**3.** Provavelmente a seta aponta para o outro lado: quem tem dificuldade é encaminhado ao reforço. Para saber se ele ajuda, compare alunos que estavam no mesmo nível antes.
+
+**4.** O vizinho talvez sarasse sem tomar. É preciso comparar um grupo que tomou com outro, parecido, que não tomou.
+
+**5.** Quando cada um escolhe, quem toma continua parecendo muito pior. No sorteio, os dois números ficam quase iguais, que é a verdade.
+
+**6.** Dá. Sorteie metade dos pacientes para receber o lembrete durante três meses e compare as faltas. Ninguém é prejudicado, porque o outro grupo recebe o atendimento de sempre. Peça autorização e avise as pessoas.
+:::
+
+## Resumo
+
+- Um fator de confusão está ligado às duas coisas comparadas e cria uma diferença que não é delas.
+- Comparar iguais com iguais corrige o que foi medido. O paradoxo de Simpson mostra que o total pode contrariar todas as partes.
+- Uma pergunta causal é sobre o que acontece **se eu mudar** algo.
+- O sorteio equilibra até os fatores que ninguém mediu. Sem ele, a conclusão pede mais cautela e mais estudos.
+- Um efeito médio não vale igualmente para todos.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- BRASIL. Ministério da Saúde. *Sistema de Informações sobre Mortalidade (SIM)*, 2020. [Portal de dados abertos](https://dadosabertos.saude.gov.br/). (Óbitos por município de residência e idade.)
+- IBGE. *Censo Demográfico 2022*. Tabela [9514](https://sidra.ibge.gov.br/tabela/9514). (População por idade. Como não há contagem de 2020, usei a de 2022, e as taxas são aproximadas.)
+- RECOVERY COLLABORATIVE GROUP. [*Dexamethasone in hospitalized patients with Covid-19*](https://pmc.ncbi.nlm.nih.gov/articles/PMC7383595/). *New England Journal of Medicine*, v. 384, 2021. (2.104 pacientes sorteados para o remédio e 4.321 para o cuidado habitual.)
+- RECOVERY COLLABORATIVE GROUP. [*Effect of hydroxychloroquine in hospitalized patients with Covid-19*](https://pmc.ncbi.nlm.nih.gov/articles/PMC7556338/). *New England Journal of Medicine*, v. 383, 2020. (1.561 e 3.155 pacientes.)
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Caps. 11 e 12. (Causalidade e epidemiologia, em inglês.)
+- PEARL, Judea; MACKENZIE, Dana. *The book of why: the new science of cause and effect*. New York: Basic Books, 2018. (A história da ideia de causa, para o público geral, em inglês.)

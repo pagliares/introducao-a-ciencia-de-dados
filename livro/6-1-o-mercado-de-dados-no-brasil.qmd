@@ -3,11 +3,232 @@ title: "6.1 O mercado de dados no Brasil"
 subtitle: "Capítulo 6 · Interação com o mercado de trabalho"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha as aulas [31](../aulas/aula-31/index.qmd) e [32](../aulas/aula-32/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [31](../aulas/aula-31/index.qmd) e [32](../aulas/aula-32/index.qmd).
 
-## O que vem nesta seção
+Quanto ganha um cientista de dados no Brasil? Procurei em duas fontes sérias no fim de 2026. Numa, o valor do meio é R$ 9,3 mil por mês. Na outra, R$ 19,1 mil. O dobro.
 
-- Cargos, níveis, salários e modelos de trabalho
-- Uso de IA no trabalho com dados
-- Demanda por profissionais e profissões em alta
-- Como ler uma vaga e compará-la com o seu perfil
+As duas falam do mesmo cargo, no mesmo país e quase no mesmo ano. Se você leu este livro até aqui, já sabe que a pergunta certa não é "qual está mentindo?". É **"quem está em cada tabela?"**.
+
+Este último capítulo trata do seu futuro trabalho e usa para isso o que aprendemos. O mercado também é um conjunto de dados: tem fontes, vieses e casas vazias. Os números vão envelhecer depressa. O modo de lê-los, não.
+
+## O caso dos dois salários
+
+![O mesmo cargo em duas fontes. No CAGED, um quarto das pessoas ganha menos que o primeiro valor, metade, menos que o segundo, e três quartos, menos que o terceiro. No guia, os três valores acompanham a experiência. Fontes: Portal Salário, com dados do Novo CAGED; Robert Half, Guia Salarial 2026.](figuras/duas-fontes-de-salario.svg){fig-alt="Duas faixas horizontais em mil reais. Pelo CAGED, 5,4, 9,3 e 13,8. Pelo guia da empresa de recrutamento, 14,7, 19,1 e 24,6. A menor marca do guia é maior que a maior marca do CAGED."}
+
+As duas faixas nem se encostam. De onde vem cada uma?
+
+A primeira usa o **CAGED**, o registro do governo de quem foi contratado e demitido com carteira assinada: 2.296 movimentações em doze meses. Entram empresas pequenas, cidades pequenas e muita gente em começo de carreira, porque quem começa troca mais de emprego. Não entra quem trabalha como empresa (PJ) nem quem está há anos no mesmo lugar.
+
+A segunda é o guia de uma **empresa de recrutamento**, que ajuda outras empresas a contratar. Os clientes costumam ser maiores, e os cargos, mais disputados. Além disso, nesse guia as três marcas significam níveis de experiência, e não uma divisão das pessoas em quartos.
+
+Há mais um detalhe. No registro oficial, "analista de dados" e "cientista de dados" têm **o mesmo código** de ocupação, 2112-20, e as duas páginas do portal mostram exatamente os mesmos números. Quem comparar as duas e concluir que "analista e cientista ganham igual" terá comparado uma tabela com ela mesma.
+
+Para quem está começando, a primeira fonte descreve melhor o que vem primeiro. E desconfie de qualquer salário anunciado sem dizer de quem, onde e quando.
+
+## Cargos e níveis
+
+Os três cargos mais comuns, **analista**, **cientista** e **engenheiro de dados**, foram apresentados na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd). O nome do cargo diz a tarefa. O **nível** diz quanto apoio a pessoa precisa:
+
+| Nível | O que se espera |
+|---|---|
+| **Estágio** | Aprender, com alguém ao lado |
+| **Júnior** | Resolver tarefas definidas por outra pessoa e saber pedir ajuda |
+| **Pleno** | Resolver um problema inteiro sem supervisão diária |
+| **Sênior** | Decidir **qual** problema resolver e ajudar os outros a crescer |
+
+: {tbl-colwidths="[22,78]"}
+
+Não há lei que defina esses níveis. O sênior de uma empresa pequena pode ser o pleno de uma grande. E o tempo de casa conta menos do que parece. O que muda de um nível para outro é o tamanho da incerteza que a pessoa consegue enfrentar.
+
+Subir também não significa largar os dados. Claudia Perlich, cientista-chefe entrevistada no livro da nossa bibliografia, dividia o tempo assim: 40% trabalhando com os dados, 40% escrevendo e falando para outras pessoas e 20% conduzindo a equipe. Repare no tamanho da segunda parte.
+
+## Onde e como se trabalha
+
+Todo ano, a comunidade Data Hackers e a consultoria Bain fazem uma pesquisa com profissionais de dados, a *State of Data Brazil*. A edição mais recente ouviu 3.200 pessoas entre outubro e dezembro de 2025:
+
+| Modelo de trabalho | 2024 | 2025 |
+|---|:-:|:-:|
+| Totalmente remoto | 45,7% | 39,6% |
+| Totalmente presencial | 16,3% | 20,7% |
+| Híbrido com dias fixos | 17,4% | 20,1% |
+
+: {tbl-colwidths="[50,25,25]"}
+
+O restante trabalha em outras formas de híbrido. O remoto ainda é o mais comum, mas está diminuindo, e 72% dizem que procurariam outro emprego se a empresa exigisse presença todos os dias. Dizer é mais fácil do que fazer.
+
+Para quem mora no Sul de Minas, o remoto importa: permite trabalhar para uma empresa de São Paulo sem sair de Varginha. O outro lado é que, na mesma vaga, você concorre com o país inteiro. E, no começo, faz falta alguém na mesa ao lado para responder às perguntas pequenas.
+
+**Quem respondeu a essa pesquisa?** Gente ligada a uma comunidade on-line de dados. É provável que ela tenha mais profissionais de empresas de tecnologia e de cidades grandes do que o mercado inteiro. É a mesma pergunta do aplicativo da seção [2.1](2-1-big-data-e-datificacao.qmd).
+
+### Carteira ou contrato?
+
+Entre setembro de 2024 e dezembro de 2025, o setor de tecnologia ganhou 125 mil profissionais, segundo a Brasscom, a associação das empresas do ramo. De cada dez, **sete** entraram como PJ ou MEI, isto é, prestando serviço como se fossem uma empresa.
+
+Uma proposta de R$ 6 mil como PJ parece melhor do que R$ 5 mil com carteira. Vamos à conta. Com carteira, além dos 12 salários, há o 13º, o adicional de um terço nas férias e 8% de FGTS sobre tudo isso. Dá 14,4 salários por ano: R$ 72 mil. Como PJ, são 12 pagamentos: R$ 72 mil. Empate, e isso **antes** dos impostos de cada um, das férias sem receber e do seguro-desemprego que o PJ não tem. Compare o ano inteiro, e não o número do anúncio.
+
+## Vai faltar ou sobrar gente?
+
+"Sobram vagas em tecnologia." Você já ouviu essa frase. O que dizem os números da Brasscom?
+
+- A projeção para o fim de 2026 é de **2,16 milhões** de empregos com carteira no setor. Um em cada quatro fica **fora** das empresas de tecnologia: em bancos, hospitais, cooperativas.
+- O número de formados em cursos superiores da área passou de 69.750 em 2022 para **110.960** em 2024. As mulheres são só 19%.
+- O saldo previsto para 2026 é de **33 mil** empregos com carteira a mais.
+
+Alguém pode fazer 111 mil menos 33 mil e anunciar que sobram 78 mil formados. Está errado. O saldo é contratações **menos** desligamentos. Quem ocupa o lugar de quem saiu, quem já trabalhava enquanto estudava e quem virou PJ não aparece nele. Os números também não autorizam o contrário: não provam que "sobram vagas".
+
+O que dá para dizer é mais modesto. O setor cresce, a quantidade de formados cresce mais rápido do que há alguns anos, e a disputa pela **primeira** vaga está maior. No mesmo relatório, 54% dos jovens dizem que o mais difícil é conseguir a entrevista.
+
+E pergunte sempre quem publica. A Brasscom representa empresas e tem interesse em que se formem muitos profissionais. Isso não invalida o dado. Pede que se separe o que é contagem, o que é projeção e o que é opinião.
+
+### "Em alta" não quer dizer "muitas vagas"
+
+Na lista *Empregos em Alta 2026*, do LinkedIn, engenheiro de inteligência artificial está em primeiro lugar, e assistente de dados, em décimo primeiro. A lista mede **velocidade**. Um cargo que passou de 100 para 300 pessoas cresceu 200%. Outro que passou de 10 mil para 12 mil cresceu 20% e contratou dez vezes mais gente.
+
+Olhe também para os cargos sem "dados" no nome. Analista de energia e analista de orçamento estão na mesma lista. Passam o dia com tabelas, e pedem alguém que entenda do assunto. Numa região de cooperativas, indústrias e hospitais, essas vagas podem estar mais perto do que as outras.
+
+## E a inteligência artificial?
+
+Na pesquisa *State of Data*, 98% dos profissionais disseram usar IA para produzir mais. Só 42% usam uma ferramenta paga pela empresa. O resto usa por conta própria, e isso levanta uma pergunta séria: **que dados estão sendo colados ali?** Uma planilha de clientes numa ferramenta gratuita pode ser um vazamento.
+
+A IA escreve um gráfico em `matplotlib` em segundos. O que ela não faz é saber que a despesa de Varginha está errada, que os vizinhos da Ana não são os da Célia ou que a coluna "data de devolução" só existe depois do abandono. Ela pode até sugerir uma dessas dúvidas, se alguém souber perguntar.
+
+Por isso não acredito que o trabalho acabe. Acredito que ele muda de lugar: menos digitação, mais pergunta e mais conferência. É uma opinião, e pode envelhecer mal. Para quem começa, o risco é outro: se a IA fizer todos os exercícios, a pessoa chega à entrevista sem saber conferir o que ela escreveu.
+
+## Como ler uma vaga
+
+Esta vaga é inventada, mas você verá muitas como ela:
+
+> **Analista de Dados Júnior.** Cooperativa agrícola, Sul de Minas, híbrido.
+> *Você vai:* montar relatórios semanais de recebimento de café, conferir os dados enviados pelas filiais e apresentar os resultados à diretoria.
+> *Requisitos:* SQL, planilhas, Power BI, Python.
+> *Diferenciais:* Spark, inglês, conhecimento do agronegócio, dois anos de experiência.
+
+Leia em três passadas:
+
+1. **As tarefas.** Relatório, conferência e apresentação. É um trabalho de conversa e cuidado, e não de modelos sofisticados. Imagine-se fazendo isso numa terça-feira. Agrada?
+2. **Os requisitos.** Para cada um, pergunte: aparece nas tarefas? Python não aparece. Spark, para uma cooperativa com algumas filiais, quase certamente é enfeite. Quem escreve o anúncio nem sempre é quem vai trabalhar com você.
+3. **O que não está escrito.** Salário, vínculo, quem ensina, por que a vaga abriu. São as suas perguntas para a entrevista, porque a entrevista vai nos dois sentidos.
+
+Depois compare com o seu perfil, usando a régua de 0 a 5 da seção 3.1. Não espere cumprir tudo. Uma lista de requisitos descreve a pessoa dos sonhos, e quem contrata raramente a encontra. Se você cumpre bem as tarefas principais e consegue mostrar como aprende o resto, candidate-se.
+
+### O que mostrar sem ter experiência
+
+O círculo é conhecido: para ter experiência é preciso emprego, e para ter emprego, experiência. A saída é **mostrar trabalho**. Dois ou três projetos pequenos, seus, publicados, valem mais do que uma lista de cursos. Um bom projeto de iniciante tem:
+
+- uma pergunta que interessa a alguém, de preferência da sua cidade;
+- dados reais, com a sujeira que eles têm e o registro de como você limpou;
+- uma resposta em três frases, com o que você **não** conseguiu saber.
+
+Você tem os dados do café, dos óbitos, das despesas e das divisas usados neste livro. Comece por eles.
+
+## Duas perguntas antes de escolher
+
+O último conselho não é sobre técnica. O emprego que é ótimo para o seu colega pode ser péssimo para você, e uma lista de "melhores profissões" não sabe disso.
+
+- **O que você quer aumentar?** Dinheiro, tempo livre, aprendizado, utilidade para os outros, morar perto da família? Quase nunca dá para ter tudo.
+- **O que você não pode ou não quer mudar?** Cidade, horário, pessoas que dependem de você, coisas que se recusa a fazer.
+
+São perguntas de quem constrói um modelo: qual é o alvo e quais são os limites? Na seção [5.3](5-3-sistemas-de-recomendacao.qmd) vimos que, se você não escolher o alvo, alguém escolhe por você.
+
+## Uma espiada no código
+
+Comparar a vaga com o perfil é um laço e uma condição:
+
+```python
+vaga = {"SQL": 3, "planilhas": 3, "Power BI": 2, "Python": 2,
+        "comunicação": 3, "agronegócio": 2}
+
+eu = {"planilhas": 3, "Python": 2, "comunicação": 3, "agronegócio": 4}
+
+atendidos = 0
+estudar = []
+for item in vaga:
+    tenho = eu.get(item, 0)
+    if tenho >= vaga[item]:
+        atendidos = atendidos + 1
+    else:
+        estudar.append((vaga[item] - tenho, item))
+
+print("atendo", atendidos, "de", len(vaga))
+print("estudar primeiro:", sorted(estudar, reverse=True))
+```
+
+```
+atendo 4 de 6
+estudar primeiro: [(3, 'SQL'), (2, 'Power BI')]
+```
+
+As notas que a vaga "pede" são estimativas minhas, a partir das tarefas. Repita com três vagas diferentes. O que aparecer em "estudar primeiro" nas três é um bom plano para o próximo semestre.
+
+E a comparação entre os dois contratos:
+
+```python
+def ano_com_carteira(salario):
+    doze = 12 * salario
+    decimo_terceiro = salario
+    ferias = salario / 3                # o terço a mais
+    total = doze + decimo_terceiro + ferias
+    return total * 1.08                 # mais 8% de FGTS
+
+print(round(ano_com_carteira(5000)))
+print(12 * 6000)
+```
+
+```
+72000
+72000
+```
+
+Antes dos impostos, dá na mesma.
+
+## Pratique
+
+1. Um site diz: "analista de dados ganha em média R$ 12 mil". Escreva três perguntas antes de acreditar.
+2. Um cargo cresceu 150% e tem 500 pessoas. Outro cresceu 5% e tem 200 mil. Qual contratou mais gente?
+3. Encontre uma vaga real de dados e faça as três passadas. Que requisito não combina com as tarefas?
+4. Compare a vaga do exercício 3 com o seu perfil. Liste o que falta e escolha **uma** coisa para este semestre.
+5. Uma pesquisa com profissionais de dados foi divulgada num grupo de tecnologia. Quem provavelmente ficou de fora?
+6. Planeje um projeto pequeno para mostrar numa entrevista: a pergunta, os dados e uma limitação.
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** Por exemplo: "média de quem, e quantas pessoas?", "com carteira ou PJ, e em que cidades?" e "de que ano, e qual é a mediana?".
+
+**2.** O segundo. O primeiro passou de 200 para 500: 300 pessoas a mais. O segundo passou de cerca de 190 mil para 200 mil: perto de 9.500 a mais.
+
+**3.** Resposta pessoal. Procure ferramentas citadas nos requisitos que nenhuma tarefa usa.
+
+**4.** Resposta pessoal. Uma coisa só, com um prazo, tem mais chance de acontecer do que cinco.
+
+**5.** Quem trabalha com dados sem se ver como "da área", como a pessoa do setor de orçamento de uma prefeitura, quem não frequenta grupos on-line e quem está sem tempo para responder.
+
+**6.** Resposta pessoal. Por exemplo: "em que meses a minha cidade mais contrata?", com os dados do Novo CAGED, e a limitação de que só aparece o trabalho com carteira.
+:::
+
+## Resumo
+
+- Um salário só faz sentido com a resposta a "de quem, onde e quando".
+- O nível mede quanta incerteza a pessoa enfrenta sozinha.
+- Compare propostas pelo ano inteiro e pelo vínculo.
+- "Em alta" é velocidade, e não quantidade. Os números atuais não provam que sobram vagas nem que sobram pessoas.
+- Leia primeiro as tarefas da vaga e só depois os requisitos.
+- Projetos pequenos e honestos mostram mais do que uma lista de cursos.
+- Escolha o seu alvo antes de escolher o emprego.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- PORTAL SALÁRIO. [*Cientista de dados: salário 2026*](https://www.salario.com.br/profissao/cientista-de-dados-data-scientist/). Consulta em dez. 2026. (Salário de contratados e demitidos com carteira em 12 meses, a partir do Novo CAGED, para a ocupação 2112-20.)
+- CANALTECH. [*Salário de R$ 19 mil: guia mostra as profissões de tecnologia em alta em 2026*](https://canaltech.com.br/mercado/salario-de-r-19-mil-guia-mostra-as-profissoes-de-tecnologia-em-alta-em-2026/). 28 dez. 2025. (Os valores do *Guia Salarial 2026* da Robert Half.)
+- BAIN & COMPANY; DATA HACKERS. [*State of Data Brazil 2025-2026*](https://www.bain.com/pt-br/insights/state-of-data-2025/). 2026. (Modelos de trabalho e uso de IA, segundo 3.200 profissionais.)
+- BRASSCOM. [*Perspectivas do mercado de trabalho*](https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf). 2026. (Empregos, vínculos, formados e a dificuldade de chegar à entrevista.)
+- FORBES BRASIL. [*Empregos em alta para 2026*](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/). Jan. 2026; CORREIO. [*LinkedIn revela os 25 empregos em alta*](https://www.correio24horas.com.br/economia/empregos/linkedin-revela-os-25-empregos-em-alta-para-este-ano-confira-0126). Jan. 2026. (A lista do LinkedIn e como ela é feita.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Caps. 13, 14 e 16. (O tempo de Claudia Perlich e as duas perguntas sobre a carreira, em inglês.)
+
+A vaga da cooperativa é inventada. O cálculo dos contratos é uma simplificação e não substitui um contador.
+
+Para ir além:
+
+- ROBINSON, Emily; NOLIS, Jacqueline. *Build a career in data science*. Shelter Island: Manning, 2020. (Um livro inteiro sobre vagas, entrevistas e os primeiros anos, em inglês.)

@@ -3,10 +3,164 @@ title: "3.2 Pensamento estatístico na era do Big Data"
 subtitle: "Capítulo 3 · Noções de atuação do profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [7](../aulas/aula-07/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [7](../aulas/aula-07/index.qmd).
 
-## O que vem nesta seção
+Em 2024, as empresas de Varginha exportaram 464 mil toneladas de café. No mesmo ano, as lavouras de Varginha colheram 11 mil.
 
-- Inferência estatística
-- População e amostra
-- Vieses: quando muitos dados ainda enganam
+Os dois números são oficiais e os dois estão certos. A exportação é registrada no município em que a empresa tem o seu domicílio fiscal, e Varginha é uma cidade de exportadores. O café vem de dezenas de municípios. Quem abrisse a tabela sem saber disso concluiria que a cidade colhe 42 vezes mais café do que colhe.
+
+O pensamento estatístico começa aí, antes de qualquer conta. Ele é o hábito de perguntar **como estes dados chegaram até aqui** e **o que posso concluir além deles**. São duas perguntas antigas, e ter muitos dados não dispensa nenhuma das duas.
+
+## Do mundo aos dados, e de volta
+
+O mundo produz acontecimentos o tempo todo. Alguém escolhe quais registrar, e de que jeito. O que sobra desse caminho é a tabela.
+
+Depois fazemos a viagem contrária. A partir da tabela, tentamos dizer algo sobre o mundo. Essa volta se chama **inferência estatística** (*statistical inference*). Ela é necessária porque a pergunta quase nunca é sobre a tabela. A secretaria da saúde não quer saber quantas pessoas faltaram às consultas de março. Quer saber quantas devem faltar em abril.
+
+Em cada trecho do caminho entra uma incerteza diferente:
+
+- **Na ida**, os dados dependem de quem foi registrado e de como. Outro dia, outro entrevistador ou outra regra dariam uma tabela diferente.
+- **Na volta**, a conclusão depende das suposições que fizemos. Dois analistas cuidadosos podem partir da mesma tabela e discordar.
+
+## População e amostra
+
+**População** (*population*), em estatística, é o conjunto completo sobre o qual queremos concluir. Podem ser pessoas, municípios, notas fiscais ou lâmpadas de um lote. **Amostra** (*sample*) é a parte que observamos.
+
+A cozinheira faz isso todo dia. Ela prova uma colher da sopa e decide se falta sal na panela inteira. Funciona por dois motivos: a sopa foi mexida, e a colher tirou um pouco de tudo. Se ninguém mexeu, a colher diz como está a parte de cima.
+
+Repare que o tamanho da panela quase não importa. Uma colher bem tirada serve para uma panela pequena ou para o caldeirão da festa. O que importa é **como** a colher foi tirada e **quanto** cabe nela. Vou mostrar com dados.
+
+### Uma população que conhecemos inteira
+
+O Ministério da Saúde registra os óbitos do país. Em 2020, morreram 19.926 moradores dos 146 municípios do Sul de Minas. É um assunto triste e muito importante para a saúde pública, a previdência e os seguros. A idade média ao morrer foi de 68,7 anos.
+
+Como temos todos os registros, sei a resposta certa. Agora finjo que não sei e que só posso consultar alguns, sorteados. Repeti o sorteio mil vezes para cada tamanho de amostra:
+
+![Médias de mil amostras sorteadas entre os 19.926 óbitos de 2020 no Sul de Minas. Fonte: Ministério da Saúde, SIM. [Baixar os dados](dados/obitos-por-idade-2020.csv).](figuras/medias-de-amostras.svg){fig-alt="Três histogramas empilhados. Com amostras de 25 registros, as médias se espalham de cerca de 60 a 77 anos. Com 100, de 64 a 73. Com 400, ficam entre 66 e 71. Os três têm o centro em 68,7."}
+
+Três coisas para notar:
+
+1. **As amostras erram, mas erram em volta do valor certo.** Umas para cima e outras para baixo.
+2. **Amostras maiores erram menos.** Com 25 registros, 95 de cada 100 sorteios deram uma média entre 60,6 e 76,2. Com 400, entre 66,8 e 70,6.
+3. **O ganho diminui.** De 25 para 100 registros, multipliquei o trabalho por quatro, e o erro caiu mais ou menos pela metade. De 100 para 400, a mesma coisa. Para reduzir o erro à metade, é preciso quadruplicar a amostra.
+
+A faixa que cobre a maior parte dos sorteios é a ideia por trás da **margem de erro** das pesquisas eleitorais. Quando o jornal diz "42%, com margem de 2 pontos", está avisando que outro sorteio, feito do mesmo jeito, daria um número um pouco diferente.
+
+## Quando a colher é ruim
+
+Tudo isso vale para amostras **sorteadas**. A margem de erro mede o azar do sorteio e não diz nada sobre outros defeitos. Um **viés** (*bias*) é um erro que empurra o resultado sempre para o mesmo lado, e ele não diminui quando a amostra cresce. A seção [2.1](2-1-big-data-e-datificacao.qmd) mostrou o viés de seleção, com o aplicativo de corridas. Aqui estão outros três:
+
+| Viés | Como acontece | Exemplo |
+|---|---|---|
+| **De não resposta** | Quem responde é diferente de quem não responde | A pesquisa por telefone às 15h encontra poucos trabalhadores |
+| **De sobrevivência** (*survivorship bias*) | Só vemos quem chegou até o fim | Estudar as lojas abertas há 30 anos para aprender o que dá certo, sem olhar as que fecharam |
+| **De medida** | O instrumento ou a pergunta distorce | "Você costuma beber antes de dirigir?" recebe menos "sim" do que deveria |
+
+: {tbl-colwidths="[24,36,40]"}
+
+O viés de sobrevivência merece atenção, porque vive em conselhos de carreira. "Larguei a faculdade e fiquei rico" é a história de quem ficou rico. Os que largaram a faculdade e não ficaram raramente são convidados para dar palestra.
+
+## "Mas agora temos todos os dados"
+
+Se a amostra traz tantos problemas, por que não usar logo tudo? Essa é a promessa do Big Data, resumida às vezes como **N = todos**: em vez da colher, a panela inteira. Há três motivos para desconfiar.
+
+### Quase nunca são todos
+
+O Censo tenta contar cada morador do país, e poucas pesquisas no mundo têm um esforço parecido. Depois do Censo de 2022, o IBGE voltou a uma amostra de lugares para avaliar o próprio trabalho. Estimou que 12,2% das pessoas tinham deixado de ser contadas onde deveriam e que 3,3% tinham sido contadas quando não deveriam. O erro líquido ficou em 8,3%.
+
+Isso não torna o Censo inútil. O que me parece admirável é o IBGE medir e publicar o próprio erro. E note a ironia: foi uma **amostra** bem feita que mediu a qualidade da contagem de "todos".
+
+Se nem o Censo alcança todo mundo, imagine a base de clientes de um aplicativo. Ela tem todos os clientes, e a pergunta costuma ser sobre quem ainda não é.
+
+### Todos de quando?
+
+Os 19.926 óbitos são todos os de 2020. Se a pergunta for "qual é a idade média ao morrer no Sul de Minas?", 2020 é um ano só, e um ano estranho, o primeiro da pandemia de COVID-19. O que quero entender é o processo que gera esses números ano após ano, e dele continuo tendo uma amostra.
+
+### Os dados não falam por si
+
+Ouve-se muito que "os números não mentem". Mas alguém decidiu o que contar. O caso da exportação de café é um exemplo: "município" pode ser onde se colhe ou onde está a empresa, e a escolha muda a resposta em 42 vezes.
+
+Há casos mais graves. Suponha que uma empresa use o histórico de contratações para ensinar um programa a escolher currículos. Se nos últimos vinte anos ela só promoveu homens, os dados dirão que homens são promovidos. O programa vai repetir a escolha do passado, agora com cara de objetividade. O dado registra o que **foi feito**, e não o que era justo.
+
+## E quando n = 1?
+
+No outro extremo está o caso único. Um serviço de música tem milhões de usuários, mas, para recomendar algo a **você**, o que interessa são os seus registros. Um médico conhece os resultados de milhares de pacientes e trata uma pessoa por vez.
+
+Muitos dados sobre muita gente dão um bom ponto de partida. A passagem do grupo para o indivíduo é outra inferência, com a sua própria incerteza. Se 70% das pessoas com o seu perfil gostaram de um filme, três em cada dez não gostaram, e você pode ser uma delas.
+
+## Quatro perguntas antes de concluir
+
+Diante de qualquer tabela, grande ou pequena:
+
+1. Sobre **quem** quero concluir? Essa é a população.
+2. **Quem** está na tabela, e como entrou? Essa é a amostra.
+3. Quem ficou de fora é **diferente** de quem entrou?
+4. O que cada coluna mede **de verdade**?
+
+Só depois vem o cálculo.
+
+## Uma espiada no código
+
+Entre os 19.926 óbitos de 2020, 5.061 foram de pessoas com menos de 60 anos, ou 25,4%. Vamos ver o que cinco amostras de 400 registros diriam:
+
+```python
+import random
+
+obitos = [1] * 5061 + [0] * 14865      # 1: menos de 60 anos; 0: 60 anos ou mais
+random.seed(3)
+
+for vez in range(5):
+    amostra = random.sample(obitos, 400)
+    print(round(sum(amostra) / 400 * 100, 1))
+```
+
+O resultado é 27.3, 24.8, 27.5, 18.8 e 24.5. Quatro amostras chegam perto de 25,4%. A quarta erra por quase 7 pontos, sem que ninguém tenha feito nada de errado. Foi azar, e quem tivesse só aquela amostra não saberia. Por isso, uma estimativa honesta vem com a margem de erro.
+
+## Pratique
+
+1. Em cada caso, diga qual é a população e qual é a amostra:
+    a. Um laboratório testa 50 lâmpadas de um lote de 10 mil.
+    b. A universidade entrevista 200 alunos para saber o que os estudantes acham da biblioteca.
+2. Que viés aparece?
+    a. Uma academia pergunta aos alunos com mais de dois anos de matrícula se o treino funciona.
+    b. Um restaurante avalia o atendimento pelos cartões que os clientes deixam na caixinha.
+    c. Um questionário pergunta quantas horas por dia a pessoa passa no celular.
+3. Uma pesquisa com 100 pessoas tem margem de erro de cerca de 10 pontos. Quantas pessoas seriam necessárias para baixar a margem para 5 pontos?
+4. "Analisamos todas as 2 milhões de mensagens enviadas na nossa rede social e concluímos que o brasileiro está mais triste." Aponte dois problemas.
+5. No código, troque 400 por 25 e depois por 4000. O que acontece com a variação entre as cinco amostras?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** a) População: as 10 mil lâmpadas do lote. Amostra: as 50 testadas. b) População: todos os alunos da universidade. Amostra: os 200 entrevistados.
+
+**2.** a) De sobrevivência: quem não viu resultado provavelmente já saiu. b) De não resposta: escreve quem ficou muito satisfeito ou muito irritado. c) De medida: quase ninguém sabe responder de cabeça.
+
+**3.** Cerca de 400. Para reduzir o erro à metade, a amostra precisa ser quatro vezes maior.
+
+**4.** Quem usa a rede não representa os brasileiros, e quem escreve muito pesa mais do que quem só lê. Além disso, "triste" foi medido de algum jeito, talvez pela contagem de palavras, que não entende ironia. Falta também dizer mais triste do que quando.
+
+**5.** Com 25, os resultados pulam muito de um sorteio para outro. Com 4000, ficam quase iguais, todos perto de 25,4%.
+:::
+
+## Resumo
+
+- Inferência é concluir algo sobre o mundo a partir de dados que são só um registro parcial dele.
+- Uma amostra sorteada erra em volta do valor certo, e erra menos quando cresce. Para reduzir o erro à metade, quadruplique a amostra.
+- O viés empurra sempre para o mesmo lado, e aumentar a amostra não o corrige.
+- "Todos os dados" quase nunca são todos, e um ano completo ainda é uma amostra do processo.
+- Toda coluna mede o que alguém decidiu medir. Descubra o que foi antes de calcular.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- BRASIL. Ministério do Desenvolvimento, Indústria, Comércio e Serviços. *Comex Stat*. Dados por município. [Documentação da API](https://api-comexstat.mdic.gov.br/docs). (A exportação de café de Varginha em 2024, posição 0901.)
+- IBGE. *Produção Agrícola Municipal*. Tabela 1613. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. (A colheita de Varginha em 2024: 10.971 toneladas.)
+- BRASIL. Ministério da Saúde. *Sistema de Informações sobre Mortalidade (SIM)*, 2020. [OpenDataSUS](https://opendatasus.saude.gov.br/). (Os óbitos de residentes no Sul/Sudoeste de Minas. Aqui só aparecem contagens por idade.)
+- IBGE. [*Pesquisa de Pós-Enumeração do Censo Demográfico 2022*](https://www.ibge.gov.br/estatisticas/sociais/populacao/40418-pesquisa-de-pos-enumeracao-do-censo-demografico-2022.html). Rio de Janeiro: IBGE, 2024. [Notícia com os percentuais](https://istoedinheiro.com.br/ibge-corrige-inconsistencias-dos-dados-do-censo-2022). (Quanto o Censo deixou de contar.)
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 2. (O pensamento estatístico e a crítica ao "N = todos". Em inglês.)
+- MENG, Xiao-Li. Statistical paradises and paradoxes in big data (I): law of large populations, big data paradox, and the 2016 US presidential election. *The Annals of Applied Statistics*, v. 12, n. 2, p. 685–726, 2018. (Por que uma amostra enorme e torta vale menos do que parece. Avançado, em inglês.)

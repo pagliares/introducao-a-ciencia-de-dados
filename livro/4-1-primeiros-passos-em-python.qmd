@@ -3,11 +3,226 @@ title: "4.1 Primeiros passos em Python"
 subtitle: "Capítulo 4 · Aspectos da formação profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [11](../aulas/aula-11/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [11](../aulas/aula-11/index.qmd).
 
-## O que vem nesta seção
+Uma produtora de Três Pontas colheu 312 sacas de café. Cada saca tem 60 quilos. Ela quer saber quantas toneladas isso dá, quanto recebe se vender tudo a R$ 1.850 a saca e quanto sobra depois de pagar R$ 420 mil de custos.
 
-- Notebooks no Google Colab
-- Python como calculadora
-- O Zen do Python
-- Indentação
+Uma calculadora resolve. Mas amanhã o preço muda, o vizinho quer a mesma conta e, no fim do mês, a cooperativa pede o cálculo para 200 produtores. Refazer tudo na mão cansa, e quem cansa erra.
+
+Um programa é uma conta que você escreve uma vez e usa quantas quiser. Nesta seção você vai escrever o primeiro. Os preços e os custos são inventados.
+
+Este capítulo só funciona se você **digitar e executar** os exemplos. Ler código sem executar é como aprender a nadar por correspondência.
+
+## Onde escrever: o Google Colab
+
+O **Python** é uma linguagem de programação: um conjunto de regras para dar instruções ao computador. Ele é gratuito, tem bibliotecas prontas para quase tudo e é muito usado em ciência de dados.
+
+Para não instalar nada, usaremos o **Google Colab**, que roda no navegador. Entre em <https://colab.research.google.com>, faça login com uma conta Google e crie um notebook. O passo a passo está na página [Ambiente](../ambiente.qmd).
+
+Um **notebook** é um documento feito de **células** (*cells*). Há dois tipos:
+
+- **célula de código**, que o computador executa;
+- **célula de texto**, para as suas explicações.
+
+Clique numa célula de código, digite e aperte **Shift+Enter**:
+
+```python
+print("Olá, Varginha!")
+```
+
+O resultado aparece logo abaixo. `print` quer dizer "mostre na tela".
+
+::: {.callout-warning}
+## A armadilha da ordem
+O notebook lembra o que você **executou**, na ordem em que executou, e não o que está escrito de cima para baixo. Se você mudar uma célula e esquecer de executá-la de novo, o resto continua usando o valor antigo. Quando algo parecer impossível, use o menu **Ambiente de execução → Reiniciar e executar tudo**. Faça isso também antes de entregar um trabalho.
+:::
+
+## Python como calculadora
+
+```python
+print(312 * 60)        # vezes
+print(312 * 60 / 1000) # dividido por
+print(2 ** 10)         # potência: 2 elevado a 10
+print(17 // 5)         # divisão inteira: quantas vezes cabe
+print(17 % 5)          # o resto da divisão
+```
+
+Os resultados são `18720`, `18.72`, `1024`, `3` e `2`. As 312 sacas pesam 18,72 toneladas.
+
+Três observações:
+
+- O Python usa **ponto** para separar os decimais. `3,5` não é três e meio.
+- O que vem depois de `#` é um **comentário**. O Python ignora, e as pessoas agradecem.
+- A ordem das operações é a da matemática: primeiro a potência, depois vezes e dividido, por fim mais e menos. Na dúvida, use parênteses.
+
+## Variáveis: dar nome aos valores
+
+Uma **variável** (*variable*) é um nome que guarda um valor:
+
+```python
+sacas = 312
+preco = 1850
+custos = 420000
+
+receita = sacas * preco
+lucro = receita - custos
+
+print("Receita:", receita)
+print("Lucro:", lucro)
+```
+
+```
+Receita: 577200
+Lucro: 157200
+```
+
+O sinal `=` não é o "igual" da matemática. Leia como "**recebe**": `sacas` recebe 312. O computador calcula o lado direito e guarda no nome da esquerda. Por isso faz sentido escrever:
+
+```python
+sacas = sacas + 50    # chegaram mais 50 sacas
+print(sacas)
+```
+
+Agora `sacas` vale 362. E a `receita`? Continua 577200. Ela foi calculada antes, e o Python não volta para refazer a conta. Se quiser o valor novo, execute de novo a linha que calcula a receita.
+
+### Bons nomes
+
+Compare `x = 312` com `sacas = 312`. Os dois funcionam. O segundo você ainda vai entender daqui a um mês. As regras são poucas:
+
+- use letras, números e `_`, sem espaços: `preco_da_saca`;
+- não comece com número;
+- maiúsculas e minúsculas são diferentes: `Sacas` e `sacas` são duas variáveis;
+- evite acentos nos nomes. O Python aceita, mas nem todo programa que vai conversar com o seu aceita.
+
+### Tipos de valor
+
+Cada valor tem um **tipo** (*type*). Por enquanto, quatro bastam:
+
+| Tipo | O que é | Exemplo |
+|---|---|---|
+| `int` | Número inteiro | `312` |
+| `float` | Número com casas decimais | `18.72` |
+| `str` | Texto, sempre entre aspas | `"Três Pontas"` |
+| `bool` | Verdadeiro ou falso | `True`, `False` |
+
+: {tbl-colwidths="[16,44,40]"}
+
+O tipo decide o que cada operação faz:
+
+```python
+print(2 + 2)
+print("2" + "2")
+```
+
+O primeiro dá `4` e o segundo, `22`. Com textos, `+` cola um no outro. Esse é um erro comum com dados de verdade: a planilha guarda "2" como texto, e a soma vira uma colagem. Para converter, use `int("2")` ou `float("2.5")`.
+
+## Blocos e indentação
+
+Às vezes, várias instruções formam um grupo. Em muitas linguagens, o grupo fica entre chaves. No Python, o que marca o grupo é o **recuo** no começo da linha, chamado de **indentação** (*indentation*):
+
+```python
+for produtor in ["Rosa", "Tião", "Neide"]:
+    print("Calculando para", produtor)
+    print("...pronto")
+print("Terminei todos")
+```
+
+```
+Calculando para Rosa
+...pronto
+Calculando para Tião
+...pronto
+Calculando para Neide
+...pronto
+Terminei todos
+```
+
+As duas linhas recuadas pertencem ao `for` e se repetem para cada nome. A última, sem recuo, acontece uma vez só. A linha que abre o bloco termina com dois-pontos. O padrão é recuar **quatro espaços**, e o Colab faz isso sozinho quando você aperta Enter depois dos dois-pontos. O `for` é assunto da seção [4.4](4-4-decisoes-e-repeticoes.qmd). Por ora, repare só no recuo.
+
+## Erros são mensagens
+
+Você vai ver muitas mensagens em vermelho, e quem programa há vinte anos também vê. A mensagem não é uma bronca, é uma pista. Leia **de baixo para cima**: a última linha diz o que aconteceu, e a seta mostra onde.
+
+| Mensagem | O que costuma ser |
+|---|---|
+| `NameError: name 'sacsa' is not defined` | Nome digitado errado ou célula que não foi executada |
+| `SyntaxError` | Faltou fechar aspas ou parênteses, ou faltaram os dois-pontos |
+| `IndentationError` | Recuo faltando ou sobrando |
+| `TypeError` | Tipos que não combinam, como somar texto com número |
+
+: {tbl-colwidths="[46,54]"}
+
+O erro mais perigoso é o que **não** aparece em vermelho. Se você escrever `sacas + preco` em vez de `sacas * preco`, o Python responde 2162 sem reclamar. Por isso, antes de executar, tente adivinhar a ordem de grandeza. Trezentas sacas a quase dois mil reais têm de dar perto de 600 mil.
+
+## O jeito Python de fazer
+
+Execute `import this`. Aparece um pequeno texto em inglês, o **Zen do Python**, escrito por Tim Peters em 1999. São frases sobre o que faz um código ser bom. Fico com três ideias:
+
+- **O simples é melhor do que o complicado.**
+- **A leitura conta.** Você escreve o código uma vez e o lê muitas.
+- **Diante da dúvida, não adivinhe.** Teste, imprima, confira.
+
+Os programadores chamam de "pythônico" (*pythonic*) o código que segue esse espírito. Não se preocupe com isso no começo. Primeiro faça funcionar, depois deixe claro.
+
+## Pratique
+
+1. Quantos minutos há numa semana? Calcule numa linha só.
+2. Um café custa R$ 6,50 e você toma um por dia útil. Crie variáveis e calcule quanto gasta em 22 dias.
+3. Qual é o resultado de cada linha? Responda antes de executar.
+    a. `print(10 + 2 * 3)`
+    b. `print((10 + 2) * 3)`
+    c. `print("10" + "2")`
+    d. `print(100 % 7)`
+4. O que o programa mostra?
+
+    ```python
+    a = 5
+    b = a
+    a = 9
+    print(a, b)
+    ```
+
+5. Há três erros neste programa. Encontre-os:
+
+    ```
+    Preco saca = 1850
+    sacas = "312"
+    print(Preco saca * sacas
+    ```
+
+6. Refaça a conta da produtora com o preço de R$ 1.300 a saca. Ela ainda tem lucro? Qual é o menor preço que cobre os custos?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** `print(7 * 24 * 60)` mostra `10080`.
+
+**2.** `cafe = 6.5`, `dias = 22` e `print(cafe * dias)` mostram `143.0`.
+
+**3.** a) `16`. b) `36`. c) `102`, porque são textos colados. d) `2`: 7 cabe 14 vezes em 100, e sobram 2.
+
+**4.** `9 5`. Na segunda linha, `b` recebeu o valor que `a` tinha naquele momento. Mudar `a` depois não muda `b`.
+
+**5.** O nome da variável tem um espaço; use `preco_saca`. O 312 está entre aspas e é texto. Falta fechar o parêntese do `print`.
+
+**6.** Com 312 sacas a R$ 1.300, a receita é 405.600, e falta dinheiro: o prejuízo é de R$ 14.400. O menor preço é `420000 / 312`, cerca de R$ 1.346,15 por saca.
+:::
+
+## Resumo
+
+- Um programa é uma conta que você escreve uma vez e usa muitas.
+- No Colab, execute as células na ordem. Na dúvida, reinicie e execute tudo.
+- `=` quer dizer "recebe". Mudar uma variável não refaz as contas anteriores.
+- O tipo do valor muda o resultado: `2 + 2` é 4, e `"2" + "2"` é `"22"`.
+- O recuo diz quais linhas formam um grupo.
+- Leia as mensagens de erro de baixo para cima e desconfie também do que roda sem erro.
+
+## Fontes
+
+- PYTHON SOFTWARE FOUNDATION. [*O tutorial de Python*](https://docs.python.org/pt-br/3/tutorial/). (O tutorial oficial, em português. Esta seção corresponde aos caps. 1 a 3.)
+- PETERS, Tim. [*PEP 20: The Zen of Python*](https://peps.python.org/pep-0020/). 2004. (O texto que aparece com `import this`. Circulou pela primeira vez em 1999. Em inglês.)
+
+Para ir além:
+
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 2. (O curso relâmpago de Python que as aulas seguem.)
+- PERKOVIC, Ljubomir. *Introdução à computação usando Python*. Rio de Janeiro: LTC, 2016. Caps. 1 e 2. (Uma apresentação mais lenta, com muitos exercícios.)

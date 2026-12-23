@@ -3,11 +3,183 @@ title: "3.1 O perfil do cientista de dados"
 subtitle: "Capítulo 3 · Noções de atuação do profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [6](../aulas/aula-06/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [6](../aulas/aula-06/index.qmd).
 
-## O que vem nesta seção
+Uma secretaria municipal de saúde tem um problema: muita gente marca consulta e não aparece. O horário fica vazio, e quem está na fila continua esperando. A secretária quer contratar um cientista de dados para resolver.
 
-- As competências: estatística, programação, domínio e comunicação
-- Como montar o seu perfil
-- Equipes de ciência de dados
-- O cientista de dados na academia e na indústria
+Imagine o que essa pessoa teria de fazer. Tirar os registros de um sistema antigo. Juntá-los com a distância de cada bairro até o posto. Descobrir se as faltas têm padrão ou se são acaso. Entender como o agendamento funciona na prática, conversando com quem atende no balcão. Convencer a equipe a mudar a rotina. E medir, meses depois, se a mudança ajudou.
+
+São pelo menos quatro profissões num cargo só. A secretária pode passar um ano procurando alguém que faça tudo bem. Nesta seção, vamos ver quais são as competências, por que quase ninguém tem todas e o que isso muda no seu plano de estudos.
+
+## As competências, uma a uma
+
+No diagrama da seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd) havia três círculos. Para o trabalho do dia a dia, prefiro separar em seis competências, as mesmas do [exercício 1](../exercicios/exercicio-01.qmd):
+
+::: {.table-responsive}
+| Competência | Para que serve no caso das consultas | Sem ela |
+|---|---|---|
+| **Matemática** | Entender o que o modelo calcula por dentro | O modelo vira uma caixa que ninguém sabe consertar |
+| **Estatística** | Dizer se a falta às segundas é padrão ou acaso | Uma semana ruim vira política pública |
+| **Programação** | Extrair, juntar e atualizar os registros | O trabalho para no primeiro arquivo grande |
+| **Conhecimento do assunto** | Saber que a agenda abre no dia 1º e que o ônibus rural só passa duas vezes | A solução ignora o motivo da falta |
+| **Comunicação** | Ouvir o balcão e convencer a chefia | O relatório fica na gaveta |
+| **Visualização** | Enxergar o padrão e mostrá-lo aos outros | O achado se perde numa tabela de mil linhas |
+
+: {tbl-colwidths="[24,42,34]"}
+:::
+
+Duas dessas costumam surpreender quem está no primeiro período.
+
+A primeira é o **conhecimento do assunto**. Ele não vem do curso de ciência de dados, e sim da vida, de outro emprego, de um estágio ou de muita conversa. Se você cresceu numa família que planta café, já trabalhou num comércio ou cuidou de alguém doente, tem um conhecimento que falta a muito programador experiente.
+
+A segunda é a **comunicação**. Muita gente escolhe a área achando que vai conversar só com o computador. Compare duas maneiras de contar o mesmo resultado à secretária:
+
+> *Versão 1.* O modelo obteve acurácia de 0,81 no conjunto de teste, e a variável de maior importância foi o intervalo entre marcação e atendimento.
+
+> *Versão 2.* Quem espera mais de um mês pela consulta falta o dobro de quem espera uma semana. Sugiro mandar uma mensagem de confirmação a quem marcou há mais de 30 dias e oferecer a vaga a outra pessoa quando a resposta for "não vou".
+
+Os números são inventados, mas a diferença é real. As duas podem estar corretas. Só a segunda diz o que fazer na segunda-feira de manhã.
+
+## Ninguém tem tudo
+
+Por volta de 2012, as vagas da área pediam tanta coisa que surgiu uma piada: as empresas procuravam **unicórnios** (*unicorns*), um animal que todos sabem descrever e ninguém encontrou.
+
+Naquele ano, os pesquisadores Harlan Harris, Sean Murphy e Marck Vaisman perguntaram a mais de 250 profissionais como eles viam as próprias habilidades. O resultado não foi um perfil, e sim quatro grupos: gente mais voltada aos negócios, gente criativa que faz um pouco de tudo, desenvolvedores e pesquisadores. Todos usavam o mesmo título.
+
+O estudo achou também um formato comum, que os autores comparam à letra **T**. O traço horizontal é saber um pouco de cada coisa. O vertical é saber muito de uma. O traço horizontal permite conversar com os colegas, e o vertical é o motivo pelo qual eles procuram você.
+
+Quatro anos depois, um estudo com 16 cientistas de dados da Microsoft encontrou cinco estilos de trabalho dentro de uma única empresa. Havia quem buscasse respostas para os gerentes, quem fosse especialista em modelos, quem construísse as plataformas de dados, quem fizesse de tudo e quem liderasse equipes.
+
+A conclusão que tiro é simples: **"cientista de dados" descreve um tipo de problema, e não um tipo de pessoa.**
+
+## O perfil é da equipe
+
+Se ninguém tem tudo, a saída é juntar pessoas. Veja três candidatos inventados para a vaga da secretaria. Cada nota vai de 0 a 5:
+
+![Perfis de três pessoas inventadas e a maior nota da equipe em cada competência.](figuras/perfis-equipe.svg){fig-alt="Quatro gráficos de barras com notas de 0 a 5. Ana tem 5 em estatística e 1 em conhecimento do assunto. Bruno tem 5 em programação. Célia tem 5 em conhecimento do assunto e 4 em comunicação. Juntos, chegam a 4 em matemática e em comunicação, 5 em estatística, programação e conhecimento do assunto, e 3 em visualização."}
+
+Ana é estatística, Bruno é programador e Célia é enfermeira há vinte anos. Nenhum preenche a vaga. Juntos, cobrem quase tudo, e a barra mais curta, a de visualização, mostra o que falta aprender ou quem falta contratar.
+
+O último gráfico engana num ponto. Ele supõe que os três se entendem. Se Ana não consegue explicar a Célia o que é uma margem de erro, a nota 5 dela não chega à equipe. Por isso todos precisam do traço horizontal do T.
+
+Repare também que três pessoas iguais à Ana seriam uma equipe pior do que esta, mesmo que fossem três Anas brilhantes. Diferença de formação ajuda. Diferença de origem também: alguém que depende do ônibus rural vai fazer uma pergunta que os outros nem pensariam em fazer.
+
+### Cargos que você vai encontrar
+
+Nas empresas, a equipe costuma ter nomes. Os três mais comuns são:
+
+| Cargo | Pergunta que ocupa o dia | Competência que pesa mais |
+|---|---|---|
+| **Analista de dados** (*data analyst*) | O que aconteceu e por quê? | Comunicação, visualização e conhecimento do assunto |
+| **Cientista de dados** (*data scientist*) | O que deve acontecer, e o que muda se agirmos? | Estatística e modelagem |
+| **Engenheiro de dados** (*data engineer*) | Os dados chegam certos, completos e na hora? | Programação |
+
+: {tbl-colwidths="[27,40,33]"}
+
+As fronteiras mudam de uma empresa para outra. Numa pequena, uma pessoa faz os três papéis. Ao ler uma vaga, olhe as tarefas antes do título. A engenharia de dados é o tema da seção [5.8](5-8-engenharia-de-dados.qmd), e os cargos no Brasil voltam no capítulo [6](6-1-o-mercado-de-dados-no-brasil.qmd).
+
+## Na universidade e na empresa
+
+O mesmo título também muda de sentido conforme o lugar.
+
+| | Na universidade | Na empresa ou no governo |
+|---|---|---|
+| Quem escolhe a pergunta | O pesquisador, com seus pares e quem financia | O problema da organização |
+| Prazo típico | Meses ou anos | Dias ou semanas |
+| O que se entrega | Um artigo que outros possam conferir | Uma decisão, um relatório ou um produto |
+| "Bom o bastante" quer dizer | Resistir à crítica de especialistas | Ser melhor do que o que se faz hoje |
+| Quem usa o resultado | Outros pesquisadores e, com o tempo, a sociedade | Alguém da sala ao lado, amanhã |
+
+: {tbl-colwidths="[26,37,37]"}
+
+É um retrato simplificado. Há empresas que publicam artigos e grupos de pesquisa que trabalham com prefeituras. Na universidade, quase ninguém tem o cargo de "cientista de dados". Há biólogos, economistas e sociólogos que fazem ciência de dados porque o problema deles exige.
+
+Quem lidera uma equipe tem ainda outro trabalho: escolher em que problemas **não** mexer, defender a qualidade dos dados quando a pressa aperta, contratar e explicar à direção o que a equipe pode e o que não pode prometer. Nenhuma dessas tarefas exige escrever código, e todas exigem saber o que o código faz.
+
+## Monte o seu perfil
+
+O perfil serve para decidir o que estudar. Ele só funciona se as notas forem honestas, e a dificuldade é que cada um se mede com uma régua própria. Sugiro esta, que pede uma prova para cada nota:
+
+| Nota | Você consegue... |
+|:-:|---|
+| 0 | Dizer que ainda não teve contato |
+| 1 | Reconhecer os termos básicos |
+| 2 | Fazer um exercício com ajuda ou consultando um exemplo |
+| 3 | Resolver sozinho um problema parecido com os que já viu |
+| 4 | Resolver um problema novo e explicar o caminho |
+| 5 | Ensinar e corrigir o trabalho dos outros |
+
+: {tbl-colwidths="[14,86]"}
+
+Três conselhos para usar a régua:
+
+- **Escreva o exemplo ao lado da nota.** "Comunicação 3: apresentei a feira de ciências para os pais". Se não vier nenhum exemplo, a nota é menor.
+- **Não se assuste com zeros.** Um calouro com quase tudo entre 0 e 2 está no lugar certo.
+- **Escolha uma competência para aprofundar**, sem abandonar as outras. É o começo do seu T. A escolha pode mudar daqui a um ano.
+
+Uma pessoa iniciante com 1 em programação e 4 em conhecimento da lavoura não está atrasada em relação a outra com 4 e 1. As duas têm perfis diferentes, e fariam uma boa dupla.
+
+## Uma espiada no código
+
+O último gráfico da figura foi calculado assim: em cada competência, a nota da equipe é a maior entre as três pessoas.
+
+```python
+competencias = ["matemática", "estatística", "programação",
+                "assunto", "comunicação", "visualização"]
+ana   = [4, 5, 2, 1, 3, 3]
+bruno = [3, 2, 5, 1, 2, 2]
+celia = [1, 2, 1, 5, 4, 2]
+
+for i in range(6):
+    melhor = max(ana[i], bruno[i], celia[i])
+    print(competencias[i], melhor)
+```
+
+A última linha do resultado é `visualização 3`, o ponto fraco da equipe. Troque as notas de uma das pessoas pelas suas e veja o que muda.
+
+## Pratique
+
+1. Ligue cada tarefa à competência que ela mais exige:
+    a. Explicar ao prefeito por que a previsão tem uma margem de erro.
+    b. Perceber que "retorno" e "primeira consulta" não podem ser somados.
+    c. Baixar 60 planilhas e juntá-las numa só.
+    d. Decidir se uma diferença de 2 pontos entre dois bairros pode ser acaso.
+2. Reescreva a frase para o dono de uma padaria: "Há correlação positiva entre temperatura máxima diária e volume de vendas de sorvete".
+3. Uma empresa tem três engenheiros de dados excelentes e nenhum analista. Que problema deve aparecer?
+4. Uma vaga de "cientista de dados júnior" pede: Excel avançado, montar relatórios semanais de vendas e apresentar os resultados aos gerentes. Que cargo descreve melhor essas tarefas?
+5. Dê a si mesmo uma nota em comunicação, com um exemplo. Depois peça a um colega que o conhece que faça o mesmo por você. As notas bateram?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** a) Comunicação, apoiada na estatística. b) Conhecimento do assunto. c) Programação. d) Estatística.
+
+**2.** Por exemplo: "Nos dias mais quentes, o senhor vende mais sorvete. Vale conferir a previsão do tempo antes de fazer o pedido da semana."
+
+**3.** Os dados chegam certos e na hora, e ninguém os transforma em resposta. A equipe tende a construir sistemas que os outros setores não usam, porque falta quem converse com eles.
+
+**4.** Analista de dados. O título diz uma coisa e as tarefas, outra. Isso não faz da vaga uma vaga ruim, mas é bom saber antes.
+
+**5.** Não há resposta única. Quando as notas diferem muito, os exemplos ajudam a descobrir quem está usando outra régua.
+:::
+
+## Resumo
+
+- O trabalho com dados combina matemática, estatística, programação, conhecimento do assunto, comunicação e visualização.
+- Quase ninguém é bom em tudo. O perfil mais comum tem a forma de um T: um pouco de cada coisa e muito de uma.
+- Quem precisa cobrir todas as competências é a equipe. Pessoas diferentes se completam, desde que consigam conversar.
+- Os títulos dos cargos variam. Olhe as tarefas.
+- Na universidade e na empresa mudam a pergunta, o prazo e o que se entrega.
+- Uma nota no seu perfil só vale com um exemplo ao lado.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- HARRIS, Harlan D.; MURPHY, Sean Patrick; VAISMAN, Marck. *Analyzing the analyzers: an introspective survey of data scientists and their work*. Sebastopol: O'Reilly Media, 2013. [Resumo de um dos autores](https://oreilly.com/ideas/analyzing-the-analyzers). (Os quatro grupos e o perfil em T. Em inglês.)
+- KIM, Miryung; ZIMMERMANN, Thomas; DELINE, Robert; BEGEL, Andrew. The emerging role of data scientists on software development teams. In: *International Conference on Software Engineering*, 38., 2016, Austin. Nova York: ACM, 2016. p. 96–107. [Disponível em PDF](https://thomas-zimmermann.com/publications/files/kim-icse-2016.pdf). (Os cinco estilos de trabalho na Microsoft. Em inglês.)
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 1. (O perfil de competências e o cientista de dados na academia e na indústria. É a leitura da aula 6. Em inglês.)
+- PATIL, DJ. [*Building data science teams*](https://oreilly.com/content/building-data-science-teams). O'Reilly Radar, 2011. (Como se montaram as primeiras equipes. Em inglês.)

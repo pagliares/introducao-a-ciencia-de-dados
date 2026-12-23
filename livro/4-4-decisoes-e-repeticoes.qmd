@@ -3,11 +3,340 @@ title: "4.4 Decisões e repetições"
 subtitle: "Capítulo 4 · Aspectos da formação profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [17](../aulas/aula-17/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [17](../aulas/aula-17/index.qmd).
 
-## O que vem nesta seção
+Um posto de saúde mede a temperatura de quem chega e anota numa lista:
 
-- Controle de fluxo
-- Valores verdadeiros e falsos
-- Ordenação
-- Compreensões de lista
+```python
+temperaturas = [36.5, 38.2, 37.1, 0, 39.4, 36.8, 385, 37.9]
+```
+
+A enfermeira olha e, em segundos, faz várias coisas ao mesmo tempo. Percebe que 0 é uma medida que falhou. Percebe que 385 deve ser 38,5 sem a vírgula. Separa quem está com febre. E ordena mentalmente quem precisa ser atendido primeiro.
+
+Para o computador fazer o mesmo, ele precisa de duas habilidades: **decidir**, conforme uma condição, e **repetir**, para cada item. Com as duas, mais o que você já sabe, dá para escrever praticamente qualquer programa.
+
+## Decidir: `if`, `elif`, `else`
+
+```python
+t = 38.2
+
+if t >= 39:
+    print("febre alta")
+elif t >= 37.8:
+    print("febre")
+else:
+    print("sem febre")
+```
+
+O resultado é `febre`. O Python testa as condições **de cima para baixo** e executa só o primeiro bloco que servir. `elif` é a abreviação de *else if*, "senão, se".
+
+Por isso a ordem importa. Se o teste `t >= 37.8` viesse primeiro, quem tem 39,4 cairia nele, e "febre alta" nunca apareceria. O programa rodaria sem erro e daria a resposta errada. Os limites deste exemplo são simplificados e não servem de orientação médica.
+
+As comparações são:
+
+| Escreva | Para perguntar |
+|:-:|---|
+| `==` | É igual a? |
+| `!=` | É diferente de? |
+| `>` `<` | É maior? É menor? |
+| `>=` `<=` | É maior ou igual? É menor ou igual? |
+| `in` | Está dentro de? |
+
+: {tbl-colwidths="[24,76]"}
+
+Cuidado com `=` e `==`. Um sinal guarda, dois comparam.
+
+Para juntar condições, use `and` (as duas valem), `or` (pelo menos uma vale) e `not` (o contrário):
+
+```python
+print(35 <= t <= 42)              # o mesmo que t >= 35 and t <= 42
+print(t < 35 or t > 42)
+```
+
+Os resultados são `True` e `False`: a medida 38,2 é plausível.
+
+## Repetir: `for`
+
+O `for` pega um item de cada vez e executa o bloco:
+
+```python
+com_febre = 0
+for t in temperaturas:
+    if t >= 37.8:
+        com_febre = com_febre + 1
+print(com_febre)
+```
+
+O resultado é `4`. Confira: 38,2, 39,4, 385 e 37,9. O computador contou o 385 como febre. Ele não estranhou nada, porque ninguém pediu.
+
+A variável `com_febre` é um **acumulador**. Ela nasce antes do laço, muda dentro dele e é usada depois. Se você a criar dentro do laço, ela volta a zero a cada volta.
+
+Quando precisar de números em sequência, use `range`:
+
+```python
+for i in range(3):
+    print("volta", i)
+```
+
+`range(3)` produz 0, 1 e 2. Como nas fatias, o último número fica de fora.
+
+### Pular e parar
+
+`continue` pula para o próximo item. `break` encerra o laço:
+
+```python
+for t in temperaturas:
+    if t == 0:
+        continue                  # medida que falhou: pula
+    if t > 42:
+        print("Pare e confira:", t)
+        break
+    print("ok", t)
+```
+
+```
+ok 36.5
+ok 38.2
+ok 37.1
+ok 39.4
+ok 36.8
+Pare e confira: 385
+```
+
+A última medida, 37,9, nem foi olhada.
+
+### Enquanto: `while`
+
+O `for` serve quando se sabe o que percorrer. O `while` repete **enquanto** uma condição for verdadeira. Quantos anos leva para dobrar um dinheiro que rende 10% ao ano?
+
+```python
+valor = 1000
+anos = 0
+while valor < 2000:
+    valor = valor * 1.10
+    anos = anos + 1
+print(anos)
+```
+
+O resultado é `8`. Um `while` cuja condição nunca fica falsa não termina jamais. Se o Colab ficar rodando sem parar, clique no quadrado de interromper e procure o que deveria mudar dentro do laço.
+
+## O que conta como falso
+
+Num `if`, o Python aceita qualquer valor. São considerados falsos `False`, `None`, o zero, o texto vazio `""` e as caixas vazias `[]`, `{}`. O resto é verdadeiro. Isso permite escrever:
+
+```python
+pendencias = []
+if pendencias:
+    print("Há trabalho a fazer")
+else:
+    print("Lista vazia")
+```
+
+É prático, e tem uma armadilha séria com dados. Zero é falso, e zero também é um valor legítimo:
+
+```python
+faltas = 0
+if faltas:
+    print("Faltas informadas:", faltas)
+else:
+    print("Faltas não informadas")
+```
+
+O programa diz "Faltas não informadas" para o aluno que nunca faltou. Quando a pergunta for "foi informado?", escreva a pergunta por inteiro: `if faltas is not None`.
+
+Duas funções testam uma lista inteira. `all` diz se **todos** são verdadeiros, e `any`, se há **pelo menos um**:
+
+```python
+print(any(t > 42 for t in temperaturas))     # alguma medida impossível?
+print(all(t > 0 for t in temperaturas))      # todas foram feitas?
+```
+
+Os resultados são `True` e `False`. Duas linhas como essas, no começo de um programa, evitam muita vergonha.
+
+## Pôr em ordem
+
+`sorted` devolve uma lista nova em ordem. O método `sort` ordena a própria lista:
+
+```python
+print(sorted([38.2, 36.5, 39.4]))
+print(sorted([38.2, 36.5, 39.4], reverse=True))
+```
+
+```
+[36.5, 38.2, 39.4]
+[39.4, 38.2, 36.5]
+```
+
+E quando cada item é um dicionário? É preciso dizer **por qual informação** ordenar. O parâmetro `key` recebe uma função que extrai essa informação:
+
+```python
+pacientes = [
+    {"nome": "Rosa", "idade": 71, "temp": 37.9},
+    {"nome": "Tião", "idade": 34, "temp": 39.4},
+    {"nome": "Neide", "idade": 52, "temp": 38.5},
+]
+
+fila = sorted(pacientes, key=lambda p: p["temp"], reverse=True)
+for p in fila:
+    print(p["nome"], p["temp"])
+```
+
+```
+Tião 39.4
+Neide 38.5
+Rosa 37.9
+```
+
+Leia o `lambda` como "de cada paciente `p`, use a temperatura". Se trocar por `p["idade"]`, Rosa passa a ser a primeira. O código é o mesmo, e a prioridade é outra. Quem escolheu? Você, ao escrever a chave. Em muitos programas que ordenam pessoas, essa linha é a decisão mais importante, e poucos ficam sabendo dela.
+
+## Compreensões: transformar uma lista numa linha
+
+Um movimento muito comum é percorrer uma lista, escolher alguns itens, transformá-los e guardar o resultado:
+
+```python
+validas = []
+for t in temperaturas:
+    if 35 <= t <= 42:
+        validas.append(t)
+print(validas)
+```
+
+O Python tem uma forma curta, a **compreensão de lista** (*list comprehension*):
+
+```python
+validas = [t for t in temperaturas if 35 <= t <= 42]
+print(validas)
+```
+
+As duas mostram `[36.5, 38.2, 37.1, 39.4, 36.8, 37.9]`. Leia assim: "`t`, para cada `t` em temperaturas, se estiver entre 35 e 42". A primeira parte pode transformar o valor. Para passar a Fahrenheit, `[t * 9 / 5 + 32 for t in validas]`.
+
+A mesma ideia cria dicionários:
+
+```python
+idades = {p["nome"]: p["idade"] for p in pacientes}
+print(idades)
+```
+
+O resultado é `{'Rosa': 71, 'Tião': 34, 'Neide': 52}`.
+
+Se a compreensão não couber numa linha confortável, volte ao `for`. Código curto que ninguém entende não é vantagem.
+
+## Juntar tudo: o posto de saúde
+
+Agora dá para fazer o que a enfermeira fez, em três passos: corrigir, descartar e classificar.
+
+```python
+def corrige(t):
+    """Devolve a temperatura em °C ou None se não der para aproveitar."""
+    if 350 <= t <= 420:           # esqueceram a vírgula: 385 era 38.5
+        return t / 10
+    if 35 <= t <= 42:
+        return t
+    return None
+
+def classifica(t):
+    if t >= 39:
+        return "febre alta"
+    elif t >= 37.8:
+        return "febre"
+    return "sem febre"
+
+corrigidas = [corrige(t) for t in temperaturas]
+validas = [t for t in corrigidas if t is not None]
+resumo = {}
+for t in validas:
+    grupo = classifica(t)
+    resumo[grupo] = resumo.get(grupo, 0) + 1
+
+print(resumo)
+print("Descartadas:", len(temperaturas) - len(validas))
+```
+
+```
+{'sem febre': 3, 'febre': 3, 'febre alta': 1}
+Descartadas: 1
+```
+
+Duas escolhas deste programa não são de programação. A primeira é supor que 385 era 38,5. Parece razoável, mas é uma suposição, e alguém deveria confirmar. A segunda é mostrar quantas medidas foram descartadas. Um programa que joga dados fora em silêncio esconde um problema de quem vai usar o resultado.
+
+## Pratique
+
+1. O que cada trecho mostra?
+
+    ```python
+    for i in range(2, 5):
+        print(i)
+    ```
+
+    ```python
+    total = 0
+    for n in [4, 7, 1]:
+        if n > 3:
+            total = total + n
+    print(total)
+    ```
+
+2. Escreva a função `situacao(nota, faltas)`, com uma regra inventada. Com mais de 15 faltas, o aluno está `"reprovado por falta"`. Caso contrário, com nota 6 ou mais está `"aprovado"` e, abaixo disso, `"em exame"`.
+3. Este programa deveria mostrar o maior número da lista. Qual é o erro?
+
+    ```python
+    maior = 0
+    for n in [-5, -2, -9]:
+        if n > maior:
+            maior = n
+    print(maior)
+    ```
+
+4. Reescreva com uma compreensão: percorrer `[3, 8, 5, 12]` e guardar o dobro dos números maiores do que 4.
+5. Ordene os pacientes pela idade, do mais novo ao mais velho.
+6. Quem deve ser atendido primeiro, Tião com 39,4 e 34 anos, ou Rosa com 37,9 e 71? Escreva uma regra em português, depois em código. Do que a sua regra se esqueceu?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** O primeiro mostra 2, 3 e 4, um por linha. O segundo mostra `11`: 4 mais 7. O 1 não passa no teste.
+
+**2.**
+
+```python
+def situacao(nota, faltas):
+    if faltas > 15:
+        return "reprovado por falta"
+    if nota >= 6:
+        return "aprovado"
+    return "em exame"
+
+print(situacao(8, 20), "/", situacao(8, 2), "/", situacao(5, 2))
+```
+
+A falta vem primeiro. Do contrário, o aluno com nota 8 e 20 faltas apareceria como aprovado.
+
+**3.** Mostra `0`, que nem está na lista. Como todos são negativos, nenhum supera o valor inicial. Comece com o primeiro item da lista ou use `max`.
+
+**4.** `[n * 2 for n in [3, 8, 5, 12] if n > 4]` dá `[16, 10, 24]`.
+
+**5.** `sorted(pacientes, key=lambda p: p["idade"])`.
+
+**6.** Não há resposta única. Uma regra possível soma pontos por febre alta e por idade acima de 60. Qualquer regra curta esquece algo: outras doenças, dor, gravidez, há quanto tempo a pessoa espera. É por isso que a classificação de risco nos hospitais tem protocolo próprio e é feita por profissionais.
+:::
+
+## Resumo
+
+- `if`, `elif` e `else` testam de cima para baixo e executam só o primeiro que servir.
+- `for` percorre uma lista. `while` repete enquanto a condição valer.
+- Zero, vazio e `None` contam como falso. Para saber se um valor foi informado, pergunte `is not None`.
+- `sorted` com `key` ordena pelo que você escolher, e essa escolha é uma decisão.
+- Uma compreensão filtra e transforma uma lista numa linha. Use enquanto for fácil de ler.
+- Conte e mostre o que o programa descartou.
+
+## Fontes
+
+- PYTHON SOFTWARE FOUNDATION. [*O tutorial de Python: mais ferramentas de controle de fluxo*](https://docs.python.org/pt-br/3/tutorial/controlflow.html). (`if`, `for`, `range`, `break` e `continue`, em português.)
+- PYTHON SOFTWARE FOUNDATION. [*Técnicas de ordenação*](https://docs.python.org/pt-br/3/howto/sorting.html). (`sorted`, `key` e `lambda`, em português.)
+
+As temperaturas e os pacientes são inventados.
+
+Para ir além:
+
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 2. (Controle de fluxo, ordenação e compreensões.)
+- PERKOVIC, Ljubomir. *Introdução à computação usando Python*. Rio de Janeiro: LTC, 2016. Cap. 5. (Estruturas de decisão e repetição, com exercícios.)

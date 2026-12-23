@@ -3,10 +3,241 @@ title: "4.6 Aleatoriedade e próximos passos"
 subtitle: "Capítulo 4 · Aspectos da formação profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [19](../aulas/aula-19/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [19](../aulas/aula-19/index.qmd).
 
-## O que vem nesta seção
+Numa turma de 40 alunos, qual é a chance de que pelo menos dois façam aniversário no mesmo dia?
 
-- O módulo `random`
-- `zip`: percorrer duas listas ao mesmo tempo
-- Como continuar estudando Python
+O ano tem 365 dias, e 40 é bem menos do que isso. Muita gente responde "uns 10%". Dá para calcular a resposta exata com probabilidade, e você fará isso em outra disciplina. Hoje vamos por outro caminho: inventar dez mil turmas no computador e contar em quantas há coincidência.
+
+Usar sorteios para responder a perguntas se chama **simulação**. Já usamos várias neste livro. Agora você vai fazer as suas. Depois, um mapa do que falta aprender de Python, e do que pode esperar.
+
+## Sortear
+
+O módulo `random` tem tudo de que precisamos:
+
+```python
+import random
+
+random.seed(10)
+print(random.random())                       # um número entre 0 e 1
+print(random.randint(1, 6))                  # um dado
+print(random.choice(["cara", "coroa"]))      # um item da lista
+```
+
+Com `random.seed(10)`, você deve ver os mesmos resultados que eu: `0.5714025946899135`, `4` e `coroa`.
+
+Como um sorteio pode dar o mesmo resultado? Porque não é bem um sorteio. O computador segue uma conta complicada que produz números **pseudoaleatórios**: parecem sorteados, mas saem todos de um ponto de partida, a **semente** (*seed*). Mesma semente, mesma sequência.
+
+Isso é uma vantagem. Se o seu trabalho usa sorteio, fixe a semente, e qualquer pessoa poderá conferir o resultado. Mas não vá trocando a semente até sair o número de que você gosta. Isso é trapaça, mesmo sem intenção.
+
+### Embaralhar e tirar amostras
+
+```python
+alunos = ["Ana", "Bia", "Caio", "Davi", "Elisa", "Fábio"]
+
+random.seed(1)
+print(random.sample(alunos, 3))        # três, sem repetir
+print(random.choices(alunos, k=3))     # três, podendo repetir
+
+random.shuffle(alunos)                 # embaralha a própria lista
+print(alunos)
+```
+
+- `sample` é tirar papéis de um saco **sem** devolver. Serve para escolher a comissão da turma ou a amostra de uma pesquisa.
+- `choices` é tirar e **devolver** antes do próximo sorteio. Serve para lançamentos de dado.
+- `shuffle` muda a ordem da lista. Serve para a ordem das apresentações.
+
+## O acaso tem hábitos
+
+Lance uma moeda muitas vezes e acompanhe a proporção de caras. Fiz cinco sequências de dois mil lançamentos:
+
+![Cinco sequências de lançamentos simulados. A escala horizontal multiplica por dez a cada marca.](figuras/moedas.svg){fig-alt="Gráfico com cinco linhas que mostram a porcentagem acumulada de caras. Nos primeiros dez lançamentos, elas variam entre 0% e 100%. Depois de cem, ficam entre 40% e 60%. Perto de dois mil, todas estão quase em 50%."}
+
+No começo, tudo pode acontecer. Depois de dez lançamentos, uma sequência estava em 70% de caras e outra em 20%. Com dois mil, as cinco ficaram entre 48% e 52%. O nome dessa tendência é **lei dos grandes números**.
+
+Ela não diz que a moeda "compensa". Depois de cinco caras seguidas, a chance da próxima continua sendo metade. A moeda não tem memória. O que acontece é que cinco lançamentos pesam cada vez menos no meio de dois mil.
+
+A consequência prática está em toda parte. Uma escola com 12 alunos aparece no alto **e** no fundo dos rankings de um ano para o outro, porque dois alunos mudam tudo. Uma escola com 1.200 quase não se mexe. Antes de elogiar ou punir a escola pequena, pense na moeda.
+
+## A resposta dos aniversários
+
+```python
+random.seed(2027)
+
+def tem_coincidencia(n):
+    dias = [random.randint(1, 365) for _ in range(n)]
+    return len(set(dias)) < n          # menos dias diferentes do que pessoas
+
+turmas = 10000
+com = sum(tem_coincidencia(40) for _ in range(turmas))
+print(com / turmas)
+```
+
+O resultado é cerca de 0,89: em **89%** das turmas de 40 há pelo menos dois aniversários no mesmo dia. O valor exato, pela probabilidade, é 89,1%.
+
+O palpite falha porque pensamos em alguém que faz aniversário no **nosso** dia. A pergunta é sobre qualquer par, e 40 pessoas formam 780 pares. Com muitas comparações, coincidências ficam quase certas. Lembre-se disso quando alguém mostrar um padrão espantoso achado entre milhares de colunas.
+
+O programa usou três ideias da seção anterior: uma compreensão, um conjunto para eliminar repetições e uma soma de verdadeiros e falsos, em que `True` vale 1.
+
+O modelo tem suas simplificações: ignora o dia 29 de fevereiro e supõe que todos os dias são igualmente prováveis. Com nascimentos reais, concentrados em certas épocas, a chance aumenta um pouco.
+
+## Duas ferramentas para terminar
+
+### `zip`: andar em duas listas ao mesmo tempo
+
+```python
+nomes = ["Ana", "Bia", "Caio"]
+notas = [8.5, 6.0, 7.5]
+
+for nome, nota in zip(nomes, notas):
+    print(nome, nota)
+
+print(dict(zip(nomes, notas)))
+```
+
+```
+Ana 8.5
+Bia 6.0
+Caio 7.5
+{'Ana': 8.5, 'Bia': 6.0, 'Caio': 7.5}
+```
+
+O nome vem de zíper: os dentes dos dois lados se encaixam um a um. Se uma lista for maior, o `zip` para no fim da menor e **não avisa**. Confira os tamanhos antes.
+
+O caminho contrário usa um asterisco, que entrega os itens de uma lista como argumentos separados:
+
+```python
+pares = [("Ana", 8.5), ("Bia", 6.0), ("Caio", 7.5)]
+nomes, notas = zip(*pares)
+print(nomes)
+```
+
+O resultado é `('Ana', 'Bia', 'Caio')`.
+
+### `assert`: escrever o que tem de ser verdade
+
+Como você sabe que uma função está certa? Teste-a com casos cuja resposta conhece, e deixe os testes escritos:
+
+```python
+def media(valores):
+    return sum(valores) / len(valores)
+
+assert media([1, 2, 3]) == 2
+assert media([10]) == 10
+print("tudo certo")
+```
+
+Se a condição for verdadeira, nada acontece. Se for falsa, o programa para com um `AssertionError`. O valor aparece daqui a um mês, quando você mudar a função e o teste avisar que algo quebrou.
+
+Serve também para os dados. `assert len(nomes) == len(notas)` antes de um `zip` custa uma linha e evita uma tarde de procura.
+
+E a lista vazia? `media([])` tenta dividir por zero. Decidir o que fazer nesses casos extremos faz parte de escrever a função.
+
+## O que você já sabe, e o que vem depois
+
+Com variáveis, funções, textos, listas, dicionários, laços, condições e sorteios, você já resolve problemas inteiros. A seção [4.5](4-5-perguntas-a-uma-rede-de-pessoas.qmd) foi um deles. Os próximos passos economizam trabalho:
+
+| Ferramenta | Para que serve | Hoje você faria assim |
+|---|---|---|
+| **pandas** | Tabelas: ler arquivos, filtrar, agrupar | Lista de dicionários e laços |
+| **matplotlib** e **seaborn** | Gráficos | Papel e lápis, ou planilha |
+| **NumPy** | Contas rápidas com milhões de números | Laços lentos |
+| **scikit-learn** | Os algoritmos da seção 3.5 e muitos outros | Programar do zero |
+
+: {tbl-colwidths="[24,42,34]"}
+
+Compare. Com o que aprendemos, a média de cada grupo pede um dicionário, um laço e uma divisão. Em pandas, com a tabela já carregada em `vendas`, é uma linha:
+
+```
+vendas.groupby("cidade")["valor"].mean()
+```
+
+Então por que não começamos pelo pandas? Porque essa linha faz, por dentro, o que você fez à mão. Quem fez à mão sabe o que ela significa, desconfia quando o resultado é estranho e consegue consertar. Você usará pandas na disciplina de Visualização de Dados.
+
+Alguns nomes que vai encontrar em códigos alheios, só para não se assustar:
+
+- **Classe** (*class*): uma forma de criar os seus próprios tipos, juntando dados e funções.
+- **Gerador** (*generator*): produz um valor por vez, sem guardar todos na memória.
+- **Expressão regular** (*regular expression*): uma linguagem para descrever padrões de texto, como "três letras e quatro números".
+- **Anotação de tipo** (*type hint*): um aviso sobre o tipo esperado, como em `def media(valores: list) -> float`.
+
+Você não precisa de nenhum deles agora. Quando precisar, saberá pelo nome o que procurar.
+
+## Código é para gente ler
+
+O computador aceita qualquer bagunça que funcione. Pessoas não. Três hábitos fazem diferença:
+
+1. **Explique o porquê, e não o quê.** O comentário `# soma 1 ao total` não ajuda. `# a primeira resposta era teste, por isso começa em 1` ajuda muito.
+2. **Uma célula, uma ideia.** E uma célula de texto antes, em português, dizendo a pergunta que ela responde.
+3. **Programe em dupla.** Uma pessoa digita e a outra lê em voz alta o que está sendo feito. Depois troquem. Quem lê acha o erro antes.
+
+## Pratique
+
+1. Sorteie a ordem de apresentação de cinco grupos, de A a E, com a semente 7.
+2. Simule 10 mil lançamentos de dois dados e estime a chance de a soma dar 7.
+3. Um colega entrega um trabalho com sorteio e sem `seed`. Que problema você terá ao conferir?
+4. No código dos aniversários, troque 40 por 23. O que descobriu?
+5. O que este código mostra, e que problema ele esconde?
+
+    ```python
+    dias = ["seg", "ter", "qua"]
+    vendas = [100, 200]
+    print(list(zip(dias, vendas)))
+    ```
+
+6. Escreva dois `assert` para a função `le_reais` da seção [4.2](4-2-funcoes-e-textos.qmd).
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.**
+
+```python
+random.seed(7)
+grupos = ["A", "B", "C", "D", "E"]
+random.shuffle(grupos)
+print(grupos)
+```
+
+Quem usar a mesma semente e a mesma lista obtém a mesma ordem.
+
+**2.**
+
+```python
+random.seed(5)
+sete = 0
+for _ in range(10000):
+    if random.randint(1, 6) + random.randint(1, 6) == 7:
+        sete = sete + 1
+print(sete / 10000)
+```
+
+Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,167. Com outras sementes, você verá valores um pouco acima e um pouco abaixo.
+
+**3.** Os seus números serão diferentes dos dele, e você não saberá se a diferença vem do sorteio ou de um erro.
+
+**4.** A chance fica perto de 0,51. Com 23 pessoas, a coincidência já é mais provável do que o contrário.
+
+**5.** Mostra `[('seg', 100), ('ter', 200)]`. A quarta-feira sumiu, sem nenhum aviso.
+
+**6.** Por exemplo, `assert le_reais("R$ 1.234,56") == 1234.56` e `assert le_reais("15,00") == 15`.
+:::
+
+## Resumo
+
+- `random` sorteia, embaralha e tira amostras. Com `seed`, o sorteio pode ser repetido e conferido.
+- Com poucos casos, o acaso varia muito. Com muitos, a proporção se estabiliza.
+- Simular é inventar muitos casos e contar. Serve quando a conta exata é difícil ou contraria a intuição.
+- `zip` percorre duas listas juntas e para na menor, sem avisar.
+- `assert` registra o que tem de ser verdade.
+- Bibliotecas como pandas encurtam o que você já sabe fazer à mão.
+
+## Fontes
+
+- PYTHON SOFTWARE FOUNDATION. [*random: gera números pseudoaleatórios*](https://docs.python.org/pt-br/3/library/random.html). (A documentação do módulo, em português.)
+
+Para ir além:
+
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 2. (O fim do curso relâmpago: `random`, `zip`, `assert`, classes e geradores.)
+- VANDERPLAS, Jake. *Guia do Python para data science*. Rio de Janeiro: Alta Books, 2025. (NumPy, pandas, Matplotlib e scikit-learn.)
+- WAINER, Howard. The most dangerous equation. *American Scientist*, v. 95, n. 3, p. 249–256, 2007. (Por que lugares pequenos aparecem nos dois extremos dos rankings, com o exemplo das escolas. Em inglês.)

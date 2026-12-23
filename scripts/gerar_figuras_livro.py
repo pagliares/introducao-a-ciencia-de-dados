@@ -1,4 +1,7 @@
-"""Gera as figuras do livro, em SVG, na pasta livro/figuras/.
+"""Gera as figuras dos capítulos 1 e 2 do livro, em SVG, em livro/figuras/.
+
+Os demais capítulos têm script próprio (gerar_figuras_livro_cap3.py e assim por
+diante), com as mesmas cores e funções.
 
 Seção 1.1
 1. cafe-sul-de-minas.svg: produção de café, 2000 a 2024.
@@ -193,9 +196,10 @@ def emprego():
     salvar(fig, "emprego-carmo")
 
 
-cafe()
-despesa()
-amostra()
-musicas()
-venn()
-emprego()
+if __name__ == "__main__":  # os scripts dos outros capítulos importam as funções daqui
+    cafe()
+    despesa()
+    amostra()
+    musicas()
+    venn()
+    emprego()

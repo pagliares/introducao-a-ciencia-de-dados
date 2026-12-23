@@ -3,10 +3,190 @@ title: "3.4 O processo de ciência de dados"
 subtitle: "Capítulo 3 · Noções de atuação do profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [9](../aulas/aula-09/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [9](../aulas/aula-09/index.qmd).
 
-## O que vem nesta seção
+Às seis da manhã, a cozinheira-chefe de um restaurante universitário precisa decidir quantas refeições preparar. Se fizer demais, a comida vai para o lixo. Se fizer de menos, os últimos da fila ficam sem almoço. Ela decide pela experiência, e acerta bastante. Mas vai se aposentar em julho.
 
-- Do mundo real ao produto de dados
-- O papel do cientista de dados em cada etapa
-- Um caso do começo ao fim
+A direção pede ajuda: dá para usar os registros do restaurante para fazer essa previsão?
+
+O restaurante e os números desta seção são inventados. Eu simulei os dados no computador, com dois defeitos escondidos de propósito, para podermos seguir um projeto **do começo ao fim** e saber, ao final, se acertamos.
+
+## O caminho inteiro
+
+Quem vê o resultado de um projeto imagina uma linha reta. Na prática, ele se parece mais com isto:
+
+![As etapas de um projeto de ciência de dados. As setas laranja são as voltas.](figuras/processo-ciclo.svg){fig-alt="Diagrama com sete etapas ligadas por setas: pergunta, coleta, limpeza, exploração, modelo, decisão e uso. Uma seta tracejada volta da exploração para a coleta. Outra vai do uso para a pergunta, porque o uso gera dados e perguntas novas."}
+
+Não existe um desenho oficial. O mais conhecido nas empresas, o **CRISP-DM**, é do fim dos anos 1990 e tem seis fases. Outros autores juntam ou separam etapas. O que todos têm em comum são as setas que voltam. Se um projeto seu andar em linha reta, desconfie.
+
+### 1. Pergunta
+
+"Usar os dados do restaurante" não é uma pergunta. Conversando com a equipe, chegamos a:
+
+> **Quantas refeições serão servidas amanhã, com um erro pequeno o bastante para ajudar a cozinha?**
+
+A conversa rendeu duas informações que não estavam em arquivo nenhum. A cozinha precisa do número até as 17h do dia anterior, porque o feijão fica de molho. E um erro de até 20 refeições não faz diferença, porque cabe nas panelas.
+
+Sem isso, poderíamos passar semanas melhorando uma previsão que já servia, ou entregá-la às oito da manhã, tarde demais.
+
+### 2. Coleta
+
+O restaurante anota quantas bandejas saem por dia. Conseguimos 16 semanas, de segunda a sexta, num total de 80 linhas. Ao calendário da universidade pedimos outra coluna: se a semana é de prova.
+
+Antes de seguir, a pergunta da seção [3.2](3-2-pensamento-estatistico.qmd): **o que essa coluna mede?** Ela mede refeições *servidas*. Não mede quantas pessoas *queriam* almoçar. Se num dia a comida acabou às 12h30, o registro mostra 480, e talvez a procura fosse 550. Anotamos o problema e perguntamos à cozinha. Nessas semanas, a comida não acabou. Se tivesse acabado, o modelo aprenderia a repetir a falta.
+
+### 3. Limpeza
+
+Duas linhas chamaram a atenção:
+
+| Semana | Dia | Refeições | O que descobrimos |
+|:-:|:-:|:-:|---|
+| 5 | quinta | 0 | Era feriado, e o restaurante não abriu |
+| 10 | terça | 4.480 | Um zero a mais: eram 448, segundo o caderno |
+
+: {tbl-colwidths="[14,14,16,56]"}
+
+Os dois casos pedem soluções diferentes. O feriado sai da conta, porque ninguém quer prever dias em que o restaurante não abre. O erro de digitação é corrigido, e só porque existia um caderno para conferir. Sem o caderno, o certo seria tratar o valor como desconhecido.
+
+Fazem diferença? Nas primeiras 12 semanas, a média com os defeitos é de 486 refeições. Sem eles, 426. Duas linhas em sessenta mudaram a resposta em 60 bandejas por dia.
+
+Cada decisão dessas vai para um registro: o que mudou, por quê e quem confirmou. Daqui a seis meses, ninguém vai lembrar.
+
+### 4. Exploração
+
+Agora o gráfico:
+
+![Fonte: dados simulados. [Baixar os dados](dados/restaurante-inventado.csv), ainda com os dois defeitos.](figuras/restaurante.svg){fig-alt="Gráfico de refeições por dia em 16 semanas. De segunda a quinta, os valores ficam entre 390 e 490. Nas sextas, caem para cerca de 300. Nas semanas 7, 8, 14 e 15, de provas, tudo sobe."}
+
+Três coisas saltam aos olhos. Às sextas, o movimento cai, porque muita gente viaja para casa. As semanas de prova têm mais movimento. E, tirando isso, um dia se parece com o mesmo dia da semana anterior.
+
+A cozinheira já sabia das três. Ótimo: quando os dados concordam com quem tem experiência, os dois ganham confiança.
+
+### 5. Modelo
+
+Comecei pelo mais simples e fui complicando. Os três modelos foram ajustados com as semanas 1 a 12. As semanas 13 a 16 ficaram guardadas para o teste.
+
+| Modelo | Como prevê | Erro médio nas semanas 13 a 16 |
+|---|---|:-:|
+| A. Média geral | Sempre 426 | 67 refeições |
+| B. Média do dia | A média daquele dia da semana | 35 refeições |
+| C. Dia e prova | A média do dia e, em semana de prova, 16% a mais | 13 refeições |
+
+: {tbl-colwidths="[22,48,30]"}
+
+O modelo A existe para servir de comparação. Chamamos isso de **linha de base** (*baseline*). Sem ela, "erro de 13" não quer dizer nada.
+
+O modelo C fica dentro do limite de 20 que a cozinha tolera. Daria para tentar um modelo mais sofisticado, com clima e cardápio. Talvez o erro caísse para 11. Como a cozinha não notaria, paramos aqui. Saber a hora de parar faz parte do ofício.
+
+Cabe num cartão colado na parede, e isso é uma vantagem.
+
+### 6. Decisão
+
+O resultado precisa virar uma frase que a equipe use:
+
+> Prepare a quantidade da tabela para o dia da semana. Em semana de prova, some 16%. Faça mais 20, por segurança. Em semana de feriado, a tabela não vale: decidam como sempre decidiram.
+
+Por que somar 20? O modelo erra para os dois lados, e os dois erros não custam o mesmo. Sobrar comida custa dinheiro. Faltar deixa um aluno sem almoço. Quem decide o tamanho da folga é a direção, e não o modelo. Nosso papel é mostrar o preço de cada escolha.
+
+A última frase é a que mais gente esquece: dizer **quando não usar**.
+
+### 7. Uso
+
+O cartão vai para a parede, e o projeto parece ter terminado. Na verdade, ele começa a envelhecer. Um curso novo abre à noite, o preço muda, um concorrente se instala na rua. Alguém precisa comparar a previsão com o que aconteceu e avisar quando o erro crescer.
+
+## Quando a previsão muda o que ela prevê
+
+Se a previsão aparecesse só na cozinha, ninguém na fila saberia dela. Suponha agora que a universidade crie um aplicativo que mostra: "Hoje o restaurante estará **lotado**".
+
+O que você faz ao ver isso? Talvez almoce em outro lugar. Se muita gente pensar assim, o restaurante fica vazio, a previsão erra, e o motivo do erro foi a própria previsão. É o ciclo de retroalimentação da seção [2.1](2-1-big-data-e-datificacao.qmd), agora do ponto de vista de quem constrói.
+
+A previsão do tempo não tem esse problema: a chuva não lê o jornal. Pessoas leem. Por isso, quem cria um produto de dados tem uma responsabilidade maior do que quem escreve um relatório. O produto não só descreve o mundo, ele mexe no mundo. Isso volta na seção [4.8](4-8-etica-e-responsabilidade.qmd).
+
+## Onde entra o cientista de dados
+
+Em todas as etapas há alguém decidindo. O computador fez as contas da etapa 5 em menos de um segundo. Mas foi uma pessoa que:
+
+- transformou "usar os dados" numa pergunta com prazo e limite de erro;
+- perguntou o que a coluna media;
+- foi procurar o caderno;
+- parou no modelo C;
+- escreveu quando não usar.
+
+Compare com o método científico que você viu na escola: observar, levantar uma hipótese, testar, concluir e publicar para que outros confiram. O parentesco é grande. A diferença principal é o fim. A ciência quer saber se a hipótese é verdadeira. Muitos projetos de dados querem saber se a decisão melhora.
+
+### E quando tudo está confuso?
+
+O caso do restaurante foi bem-comportado. Muitas vezes você vai receber uma pasta com vinte arquivos, sem explicação, e o pedido "vê o que dá para tirar daí". Quatro saídas para começar:
+
+1. **Volte à pergunta.** Que decisão alguém vai tomar com isso?
+2. **Desenhe à mão** como os dados nascem: quem registra, quando e por quê.
+3. **Escolha uma fatia.** Um mês, uma cidade, um produto. Leve a fatia até o fim antes de abrir o resto.
+4. **Converse** com quem usa os dados todo dia.
+
+A terceira vale ouro. Um projeto pequeno que chega à etapa 7 ensina mais do que um enorme que morre na etapa 3.
+
+## Uma espiada no código
+
+O erro médio é fácil de calcular. Estes são os valores da semana 13, que é uma semana normal:
+
+```python
+previsto = [417, 458, 460, 437, 304]   # modelo C, de segunda a sexta
+servido  = [453, 461, 440, 439, 303]
+
+erros = []
+for i in range(5):
+    erros.append(abs(previsto[i] - servido[i]))
+
+print(erros)
+print("Erro médio:", sum(erros) / 5)
+```
+
+O resultado é `[36, 3, 20, 2, 1]`, com erro médio de 12,4. A função `abs` tira o sinal de menos. Sem ela, um erro de 20 para cima e outro de 20 para baixo se cancelariam, e o modelo pareceria perfeito.
+
+## Pratique
+
+1. Em que etapa está cada tarefa?
+    a. Descobrir que "Varginha" e "VARGINHA-MG" são a mesma cidade.
+    b. Combinar com a gerente que um erro de até 5% é aceitável.
+    c. Fazer um histograma da idade dos clientes.
+    d. Comparar, em agosto, a previsão de julho com o que aconteceu.
+2. Um posto de gasolina quer prever as vendas do dia seguinte. Proponha uma linha de base que qualquer funcionário calcularia de cabeça.
+3. O registro mostra 480 refeições num dia em que a comida acabou cedo. Se ninguém avisar, que erro o modelo vai aprender?
+4. Um aplicativo prevê quais ruas terão trânsito e manda todos os usuários para um caminho alternativo. O que pode acontecer?
+5. Escolha uma pergunta do seu dia a dia e escreva uma frase para cada uma das sete etapas. Em qual delas você teve mais dificuldade?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** a) Limpeza. b) Pergunta. c) Exploração. d) Uso.
+
+**2.** Por exemplo, "amanhã vende o mesmo que hoje" ou "vende o mesmo que no mesmo dia da semana passada". A segunda costuma ser melhor, porque respeita a diferença entre um sábado e uma segunda.
+
+**3.** Vai aprender que a procura naquele tipo de dia é de 480, quando era maior. A cozinha fará 480 de novo, a comida acabará de novo, e o registro parecerá confirmar a previsão.
+
+**4.** O caminho alternativo fica congestionado, porque todos receberam o mesmo conselho. A previsão mudou o trânsito.
+
+**5.** Não há resposta única. É comum travar na primeira, porque transformar curiosidade em pergunta dá trabalho.
+:::
+
+## Resumo
+
+- Um projeto passa por pergunta, coleta, limpeza, exploração, modelo, decisão e uso, com muitas voltas no caminho.
+- A pergunta precisa de um prazo, de um uso e de um limite de erro aceitável.
+- Compare todo modelo com uma linha de base simples, em dados que ele não viu.
+- Erros para mais e para menos têm custos diferentes. Quem decide a folga é quem responde pelas consequências.
+- Diga quando o modelo não deve ser usado.
+- Uma previsão que as pessoas veem pode mudar o que elas fazem.
+
+## Fontes
+
+Para os fatos:
+
+- CHAPMAN, Pete *et al.* *CRISP-DM 1.0: step-by-step data mining guide*. SPSS, 2000. (As seis fases do processo mais conhecido nas empresas. Em inglês. O resumo está em [Cross-industry standard process for data mining](https://en.wikipedia.org/wiki/Cross-industry_standard_process_for_data_mining).)
+
+Os dados do restaurante são uma simulação minha. O código está em `scripts/gerar_figuras_livro_cap3.py`, no [repositório da disciplina](https://github.com/pagliares/introducao-a-ciencia-de-dados).
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 2. (O processo, o papel do cientista de dados e o estudo de caso da RealDirect. É a leitura das aulas 9 e 10. Em inglês.)
+- WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. [*R for data science*](https://r4ds.hadley.nz/intro.html). 2. ed. Sebastopol: O'Reilly Media, 2023. Introdução. (Outro desenho do processo. Em inglês, com leitura gratuita no site.)

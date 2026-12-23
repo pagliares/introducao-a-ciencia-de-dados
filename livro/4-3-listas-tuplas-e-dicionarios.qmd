@@ -3,12 +3,339 @@ title: "4.3 Listas, tuplas e dicionários"
 subtitle: "Capítulo 4 · Aspectos da formação profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha as aulas [13](../aulas/aula-13/index.qmd) e [14](../aulas/aula-14/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [13](../aulas/aula-13/index.qmd) e [14](../aulas/aula-14/index.qmd).
 
-## O que vem nesta seção
+Até aqui, cada variável guardou um valor. Agora imagine as vendas de uma feira com 300 barracas. Criar `venda1`, `venda2`, `venda3` até `venda300` não tem cabimento, e nenhum laço consegue percorrer nomes assim.
 
-- Criar, acessar e fatiar listas
-- Tuplas
-- Dicionários e `defaultdict`
-- Contagens com `Counter`
-- Conjuntos
+Precisamos de caixas em que caibam muitos valores. O Python tem quatro que você usará sempre, e a escolha depende da pergunta que pretende fazer:
+
+| Caixa | Pergunta que ela responde bem | Exemplo |
+|---|---|---|
+| **Lista** (*list*) | O que vem em cada posição? | As vendas de cada dia, na ordem |
+| **Tupla** (*tuple*) | Que valores andam sempre juntos? | Latitude e longitude |
+| **Dicionário** (*dictionary*) | Que valor está ligado a este nome? | O preço de cada produto |
+| **Conjunto** (*set*) | Está ou não está? Quantos diferentes? | As cidades de onde vieram os clientes |
+
+: {tbl-colwidths="[24,42,34]"}
+
+## Listas
+
+Uma lista guarda valores em ordem, entre colchetes:
+
+```python
+vendas = [320, 410, 275, 390, 520]
+
+print(len(vendas))     # quantos valores
+print(sum(vendas))     # a soma
+print(max(vendas))     # o maior
+```
+
+Os resultados são `5`, `1915` e `520`.
+
+### Posições: a contagem começa no zero
+
+```python
+cidades = ["Alfenas", "Itajubá", "Lavras", "Passos", "Varginha"]
+
+print(cidades[0])
+print(cidades[2])
+print(cidades[-1])
+print(cidades[1:3])
+```
+
+```
+Alfenas
+Lavras
+Varginha
+['Itajubá', 'Lavras']
+```
+
+![As posições de uma lista com cinco cidades.](figuras/posicoes-da-lista.svg){width=85% fig-alt="Cinco caixas com Alfenas, Itajubá, Lavras, Passos e Varginha. Acima, as posições de 0 a 4. Abaixo, as posições contadas do fim, de menos 5 a menos 1. As caixas 1 e 2 estão destacadas, com a legenda cidades 1 dois-pontos 3 pega as posições 1 e 2."}
+
+Pense na posição como a **distância até o começo**. O primeiro elemento está a zero passos do início. Posições negativas contam a partir do fim, e `-1` é sempre o último.
+
+Com dois-pontos você pega uma **fatia** (*slice*). `cidades[1:3]` começa na posição 1 e para **antes** da 3. Parece estranho, e tem uma vantagem: o tamanho da fatia é a diferença entre os números, 3 − 1 = 2. Deixe um lado vazio para ir até a ponta: `cidades[:2]` são os dois primeiros, e `cidades[-2:]`, os dois últimos.
+
+Pedir uma posição que não existe, como `cidades[5]`, dá `IndexError`. Com cinco elementos, a última posição é a 4.
+
+### Mudar a lista
+
+```python
+cidades.append("Machado")          # acrescenta no fim
+cidades[1] = "Extrema"             # troca o que está na posição 1
+print(cidades)
+print("Lavras" in cidades)         # está na lista?
+print([1, 2] + [3, 4])             # junta duas listas
+```
+
+```
+['Alfenas', 'Extrema', 'Lavras', 'Passos', 'Varginha', 'Machado']
+True
+[1, 2, 3, 4]
+```
+
+### Duas etiquetas na mesma caixa
+
+Este programa surpreende todo mundo na primeira vez:
+
+```python
+original = [10, 20, 30]
+copia = original
+copia.append(99)
+print(original)
+```
+
+O resultado é `[10, 20, 30, 99]`. A linha `copia = original` não copiou nada: colou uma segunda etiqueta na mesma caixa. Para ter outra caixa, peça uma cópia:
+
+```python
+original = [10, 20, 30]
+copia = original.copy()
+copia.append(99)
+print(original, copia)
+```
+
+Agora saem `[10, 20, 30]` e `[10, 20, 30, 99]`. Se um dado seu mudar "sozinho", procure por isso.
+
+## Tuplas
+
+Uma tupla se parece com uma lista, mas usa parênteses e **não pode ser alterada**. Ela combina com valores que formam uma coisa só:
+
+```python
+varginha = (-21.557, -45.409)      # latitude e longitude
+latitude, longitude = varginha     # desempacotar
+print(latitude)
+```
+
+A segunda linha **desempacota**: distribui os valores pelas variáveis, na ordem. O número de variáveis tem de ser igual ao de valores. Se um deles não interessa, o costume é usar o nome `_`.
+
+É também com uma tupla que uma função devolve mais de um resultado:
+
+```python
+def extremos(valores):
+    return min(valores), max(valores)
+
+menor, maior = extremos(vendas)
+print(menor, maior)
+```
+
+O resultado é `275 520`.
+
+## Dicionários
+
+Uma lista responde "o que está na posição 3?". Na feira, a pergunta é outra: "quanto custa o queijo?". Um dicionário liga uma **chave** (*key*) a um **valor** (*value*):
+
+```python
+precos = {"queijo": 45, "café": 32, "mel": 28}
+
+print(precos["café"])
+precos["doce"] = 18              # acrescenta
+precos["mel"] = 30               # muda
+print(precos)
+print("queijo" in precos)        # procura entre as chaves
+```
+
+```
+32
+{'queijo': 45, 'café': 32, 'mel': 30, 'doce': 18}
+True
+```
+
+Cada chave aparece uma vez. Atribuir a uma chave que existe troca o valor antigo.
+
+### Quando a chave não existe
+
+`precos["ovo"]` dá `KeyError`. Se você não tem certeza, use `get`, que devolve um valor combinado:
+
+```python
+print(precos.get("ovo"))
+print(precos.get("ovo", "não vendemos"))
+```
+
+```
+None
+não vendemos
+```
+
+### Uma linha de tabela
+
+Um dicionário representa bem uma pessoa, um município ou uma venda, com um nome para cada informação. Uma **lista de dicionários** é uma tabela inteira:
+
+```python
+municipios = [
+    {"nome": "Varginha", "populacao": 136467, "cafe_ha": 7950},
+    {"nome": "Três Pontas", "populacao": 55255, "cafe_ha": 17571},
+    {"nome": "Extrema", "populacao": 53482, "cafe_ha": 2},
+]
+
+print(municipios[1]["nome"])
+for m in municipios:
+    print(m["nome"], round(m["cafe_ha"] / m["populacao"], 2), "ha por habitante")
+```
+
+```
+Três Pontas
+Varginha 0.06 ha por habitante
+Três Pontas 0.32 ha por habitante
+Extrema 0.0 ha por habitante
+```
+
+Leia `municipios[1]["nome"]` da esquerda para a direita: da lista, o item 1; desse item, o nome.
+
+## Contar com dicionários
+
+Contar quantas vezes cada coisa aparece é talvez a operação mais útil da área. Uma feira perguntou de onde vinham os clientes:
+
+```python
+respostas = ["Varginha", "Três Pontas", "Varginha", "Elói Mendes",
+             "Varginha", "Três Pontas", "Machado"]
+
+contagem = {}
+for cidade in respostas:
+    contagem[cidade] = contagem.get(cidade, 0) + 1
+print(contagem)
+```
+
+```
+{'Varginha': 3, 'Três Pontas': 2, 'Elói Mendes': 1, 'Machado': 1}
+```
+
+A linha do meio diz: pegue a contagem atual dessa cidade, ou zero se for a primeira vez, some 1 e guarde. Acompanhe com lápis e papel as três primeiras respostas. Quando essa linha fizer sentido, você terá entendido dicionários.
+
+Como todo mundo precisa contar, já existe uma ferramenta pronta:
+
+```python
+from collections import Counter
+
+contagem = Counter(respostas)
+print(contagem.most_common(2))
+```
+
+```
+[('Varginha', 3), ('Três Pontas', 2)]
+```
+
+### Agrupar
+
+Às vezes não queremos contar, e sim **juntar** os valores de cada grupo. O `defaultdict` cria uma lista vazia na primeira vez que uma chave aparece:
+
+```python
+from collections import defaultdict
+
+gastos = [("Varginha", 80), ("Machado", 45), ("Varginha", 120), ("Machado", 55)]
+
+por_cidade = defaultdict(list)
+for cidade, valor in gastos:
+    por_cidade[cidade].append(valor)
+
+for cidade in por_cidade:
+    lista = por_cidade[cidade]
+    print(cidade, lista, sum(lista) / len(lista))
+```
+
+```
+Varginha [80, 120] 100.0
+Machado [45, 55] 50.0
+```
+
+Separar em grupos, calcular em cada um e juntar os resultados: você vai repetir esse movimento a vida toda, com ferramentas cada vez mais curtas.
+
+## Conjuntos
+
+Um conjunto guarda valores **sem repetição e sem ordem**:
+
+```python
+cidades_dos_clientes = set(respostas)
+print(len(respostas), "respostas de", len(cidades_dos_clientes), "cidades")
+
+manha = {"Ana", "Bruno", "Célia"}
+tarde = {"Célia", "Davi"}
+print(manha & tarde)             # nos dois
+print(len(manha | tarde))        # em pelo menos um
+print("Davi" in manha)
+```
+
+```
+7 respostas de 4 cidades
+{'Célia'}
+4
+False
+```
+
+A diferença entre 7 e 4 parece boba até aparecer num relatório. "Tivemos 10 mil acessos" e "tivemos 10 mil visitantes" são frases muito diferentes. A primeira conta uma lista, e a segunda, um conjunto.
+
+Conjuntos têm outra vantagem: perguntar se algo está lá dentro é quase instantâneo, mesmo com milhões de itens. Numa lista, o Python precisa olhar um por um.
+
+## Pratique
+
+1. Com `notas = [7, 9, 5, 8, 10, 6]`, escreva o código para mostrar:
+    a. a primeira e a última;
+    b. as três primeiras;
+    c. a média.
+2. O que o programa mostra?
+
+    ```python
+    a = [1, 2]
+    b = a
+    b[0] = 100
+    print(a)
+    ```
+
+3. Que caixa você usaria para guardar:
+    a. o telefone de cada colega;
+    b. as temperaturas de cada hora do dia;
+    c. as palavras diferentes de um texto;
+    d. dia, mês e ano de nascimento.
+4. Conte quantas vezes cada **letra** aparece em `"varginha"`. Dica: um texto pode ser percorrido como uma lista.
+5. Com a lista `municipios` desta seção, calcule a população somada das três cidades.
+6. Uma pesquisa tem 500 respostas e 480 nomes diferentes. Cite duas explicações.
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** a) `notas[0]` e `notas[-1]`. b) `notas[:3]`. c) `sum(notas) / len(notas)`, que dá `7.5`.
+
+**2.** `[100, 2]`. `a` e `b` são duas etiquetas da mesma lista.
+
+**3.** a) Dicionário, com o nome como chave. b) Lista, porque a ordem importa. c) Conjunto. d) Tupla.
+
+**4.**
+
+```python
+print(Counter("varginha"))
+```
+
+A letra `a` aparece duas vezes, e as outras seis, uma vez cada.
+
+**5.**
+
+```python
+total = 0
+for m in municipios:
+    total = total + m["populacao"]
+print(total)
+```
+
+Mostra `245204`.
+
+**6.** Vinte respostas repetem um nome já visto. Pode ser a mesma pessoa que respondeu duas vezes ou pessoas diferentes com o mesmo nome. Só o nome não decide. É preciso outra informação, como a data de nascimento.
+:::
+
+## Resumo
+
+- Escolha a caixa pela pergunta: posição pede lista, nome pede dicionário, repetição pede conjunto.
+- A contagem das posições começa no zero, e a fatia para antes do segundo número.
+- `b = a` não copia uma lista. Use `a.copy()`.
+- Uma lista de dicionários é uma tabela.
+- Contar e agrupar com dicionários resolve boa parte das perguntas simples.
+- Itens e itens diferentes são contagens diferentes.
+
+## Fontes
+
+- PYTHON SOFTWARE FOUNDATION. [*O tutorial de Python: estruturas de dados*](https://docs.python.org/pt-br/3/tutorial/datastructures.html). (Listas, tuplas, conjuntos e dicionários, em português.)
+- PYTHON SOFTWARE FOUNDATION. [*collections: tipos de dados de contêineres*](https://docs.python.org/pt-br/3/library/collections.html). (`Counter` e `defaultdict`, em português.)
+- IBGE. *Censo Demográfico 2022* e *Produção Agrícola Municipal 2024*. Tabelas [4709](https://sidra.ibge.gov.br/tabela/4709) e [1613](https://sidra.ibge.gov.br/tabela/1613). (Os números dos três municípios. As vendas, os preços e as respostas da feira são inventados.)
+
+Para ir além:
+
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 2. (As mesmas estruturas, com outros exemplos.)
+- VANDERPLAS, Jake. *Guia do Python para data science*. Rio de Janeiro: Alta Books, 2025. (O passo seguinte: tabelas com pandas.)
