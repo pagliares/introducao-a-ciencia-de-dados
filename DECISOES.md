@@ -527,3 +527,12 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - O fio condutor é a queda da safra de café do Sul de Minas em 2021. O exemplo de dado com erro é a despesa declarada por Varginha em 2022 e 2023. A definição de ciência de dados é própria.
 - Os tipos de pergunta vêm de Leek e Peng (2015), citados no texto. Os exemplos de empresas do cap. 1 de Grus ficam só nos slides.
 - Os dados estão em `livro/dados/`, recortados dos arquivos do site de Visualização de Dados, e as figuras são geradas por `scripts/gerar_figuras_livro.py`.
+
+## 2026-12-23 · Capítulo 2 do livro
+
+**Em avaliação.** Rascunho das seções 2.1 e 2.2, com o selo "Em construção" até a revisão do professor. O tom e o formato são os do capítulo 1.
+
+- O texto e os exemplos são próprios, com as fontes citadas. Os trechos traduzidos de *Doing Data Science* ficam só nos slides.
+- Seção 2.1: a nota fiscal eletrônica abre a seção. O exagero sobre Big Data é discutido com o Google Flu Trends, com a pesquisa da *Literary Digest* e com uma cidade simulada. O ciclo de retroalimentação usa o experimento musical de Salganik, Dodds e Watts e uma simulação em Python.
+- Seção 2.2: a história segue três linhas (estatística, computação e negócios). O papel do cientista social aparece com o emprego formal em Carmo da Cachoeira. O diagrama de Conway foi redesenhado em português. A posição de que a área é nova, com dívida para com a estatística, é apresentada como opinião do autor.
+- O arquivo `livro/dados/emprego-carmo-da-cachoeira.csv` é um recorte do Novo CAGED, tirado do site de Visualização de Dados.
