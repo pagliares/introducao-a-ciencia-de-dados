@@ -10,7 +10,7 @@ Panorama histórico: estatística, computação e negócios; origem do termo *da
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-05-slides.pdf"}
-- Livro: [capítulo 3, De onde veio o cientista de dados](../../livro/03-de-onde-veio-o-cientista-de-dados.qmd)
+- Livro: [seção 2.2, De onde veio o cientista de dados](../../livro/2-2-de-onde-veio-o-cientista-de-dados.qmd)
 
 ## Entregas
 

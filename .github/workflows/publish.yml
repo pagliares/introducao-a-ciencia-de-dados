@@ -35,6 +35,8 @@ jobs:
           node scripts/slides-pdf.js _site
       - name: Gerar o mapa de progresso em PDF
         run: node scripts/mapa-progresso-pdf.js _site/mapa-de-progresso.pdf
+      - name: Gerar o livro em PDF
+        run: node scripts/livro-pdf.js _site/livro/livro.pdf
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:

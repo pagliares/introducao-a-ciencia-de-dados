@@ -509,3 +509,12 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Na unidade IV, os capítulos de Python ficam em sequência e os capítulos 15 (aula 16) e 16 (aula 20) vêm depois. As aulas alternam os temas para quebrar a sequência de Python; no livro isso não é preciso.
 - O capítulo 13 usa uma rede de pessoas própria, e não a DataSciencester de Grus, que continua nos slides.
 - As aulas de apresentação, revisão, prova, seminário e retrospectiva não têm capítulo.
+
+## 2026-12-23 · Capítulos, seções e PDF do livro
+
+**Decidido.** No livro, "unidade" passa a se chamar "capítulo". São seis capítulos, um por unidade da disciplina, e os textos de cada aula viram seções numeradas dentro deles (1.1, 1.2...). O livro ganha um PDF para baixar, na página "Sobre o livro".
+
+- Substitui os números de capítulo da entrada "Título e capítulos do livro": os antigos capítulos são agora as seções, na mesma ordem e com os mesmos temas.
+- No cronograma, nas páginas das aulas e no programa de ensino, a divisão da disciplina continua a se chamar "unidade".
+- O selo de situação (em breve, em construção, publicada) fica em cada seção.
+- O PDF é gerado a cada publicação do site por `scripts/livro-pdf.js`, com capa, data da versão, sumário com números de página e links para as páginas das aulas. As seções ainda não escritas aparecem com o selo "Em breve" e os temas previstos.

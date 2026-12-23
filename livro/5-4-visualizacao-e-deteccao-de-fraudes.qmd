@@ -1,0 +1,13 @@
+---
+title: "5.4 Visualização e detecção de fraudes"
+subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [26](../aulas/aula-26/index.qmd).
+
+## O que vem nesta seção
+
+- Gráficos para entender dados
+- Visualização entre a arte e a informação
+- Como bancos e empresas detectam fraudes
+- Como avaliar um detector

@@ -10,7 +10,7 @@ Como um classificador decide o que é spam; dados de texto; limpeza de dados.
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-23-slides.pdf"}
-- Livro: [capítulo 17, Filtros de spam](../../livro/17-filtros-de-spam.qmd)
+- Livro: [seção 5.1, Filtros de spam](../../livro/5-1-filtros-de-spam.qmd)
 
 ## Entregas
 

@@ -10,7 +10,7 @@ Como plataformas recomendam filmes, músicas e produtos; produtos de dados em gr
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-25-slides.pdf"}
-- Livro: [capítulo 19, Sistemas de recomendação](../../livro/19-sistemas-de-recomendacao.qmd)
+- Livro: [seção 5.3, Sistemas de recomendação](../../livro/5-3-sistemas-de-recomendacao.qmd)
 
 ## Entregas
 

@@ -1,0 +1,12 @@
+---
+title: "1.1 O que é ciência de dados?"
+subtitle: "Capítulo 1 · Introdução"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [2](../aulas/aula-02/index.qmd).
+
+## O que vem nesta seção
+
+- A ascensão dos dados
+- O que é, e o que não é, ciência de dados
+- Dados no seu dia a dia

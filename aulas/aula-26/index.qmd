@@ -10,7 +10,7 @@ Gráficos para entender dados; visualização entre a arte e a informação; com
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-26-slides.pdf"}
-- Livro: [capítulo 20, Visualização e detecção de fraudes](../../livro/20-visualizacao-e-deteccao-de-fraudes.qmd)
+- Livro: [seção 5.4, Visualização e detecção de fraudes](../../livro/5-4-visualizacao-e-deteccao-de-fraudes.qmd)
 
 ## Entregas
 

@@ -10,7 +10,7 @@ Correlação não é causa; experimentos, testes A/B e estudos observacionais; p
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-28-slides.pdf"}
-- Livro: [capítulo 22, Causalidade e saúde](../../livro/22-causalidade-e-saude.qmd)
+- Livro: [seção 5.6, Causalidade e saúde](../../livro/5-6-causalidade-e-saude.qmd)
 
 ## Entregas
 

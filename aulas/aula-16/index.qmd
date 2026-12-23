@@ -10,7 +10,7 @@ Relatos de quem fez um curso de ciência de dados: dificuldades, descobertas, tr
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-16-slides.pdf"}
-- Livro: [capítulo 15, Aprender ciência de dados](../../livro/15-aprender-ciencia-de-dados.qmd)
+- Livro: [seção 4.7, Aprender ciência de dados](../../livro/4-7-aprender-ciencia-de-dados.qmd)
 
 ## Entregas
 

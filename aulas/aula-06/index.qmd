@@ -10,7 +10,7 @@ Perfil de competências (estatística, programação, domínio, comunicação); 
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-06-slides.pdf"}
-- Livro: [capítulo 4, O perfil do cientista de dados](../../livro/04-o-perfil-do-cientista-de-dados.qmd)
+- Livro: [seção 3.1, O perfil do cientista de dados](../../livro/3-1-o-perfil-do-cientista-de-dados.qmd)
 
 ## Entregas
 

@@ -1,0 +1,13 @@
+---
+title: "2.1 Big Data, “hype” e datificação"
+subtitle: "Capítulo 2 · Evolução da área de Ciência de Dados"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha as aulas [3](../aulas/aula-03/index.qmd) e [4](../aulas/aula-04/index.qmd).
+
+## O que vem nesta seção
+
+- O que há de novo e o que é exagero no discurso sobre Big Data
+- Datificação: quando o cotidiano vira dado
+- Por que a área cresceu na última década e meia
+- Produtos de dados e o ciclo entre comportamento e produto

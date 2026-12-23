@@ -1,0 +1,13 @@
+---
+title: "2.2 De onde veio o cientista de dados"
+subtitle: "Capítulo 2 · Evolução da área de Ciência de Dados"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [5](../aulas/aula-05/index.qmd).
+
+## O que vem nesta seção
+
+- Estatística, computação e negócios: um panorama histórico
+- A origem do termo *data scientist*
+- O diagrama de Venn de Drew Conway
+- O papel do cientista social

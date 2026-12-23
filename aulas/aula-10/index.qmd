@@ -10,7 +10,7 @@ O que é um algoritmo; regressão linear, k-vizinhos mais próximos e k-médias 
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-10-slides.pdf"}
-- Livro: [capítulo 8, Algoritmos e modelos, em linguagem simples](../../livro/08-algoritmos-em-linguagem-simples.qmd)
+- Livro: [seção 3.5, Algoritmos e modelos, em linguagem simples](../../livro/3-5-algoritmos-em-linguagem-simples.qmd)
 
 ## Entregas
 

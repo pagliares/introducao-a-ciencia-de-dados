@@ -1,0 +1,12 @@
+---
+title: "3.4 O processo de ciência de dados"
+subtitle: "Capítulo 3 · Noções de atuação do profissional"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [9](../aulas/aula-09/index.qmd).
+
+## O que vem nesta seção
+
+- Do mundo real ao produto de dados
+- O papel do cientista de dados em cada etapa
+- Um caso do começo ao fim

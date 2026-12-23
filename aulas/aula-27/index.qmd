@@ -10,7 +10,7 @@ Redes de relacionamento como dados; o jornalismo que investiga com dados; como c
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-27-slides.pdf"}
-- Livro: [capítulo 21, Redes sociais e jornalismo de dados](../../livro/21-redes-sociais-e-jornalismo-de-dados.qmd)
+- Livro: [seção 5.5, Redes sociais e jornalismo de dados](../../livro/5-5-redes-sociais-e-jornalismo-de-dados.qmd)
 
 ## Entregas
 

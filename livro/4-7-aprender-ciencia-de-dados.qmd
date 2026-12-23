@@ -1,0 +1,12 @@
+---
+title: "4.7 Aprender ciência de dados"
+subtitle: "Capítulo 4 · Aspectos da formação profissional"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [16](../aulas/aula-16/index.qmd).
+
+## O que vem nesta seção
+
+- Dificuldades e descobertas de quem está aprendendo
+- Resultados que variam e problemas sem gabarito
+- Trabalho em equipe

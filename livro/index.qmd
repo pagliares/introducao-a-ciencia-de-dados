@@ -3,86 +3,90 @@ title: "Ciência de Dados: uma introdução com Python"
 subtitle: "O livro da disciplina · Prof. Rodrigo Martins Pagliares"
 ---
 
-Parte da bibliografia da disciplina está em inglês. Este livro traz os temas das aulas em português, com as minhas explicações e os meus exemplos. Escrevo os capítulos ao longo do semestre e publico cada um aqui assim que fica pronto. Um capítulo já publicado pode ganhar exemplos e correções depois das aulas, então vale voltar a ele.
+Parte da bibliografia da disciplina está em inglês. Este livro traz os temas das aulas em português, com as minhas explicações e os meus exemplos. Escrevo o livro ao longo do semestre e publico cada seção aqui assim que fica pronta. Uma seção já publicada pode ganhar exemplos e correções depois das aulas, então vale voltar a ela.
 
-Os termos que o mercado usa em inglês aparecem ao lado da tradução, e cada capítulo termina com as fontes, para quem quiser ler o original.
+[Baixar o livro em PDF](livro.pdf){.btn .btn-primary .botao-livro download="ciencia-de-dados-uma-introducao-com-python.pdf"}
 
-A situação de cada capítulo aparece no sumário:
+O PDF é gerado de novo a cada mudança no site. A capa traz a data da versão.
+
+Os termos que o mercado usa em inglês aparecem ao lado da tradução, e cada seção termina com as fontes, para quem quiser ler o original.
+
+A situação de cada seção aparece no sumário:
 
 - [Em breve]{.selo .selo-breve} ainda não comecei a escrever; a página mostra só os temas previstos.
 - [Em construção]{.selo .selo-construcao} já dá para ler, mas falta alguma parte.
-- [Publicado]{.selo .selo-publicado} completo, pronto para estudar.
+- [Publicada]{.selo .selo-publicado} completa, pronta para estudar.
 
-Enquanto um capítulo não sai, use os slides da aula e as leituras do **Estudo da semana**.
+Enquanto uma seção não sai, use os slides da aula e as leituras do **Estudo da semana**.
 
 Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **Criar uma issue**, ao lado de cada página.
 
 ## Sumário
 
-### Unidade I · Introdução
+### Capítulo 1 · Introdução
 
-| Capítulo | Aulas | Situação |
+| Seção | Aulas | Situação |
 |---|:-:|:-:|
-| [1. O que é ciência de dados?](01-o-que-e-ciencia-de-dados.qmd) | 2 | [Em breve]{.selo .selo-breve} |
+| [1.1 O que é ciência de dados?](1-1-o-que-e-ciencia-de-dados.qmd) | 2 | [Em breve]{.selo .selo-breve} |
 
 : {tbl-colwidths="[62,16,22]"}
 
-### Unidade II · Evolução da área de Ciência de Dados
+### Capítulo 2 · Evolução da área de Ciência de Dados
 
-| Capítulo | Aulas | Situação |
+| Seção | Aulas | Situação |
 |---|:-:|:-:|
-| [2. Big Data, “hype” e datificação](02-big-data-e-datificacao.qmd) | 3⁠–⁠4 | [Em breve]{.selo .selo-breve} |
-| [3. De onde veio o cientista de dados](03-de-onde-veio-o-cientista-de-dados.qmd) | 5 | [Em breve]{.selo .selo-breve} |
+| [2.1 Big Data, “hype” e datificação](2-1-big-data-e-datificacao.qmd) | 3⁠–⁠4 | [Em breve]{.selo .selo-breve} |
+| [2.2 De onde veio o cientista de dados](2-2-de-onde-veio-o-cientista-de-dados.qmd) | 5 | [Em breve]{.selo .selo-breve} |
 
 : {tbl-colwidths="[62,16,22]"}
 
-### Unidade III · Noções de atuação do profissional
+### Capítulo 3 · Noções de atuação do profissional
 
-| Capítulo | Aulas | Situação |
+| Seção | Aulas | Situação |
 |---|:-:|:-:|
-| [4. O perfil do cientista de dados](04-o-perfil-do-cientista-de-dados.qmd) | 6 | [Em breve]{.selo .selo-breve} |
-| [5. Pensamento estatístico na era do Big Data](05-pensamento-estatistico.qmd) | 7 | [Em breve]{.selo .selo-breve} |
-| [6. Modelos e análise exploratória de dados](06-modelos-e-analise-exploratoria.qmd) | 8 | [Em breve]{.selo .selo-breve} |
-| [7. O processo de ciência de dados](07-o-processo-de-ciencia-de-dados.qmd) | 9 | [Em breve]{.selo .selo-breve} |
-| [8. Algoritmos e modelos, em linguagem simples](08-algoritmos-em-linguagem-simples.qmd) | 10 | [Em breve]{.selo .selo-breve} |
+| [3.1 O perfil do cientista de dados](3-1-o-perfil-do-cientista-de-dados.qmd) | 6 | [Em breve]{.selo .selo-breve} |
+| [3.2 Pensamento estatístico na era do Big Data](3-2-pensamento-estatistico.qmd) | 7 | [Em breve]{.selo .selo-breve} |
+| [3.3 Modelos e análise exploratória de dados](3-3-modelos-e-analise-exploratoria.qmd) | 8 | [Em breve]{.selo .selo-breve} |
+| [3.4 O processo de ciência de dados](3-4-o-processo-de-ciencia-de-dados.qmd) | 9 | [Em breve]{.selo .selo-breve} |
+| [3.5 Algoritmos e modelos, em linguagem simples](3-5-algoritmos-em-linguagem-simples.qmd) | 10 | [Em breve]{.selo .selo-breve} |
 
 : {tbl-colwidths="[62,16,22]"}
 
-### Unidade IV · Aspectos da formação profissional
+### Capítulo 4 · Aspectos da formação profissional
 
-| Capítulo | Aulas | Situação |
+| Seção | Aulas | Situação |
 |---|:-:|:-:|
-| [9. Primeiros passos em Python](09-primeiros-passos-em-python.qmd) | 11 | [Em breve]{.selo .selo-breve} |
-| [10. Funções e textos](10-funcoes-e-textos.qmd) | 12 | [Em breve]{.selo .selo-breve} |
-| [11. Listas, tuplas e dicionários](11-listas-tuplas-e-dicionarios.qmd) | 13⁠–⁠14 | [Em breve]{.selo .selo-breve} |
-| [12. Decisões e repetições](12-decisoes-e-repeticoes.qmd) | 17 | [Em breve]{.selo .selo-breve} |
-| [13. Perguntas a uma rede de pessoas](13-perguntas-a-uma-rede-de-pessoas.qmd) | 15 e 18 | [Em breve]{.selo .selo-breve} |
-| [14. Aleatoriedade e próximos passos](14-aleatoriedade-e-proximos-passos.qmd) | 19 | [Em breve]{.selo .selo-breve} |
-| [15. Aprender ciência de dados](15-aprender-ciencia-de-dados.qmd) | 16 | [Em breve]{.selo .selo-breve} |
-| [16. Ética e responsabilidade](16-etica-e-responsabilidade.qmd) | 20 | [Em breve]{.selo .selo-breve} |
+| [4.1 Primeiros passos em Python](4-1-primeiros-passos-em-python.qmd) | 11 | [Em breve]{.selo .selo-breve} |
+| [4.2 Funções e textos](4-2-funcoes-e-textos.qmd) | 12 | [Em breve]{.selo .selo-breve} |
+| [4.3 Listas, tuplas e dicionários](4-3-listas-tuplas-e-dicionarios.qmd) | 13⁠–⁠14 | [Em breve]{.selo .selo-breve} |
+| [4.4 Decisões e repetições](4-4-decisoes-e-repeticoes.qmd) | 17 | [Em breve]{.selo .selo-breve} |
+| [4.5 Perguntas a uma rede de pessoas](4-5-perguntas-a-uma-rede-de-pessoas.qmd) | 15 e 18 | [Em breve]{.selo .selo-breve} |
+| [4.6 Aleatoriedade e próximos passos](4-6-aleatoriedade-e-proximos-passos.qmd) | 19 | [Em breve]{.selo .selo-breve} |
+| [4.7 Aprender ciência de dados](4-7-aprender-ciencia-de-dados.qmd) | 16 | [Em breve]{.selo .selo-breve} |
+| [4.8 Ética e responsabilidade](4-8-etica-e-responsabilidade.qmd) | 20 | [Em breve]{.selo .selo-breve} |
 
 : {tbl-colwidths="[62,16,22]"}
 
-### Unidade V · Contextos de aplicação de Ciência de Dados
+### Capítulo 5 · Contextos de aplicação de Ciência de Dados
 
-| Capítulo | Aulas | Situação |
+| Seção | Aulas | Situação |
 |---|:-:|:-:|
-| [17. Filtros de spam](17-filtros-de-spam.qmd) | 23 | [Em breve]{.selo .selo-breve} |
-| [18. Finanças e dados no tempo](18-financas-e-dados-no-tempo.qmd) | 24 | [Em breve]{.selo .selo-breve} |
-| [19. Sistemas de recomendação](19-sistemas-de-recomendacao.qmd) | 25 | [Em breve]{.selo .selo-breve} |
-| [20. Visualização e detecção de fraudes](20-visualizacao-e-deteccao-de-fraudes.qmd) | 26 | [Em breve]{.selo .selo-breve} |
-| [21. Redes sociais e jornalismo de dados](21-redes-sociais-e-jornalismo-de-dados.qmd) | 27 | [Em breve]{.selo .selo-breve} |
-| [22. Causalidade e saúde](22-causalidade-e-saude.qmd) | 28 | [Em breve]{.selo .selo-breve} |
-| [23. Competições de dados](23-competicoes-de-dados.qmd) | 29 | [Em breve]{.selo .selo-breve} |
-| [24. Engenharia de dados](24-engenharia-de-dados.qmd) | 30 | [Em breve]{.selo .selo-breve} |
+| [5.1 Filtros de spam](5-1-filtros-de-spam.qmd) | 23 | [Em breve]{.selo .selo-breve} |
+| [5.2 Finanças e dados no tempo](5-2-financas-e-dados-no-tempo.qmd) | 24 | [Em breve]{.selo .selo-breve} |
+| [5.3 Sistemas de recomendação](5-3-sistemas-de-recomendacao.qmd) | 25 | [Em breve]{.selo .selo-breve} |
+| [5.4 Visualização e detecção de fraudes](5-4-visualizacao-e-deteccao-de-fraudes.qmd) | 26 | [Em breve]{.selo .selo-breve} |
+| [5.5 Redes sociais e jornalismo de dados](5-5-redes-sociais-e-jornalismo-de-dados.qmd) | 27 | [Em breve]{.selo .selo-breve} |
+| [5.6 Causalidade e saúde](5-6-causalidade-e-saude.qmd) | 28 | [Em breve]{.selo .selo-breve} |
+| [5.7 Competições de dados](5-7-competicoes-de-dados.qmd) | 29 | [Em breve]{.selo .selo-breve} |
+| [5.8 Engenharia de dados](5-8-engenharia-de-dados.qmd) | 30 | [Em breve]{.selo .selo-breve} |
 
 : {tbl-colwidths="[62,16,22]"}
 
-### Unidade VI · Interação com o mercado de trabalho
+### Capítulo 6 · Interação com o mercado de trabalho
 
-| Capítulo | Aulas | Situação |
+| Seção | Aulas | Situação |
 |---|:-:|:-:|
-| [25. O mercado de dados no Brasil](25-o-mercado-de-dados-no-brasil.qmd) | 31⁠–⁠32 | [Em breve]{.selo .selo-breve} |
+| [6.1 O mercado de dados no Brasil](6-1-o-mercado-de-dados-no-brasil.qmd) | 31⁠–⁠32 | [Em breve]{.selo .selo-breve} |
 
 : {tbl-colwidths="[62,16,22]"}
 
@@ -90,6 +94,6 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 
 | Data | O que mudou |
 |:-:|---|
-| 23/12/2026 | Primeira versão do sumário |
+| 23/12/2026 | Primeira versão do sumário e do PDF |
 
 : {tbl-colwidths="[22,78]"}
