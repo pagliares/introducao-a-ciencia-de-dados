@@ -1,0 +1,12 @@
+---
+title: "5.7 Competições de dados"
+subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [29](../aulas/aula-29/index.qmd).
+
+## O que vem nesta seção
+
+- O que as competições ensinam
+- Vazamento de dados
+- Avaliação de modelos

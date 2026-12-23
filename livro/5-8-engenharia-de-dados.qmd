@@ -1,0 +1,13 @@
+---
+title: "5.8 Engenharia de dados"
+subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [30](../aulas/aula-30/index.qmd).
+
+## O que vem nesta seção
+
+- Quando os dados não cabem num computador
+- Dividir o trabalho entre muitas máquinas
+- O que fazer quando algumas falham
+- O papel do engenheiro de dados

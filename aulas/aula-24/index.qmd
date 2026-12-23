@@ -10,7 +10,7 @@ Séries temporais e decisões financeiras; cuidado com o futuro “vazando” pa
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-24-slides.pdf"}
-- Livro: [capítulo 18, Finanças e dados no tempo](../../livro/18-financas-e-dados-no-tempo.qmd)
+- Livro: [seção 5.2, Finanças e dados no tempo](../../livro/5-2-financas-e-dados-no-tempo.qmd)
 
 ## Entregas
 

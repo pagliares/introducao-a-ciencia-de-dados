@@ -1,0 +1,13 @@
+---
+title: "4.5 Perguntas a uma rede de pessoas"
+subtitle: "Capítulo 4 · Aspectos da formação profissional"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha as aulas [15](../aulas/aula-15/index.qmd) e [18](../aulas/aula-18/index.qmd).
+
+## O que vem nesta seção
+
+- Pessoas e amizades em listas e dicionários
+- Quem são os conectores?
+- Recomendar amigos
+- Salários, experiência e tópicos de interesse

@@ -1,0 +1,13 @@
+---
+title: "3.5 Algoritmos e modelos, em linguagem simples"
+subtitle: "Capítulo 3 · Noções de atuação do profissional"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [10](../aulas/aula-10/index.qmd).
+
+## O que vem nesta seção
+
+- O que é um algoritmo
+- Regressão linear por um exemplo
+- k-vizinhos mais próximos por um exemplo
+- k-médias por um exemplo

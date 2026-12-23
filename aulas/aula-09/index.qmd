@@ -10,7 +10,7 @@ Do mundo real ao produto de dados; o papel do cientista de dados no processo; ex
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-09-slides.pdf"}
-- Livro: [capítulo 7, O processo de ciência de dados](../../livro/07-o-processo-de-ciencia-de-dados.qmd)
+- Livro: [seção 3.4, O processo de ciência de dados](../../livro/3-4-o-processo-de-ciencia-de-dados.qmd)
 
 ## Entregas
 

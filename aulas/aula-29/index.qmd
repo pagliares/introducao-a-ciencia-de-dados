@@ -10,7 +10,7 @@ Lições de competições de dados: vazamento de dados e avaliação de modelos.
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-29-slides.pdf"}
-- Livro: [capítulo 23, Competições de dados](../../livro/23-competicoes-de-dados.qmd)
+- Livro: [seção 5.7, Competições de dados](../../livro/5-7-competicoes-de-dados.qmd)
 
 ## Entregas
 

@@ -1,0 +1,13 @@
+---
+title: "3.1 O perfil do cientista de dados"
+subtitle: "Capítulo 3 · Noções de atuação do profissional"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [6](../aulas/aula-06/index.qmd).
+
+## O que vem nesta seção
+
+- As competências: estatística, programação, domínio e comunicação
+- Como montar o seu perfil
+- Equipes de ciência de dados
+- O cientista de dados na academia e na indústria

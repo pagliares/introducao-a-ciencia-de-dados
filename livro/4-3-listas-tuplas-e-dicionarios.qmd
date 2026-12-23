@@ -1,0 +1,14 @@
+---
+title: "4.3 Listas, tuplas e dicionários"
+subtitle: "Capítulo 4 · Aspectos da formação profissional"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha as aulas [13](../aulas/aula-13/index.qmd) e [14](../aulas/aula-14/index.qmd).
+
+## O que vem nesta seção
+
+- Criar, acessar e fatiar listas
+- Tuplas
+- Dicionários e `defaultdict`
+- Contagens com `Counter`
+- Conjuntos

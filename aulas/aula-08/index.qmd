@@ -10,7 +10,7 @@ O que é um modelo; modelagem estatística, distribuições, ajuste e sobreajust
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-08-slides.pdf"}
-- Livro: [capítulo 6, Modelos e análise exploratória de dados](../../livro/06-modelos-e-analise-exploratoria.qmd)
+- Livro: [seção 3.3, Modelos e análise exploratória de dados](../../livro/3-3-modelos-e-analise-exploratoria.qmd)
 
 ## Entregas
 

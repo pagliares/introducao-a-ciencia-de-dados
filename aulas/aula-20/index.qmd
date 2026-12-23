@@ -10,7 +10,7 @@ Arrogância, responsabilidade, privacidade e ética; o que se espera de quem tra
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-20-slides.pdf"}
-- Livro: [capítulo 16, Ética e responsabilidade](../../livro/16-etica-e-responsabilidade.qmd)
+- Livro: [seção 4.8, Ética e responsabilidade](../../livro/4-8-etica-e-responsabilidade.qmd)
 
 ## Entregas
 

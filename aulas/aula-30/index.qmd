@@ -10,7 +10,7 @@ Quando os dados não cabem num computador; dividir o trabalho entre muitas máqu
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-30-slides.pdf"}
-- Livro: [capítulo 24, Engenharia de dados](../../livro/24-engenharia-de-dados.qmd)
+- Livro: [seção 5.8, Engenharia de dados](../../livro/5-8-engenharia-de-dados.qmd)
 
 ## Entregas
 

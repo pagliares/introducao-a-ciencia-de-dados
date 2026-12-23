@@ -11,7 +11,7 @@ Notebooks no Colab; Python como calculadora; o Zen do Python; indentação.
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-11-slides.pdf"}
 - [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-11/notebook.ipynb)
-- Livro: [capítulo 9, Primeiros passos em Python](../../livro/09-primeiros-passos-em-python.qmd)
+- Livro: [seção 4.1, Primeiros passos em Python](../../livro/4-1-primeiros-passos-em-python.qmd)
 
 ## Entregas
 

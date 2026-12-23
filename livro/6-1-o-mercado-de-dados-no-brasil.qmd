@@ -1,0 +1,13 @@
+---
+title: "6.1 O mercado de dados no Brasil"
+subtitle: "Capítulo 6 · Interação com o mercado de trabalho"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha as aulas [31](../aulas/aula-31/index.qmd) e [32](../aulas/aula-32/index.qmd).
+
+## O que vem nesta seção
+
+- Cargos, níveis, salários e modelos de trabalho
+- Uso de IA no trabalho com dados
+- Demanda por profissionais e profissões em alta
+- Como ler uma vaga e compará-la com o seu perfil

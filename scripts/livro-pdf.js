@@ -1,0 +1,163 @@
+// Gera o PDF do livro da disciplina a partir das seções em livro/.
+//
+// Uso: node scripts/livro-pdf.js [saida.pdf]
+//
+// A ordem dos capítulos e das seções vem do sidebar "livro" do _quarto.yml.
+// O script junta as seções numa cópia temporária, fora do projeto, e usa o
+// Typst que vem com o Quarto. Só precisa de Node e de Quarto.
+// Para usar outro executável do Quarto: QUARTO=/caminho/quarto node scripts/livro-pdf.js
+
+const fs = require("fs");
+const os = require("os");
+const path = require("path");
+const { execFileSync } = require("child_process");
+
+const raiz = path.resolve(__dirname, "..");
+const saida = path.resolve(process.argv[2] || "livro.pdf");
+const quarto = process.env.QUARTO || "quarto";
+const ler = (f) => fs.readFileSync(path.join(raiz, f), "utf8");
+
+// ---------- Dados do site ----------
+const config = ler("_quarto.yml");
+const campo = (texto, re, nome) => {
+  const m = texto.match(re);
+  if (!m) throw new Error(`Não encontrei ${nome}.`);
+  return m[1];
+};
+const site = campo(config, /site-url: "([^"]+)"/, "site-url no _quarto.yml");
+const disciplina = campo(config, /website:\n  title: "([^"]+)"/, "o título do site");
+const semestre = campo(config, /description: ".*?(\d{4}\/\d{2})"/, "o semestre");
+const corMenu = campo(config, /background: "(#[0-9a-fA-F]{6})"/, "a cor do menu");
+const titulo = campo(ler("livro/index.qmd"), /^title: "([^"]+)"/m, "o título do livro");
+
+const menu = config.slice(config.indexOf("- id: livro"), config.indexOf("page-footer:"));
+const capitulos = [];
+for (const linha of menu.split("\n")) {
+  const cap = linha.match(/- section: "([^"]+)"/);
+  const sec = linha.match(/- livro\/(\S+\.qmd)/);
+  if (cap) capitulos.push({ titulo: cap[1], secoes: [] });
+  else if (sec) capitulos[capitulos.length - 1].secoes.push(sec[1]);
+}
+if (!capitulos.length) throw new Error("O sidebar do livro não tem capítulos.");
+
+// Data da última mudança no livro
+let data = "";
+try {
+  data = execFileSync("git", ["log", "-1", "--format=%cs", "--", "livro"], { cwd: raiz, encoding: "utf8" }).trim();
+} catch { /* sem Git: usa a data de hoje */ }
+if (!data) data = new Date().toISOString().slice(0, 10);
+data = data.split("-").reverse().join("/");
+
+// ---------- Texto ----------
+const SELOS = { breve: ["#eff1f5", "#565d69"], construcao: ["#fff3d6", "#7a5200"], publicado: ["#dcf5ec", "#0b5c49"] };
+const selo = (_, texto, tipo) => {
+  const [fundo, letra] = SELOS[tipo];
+  return "`#box(fill: rgb(\"" + fundo + "\"), inset: (x: 6pt), outset: (y: 3pt), radius: 6pt)[#text(size: 0.8em, weight: \"bold\", fill: rgb(\"" + letra + "\"))[" + texto + "]]`{=typst}";
+};
+
+const CAIXA = '#block(width: 100%, inset: 10pt, above: 1.2em, below: 1.2em, fill: rgb("#f3f6fa"), stroke: (left: 3pt + rgb("#4fd1c5")))[';
+
+// Desce os títulos dois níveis: capítulo é #, seção é ##, o ## da seção vira ###.
+// Transforma links relativos em links do site. Não mexe em blocos de código.
+function prepara(texto) {
+  let cerca = null;
+  const divs = []; // blocos ::: abertos; true quando é um callout
+  return texto.split("\n").map((linha) => {
+    const c = linha.match(/^\s*(`{3,}|~{3,})/);
+    if (c) {
+      if (!cerca) cerca = c[1];
+      else if (c[1][0] === cerca[0] && c[1].length >= cerca.length) cerca = null;
+      return linha;
+    }
+    if (cerca) return linha;
+    // Callouts viram uma caixa simples: os do Quarto baixam ícones da internet.
+    const abre = linha.match(/^:{3,}\s*(\S.*)$/);
+    if (abre) {
+      divs.push(abre[1].includes(".callout-"));
+      if (divs[divs.length - 1]) return "\n```{=typst}\n" + CAIXA + "\n```\n";
+    } else if (/^:{3,}\s*$/.test(linha) && divs.pop()) {
+      return "\n```{=typst}\n]\n```\n";
+    }
+    if (divs.includes(true) && /^#+ /.test(linha)) return linha.replace(/^#+ (.*)$/, "**$1**\n");
+    return linha
+      .replace(/^(#{2,5}) /, "#$1 ")
+      .replace(/\[([^\]]+)\]\{\.selo \.selo-(\w+)\}/g, selo)
+      .replace(/(^|[^!])(\[[^\]]*\])\((?!https?:|mailto:|#)([^)\s]+)\)/g, (_, antes, rotulo, alvo) =>
+        `${antes}${rotulo}(${new URL(alvo.replace(/\.qmd(?=#|$)/, ".html"), site + "livro/")})`);
+  }).join("\n");
+}
+
+let corpo = "";
+for (const cap of capitulos) {
+  corpo += `\n# ${cap.titulo}\n`;
+  for (const arquivo of cap.secoes) {
+    const partes = ler(path.join("livro", arquivo)).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+    if (!partes) throw new Error(`Cabeçalho ausente em livro/${arquivo}`);
+    corpo += `\n## ${campo(partes[1], /^title: "([^"]+)"/m, `o título de ${arquivo}`)}\n${prepara(partes[2])}\n`;
+  }
+}
+
+// ---------- Capa, sumário e estilo (Typst) ----------
+const txt = (s) => JSON.stringify(s); // texto literal em Typst
+const cabecalho = `
+#set document(title: ${txt(titulo)}, author: "Rodrigo Martins Pagliares")
+#show heading: set text(hyphenate: false)
+#show heading: set par(justify: false)
+#show link: set text(fill: rgb("#1f5fa8"))
+#show heading.where(level: 1): it => { pagebreak(weak: true); block(above: 0pt, below: 1.6em, text(size: 1.5em, it.body)) }
+#show heading.where(level: 2): it => block(above: 2.2em, below: 1em, sticky: true, text(size: 1.15em, it.body))
+#show heading.where(level: 3): it => block(above: 1.5em, below: 0.9em, sticky: true, it.body)
+`;
+const capa = `
+#page(margin: 2.5cm, fill: rgb("${corMenu}"), header: none, footer: none)[
+  #set text(fill: white)
+  #set par(justify: false)
+  #v(5cm)
+  #text(size: 32pt, weight: "bold", hyphenate: false, ${txt(titulo)})
+  #v(0.6cm)
+  #line(length: 4cm, stroke: 3pt + rgb("#4fd1c5"))
+  #v(0.6cm)
+  #text(size: 16pt)[Prof. Rodrigo Martins Pagliares]
+  #v(1fr)
+  #text(size: 11pt)[
+    Livro da disciplina #${txt(disciplina)} · #${txt(semestre)} \\
+    Bacharelado em Ciência de Dados · ICSA/UNIFAL-MG, campus Varginha \\
+    Versão de ${data}
+  ]
+]
+#page(header: none, footer: none)[
+  #text(size: 1.7em, weight: "bold")[Sumário]
+  #v(0.8em)
+  #show outline.entry.where(level: 1): it => { v(0.7em, weak: true); strong(it) }
+  #outline(title: none, depth: 2, indent: 1.2em)
+  #v(1.5em)
+  Este livro é escrito ao longo do semestre. As seções marcadas como "Em breve" trazem só os temas previstos. A versão mais recente está em #link(${txt(site + "livro/")}).
+]
+`;
+
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "livro-pdf-"));
+try {
+  fs.cpSync(path.join(raiz, "livro"), tmp, { recursive: true, filter: (f) => !f.endsWith(".qmd") });
+  fs.writeFileSync(path.join(tmp, "cabecalho.typ"), cabecalho);
+  fs.writeFileSync(path.join(tmp, "capa.typ"), capa);
+  fs.writeFileSync(path.join(tmp, "livro.qmd"), `---
+lang: pt-BR
+engine: markdown
+format:
+  typst:
+    papersize: a4
+    margin: {x: 2.5cm, y: 2.5cm}
+    fontsize: 11pt
+    mainfont: "Libertinus Serif"
+    shift-heading-level-by: 0
+    include-in-header: cabecalho.typ
+    include-before-body: capa.typ
+---
+${corpo}`);
+  execFileSync(quarto, ["render", "livro.qmd"], { cwd: tmp, stdio: ["ignore", "inherit", "inherit"] });
+  fs.mkdirSync(path.dirname(saida), { recursive: true });
+  fs.copyFileSync(path.join(tmp, "livro.pdf"), saida);
+} finally {
+  fs.rmSync(tmp, { recursive: true, force: true });
+}
+console.log(`${path.relative(process.cwd(), saida)}: ${capitulos.length} capítulos, ${capitulos.reduce((n, c) => n + c.secoes.length, 0)} seções`);

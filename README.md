@@ -22,8 +22,8 @@ referencias.qmd           bibliografia
 professor.qmd             apresentação do professor (formação, pesquisa, contato, Lattes)
 livro/
   index.qmd               apresentação, sumário e registro de mudanças
-  NN-nome.qmd             um arquivo por capítulo
-  _modelo-capitulo.qmd    modelo para escrever um capítulo
+  C-S-nome.qmd            um arquivo por seção (capítulo C, seção S)
+  _modelo-secao.qmd       modelo para escrever uma seção
 aulas/
   aula-NN/
     index.qmd             página da aula: conteúdo, materiais, entregas, estudo da semana
@@ -45,22 +45,28 @@ Use o site. Cada notebook tem um botão **Abrir no Colab**, que roda o código n
 
 ## Para o professor
 
-### Escrever um capítulo do livro
+### Escrever uma seção do livro
 
-1. Abra o arquivo do capítulo em `livro/` e use `_modelo-capitulo.qmd` como ponto de partida. Mantenha o número no título (`"4. ..."`).
+O livro tem capítulos (um por unidade da disciplina) e seções numeradas (1.1, 1.2...). Cada seção é um arquivo.
+
+1. Abra o arquivo da seção em `livro/` e use `_modelo-secao.qmd` como ponto de partida. Mantenha o número no título (`"4.1 ..."`).
 2. Escreva texto e exemplos próprios. Os livros da bibliografia são citados em **Fontes**; não traduza nem parafraseie trechos longos deles.
-3. Troque o selo no alto do capítulo e no sumário (`livro/index.qmd`):
+3. Troque o selo no alto da seção e no sumário (`livro/index.qmd`):
 
    ```markdown
    [Em breve]{.selo .selo-breve}
    [Em construção]{.selo .selo-construcao}
-   [Publicado]{.selo .selo-publicado}
+   [Publicada]{.selo .selo-publicado}
    ```
 
 4. Anote a publicação no **Registro de mudanças** de `livro/index.qmd`.
-5. No **Estudo da semana** correspondente, troque a leitura em inglês pelo capítulo, mantendo o total de 3h20.
+5. No **Estudo da semana** correspondente, troque a leitura em inglês pela seção, mantendo o total de 3h20.
 
-Para criar um capítulo novo, inclua o arquivo também no `sidebar` do `_quarto.yml`. O site mostra o código dos capítulos sem executá-lo.
+Para criar uma seção nova, inclua o arquivo também no `sidebar` do `_quarto.yml`. O site mostra o código das seções sem executá-lo.
+
+### Livro em PDF
+
+Na publicação, o GitHub Actions gera `livro/livro.pdf` com `scripts/livro-pdf.js`, que junta as seções na ordem do `sidebar` do `_quarto.yml` e usa o Typst que vem com o Quarto. Não é preciso instalar mais nada. A capa traz a data do último commit em `livro/`. Para gerar localmente: `node scripts/livro-pdf.js livro.pdf`. Gráficos interativos não funcionam no PDF: inclua também uma imagem.
 
 ### Estudo da semana
 
