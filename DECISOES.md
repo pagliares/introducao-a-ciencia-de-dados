@@ -518,3 +518,12 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - No cronograma, nas páginas das aulas e no programa de ensino, a divisão da disciplina continua a se chamar "unidade".
 - O selo de situação (em breve, em construção, publicada) fica em cada seção.
 - O PDF é gerado a cada publicação do site por `scripts/livro-pdf.js`, com capa, data da versão, sumário com números de página e links para as páginas das aulas. As seções ainda não escritas aparecem com o selo "Em breve" e os temas previstos.
+
+## 2026-12-23 · Capítulo 1 do livro
+
+**Em avaliação.** O capítulo 1 tem um rascunho completo na seção 1.1, para o professor revisar e acertar o tom antes dos demais capítulos. O selo é "Em construção" até a revisão.
+
+- A seção segue o modelo de `livro/_modelo-secao.qmd`: um problema com dados da região, os conceitos a partir dele, exercícios com respostas, resumo e fontes comentadas.
+- O fio condutor é a queda da safra de café do Sul de Minas em 2021. O exemplo de dado com erro é a despesa declarada por Varginha em 2022 e 2023. A definição de ciência de dados é própria.
+- Os tipos de pergunta vêm de Leek e Peng (2015), citados no texto. Os exemplos de empresas do cap. 1 de Grus ficam só nos slides.
+- Os dados estão em `livro/dados/`, recortados dos arquivos do site de Visualização de Dados, e as figuras são geradas por `scripts/gerar_figuras_livro.py`.
