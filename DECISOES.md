@@ -576,3 +576,11 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Seção 5.6: o fator de confusão e o paradoxo de Simpson aparecem na mortalidade de 2020 por município (SIM e Censo 2022), em duas faixas de idade. A população é a de 2022, e as taxas são aproximadas.
 - Seção 5.7: o placar com 200 modelos que só chutam é uma simulação. Os três casos de vazamento são inventados.
 - Seção 5.8: o MapReduce é mostrado com três frases. As ferramentas atuais são citadas, sem aula sobre elas.
+
+## 2026-12-23 · Capítulo 6 do livro
+
+**Em avaliação.** Rascunho da seção 6.1, que cobre as aulas 31 e 32.
+
+- Os salários aparecem em duas fontes que discordam (Novo CAGED, pelo Portal Salário, e o guia da Robert Half), para ensinar a perguntar quem está em cada tabela. A *State of Data Brazil* não publica salários por cargo na página aberta.
+- A vaga da cooperativa é inventada. O cálculo entre carteira e PJ é uma simplificação, antes dos impostos.
+- Os números são de 2025 e 2026 e precisam ser revistos a cada oferta da disciplina.
