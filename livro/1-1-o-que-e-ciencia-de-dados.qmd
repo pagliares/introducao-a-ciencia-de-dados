@@ -3,7 +3,7 @@ title: "1.1 O que é ciência de dados?"
 subtitle: "Capítulo 1 · Introdução"
 ---
 
-[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [2](../aulas/aula-02/index.qmd).
+[Publicada]{.selo .selo-publicado} Esta seção acompanha a aula [2](../aulas/aula-02/index.qmd).
 
 Em 2020, os municípios do Sul de Minas colheram 940 mil toneladas de café. Em 2021, foram 567 mil. A produção caiu 40% de um ano para o outro, numa região em que o café paga boa parte das contas.
 

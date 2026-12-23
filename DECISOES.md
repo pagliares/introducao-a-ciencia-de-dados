@@ -521,7 +521,7 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 ## 2026-12-23 · Capítulo 1 do livro
 
-**Em avaliação.** O capítulo 1 tem um rascunho completo na seção 1.1, para o professor revisar e acertar o tom antes dos demais capítulos. O selo é "Em construção" até a revisão.
+**Decidido.** O capítulo 1 está completo na seção 1.1, com o selo "Publicada". O professor aprovou o texto, e o tom vale de modelo para os demais capítulos: primeira pessoa, frases curtas e exemplos da região.
 
 - A seção segue o modelo de `livro/_modelo-secao.qmd`: um problema com dados da região, os conceitos a partir dele, exercícios com respostas, resumo e fontes comentadas.
 - O fio condutor é a queda da safra de café do Sul de Minas em 2021. O exemplo de dado com erro é a despesa declarada por Varginha em 2022 e 2023. A definição de ciência de dados é própria.
