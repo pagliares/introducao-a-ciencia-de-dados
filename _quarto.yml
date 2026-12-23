@@ -30,6 +30,8 @@ website:
     left:
       - text: "Início"
         href: index.qmd
+      - text: "Livro"
+        href: livro/index.qmd
       - text: "Cronograma"
         href: cronograma.qmd
       - text: "Estudo em casa"
@@ -49,6 +51,52 @@ website:
         href: ambiente.qmd
       - icon: github
         href: "https://github.com/pagliares/introducao-a-ciencia-de-dados"
+  sidebar:
+    # Menu lateral do livro: aparece só nas páginas da pasta livro/.
+    - id: livro
+      title: "Livro"
+      style: docked
+      collapse-level: 2
+      contents:
+        - text: "Sobre o livro"
+          href: livro/index.qmd
+        - section: "Unidade I · Introdução"
+          contents:
+            - livro/01-o-que-e-ciencia-de-dados.qmd
+        - section: "Unidade II · Evolução da área de Ciência de Dados"
+          contents:
+            - livro/02-big-data-e-datificacao.qmd
+            - livro/03-de-onde-veio-o-cientista-de-dados.qmd
+        - section: "Unidade III · Noções de atuação do profissional"
+          contents:
+            - livro/04-o-perfil-do-cientista-de-dados.qmd
+            - livro/05-pensamento-estatistico.qmd
+            - livro/06-modelos-e-analise-exploratoria.qmd
+            - livro/07-o-processo-de-ciencia-de-dados.qmd
+            - livro/08-algoritmos-em-linguagem-simples.qmd
+        - section: "Unidade IV · Aspectos da formação profissional"
+          contents:
+            - livro/09-primeiros-passos-em-python.qmd
+            - livro/10-funcoes-e-textos.qmd
+            - livro/11-listas-tuplas-e-dicionarios.qmd
+            - livro/12-decisoes-e-repeticoes.qmd
+            - livro/13-perguntas-a-uma-rede-de-pessoas.qmd
+            - livro/14-aleatoriedade-e-proximos-passos.qmd
+            - livro/15-aprender-ciencia-de-dados.qmd
+            - livro/16-etica-e-responsabilidade.qmd
+        - section: "Unidade V · Contextos de aplicação de Ciência de Dados"
+          contents:
+            - livro/17-filtros-de-spam.qmd
+            - livro/18-financas-e-dados-no-tempo.qmd
+            - livro/19-sistemas-de-recomendacao.qmd
+            - livro/20-visualizacao-e-deteccao-de-fraudes.qmd
+            - livro/21-redes-sociais-e-jornalismo-de-dados.qmd
+            - livro/22-causalidade-e-saude.qmd
+            - livro/23-competicoes-de-dados.qmd
+            - livro/24-engenharia-de-dados.qmd
+        - section: "Unidade VI · Interação com o mercado de trabalho"
+          contents:
+            - livro/25-o-mercado-de-dados-no-brasil.qmd
   page-footer:
     # Foto do professor em círculo, à esquerda da identificação em duas linhas
     # (disciplina; professor, instituto e semestre). Tamanho, forma e arranjo

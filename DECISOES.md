@@ -490,3 +490,22 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - "Privacidade" entrou no conteúdo da aula 20, e a divisão do trabalho entre máquinas, no da aula 30 (página da aula e cronograma).
 - A leitura do cap. 14 continua no Estudo da semana 16, agora com a indicação das seções a ler.
 - As aulas 31 e 32 continuam em construção no restante.
+
+## 2026-12-23 · Livro próprio da disciplina
+
+**Decidido.** O site ganha um livro do professor, em português, escrito, publicado e revisado capítulo a capítulo ao longo da disciplina, como no site de [Algoritmos e Estruturas de Dados I](https://pagliares.github.io/algoritmos-e-estrutura-de-dados-1/livro/). O motivo é que parte da bibliografia está em inglês, e não se sabe se os alunos leem bem nesse idioma.
+
+- A bibliografia da ementa não muda. O livro é material de apoio e cita as fontes.
+- O texto e os exemplos são originais, e não tradução dos livros da bibliografia. Os termos usados em inglês no mercado aparecem ao lado da tradução.
+- Fica na pasta `livro/`, no mesmo projeto Quarto do site: item no menu logo depois de Início, menu lateral com os capítulos, chamada na página inicial e link em cada página de aula com capítulo.
+- Cada capítulo tem um selo de situação: em breve, em construção ou publicado. Todos começam em "em breve", só com os temas previstos.
+- O Estudo da semana não muda agora. Quando um capítulo for publicado, ele pode entrar no lugar da leitura em inglês, dentro das mesmas 3h20.
+
+## 2026-12-23 · Título e capítulos do livro
+
+**Em avaliação.** O título é *Ciência de Dados: uma introdução com Python*. São 25 capítulos, nas mesmas unidades do cronograma.
+
+- Quase sempre há um capítulo por aula. Juntam duas aulas os capítulos 2 (aulas 3 e 4), 11 (13 e 14), 13 (15 e 18) e 25 (31 e 32).
+- Na unidade IV, os capítulos de Python ficam em sequência e os capítulos 15 (aula 16) e 16 (aula 20) vêm depois. As aulas alternam os temas para quebrar a sequência de Python; no livro isso não é preciso.
+- O capítulo 13 usa uma rede de pessoas própria, e não a DataSciencester de Grus, que continua nos slides.
+- As aulas de apresentação, revisão, prova, seminário e retrospectiva não têm capítulo.

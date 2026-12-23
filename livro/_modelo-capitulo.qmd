@@ -1,0 +1,34 @@
+---
+title: "N. Título do capítulo"
+subtitle: "Unidade N · Nome da unidade"
+---
+
+[Em construção]{.selo .selo-construcao} Este capítulo acompanha as aulas [X](../aulas/aula-0X/index.qmd) e [Y](../aulas/aula-0Y/index.qmd).
+
+Um parágrafo com o problema que motiva o capítulo, de preferência com dados brasileiros.
+
+## Primeira ideia
+
+Texto próprio, com um exemplo próprio. Na primeira vez que um termo técnico aparece, traga também o nome em inglês: aprendizado de máquina (*machine learning*).
+
+```python
+idades = [18, 19, 18, 22]
+print(sum(idades) / len(idades))
+```
+
+## Pratique
+
+1. Exercício curto.
+
+::: {.callout-tip collapse="true"}
+## Resposta
+Texto da resposta.
+:::
+
+## Resumo
+
+- Uma frase por ideia do capítulo.
+
+## Fontes
+
+- SOBRENOME, Nome. *Título*. Cidade: Editora, ano. Cap. N. (Diga em uma linha o que o leitor encontra ali.)

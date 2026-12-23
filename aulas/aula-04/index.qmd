@@ -10,6 +10,7 @@ Datificação do cotidiano; por que a área cresceu na última década e meia; p
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-04-slides.pdf"}
+- Livro: [capítulo 2, Big Data, “hype” e datificação](../../livro/02-big-data-e-datificacao.qmd)
 
 ## Entregas
 

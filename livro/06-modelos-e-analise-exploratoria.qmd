@@ -1,0 +1,12 @@
+---
+title: "6. Modelos e análise exploratória de dados"
+subtitle: "Unidade III · Noções de atuação do profissional"
+---
+
+[Em breve]{.selo .selo-breve} Este capítulo acompanha a aula [8](../aulas/aula-08/index.qmd).
+
+## O que vem neste capítulo
+
+- O que é um modelo
+- Distribuições, ajuste e sobreajuste
+- Análise exploratória de dados como atitude

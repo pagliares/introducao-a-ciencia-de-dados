@@ -10,6 +10,7 @@ A ascensão dos dados; primeiras definições de ciência de dados; dados no dia
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-02-slides.pdf"}
+- Livro: [capítulo 1, O que é ciência de dados?](../../livro/01-o-que-e-ciencia-de-dados.qmd)
 
 ## Entregas
 

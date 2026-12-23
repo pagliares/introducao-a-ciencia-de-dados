@@ -11,6 +11,7 @@ O módulo `random`; `zip`; revisão do curso intensivo; como continuar estudando
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-19-slides.pdf"}
 - [Notebook da aula](notebook.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-19/notebook.ipynb)
+- Livro: [capítulo 14, Aleatoriedade e próximos passos](../../livro/14-aleatoriedade-e-proximos-passos.qmd)
 
 ## Entregas
 

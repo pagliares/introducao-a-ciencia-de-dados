@@ -10,6 +10,7 @@ Inferência estatística; população e amostra; população e amostra no Big Da
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-07-slides.pdf"}
+- Livro: [capítulo 5, Pensamento estatístico na era do Big Data](../../livro/05-pensamento-estatistico.qmd)
 
 ## Entregas
 

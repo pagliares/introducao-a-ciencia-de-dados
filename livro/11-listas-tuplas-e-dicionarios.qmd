@@ -1,0 +1,14 @@
+---
+title: "11. Listas, tuplas e dicionários"
+subtitle: "Unidade IV · Aspectos da formação profissional"
+---
+
+[Em breve]{.selo .selo-breve} Este capítulo acompanha as aulas [13](../aulas/aula-13/index.qmd) e [14](../aulas/aula-14/index.qmd).
+
+## O que vem neste capítulo
+
+- Criar, acessar e fatiar listas
+- Tuplas
+- Dicionários e `defaultdict`
+- Contagens com `Counter`
+- Conjuntos
