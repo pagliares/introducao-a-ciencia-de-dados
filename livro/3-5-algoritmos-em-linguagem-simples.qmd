@@ -3,11 +3,209 @@ title: "3.5 Algoritmos e modelos, em linguagem simples"
 subtitle: "Capítulo 3 · Noções de atuação do profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [10](../aulas/aula-10/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [10](../aulas/aula-10/index.qmd).
 
-## O que vem nesta seção
+Três perguntas sobre os 146 municípios do Sul de Minas:
 
-- O que é um algoritmo
-- Regressão linear por um exemplo
-- k-vizinhos mais próximos por um exemplo
-- k-médias por um exemplo
+1. Um município plantou 5 mil hectares de café. **Quanto** deve colher?
+2. Perdemos os dados de um município. Pela localização, ele é cafeeiro **ou não**?
+3. Dá para separar os municípios em **grupos** parecidos, sem dizer antes que grupos são esses?
+
+As três parecem semelhantes e pedem ferramentas diferentes. Nesta seção você vai conhecer uma para cada: a regressão linear, os vizinhos mais próximos e o k-médias. São simples, antigas e continuam em uso. Quem as entende bem já compreende a ideia por trás de boa parte das outras.
+
+## O que é um algoritmo
+
+Um **algoritmo** (*algorithm*) é uma sequência de passos sem ambiguidade que leva a um resultado. Uma receita de bolo quase é um algoritmo. "Asse até dourar" atrapalha, porque depende do olho de quem assa. "Asse por 40 minutos a 180 graus" já serve para uma máquina.
+
+Na seção [3.3](3-3-modelos-e-analise-exploratoria.qmd), o modelo era a simplificação do mundo. O algoritmo é o procedimento que chega até ela. A reta que liga área e produção é um modelo. Os passos para encontrar a melhor reta são um algoritmo.
+
+Os três que veremos se dividem assim:
+
+| Pergunta | Tipo de tarefa | O algoritmo recebe as respostas de exemplo? |
+|---|---|---|
+| Quanto? | **Regressão** (*regression*): prever um número | Sim: aprendizado **supervisionado** |
+| Qual? | **Classificação** (*classification*): escolher uma categoria | Sim: aprendizado **supervisionado** |
+| Que grupos existem? | **Agrupamento** (*clustering*): achar semelhanças | Não: aprendizado **não supervisionado** |
+
+: {tbl-colwidths="[24,41,35]"}
+
+"Supervisionado" quer dizer que os exemplos vêm com a resposta, como uma lista de exercícios com gabarito.
+
+## Quanto? A regressão linear
+
+Cada ponto abaixo é um município produtor de café. Na horizontal, a área colhida. Na vertical, a produção.
+
+![Área colhida e produção de café em 2024. Fonte: IBGE, Produção Agrícola Municipal. [Baixar os dados](dados/municipios-sul-de-minas.csv).](figuras/reta-cafe.svg){fig-alt="Gráfico de dispersão com 120 municípios. Os pontos seguem de perto uma reta que sobe da origem até cerca de 29 mil toneladas em 19,5 mil hectares. Ibiraci fica bem acima da reta e Três Pontas, um pouco abaixo."}
+
+Os pontos quase formam uma reta. A **regressão linear** (*linear regression*) encontra a reta que melhor os acompanha. "Melhor" precisa de uma definição, e a mais usada é esta: para cada ponto, meça a distância vertical até a reta, eleve ao quadrado e some tudo. A melhor reta é a que dá a menor soma. O nome do método é **mínimos quadrados** (*least squares*).
+
+O resultado para os 120 municípios é:
+
+> produção = 61 + 1,47 × área
+
+O número que interessa é o 1,47: cada hectare a mais corresponde, em média, a 1,47 tonelada a mais. Para o município com 5 mil hectares, a previsão é 61 + 1,47 × 5.000, cerca de **7.400 toneladas**.
+
+### O que sobra da reta também ensina
+
+A diferença entre o valor real e o previsto se chama **resíduo** (*residual*). Pela reta, Ibiraci colheria 23,3 mil toneladas, e colheu 31,3 mil. Três Pontas colheria 25,9 mil, e colheu 24,4 mil. A reta não sabe por quê. Pode ser o clima, a idade das lavouras, a irrigação ou o relevo. O resíduo aponta onde vale a pena investigar.
+
+### Três cuidados
+
+- **Não saia da faixa dos dados.** A reta foi ajustada com até 19 mil hectares. Para 500 mil, ela dá uma resposta, e a resposta não vale nada.
+- **Nem tudo é reta.** Adubo ajuda até certo ponto, e depois atrapalha. Olhe o gráfico antes.
+- **Andar junto não é causar.** Aqui a relação faz sentido: mais área, mais café. Em outros casos, as duas colunas sobem por causa de uma terceira. É o tema da seção [5.6](5-6-causalidade-e-saude.qmd).
+
+## Qual? Os vizinhos mais próximos
+
+Chamei de "cafeeiro" o município que tem 10% ou mais do território com café colhido. São 63 dos 146. O limite de 10% é uma escolha minha, e outro limite daria outra lista.
+
+Agora esconda o dado de Varginha. Só pelo mapa, o que você diria?
+
+![Cada ponto é o centro de um município. As linhas laranja ligam Varginha aos três vizinhos mais próximos. Fontes: IBGE, PAM 2024 e malha municipal.](figuras/vizinhos-cafe.svg){width=85% fig-alt="Mapa de pontos do Sul de Minas. Os municípios cafeeiros, em azul, se concentram no norte e no centro da região. Os não cafeeiros, em cinza, ficam no sul e no leste. Varginha está em laranja, ligada a três vizinhos azuis."}
+
+Você olharia em volta. É exatamente o que faz o algoritmo dos **k vizinhos mais próximos** (*k-nearest neighbors*, ou k-NN):
+
+1. Meça a distância do caso novo a todos os casos conhecidos.
+2. Escolha os *k* mais próximos.
+3. Faça uma votação entre eles.
+
+Com *k* = 3, os vizinhos de Varginha são Três Pontas, Elói Mendes e Monsenhor Paulo. Os três são cafeeiros, e a previsão é "cafeeiro". Está certa: Varginha tem 20% do território com café.
+
+### Quantos vizinhos ouvir?
+
+Repeti o jogo com todos: escondi um município de cada vez e pedi a previsão. O acerto depende de *k*:
+
+| Vizinhos consultados (*k*) | Acertos em 146 | Porcentagem |
+|:-:|:-:|:-:|
+| 1 | 119 | 82% |
+| 3 | 130 | 89% |
+| 5 | 123 | 84% |
+| 15 | 120 | 82% |
+| 75 | 110 | 75% |
+| 145 (todos os outros) | 83 | 57% |
+
+: {tbl-colwidths="[40,30,30]"}
+
+Com um vizinho só, um caso esquisito ao lado estraga a previsão. Com gente demais, a votação junta lugares distantes que não têm nada a ver. Com todos, o algoritmo responde sempre "não cafeeiro", que é a maioria. Esses 57% são a linha de base: qualquer método precisa superá-la.
+
+Não leve o 3 como regra. Em outro problema, o melhor *k* será outro. E, como escolhi *k* olhando os mesmos 146 municípios, o acerto em municípios novos deve ser um pouco menor do que 89%.
+
+### Perto em que sentido?
+
+No mapa, "perto" é uma distância em quilômetros. O mesmo algoritmo funciona com outras medidas. Uma loja pode procurar os clientes de idade e gasto mais parecidos com os seus. Aí surge uma armadilha: se a idade vai de 18 a 80 e o gasto vai de 0 a 50.000, o gasto domina a conta e a idade some. A saída é colocar as duas medidas na **mesma escala** antes de calcular.
+
+## Que grupos existem? O k-médias
+
+Na terceira pergunta não há gabarito. Quero que o algoritmo proponha os grupos. O **k-médias** (*k-means*) recebe o número de grupos e trabalha assim:
+
+1. Escolha *k* centros quaisquer.
+2. Coloque cada caso no grupo do centro mais próximo.
+3. Mova cada centro para a média do seu grupo.
+4. Repita os passos 2 e 3 até ninguém mais mudar de grupo.
+
+### Um exemplo à mão
+
+Seis colegas levam 5, 8, 10, 35, 40 e 48 minutos para chegar ao campus. Quero dois grupos, e começo mal de propósito, com os centros em 5 e 8:
+
+| Rodada | Centros | Grupo 1 | Grupo 2 |
+|:-:|:-:|---|---|
+| 1 | 5 e 8 | 5 | 8, 10, 35, 40, 48 |
+| 2 | 5 e 28,2 | 5, 8, 10 | 35, 40, 48 |
+| 3 | 7,7 e 41 | 5, 8, 10 | 35, 40, 48 |
+
+: {tbl-colwidths="[16,24,24,36]"}
+
+Na rodada 3 ninguém mudou, e o algoritmo para. Mesmo com um começo ruim, ele encontrou quem mora perto e quem mora longe. Nem sempre dá certo: com mais dados, começos diferentes podem terminar em grupos diferentes. Por isso se roda várias vezes e se fica com o melhor resultado.
+
+### Os municípios em grupos
+
+Para cada município usei duas medidas, na mesma escala: a parte do território com café e o PIB por habitante. Pedi quatro grupos:
+
+![Os quatro grupos, um por cor. Fontes: IBGE, PAM 2024, Censo 2022 e PIB dos Municípios 2022.](figuras/grupos-municipios.svg){fig-alt="Gráfico de dispersão com a parte do território com café na horizontal e o PIB por habitante na vertical. Um grupo cinza fica no canto de baixo à esquerda. Um grupo azul se estende para a direita, com mais café. Um grupo verde fica acima, com PIB maior. Extrema aparece sozinha no topo, em laranja."}
+
+| Cor | Municípios | Média de café no território | PIB médio por habitante | Alguns deles |
+|---|:-:|:-:|:-:|---|
+| Cinza | 77 | 2,7% | R$ 24,6 mil | Passos, Itajubá, São Lourenço |
+| Azul | 49 | 20,5% | R$ 33,5 mil | Varginha, Alfenas, Três Pontas |
+| Verde | 19 | 6,3% | R$ 62,4 mil | Poços de Caldas, Pouso Alegre, Três Corações |
+| Laranja | 1 | 0% | R$ 327,3 mil | Extrema |
+
+: {tbl-colwidths="[13,15,21,21,30]"}
+
+O algoritmo devolve números de grupo, e não nomes. Sou eu que olho e digo: "azul são os cafeeiros, verde são os de PIB mais alto". Extrema ficou sozinha, porque não se parece com ninguém.
+
+Desconfie um pouco desses grupos. O k-médias **sempre** entrega a quantidade que você pediu, exista ela ou não. Se eu pedisse sete, viriam sete. E a escolha das medidas decide quase tudo: com população e área no lugar de café e PIB, os grupos seriam outros. Use o resultado como ponto de partida para pensar, e não como um retrato da realidade.
+
+## Construir ou duvidar
+
+Quem vem da computação costuma perguntar: **acerta?** Quem vem da estatística pergunta: **quanta certeza eu tenho, e por que acerta?** As duas perguntas aparecem nesta seção. O k-NN previu bem os cafeeiros e não explicou nada sobre altitude ou solo. A reta deu um número com significado, 1,47 tonelada por hectare, que um agrônomo pode discutir.
+
+Escolha conforme o uso. Para recomendar uma música, acertar basta. Para negar um empréstimo ou indicar um tratamento, a pessoa atingida tem o direito de perguntar por quê.
+
+E resista à tentação de começar pelo algoritmo. Quem acabou de ganhar um martelo vê prego em todo canto. O caminho é o inverso: primeiro a pergunta, depois a ferramenta.
+
+## Uma espiada no código
+
+A biblioteca `statistics`, que já vem com o Python, calcula a reta. Aqui estão só seis municípios (Alfenas, Carmo da Cachoeira, Elói Mendes, Machado, Três Pontas e Varginha):
+
+```python
+from statistics import linear_regression
+
+area     = [12785, 12000, 12542, 15506, 17571, 7950]
+producao = [20906, 17280, 17830, 20697, 24375, 10971]
+
+reta = linear_regression(area, producao)
+print(round(reta.slope, 2), round(reta.intercept))
+
+previsao = reta.intercept + reta.slope * 5000
+print(round(previsao))
+```
+
+O resultado é `1.32 1399` e `8014`. Com 120 municípios, a inclinação era 1,47 e a previsão, 7.400. Outra amostra, outra reta. E observe que nenhum dos seis tem menos de 7.950 hectares: ao pedir a previsão para 5 mil, saímos da faixa dos dados.
+
+## Pratique
+
+1. Regressão, classificação ou agrupamento?
+    a. Prever o preço de um apartamento.
+    b. Dizer se um comentário é elogio ou reclamação, com mil exemplos já marcados.
+    c. Descobrir que tipos de cliente uma livraria tem.
+2. Use a reta dos 120 municípios para prever a produção de um município com 10 mil hectares.
+3. Cinco filmes que você viu, do mais parecido ao menos parecido com um filme novo, receberam de você: gostei, não gostei, não gostei, gostei, gostei. O que o k-NN prevê com *k* = 1, *k* = 3 e *k* = 5?
+4. Faça o k-médias à mão com as idades 18, 19, 21, 45 e 50, dois grupos e centros iniciais 18 e 19.
+5. Um banco agrupa os clientes com o k-médias e chama um dos grupos de "maus pagadores". O algoritmo descobriu isso?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** a) Regressão. b) Classificação. c) Agrupamento.
+
+**2.** 61 + 1,47 × 10.000 = 14.761, cerca de 14,8 mil toneladas.
+
+**3.** Com *k* = 1, gostei. Com *k* = 3, não gostei, por 2 a 1. Com *k* = 5, gostei, por 3 a 2. A escolha de *k* muda a resposta.
+
+**4.** Rodada 1, centros 18 e 19: grupos {18} e {19, 21, 45, 50}. Novos centros: 18 e 33,75. Rodada 2: {18, 19, 21} e {45, 50}. Novos centros: 19,3 e 47,5. Rodada 3: ninguém muda.
+
+**5.** Não. O algoritmo separou clientes parecidos nas medidas que recebeu. O nome foi dado por alguém, e um nome desses pode prejudicar pessoas. É preciso conferir se quem está no grupo de fato deixou de pagar.
+:::
+
+## Resumo
+
+- Algoritmo é uma sequência de passos sem ambiguidade. O modelo é a simplificação do mundo que ele ajuda a encontrar.
+- A regressão linear prevê um número com a reta que erra menos.
+- O k-NN classifica um caso pelo voto dos mais parecidos. O valor de *k* e a forma de medir a distância mudam o resultado.
+- O k-médias propõe grupos sem gabarito, e sempre entrega quantos você pedir. Dar sentido a eles é tarefa sua.
+- Compare com uma linha de base, teste em casos novos e escolha a ferramenta depois da pergunta.
+
+## Fontes
+
+Para os dados:
+
+- IBGE. *Produção Agrícola Municipal 2024*, *Censo Demográfico 2022* e *Produto Interno Bruto dos Municípios 2022*. Tabelas [1613](https://sidra.ibge.gov.br/tabela/1613), [4709](https://sidra.ibge.gov.br/tabela/4709) e [5938](https://sidra.ibge.gov.br/tabela/5938). (Café, população e PIB dos municípios. As localizações vêm da [API de malhas](https://servicodados.ibge.gov.br/api/docs/malhas?versao=3).)
+
+Os cálculos estão em `scripts/gerar_figuras_livro_cap3.py`, no [repositório da disciplina](https://github.com/pagliares/introducao-a-ciencia-de-dados).
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 3. (Os mesmos três algoritmos, com mais detalhes. É a leitura da aula 10. Em inglês.)
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Caps. 12, 14 e 20. (Vizinhos, regressão e agrupamento programados do zero, em Python.)
+- BREIMAN, Leo. Statistical modeling: the two cultures. *Statistical Science*, v. 16, n. 3, p. 199–231, 2001. (Acertar ou explicar. Em inglês.)

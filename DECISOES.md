@@ -536,3 +536,20 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Seção 2.1: a nota fiscal eletrônica abre a seção. O exagero sobre Big Data é discutido com o Google Flu Trends, com a pesquisa da *Literary Digest* e com uma cidade simulada. O ciclo de retroalimentação usa o experimento musical de Salganik, Dodds e Watts e uma simulação em Python.
 - Seção 2.2: a história segue três linhas (estatística, computação e negócios). O papel do cientista social aparece com o emprego formal em Carmo da Cachoeira. O diagrama de Conway foi redesenhado em português. A posição de que a área é nova, com dívida para com a estatística, é apresentada como opinião do autor.
 - O arquivo `livro/dados/emprego-carmo-da-cachoeira.csv` é um recorte do Novo CAGED, tirado do site de Visualização de Dados.
+
+## 2026-12-23 · Capítulos 3 a 6 do livro: revisão em duas passagens
+
+**Decidido.** O professor faz só revisões por cima até o livro ficar pronto. Depois relê tudo com calma, desde o início, e pede as customizações. Por isso, um capítulo pode ser escrito antes da revisão detalhada do anterior.
+
+- As seções ficam com o selo "Em construção" até essa releitura.
+- Cada capítulo tem o seu script de figuras, `scripts/gerar_figuras_livro_capN.py`, que importa as cores e as funções de `gerar_figuras_livro.py`.
+
+## 2026-12-23 · Capítulo 3 do livro
+
+**Em avaliação.** Rascunho das seções 3.1 a 3.5, no tom e no formato do capítulo 1, com exemplos próprios.
+
+- Seção 3.1: as seis competências são as do exercício 1. Os três perfis da equipe são inventados.
+- Seção 3.2: a amostragem é mostrada com os óbitos de 2020 do Sul de Minas (SIM), só em contagens por idade. O caso da exportação de café de Varginha mostra que a coluna mede o domicílio fiscal da empresa, e não a lavoura.
+- Seção 3.3: o PIB por habitante de Extrema abre a seção. O sobreajuste usa oito municípios produtores de café e testa nos outros.
+- Seção 3.4: o caso do começo ao fim é a previsão de refeições de um restaurante universitário inventado, com dados simulados. A RealDirect continua só nos slides.
+- Seção 3.5: regressão linear, k-NN e k-médias respondem a três perguntas sobre os 146 municípios da região. O limite de 10% do território para chamar um município de cafeeiro é uma escolha do livro.
