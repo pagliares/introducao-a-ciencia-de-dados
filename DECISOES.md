@@ -584,3 +584,10 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Os salários aparecem em duas fontes que discordam (Novo CAGED, pelo Portal Salário, e o guia da Robert Half), para ensinar a perguntar quem está em cada tabela. A *State of Data Brazil* não publica salários por cargo na página aberta.
 - A vaga da cooperativa é inventada. O cálculo entre carteira e PJ é uma simplificação, antes dos impostos.
 - Os números são de 2025 e 2026 e precisam ser revistos a cada oferta da disciplina.
+
+## 2026-12-23 · Página "Professor" passa para o site pessoal
+
+**Decidido.** A apresentação do professor fica só no site pessoal, <https://pagliares.github.io/>, em vez de repetida no site de cada disciplina. O item "Professor" do menu e o nome no rodapé levam para lá.
+
+- Sai o arquivo `professor.qmd`. No lugar dele, `professor.html` redireciona o endereço antigo para o site pessoal.
+- A foto e os dados do professor continuam na capa, no rodapé e nos slides.
