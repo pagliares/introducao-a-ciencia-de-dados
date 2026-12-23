@@ -71,14 +71,14 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 
 | Seção | Aulas | Situação |
 |---|:-:|:-:|
-| [5.1 Filtros de spam](5-1-filtros-de-spam.qmd) | 23 | [Em breve]{.selo .selo-breve} |
-| [5.2 Finanças e dados no tempo](5-2-financas-e-dados-no-tempo.qmd) | 24 | [Em breve]{.selo .selo-breve} |
-| [5.3 Sistemas de recomendação](5-3-sistemas-de-recomendacao.qmd) | 25 | [Em breve]{.selo .selo-breve} |
-| [5.4 Visualização e detecção de fraudes](5-4-visualizacao-e-deteccao-de-fraudes.qmd) | 26 | [Em breve]{.selo .selo-breve} |
-| [5.5 Redes sociais e jornalismo de dados](5-5-redes-sociais-e-jornalismo-de-dados.qmd) | 27 | [Em breve]{.selo .selo-breve} |
-| [5.6 Causalidade e saúde](5-6-causalidade-e-saude.qmd) | 28 | [Em breve]{.selo .selo-breve} |
-| [5.7 Competições de dados](5-7-competicoes-de-dados.qmd) | 29 | [Em breve]{.selo .selo-breve} |
-| [5.8 Engenharia de dados](5-8-engenharia-de-dados.qmd) | 30 | [Em breve]{.selo .selo-breve} |
+| [5.1 Filtros de spam](5-1-filtros-de-spam.qmd) | 23 | [Em construção]{.selo .selo-construcao} |
+| [5.2 Finanças e dados no tempo](5-2-financas-e-dados-no-tempo.qmd) | 24 | [Em construção]{.selo .selo-construcao} |
+| [5.3 Sistemas de recomendação](5-3-sistemas-de-recomendacao.qmd) | 25 | [Em construção]{.selo .selo-construcao} |
+| [5.4 Visualização e detecção de fraudes](5-4-visualizacao-e-deteccao-de-fraudes.qmd) | 26 | [Em construção]{.selo .selo-construcao} |
+| [5.5 Redes sociais e jornalismo de dados](5-5-redes-sociais-e-jornalismo-de-dados.qmd) | 27 | [Em construção]{.selo .selo-construcao} |
+| [5.6 Causalidade e saúde](5-6-causalidade-e-saude.qmd) | 28 | [Em construção]{.selo .selo-construcao} |
+| [5.7 Competições de dados](5-7-competicoes-de-dados.qmd) | 29 | [Em construção]{.selo .selo-construcao} |
+| [5.8 Engenharia de dados](5-8-engenharia-de-dados.qmd) | 30 | [Em construção]{.selo .selo-construcao} |
 
 : {tbl-colwidths="[62,16,22]"}
 
@@ -99,5 +99,6 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 | 23/12/2026 | Rascunho das seções 2.1 e 2.2, o capítulo 2 completo |
 | 23/12/2026 | Rascunho das seções 3.1 a 3.5, o capítulo 3 completo |
 | 23/12/2026 | Rascunho das seções 4.1 a 4.8, o capítulo 4 completo |
+| 23/12/2026 | Rascunho do capítulo 5: as oito seções, com sete figuras, quatro conjuntos de dados e exercícios resolvidos |
 
 : {tbl-colwidths="[22,78]"}

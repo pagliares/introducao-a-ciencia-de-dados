@@ -3,11 +3,193 @@ title: "5.1 Filtros de spam"
 subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [23](../aulas/aula-23/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [23](../aulas/aula-23/index.qmd).
 
-## O que vem nesta seção
+Em 2025, 45 de cada 100 e-mails que circularam no mundo eram *spam*: mensagens que ninguém pediu, enviadas em massa. A estimativa é da Kaspersky, uma empresa de segurança. Abra a sua caixa de entrada. Provavelmente ela não tem 45% de lixo, porque alguém separou antes de você.
 
-- Como um classificador decide o que é spam
-- Dados de texto
-- Limpeza de dados
-- Os dois tipos de erro
+Esse alguém é um programa. Ele leu cada mensagem e decidiu, em uma fração de segundo, entre "sim, é spam" e "não é". Na seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd), chamamos essa tarefa de **classificação**. Agora vamos construir um classificador inteiro, pequeno o bastante para você conferir cada conta.
+
+## Por que não escrever regras?
+
+A primeira ideia de todo mundo é uma regra: "se tiver a palavra *prêmio*, é spam". Ela funciona por um dia. Depois aparecem dois problemas.
+
+O primeiro é a mensagem honesta que usa a palavra: "O prêmio da olimpíada de matemática será entregue na sexta". O segundo é o golpista, que lê a regra tão bem quanto você e escreve "pr3mio".
+
+Você poderia acrescentar regras, e regras para as exceções das regras. Existe um caminho melhor. Em vez de dizer ao programa **o que** é suspeito, mostramos mensagens já separadas e deixamos que ele **conte** quais palavras aparecem em cada lado. Uma palavra sozinha prova pouco. Várias pistas fracas, somadas, provam bastante.
+
+## O texto vira contagem
+
+Para contar, preciso de exemplos com resposta. Estes dez são inventados:
+
+| Spam (4) | Boas (6) |
+|---|---|
+| Ganhe dinheiro rápido, clique agora! | A aula de hoje foi adiada. |
+| Promoção: clique e ganhe prêmio | Segue a lista de exercícios da aula. |
+| Você ganhou um prêmio! Clique aqui. | Você vem para a aula amanhã? |
+| Dinheiro fácil sem sair de casa | Reunião do grupo na biblioteca hoje |
+| | Clique no link da aula gravada |
+| | Envio o dinheiro do lanche amanhã |
+
+: {tbl-colwidths="[50,50]"}
+
+Num filtro de verdade seriam milhões. De onde vêm as respostas? De você. Cada vez que alguém aperta "marcar como spam", entrega um exemplo rotulado de graça.
+
+Antes de contar vem a **limpeza**. Para o computador, `Clique`, `clique` e `clique!` são três textos diferentes. Se eu não os juntar, cada um terá uma contagem pequena, e a pista se perde. Aqui bastam três cuidados: trocar a pontuação por espaço, passar tudo para minúsculas e separar as palavras.
+
+Toda limpeza é uma escolha, e algumas jogam informação fora. Ao passar para minúsculas, perdi a diferença entre "ganhe" e "GANHE", e gritar é justamente um hábito do spam. Ao tirar a pontuação, perdi os "!!!". Num filtro de verdade, eu contaria essas pistas antes de limpar.
+
+## De uma palavra a uma decisão
+
+Olhe para a palavra *clique*. Ela aparece em 3 dos 4 spams e em 1 das 6 mensagens boas. É muito mais comum de um lado do que do outro, e por isso puxa a decisão para "spam". Já *aula* aparece em nenhum dos 4 spams e em 4 das 6 boas, e puxa para o lado contrário.
+
+A força de cada palavra é uma divisão: a parte dos spams que a têm, dividida pela parte das mensagens boas que a têm. Acima de 1, a pista é de spam. Abaixo de 1, é de mensagem boa.
+
+### A palavra que nunca apareceu
+
+Com *aula*, a divisão dá 0 ÷ 0,67, que é zero. Parece razoável, mas cria um desastre. Como vamos multiplicar as forças de todas as palavras, um único zero apaga as outras. Bastaria o golpista escrever "aula" no fim da mensagem para passar por qualquer filtro.
+
+O erro foi confundir "nunca vi em quatro exemplos" com "é impossível". A correção é fingir que vi cada palavra um pouco mais: somo 1 à contagem e 2 ao total de mensagens. Isso se chama **suavização** (*smoothing*):
+
+| Palavra | Nos spams | Nas boas | Força |
+|---|---|---|---|
+| clique | (3 + 1) ÷ (4 + 2) = 0,67 | (1 + 1) ÷ (6 + 2) = 0,25 | 2,67 |
+| prêmio | (2 + 1) ÷ 6 = 0,50 | (0 + 1) ÷ 8 = 0,125 | 4,00 |
+| dinheiro | (2 + 1) ÷ 6 = 0,50 | (1 + 1) ÷ 8 = 0,25 | 2,00 |
+| aula | (0 + 1) ÷ 6 = 0,17 | (4 + 1) ÷ 8 = 0,625 | 0,27 |
+
+: {tbl-colwidths="[18,30,30,22]"}
+
+### Juntar as pistas
+
+Faltam duas peças. A primeira é o ponto de partida: antes de ler qualquer palavra, temos 4 spams para 6 boas, e a razão inicial é 4 ÷ 6 = 0,67. A segunda é multiplicar esse número pela força de cada palavra conhecida. Se o resultado passar de 1, "spam" é mais provável do que "boa".
+
+Esse método é o **Naive Bayes**. *Bayes* vem do matemático Thomas Bayes, que estudou no século 18 como atualizar uma crença quando chega uma pista nova. *Naive* quer dizer "ingênuo". O método finge que cada palavra aparece sem ligação com as outras. É falso, porque "clique" e "aqui" andam juntas. Ele conta a mesma pista duas vezes e fica confiante demais. Mesmo assim, costuma acertar o **lado** da decisão, é rápido e aprende só contando.
+
+## Uma espiada no código
+
+```python
+from collections import Counter
+
+spam = ["Ganhe dinheiro rápido, clique agora!",
+        "Promoção: clique e ganhe prêmio",
+        "Você ganhou um prêmio! Clique aqui.",
+        "Dinheiro fácil sem sair de casa"]
+boas = ["A aula de hoje foi adiada.",
+        "Segue a lista de exercícios da aula.",
+        "Você vem para a aula amanhã?",
+        "Reunião do grupo na biblioteca hoje",
+        "Clique no link da aula gravada",
+        "Envio o dinheiro do lanche amanhã"]
+
+def limpar(texto):
+    for sinal in ".,!?:":
+        texto = texto.replace(sinal, " ")
+    return set(texto.lower().split())      # cada palavra uma vez
+
+def contar(mensagens):
+    contagem = Counter()
+    for m in mensagens:
+        contagem.update(limpar(m))
+    return contagem
+
+em_spam = contar(spam)
+em_boas = contar(boas)
+
+def chance_de_spam(mensagem):
+    razao = len(spam) / len(boas)
+    for p in limpar(mensagem):
+        if p in em_spam or p in em_boas:
+            no_spam = (em_spam[p] + 1) / (len(spam) + 2)
+            nas_boas = (em_boas[p] + 1) / (len(boas) + 2)
+            razao = razao * no_spam / nas_boas
+    return razao / (1 + razao)             # razão vira chance
+
+for m in ["Ganhe um prêmio! Clique agora",
+          "A aula de amanhã foi adiada",
+          "Ganhe pontos extras: clique no link da aula",
+          "Quem ganhou o prêmio em dinheiro da rifa?"]:
+    print(round(chance_de_spam(m), 3), m)
+```
+
+```
+0.995 Ganhe um prêmio! Clique agora
+0.01 A aula de amanhã foi adiada
+0.273 Ganhe pontos extras: clique no link da aula
+0.808 Quem ganhou o prêmio em dinheiro da rifa?
+```
+
+A terceira mensagem é interessante: tem "ganhe" e "clique", mas as palavras de aula pesam mais. A quarta é honesta, e o filtro erra. Ele nunca viu uma rifa.
+
+Repare na última linha da função. Uma razão de 3 significa "três para um", ou 3 em 4: 0,75. Desconfie das casas decimais. O modelo tem dez exemplos e é ingênuo. Use o número para ordenar as mensagens, e não para dizer "tenho 99% de certeza".
+
+## Os dois erros
+
+Um classificador de sim ou não erra de dois jeitos:
+
+| | O filtro disse "spam" | O filtro disse "boa" |
+|---|---|---|
+| **Era spam** | acerto | spam que passou (**falso negativo**) |
+| **Era boa** | mensagem boa no lixo (**falso positivo**) | acerto |
+
+: {tbl-colwidths="[20,40,40]"}
+
+Essa tabela é a **matriz de confusão** (*confusion matrix*). Para o filtro de spam, os dois erros não têm o mesmo custo. Um spam que passou me faz perder dois segundos. A convocação para uma entrevista de emprego jogada no lixo pode me custar o emprego. Por isso exijo mais certeza antes de condenar: só vai para o lixo o que passar de 0,9, por exemplo. Passarão mais spams, e eu aceito.
+
+Em outros problemas o custo se inverte. Num exame que procura uma doença grave, deixar passar um doente é pior do que chamar um saudável para repetir o teste. O computador não sabe qual erro dói mais. Essa parte da decisão é nossa.
+
+E não pergunte só "quantos por cento ele acerta?". Se 45% dos e-mails são spam, um filtro que nunca bloqueia nada já acerta 55%. Volto a essa armadilha na seção [5.4](5-4-visualizacao-e-deteccao-de-fraudes.qmd), onde ela é muito pior.
+
+## O filtro envelhece
+
+O golpista não fica parado. Ele muda as palavras, imita o banco, escreve o texto dentro de uma imagem. Um filtro treinado em 2020 e nunca atualizado piora a cada mês, sem que nenhuma linha do código tenha mudado. O mundo é que mudou.
+
+Um filtro também não serve em qualquer lugar. As contagens de uma universidade dizem que "bolsa" é palavra de mensagem boa. Numa loja de acessórios, pode ser propaganda. Quem reaproveita um modelo deve perguntar: os exemplos com que ele aprendeu se parecem com os meus?
+
+## Pratique
+
+1. Cite duas razões para não fazer um filtro só com regras escritas à mão.
+2. Calcule à mão a força da palavra *hoje*, com a suavização. Ela é pista de quê?
+3. Qual é a razão final da mensagem "clique aula"? É spam?
+4. Diga qual erro é pior em cada caso e por quê:
+    a. um detector de fumaça num hotel;
+    b. um filtro que apaga comentários ofensivos num jornal;
+    c. um programa que escolhe quem será chamado para uma entrevista.
+5. Mude `limpar` para que "GANHE" e "ganhe" sejam palavras diferentes. O que se ganha e o que se perde?
+6. Uma empresa anuncia um filtro com "99,9% de acerto". Que duas perguntas você faria antes de comprar?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** Mensagens honestas também usam as palavras proibidas, e quem manda spam aprende a desviar das regras. Além disso, alguém teria de mantê-las para sempre.
+
+**2.** Nos spams: (0 + 1) ÷ 6 = 0,17. Nas boas: (2 + 1) ÷ 8 = 0,375. A força é 0,44: pista de mensagem boa.
+
+**3.** 0,67 × 2,67 × 0,27 = 0,47. Está abaixo de 1, e o filtro diz que é boa.
+
+**4.** a) Não tocar quando há fogo. Um alarme falso incomoda, e o silêncio pode matar. b) Depende do jornal: um erro cala um leitor, e o outro expõe alguém a uma ofensa. O importante é decidir de propósito. c) Os dois custam caro. Para o candidato, ser descartado sem motivo, e ele nem fica sabendo.
+
+**5.** Basta tirar o `.lower()`. Ganha-se a pista de quem grita. Perde-se contagem: "Clique" no começo da frase e "clique" no meio passam a ser palavras diferentes, cada uma com menos exemplos.
+
+**6.** Por exemplo: "das mensagens boas, quantas foram para o lixo?" e "em que mensagens isso foi medido, e elas se parecem com as nossas?".
+:::
+
+## Resumo
+
+- Classificar texto é transformar palavras em contagens e contagens em decisão.
+- Limpar junta as variações da mesma palavra, mas também joga pistas fora.
+- O Naive Bayes multiplica a força de cada palavra. A suavização impede que uma palavra nunca vista decida tudo.
+- Há dois tipos de erro, e o custo de cada um depende do problema.
+- Um filtro envelhece, porque o mundo que ele aprendeu muda.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- KASPERSKY. [*Kaspersky reports 15% growth in malicious email attacks in 2025*](https://www.kaspersky.com/about/press-releases/kaspersky-reports-15-growth-in-malicious-email-attacks-in-2025). 2026. (O spam foi 44,99% do tráfego mundial de e-mails em 2025. É a estimativa de uma empresa que vende proteção.)
+
+As mensagens da seção são inventadas.
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 4. (O filtro de spam que a aula acompanha, em inglês.)
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 13. (O Naive Bayes completo em Python, testado com e-mails reais.)

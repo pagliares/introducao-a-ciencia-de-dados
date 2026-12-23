@@ -3,11 +3,197 @@ title: "5.4 Visualização e detecção de fraudes"
 subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [26](../aulas/aula-26/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [26](../aulas/aula-26/index.qmd).
 
-## O que vem nesta seção
+Entre janeiro de 2022 e abril de 2026, golpes e fraudes com Pix somaram R$ 24,5 bilhões, segundo dados do Banco Central obtidos pelo jornal O Povo. Voltaram para as vítimas R$ 2,2 bilhões. De cada 100 reais levados, 91 não voltaram.
 
-- Gráficos para entender dados
-- Visualização entre a arte e a informação
-- Como bancos e empresas detectam fraudes
-- Como avaliar um detector
+Depois que o dinheiro sai, é tarde. Por isso os bancos tentam reconhecer a transferência suspeita **antes** de concluí-la, em um ou dois segundos, no meio de milhões de transferências honestas. Como se acha uma agulha assim? Começa-se olhando. Esta seção junta duas coisas que parecem distantes: fazer gráficos e caçar o que é estranho.
+
+## Um gráfico para ver, outro para mostrar
+
+Fazemos gráficos por dois motivos. O primeiro é **explorar**: o gráfico é para mim, rápido e feio, e serve para eu descobrir o que há nos dados. O segundo é **comunicar**: já descobri, e agora quero que outra pessoa veja o mesmo em cinco segundos.
+
+A pergunta escolhe o desenho:
+
+| Pergunta | Gráfico |
+|---|---|
+| Como mudou com o tempo? | Linhas |
+| Qual é maior? | Barras |
+| Como os valores se espalham? | Histograma |
+| Duas medidas andam juntas? | Pontos (dispersão) |
+
+: {tbl-colwidths="[55,45]"}
+
+O gráfico que comunica precisa ainda de um título, do nome e da unidade dos eixos e da fonte. Sem isso, o leitor tem um desenho, e não uma informação.
+
+### O eixo que mente
+
+A colheita de café do Sul de Minas foi de 522 mil toneladas em 2022, 669 mil em 2023 e 707 mil em 2024. Os dois gráficos abaixo mostram **os mesmos números**:
+
+![Os mesmos três valores com dois eixos. Fonte: IBGE, PAM, tabela 1613. [Baixar os dados](dados/cafe-sul-de-minas.csv).](figuras/eixo-cortado.svg){fig-alt="Dois gráficos de barras da colheita de 2022, 2023 e 2024. À esquerda, o eixo começa em 500 mil toneladas e a barra de 2024 parece quase dez vezes maior que a de 2022. À direita, o eixo começa em zero e a diferença é de pouco mais de um terço."}
+
+À esquerda, a colheita parece ter se multiplicado por nove ou dez. Ela cresceu 35%. O truque está no pé do gráfico: o eixo começa em 500. Numa barra, o olho compara **comprimentos**, e cortar o começo destrói a comparação.
+
+Regra: **barras começam no zero**. Linhas podem começar em outro valor, porque nelas o olho segue a inclinação, desde que o eixo esteja bem marcado. O programa de gráficos nem sempre faz a escolha certa sozinho.
+
+## Olhar para achar o estranho
+
+Na seção [1.1](1-1-o-que-e-ciencia-de-dados.qmd), achamos um erro na despesa declarada por Varginha porque olhamos para Varginha. E se eu tivesse 146 municípios e dez anos? Não dá para examinar 1.457 valores um a um. Preciso de um jeito de os estranhos levantarem a mão.
+
+Procurar o maior valor não serve: Poços de Caldas gasta mais do que uma cidade de 3 mil habitantes, e não há nada de errado nisso. Cada município deve ser comparado **com ele mesmo**. Dividi a despesa de cada ano pela do ano anterior:
+
+![Quantas vezes a despesa de um ano cabe na do seguinte, em 146 municípios. Fonte: Tesouro Nacional, SICONFI, DCA Anexo I-E. [Baixar os dados](dados/despesa-total-municipios.csv).](figuras/saltos-despesa.svg){fig-alt="Gráfico de pontos por ano, de 2016 a 2024. Quase todos os 1.309 pontos ficam entre 0,8 e 1,7. Varginha, em 2022, está sozinha em 14. Dois pontos de 2024 ficam abaixo de 0,5."}
+
+Um ponto grita, e dois sussurram lá embaixo, em 2024. Foram 1.309 comparações, e nenhum programa inteligente. Bastou escolher a **medida certa**. Um valor que foge do padrão dos outros é uma **anomalia** (*anomaly*).
+
+### O padrão também muda
+
+Olhe com mais atenção para 2022. A nuvem inteira subiu: naquele ano, a despesa do município do meio cresceu 36%, contra 12% no ano anterior. Se eu tivesse uma regra fixa, como "avise quando passar de 1,5", receberia mais de vinte avisos em 2022, quase todos de cidades que só acompanharam as vizinhas.
+
+É melhor comparar cada município com a **mediana daquele ano**. Assim, o alarme acompanha o mundo. Com um limite de "o dobro ou a metade da mediana", sobram três avisos em nove anos:
+
+- Varginha em 2022, com o salto;
+- Varginha em 2024, com a volta ao normal;
+- Carmo do Rio Claro em 2024, com um valor bem abaixo do ano anterior.
+
+O terceiro eu não conhecia, e não sei explicar. Pode ser um erro, uma declaração incompleta ou um fato. O método não responde. Ele diz onde vale a pena perguntar. **Anomalia não é acusação.**
+
+## Da anomalia à fraude
+
+Com fraudes é parecido. O banco conhece o seu padrão: valores, horários, lugares, aparelhos. Uma transferência de R$ 4.800, às 3 da manhã, de um celular novo, para alguém que você nunca pagou, foge do padrão em quatro medidas ao mesmo tempo.
+
+Um modelo junta essas pistas, como o filtro de spam da seção [5.1](5-1-filtros-de-spam.qmd), e dá uma nota de suspeita a cada transferência. O que é diferente aqui? A fraude é **rara**. E isso muda tudo.
+
+### A armadilha dos 99%
+
+Invente 10 mil transferências, das quais 100 são fraudes. Um programa que responde sempre "está tudo bem" acerta 9.900. São **99% de acerto** sem pegar nenhum golpe. Quando o caso procurado é raro, a porcentagem de acertos não vale nada. Faça estas duas perguntas:
+
+- **Das fraudes que existiam, quantas ele pegou?** É a **revocação** (*recall*).
+- **Dos avisos que deu, quantos eram fraude mesmo?** É a **precisão** (*precision*).
+
+As duas brigam. Quem decide a briga é o **limite** a partir do qual a nota de suspeita vira bloqueio. Veja três limites do mesmo modelo inventado:
+
+| Limite | Avisos | Fraudes pegas | Clientes honestos bloqueados | Revocação | Precisão |
+|---|---|---|---|---|---|
+| Baixo | 990 | 90 | 900 | 90% | 9% |
+| Médio | 220 | 70 | 150 | 70% | 32% |
+| Alto | 50 | 40 | 10 | 40% | 80% |
+
+: {tbl-colwidths="[13,13,18,22,17,17]"}
+
+Com o limite baixo, quase nenhum golpe passa, mas 900 pessoas ficam com o pagamento preso na fila do mercado. Com o alto, quase ninguém é incomodado, e 60 vítimas perdem o dinheiro. Qual é o melhor? A tabela não diz. Depende do custo de cada erro e de quem paga por ele.
+
+Um meio-termo é não bloquear, e sim **perguntar**: "você reconhece esta transferência?". Com isso, o alarme falso custa dez segundos em vez de uma compra perdida.
+
+### O adversário aprende
+
+Um terremoto não estuda o sismógrafo. O golpista estuda o banco. Se transferências acima de R$ 1.000 são examinadas, ele faz cinco de R$ 990. A fraude de amanhã não se parece com a dos dados de ontem, e os exemplos rotulados chegam atrasados, quando a vítima percebe e reclama.
+
+Por isso, os sistemas reais combinam três coisas: um modelo que reconhece golpes conhecidos, um alarme para o que nunca foi visto e **pessoas** que investigam. É aqui que o gráfico volta. Quem investiga precisa ver depressa por que aquele caso levantou a mão.
+
+## Uma espiada no código
+
+Primeiro, a caça aos saltos, com cinco municípios de verdade. As despesas estão em milhões de reais:
+
+```python
+from statistics import median
+
+despesa_2021 = {"Varginha": 588.9, "Pouso Alegre": 717.1,
+                "Poços de Caldas": 803.9, "Delfim Moreira": 20.8,
+                "Alfenas": 368.4}
+despesa_2022 = {"Varginha": 8313.1, "Pouso Alegre": 876.2,
+                "Poços de Caldas": 965.6, "Delfim Moreira": 35.2,
+                "Alfenas": 407.0}
+
+saltos = {}
+for cidade in despesa_2022:
+    saltos[cidade] = despesa_2022[cidade] / despesa_2021[cidade]
+
+normal = median(saltos.values())
+for cidade in saltos:
+    relativo = saltos[cidade] / normal
+    aviso = ""
+    if relativo > 2 or relativo < 0.5:
+        aviso = "<- conferir"
+    print(cidade, round(saltos[cidade], 2), aviso)
+```
+
+```
+Varginha 14.12 <- conferir
+Pouso Alegre 1.22
+Poços de Caldas 1.2
+Delfim Moreira 1.69
+Alfenas 1.1
+```
+
+Usei a mediana, e não a média, pelo motivo que você já conhece: a média seria puxada pelo próprio valor estranho.
+
+Agora o gráfico de barras, com a biblioteca `matplotlib`:
+
+```python
+import matplotlib.pyplot as plt
+
+anos = ["2022", "2023", "2024"]
+cafe = [522, 669, 707]
+
+plt.bar(anos, cafe)
+plt.title("Colheita de café do Sul de Minas")
+plt.ylabel("Mil toneladas")
+plt.ylim(0, 800)          # o eixo começa no zero
+plt.show()
+```
+
+São seis linhas depois da importação. Troque `plt.ylim(0, 800)` por `plt.ylim(500, 740)` e você terá o gráfico que mente. O computador desenha os dois com a mesma boa vontade.
+
+## Pratique
+
+1. Que gráfico você usaria para mostrar:
+    a. o preço da gasolina nos últimos 12 meses;
+    b. o número de alunos de cinco cursos;
+    c. a relação entre horas de sono e nota.
+2. Procure numa rede social ou num jornal um gráfico de barras que não comece no zero. Refaça-o com o eixo inteiro. A mensagem muda?
+3. Um modelo examinou 5.000 compras e avisou sobre 40. Dessas, 30 eram fraude. Outras 20 fraudes passaram. Calcule a revocação e a precisão.
+4. No exercício 3, qual seria a porcentagem de acertos de um programa que nunca avisa nada?
+5. Num hospital, a agulha no palheiro é uma doença rara. Você escolheria um limite alto ou baixo no primeiro exame da doença? Por quê?
+6. Por que comparar cada município com ele mesmo, e não com os outros? Dê um exemplo da mesma ideia no seu extrato bancário.
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** a) Linhas. b) Barras. c) Pontos, um para cada pessoa.
+
+**2.** Resposta pessoal. Em geral a mensagem encolhe: o "salto" vira uma diferença modesta.
+
+**3.** Havia 30 + 20 = 50 fraudes. Revocação: 30 ÷ 50 = 60%. Precisão: 30 ÷ 40 = 75%.
+
+**4.** 4.950 ÷ 5.000 = 99%.
+
+**5.** Baixo, para não deixar um doente passar. Quem for apontado faz um segundo exame, mais preciso, que desfaz os alarmes falsos.
+
+**6.** Porque os municípios têm tamanhos muito diferentes, e o que é normal para um seria estranho para outro. No extrato, uma compra de R$ 500 no mercado pode ser rotina para uma família e um sinal de alerta para um estudante.
+:::
+
+## Resumo
+
+- Um gráfico serve para explorar ou para comunicar. A pergunta escolhe a forma.
+- Barras começam no zero.
+- Para achar anomalias, compare cada caso com o seu próprio passado e com o que aconteceu a todos.
+- Quando o caso é raro, a porcentagem de acertos engana. Use revocação e precisão.
+- O limite do alarme é uma escolha sobre quem vai pagar pelos erros.
+- Uma anomalia é um convite para investigar, e não uma prova.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- O POVO+. [*A cada R$ 100 em golpes no Pix, instituições devolvem apenas R$ 8,90*](https://mais.opovo.com.br/reportagens-especiais/2026/07/24/a-cada-rs-100-em-golpes-no-pix-instituicoes-devolvem-apenas-rs-890.html). 24 jul. 2026. (Dados do Banco Central, de janeiro de 2022 a abril de 2026.)
+- TESOURO NACIONAL. *SICONFI: Declaração de Contas Anuais*, Anexo I-E. Disponível em: <https://apidatalake.tesouro.gov.br/docs/siconfi/>. (Despesa empenhada dos 146 municípios, de 2015 a 2024, em reais da época.)
+- IBGE. *Produção Agrícola Municipal*. Tabela 1613. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. (A colheita de 2022 a 2024.)
+
+As 10 mil transferências e os três limites são inventados.
+
+Para ir além:
+
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 3. (Os gráficos da aula, com `matplotlib`.)
+- WILKE, Claus O. [*Fundamentals of data visualization*](https://clauswilke.com/dataviz/). Sebastopol: O'Reilly, 2019. (Gratuito on-line, em inglês. O capítulo sobre a proporção da tinta explica por que as barras começam no zero.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 9. (Visualização e detecção de fraudes em pagamentos, em inglês.)

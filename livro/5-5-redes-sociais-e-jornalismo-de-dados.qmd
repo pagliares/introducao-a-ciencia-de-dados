@@ -3,10 +3,175 @@ title: "5.5 Redes sociais e jornalismo de dados"
 subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [27](../aulas/aula-27/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [27](../aulas/aula-27/index.qmd).
 
-## O que vem nesta seção
+Em janeiro de 2017, um grupo de voluntários enviou à Câmara dos Deputados 629 denúncias, envolvendo 216 deputados. Eles não tinham informante nem documento secreto. Tinham os recibos de reembolso que a própria Câmara publica e um programa que lia todos. Batizaram o programa de Rosie e o projeto de **Operação Serenata de Amor**.
 
-- Redes de relacionamento como dados
-- O jornalismo que investiga com dados
-- Como conseguir dados na web: APIs e raspagem
+Ninguém lê três milhões de recibos. Um programa lê. Ele aponta os estranhos, e pessoas conferem. É a mesma receita da seção [5.4](5-4-visualizacao-e-deteccao-de-fraudes.qmd), agora do lado do cidadão.
+
+Esta seção trata de dois tipos de história: as que aparecem quando olhamos para **ligações** e as que alguém precisa ir buscar.
+
+## Quando o dado é a ligação
+
+Quase todas as nossas tabelas descrevem coisas: municípios, pessoas, mensagens. Uma rede descreve o que há **entre** elas. Na seção [4.5](4-5-perguntas-a-uma-rede-de-pessoas.qmd) montamos uma com dez estudantes. Agora, uma de verdade: os 146 municípios do Sul e Sudoeste de Minas, ligados quando fazem divisa.
+
+![Cada círculo é um município, e cada linha, uma divisa. O tamanho mostra quantos caminhos curtos passam por ali. Fonte: IBGE, malha municipal. [Baixar os dados](dados/divisas-sul-de-minas.csv).](figuras/rede-de-divisas.svg){fig-alt="Rede com o formato aproximado do Sul de Minas. Os círculos maiores, em laranja, são Alfenas, Carmo do Rio Claro e Três Corações, no centro. Os municípios das bordas têm círculos pequenos."}
+
+São 381 divisas. Que perguntas esse desenho responde e a tabela não respondia?
+
+**Quem tem mais vizinhos?** Alfenas e Carmo do Rio Claro, com dez cada. A média é cinco. Contar as ligações de cada um é a medida de importância mais simples, o **grau** (*degree*).
+
+**Quem está no meio do caminho?** Para cada par de municípios, procurei o caminho que atravessa menos divisas e contei por onde passa. Alfenas aparece em cerca de um quarto de todos os pares. Essa medida se chama **intermediação** (*betweenness*). Quem tem intermediação alta liga partes que, sem ele, ficariam mais distantes.
+
+**Em quantos passos uma notícia chega?** Suponha que ela atravesse uma divisa por dia. Saindo de Alfenas, chega a todos em 10 dias. Saindo de Extrema, na ponta sul, em 14. O melhor ponto de partida é Elói Mendes ou Cordislândia: 8 dias. Nenhum dos dois é grande nem tem muitos vizinhos. Estão bem no centro.
+
+### A rede responde à pergunta que você desenhou
+
+Varginha tem só 5 divisas e fica em trigésimo lugar em intermediação. Qualquer morador da região sabe que ela é um dos principais centros de comércio e serviços. A rede está errada?
+
+Não. Ela responde sobre **divisas**, e ninguém vai ao médico na cidade ao lado só porque ela é vizinha. Se eu ligasse os municípios pelas viagens de ônibus ou pelas consultas médicas, Varginha cresceria muito. Antes de calcular o mais importante, pergunte o que a linha significa.
+
+Isso vale em dobro para as redes sociais. "Seguir" não é ser amigo. "Compartilhar" pode ser concordar ou ridicularizar. E a rede inteira só mostra quem está nela.
+
+### Como as coisas se espalham
+
+Quando alguém compartilha uma notícia, a rede guarda **de quem veio** e **a que horas**. Com isso se reconstrói o caminho. Uma notícia com cem mil visualizações pode ter vindo de uma página enorme que falou com todos de uma vez, ou de uma corrente que passou de mão em mão. O total é igual, e as histórias são opostas.
+
+É assim que pesquisadores estudam boatos. Cem contas criadas na mesma semana que publicam a mesma frase no mesmo minuto não são cem pessoas com a mesma opinião.
+
+## Jornalismo que investiga com dados
+
+O **jornalismo de dados** usa tabelas como o repórter tradicional usa entrevistas: como fonte. E toda fonte precisa ser interrogada. Quem fez a tabela? Para quê? O que ficou de fora?
+
+Um exemplo brasileiro. Em 2019, a Repórter Brasil, a Agência Pública e a organização suíça Public Eye publicaram um mapa dos agrotóxicos encontrados na água de cada município do país. Os dados existiam no Ministério da Saúde: eram os testes de 27 substâncias que as empresas de abastecimento devem fazer. Estavam lá, mas quase ninguém sabia. A equipe pediu as planilhas pela Lei de Acesso à Informação e as transformou numa pergunta que qualquer pessoa faz: **o que tem na água da minha cidade?**
+
+Veja o que a equipe fez além de contar:
+
+1. **Explicou de onde vinha o dado.** As medições são das próprias empresas, e não de um fiscal independente.
+2. **Mostrou o buraco.** Muitos fornecedores não fazem os testes exigidos ou não enviam os resultados. A equipe avisou que faltavam cidades, e um "sem dados" no mapa não quer dizer "sem problema".
+3. **Evitou o susto fácil.** Encontrar uma substância não é o mesmo que passar do limite permitido, e a reportagem separa as duas coisas.
+
+O segundo ponto merece atenção. Uma casa vazia da tabela às vezes é a melhor pista da reportagem.
+
+### Um nome não é um culpado
+
+Voltemos à Rosie. O programa marcou cerca de oito mil reembolsos suspeitos. Num deles havia treze refeições de um deputado no mesmo dia, e ele devolveu o dinheiro. Mas um reembolso estranho também pode ser um erro de digitação ou um lançamento atrasado. O programa não sabe distinguir.
+
+Quando o caso estranho é uma prefeitura, publicar cedo demais já é ruim. Quando é uma pessoa, pode destruir uma reputação. O jornalismo tem um costume que a nossa área deveria copiar: **ouvir o outro lado antes de publicar**.
+
+## Como conseguir os dados
+
+Há quatro portas. Tente nesta ordem.
+
+1. **O arquivo pronto.** Portais como o do IBGE, o Dados Abertos do governo federal e o Tesouro Nacional oferecem tabelas para baixar.
+2. **A API.** É uma porta de serviço do site, feita para programas. Você pede por um endereço e recebe os dados já organizados.
+3. **O pedido.** A **Lei de Acesso à Informação** (Lei 12.527, de 2011) obriga os órgãos públicos a responder em até 20 dias, com mais 10 de prorrogação. Qualquer pessoa pode pedir, sem explicar o motivo.
+4. **A raspagem** (*web scraping*). Um programa abre a página, como o navegador, e copia o que interessa.
+
+A quarta porta fica por último por uma razão prática: o site muda o desenho, e o seu programa quebra. E por uma razão de respeito.
+
+### Posso baixar. Devo?
+
+Antes de raspar, responda:
+
+- **O site permite?** Leia os termos de uso e o arquivo `robots.txt`, em que o dono avisa os robôs do que não quer que seja copiado.
+- **Vou atrapalhar?** Mil pedidos por segundo derrubam o site de uma prefeitura pequena. Faça um por vez, com pausa.
+- **Há pessoas nos dados?** Estar visível não é o mesmo que estar livre. Quem publicou uma foto para os amigos não autorizou a sua pesquisa. A LGPD, tratada na seção [4.8](4-8-etica-e-responsabilidade.qmd), continua valendo para dados que qualquer um consegue ver.
+
+## Uma espiada no código
+
+Uma visita à porta de serviço do IBGE. Precisa de internet:
+
+```python
+import json
+from urllib.request import urlopen
+
+endereco = ("https://servicodados.ibge.gov.br/api/v3/agregados/4709"
+            "/periodos/2022/variaveis/93?localidades=N6[3170701]")
+
+resposta = json.load(urlopen(endereco))
+serie = resposta[0]["resultados"][0]["series"][0]
+print(serie["localidade"]["nome"], serie["serie"]["2022"])
+```
+
+O resultado é `Varginha (MG) 136467`, a população do Censo 2022.
+
+O endereço é uma pergunta escrita em código: a tabela 4709, o ano 2022, a variável 93 (população) e o município de número 3170701. Troque o último número, e a resposta muda. O que chega é um texto no formato **JSON**, que o Python transforma nas listas e dicionários da seção [4.3](4-3-listas-tuplas-e-dicionarios.qmd). A linha comprida só vai abrindo as caixas, uma dentro da outra.
+
+Agora a pergunta da notícia, com um pedaço pequeno da rede:
+
+```python
+divisas = {
+    "Varginha": ["Elói Mendes", "Três Pontas", "Três Corações"],
+    "Elói Mendes": ["Varginha", "Paraguaçu", "Três Pontas"],
+    "Três Pontas": ["Varginha", "Elói Mendes", "Paraguaçu"],
+    "Três Corações": ["Varginha"],
+    "Paraguaçu": ["Elói Mendes", "Três Pontas", "Alfenas"],
+    "Alfenas": ["Paraguaçu"],
+}
+
+def dias_ate(origem):
+    dia = {origem: 0}
+    fila = [origem]
+    for cidade in fila:
+        for vizinha in divisas[cidade]:
+            if vizinha not in dia:
+                dia[vizinha] = dia[cidade] + 1
+                fila.append(vizinha)
+    return dia
+
+print(dias_ate("Três Corações"))
+```
+
+```
+{'Três Corações': 0, 'Varginha': 1, 'Elói Mendes': 2, 'Três Pontas': 2, 'Paraguaçu': 3, 'Alfenas': 4}
+```
+
+É a função da seção 4.5, que avisava os colegas, com um acréscimo: ela anota o dia em que cada um soube.
+
+## Pratique
+
+1. Na figura, por que os municípios das bordas têm círculos pequenos? Isso quer dizer que eles são pouco importantes?
+2. Desenhe a rede da sua família no aplicativo de mensagens. O que significa cada linha? Quem liga dois grupos que não se falam?
+3. Uma postagem recebeu 50 mil compartilhamentos. Que dados você pediria para saber se eles vieram de pessoas ou de contas automáticas?
+4. Escolha uma pergunta sobre a sua cidade que um jornal poderia responder com dados públicos. Diga qual das quatro portas você tentaria primeiro.
+5. No mapa da água, um município aparece "sem dados". Escreva duas explicações possíveis e o que perguntaria à empresa.
+6. Mude o código para consultar a população de Alfenas (3101607).
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** Porque os caminhos entre outros municípios não precisam passar por eles. Também porque recortei a região: os vizinhos de São Paulo e do resto de Minas ficaram fora do desenho. Pequeno na rede de divisas não é pequeno na vida das pessoas.
+
+**2.** Resposta pessoal. A linha pode ser "está no mesmo grupo" ou "conversou neste mês", e as duas redes são diferentes. Quem liga dois lados da família tem intermediação alta.
+
+**3.** A hora de cada compartilhamento, a data de criação das contas, quantas postagens cada uma faz por dia e de quem cada uma recebeu.
+
+**4.** Resposta pessoal. Por exemplo: "quanto a prefeitura gastou com transporte escolar?". Primeiro o arquivo pronto, no portal da transparência. Se não houver, um pedido pela Lei de Acesso à Informação.
+
+**5.** A empresa pode não ter feito os testes ou pode ter feito e não enviado. Eu perguntaria: "os testes foram feitos? Podem me mandar os laudos?".
+
+**6.** Troque `3170701` por `3101607`. A resposta é 78.970 habitantes.
+:::
+
+## Resumo
+
+- Numa rede, o dado é a ligação. Grau conta vizinhos, e intermediação mede quem está no caminho.
+- Uma rede só responde sobre o tipo de ligação que ela desenha.
+- O jornalismo de dados trata a tabela como fonte: pergunta quem fez, para quê e o que falta.
+- "Sem dados" não é "sem problema".
+- Arquivo pronto, API, pedido pela lei e, por último, raspagem. Poder baixar não é o mesmo que dever.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- WIKIPEDIA. [*Operation Serenata de Amor*](https://en.wikipedia.org/wiki/Operation_Serenata_de_Amor). (Os números da Rosie e das denúncias de 2017, com as reportagens da época.)
+- AGÊNCIA PÚBLICA; REPÓRTER BRASIL. [*Sobre o mapa dos agrotóxicos na água*](https://apublica.org/2019/05/sobre-o-mapa-dos-agrotoxicos-na-agua/). 2019. (A origem dos dados, os 27 agrotóxicos, os anos de 2014 a 2017 e os limites do levantamento.)
+- BRASIL. [*Lei nº 12.527, de 18 de novembro de 2011*](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm). (A Lei de Acesso à Informação. O prazo está no artigo 11.)
+- IBGE. *Malha municipal digital* e *Censo Demográfico 2022*, tabela 4709. [Documentação da API](https://servicodados.ibge.gov.br/api/docs/agregados?versao=3). (As divisas foram calculadas a partir da malha.)
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 10. (Redes sociais e jornalismo de dados, em inglês.)
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Caps. 9 e 22. (Como obter dados pela internet e como analisar redes.)

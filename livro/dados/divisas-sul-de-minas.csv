@@ -1,0 +1,382 @@
+municipio_a,municipio_b
+Aiuruoca,Alagoa
+Aiuruoca,Baependi
+Aiuruoca,Bocaina de Minas
+Aiuruoca,Carvalhos
+Aiuruoca,Cruzília
+Aiuruoca,Minduri
+Aiuruoca,Seritinga
+Aiuruoca,Serranos
+Alagoa,Baependi
+Alagoa,Bocaina de Minas
+Alagoa,Itamonte
+Albertina,Andradas
+Albertina,Jacutinga
+Alfenas,Alterosa
+Alfenas,Areado
+Alfenas,Campo do Meio
+Alfenas,Campos Gerais
+Alfenas,Carmo do Rio Claro
+Alfenas,Divisa Nova
+Alfenas,Fama
+Alfenas,Machado
+Alfenas,Paraguaçu
+Alfenas,Serrania
+Alpinópolis,Bom Jesus da Penha
+Alpinópolis,Carmo do Rio Claro
+Alpinópolis,Nova Resende
+Alpinópolis,Passos
+Alpinópolis,São João Batista do Glória
+Alpinópolis,São José da Barra
+Alterosa,Areado
+Alterosa,Carmo do Rio Claro
+Alterosa,Conceição da Aparecida
+Alterosa,Monte Belo
+Alterosa,Nova Resende
+Andradas,Caldas
+Andradas,Ibitiúra de Minas
+Andradas,Jacutinga
+Andradas,Ouro Fino
+Andradas,Poços de Caldas
+Andradas,Santa Rita de Caldas
+Andrelândia,Arantina
+Andrelândia,Bom Jardim de Minas
+Andrelândia,Liberdade
+Andrelândia,São Vicente de Minas
+Andrelândia,Seritinga
+Andrelândia,Serranos
+Arantina,Bom Jardim de Minas
+Arantina,Liberdade
+Arceburgo,Guaranésia
+Arceburgo,Monte Santo de Minas
+Areado,Cabo Verde
+Areado,Divisa Nova
+Areado,Monte Belo
+Baependi,Caxambu
+Baependi,Conceição do Rio Verde
+Baependi,Cruzília
+Baependi,Itamonte
+Baependi,Pouso Alto
+Baependi,São Tomé das Letras
+Bandeira do Sul,Botelhos
+Bandeira do Sul,Caldas
+Bandeira do Sul,Campestre
+Bandeira do Sul,Poços de Caldas
+Boa Esperança,Campo do Meio
+Boa Esperança,Campos Gerais
+Boa Esperança,Carmo do Rio Claro
+Boa Esperança,Coqueiral
+Boa Esperança,Guapé
+Boa Esperança,Ilicínea
+Boa Esperança,Santana da Vargem
+Bocaina de Minas,Carvalhos
+Bocaina de Minas,Itamonte
+Bocaina de Minas,Liberdade
+Bocaina de Minas,Passa Vinte
+Bom Jardim de Minas,Liberdade
+Bom Jardim de Minas,Passa Vinte
+Bom Jesus da Penha,Jacuí
+Bom Jesus da Penha,Nova Resende
+Bom Jesus da Penha,Passos
+Bom Jesus da Penha,São Pedro da União
+Bom Repouso,Bueno Brandão
+Bom Repouso,Cambuí
+Bom Repouso,Estiva
+Bom Repouso,Inconfidentes
+Bom Repouso,Senador Amaral
+Bom Repouso,Tocos do Moji
+Borda da Mata,Congonhal
+Borda da Mata,Estiva
+Borda da Mata,Inconfidentes
+Borda da Mata,Ipuiúna
+Borda da Mata,Ouro Fino
+Borda da Mata,Pouso Alegre
+Borda da Mata,Senador José Bento
+Borda da Mata,Tocos do Moji
+Botelhos,Cabo Verde
+Botelhos,Campestre
+Botelhos,Divisa Nova
+Botelhos,Poços de Caldas
+Brazópolis,Cachoeira de Minas
+Brazópolis,Conceição dos Ouros
+Brazópolis,Paraisópolis
+Brazópolis,Piranguçu
+Brazópolis,Piranguinho
+Bueno Brandão,Inconfidentes
+Bueno Brandão,Monte Sião
+Bueno Brandão,Munhoz
+Bueno Brandão,Ouro Fino
+Bueno Brandão,Senador Amaral
+Cabo Verde,Divisa Nova
+Cabo Verde,Monte Belo
+Cabo Verde,Muzambinho
+Cachoeira de Minas,Conceição dos Ouros
+Cachoeira de Minas,Consolação
+Cachoeira de Minas,Estiva
+Cachoeira de Minas,Piranguinho
+Cachoeira de Minas,Pouso Alegre
+Cachoeira de Minas,Santa Rita do Sapucaí
+Caldas,Campestre
+Caldas,Ibitiúra de Minas
+Caldas,Poços de Caldas
+Caldas,Santa Rita de Caldas
+Camanducaia,Cambuí
+Camanducaia,Córrego do Bom Jesus
+Camanducaia,Extrema
+Camanducaia,Gonçalves
+Camanducaia,Itapeva
+Camanducaia,Paraisópolis
+Camanducaia,Sapucaí-Mirim
+Cambuí,Consolação
+Cambuí,Córrego do Bom Jesus
+Cambuí,Estiva
+Cambuí,Itapeva
+Cambuí,Senador Amaral
+Cambuquira,Campanha
+Cambuquira,Conceição do Rio Verde
+Cambuquira,Jesuânia
+Cambuquira,Lambari
+Cambuquira,Três Corações
+Campanha,Lambari
+Campanha,Monsenhor Paulo
+Campanha,São Gonçalo do Sapucaí
+Campanha,Três Corações
+Campestre,Divisa Nova
+Campestre,Ipuiúna
+Campestre,Machado
+Campestre,Poço Fundo
+Campestre,Santa Rita de Caldas
+Campestre,Serrania
+Campo do Meio,Campos Gerais
+Campo do Meio,Carmo do Rio Claro
+Campos Gerais,Fama
+Campos Gerais,Paraguaçu
+Campos Gerais,Santana da Vargem
+Campos Gerais,Três Pontas
+Capetinga,Cássia
+Capetinga,Ibiraci
+Capetinga,Pratápolis
+Capetinga,São Sebastião do Paraíso
+Capetinga,São Tomás de Aquino
+Capitólio,Guapé
+Capitólio,São João Batista do Glória
+Capitólio,São José da Barra
+Careaçu,Heliodora
+Careaçu,Natércia
+Careaçu,Santa Rita do Sapucaí
+Careaçu,São Gonçalo do Sapucaí
+Careaçu,São Sebastião da Bela Vista
+Careaçu,Silvianópolis
+Carmo da Cachoeira,São Bento Abade
+Carmo da Cachoeira,Três Corações
+Carmo da Cachoeira,Três Pontas
+Carmo da Cachoeira,Varginha
+Carmo de Minas,Conceição do Rio Verde
+Carmo de Minas,Cristina
+Carmo de Minas,Dom Viçoso
+Carmo de Minas,Jesuânia
+Carmo de Minas,Olímpio Noronha
+Carmo de Minas,São Lourenço
+Carmo de Minas,São Sebastião do Rio Verde
+Carmo de Minas,Soledade de Minas
+Carmo do Rio Claro,Conceição da Aparecida
+Carmo do Rio Claro,Guapé
+Carmo do Rio Claro,Ilicínea
+Carmo do Rio Claro,Nova Resende
+Carmo do Rio Claro,São José da Barra
+Carvalhópolis,Machado
+Carvalhópolis,Poço Fundo
+Carvalhópolis,Turvolândia
+Carvalhos,Liberdade
+Carvalhos,Seritinga
+Cássia,Delfinópolis
+Cássia,Ibiraci
+Cássia,Itaú de Minas
+Cássia,Passos
+Cássia,Pratápolis
+Caxambu,Conceição do Rio Verde
+Caxambu,Pouso Alto
+Caxambu,Soledade de Minas
+Claraval,Ibiraci
+Conceição da Aparecida,Nova Resende
+Conceição das Pedras,Cristina
+Conceição das Pedras,Jesuânia
+Conceição das Pedras,Natércia
+Conceição das Pedras,Olímpio Noronha
+Conceição das Pedras,Pedralva
+Conceição do Rio Verde,Jesuânia
+Conceição do Rio Verde,São Tomé das Letras
+Conceição do Rio Verde,Soledade de Minas
+Conceição do Rio Verde,Três Corações
+Conceição dos Ouros,Consolação
+Conceição dos Ouros,Paraisópolis
+Congonhal,Espírito Santo do Dourado
+Congonhal,Ipuiúna
+Congonhal,Pouso Alegre
+Congonhal,Senador José Bento
+Consolação,Córrego do Bom Jesus
+Consolação,Estiva
+Consolação,Paraisópolis
+Coqueiral,Santana da Vargem
+Cordislândia,Elói Mendes
+Cordislândia,Machado
+Cordislândia,Monsenhor Paulo
+Cordislândia,Paraguaçu
+Cordislândia,São Gonçalo do Sapucaí
+Cordislândia,Turvolândia
+Córrego do Bom Jesus,Paraisópolis
+Cristina,Dom Viçoso
+Cristina,Maria da Fé
+Cristina,Olímpio Noronha
+Cristina,Pedralva
+Cruzília,Minduri
+Cruzília,São Tomé das Letras
+Delfim Moreira,Itajubá
+Delfim Moreira,Maria da Fé
+Delfim Moreira,Marmelópolis
+Delfim Moreira,Virgínia
+Delfim Moreira,Wenceslau Braz
+Delfinópolis,Ibiraci
+Delfinópolis,Passos
+Delfinópolis,São João Batista do Glória
+Divisa Nova,Serrania
+Dom Viçoso,Maria da Fé
+Dom Viçoso,São Sebastião do Rio Verde
+Dom Viçoso,Virgínia
+Elói Mendes,Monsenhor Paulo
+Elói Mendes,Paraguaçu
+Elói Mendes,Três Pontas
+Elói Mendes,Varginha
+Espírito Santo do Dourado,Ipuiúna
+Espírito Santo do Dourado,Poço Fundo
+Espírito Santo do Dourado,Pouso Alegre
+Espírito Santo do Dourado,São João da Mata
+Espírito Santo do Dourado,Silvianópolis
+Estiva,Pouso Alegre
+Estiva,Tocos do Moji
+Extrema,Itapeva
+Extrema,Toledo
+Fama,Paraguaçu
+Fortaleza de Minas,Itaú de Minas
+Fortaleza de Minas,Jacuí
+Fortaleza de Minas,Passos
+Fortaleza de Minas,Pratápolis
+Fortaleza de Minas,São Sebastião do Paraíso
+Gonçalves,Paraisópolis
+Gonçalves,Sapucaí-Mirim
+Guapé,Ilicínea
+Guapé,São José da Barra
+Guaranésia,Guaxupé
+Guaranésia,Jacuí
+Guaranésia,Monte Santo de Minas
+Guaranésia,São Pedro da União
+Guaxupé,Juruaia
+Guaxupé,Muzambinho
+Guaxupé,São Pedro da União
+Heliodora,Lambari
+Heliodora,Natércia
+Heliodora,São Gonçalo do Sapucaí
+Ibitiúra de Minas,Santa Rita de Caldas
+Inconfidentes,Ouro Fino
+Inconfidentes,Tocos do Moji
+Ipuiúna,Ouro Fino
+Ipuiúna,Poço Fundo
+Ipuiúna,Santa Rita de Caldas
+Ipuiúna,Senador José Bento
+Itajubá,Maria da Fé
+Itajubá,Piranguçu
+Itajubá,Piranguinho
+Itajubá,São José do Alegre
+Itajubá,Wenceslau Braz
+Itamogi,Monte Santo de Minas
+Itamogi,São Sebastião do Paraíso
+Itamonte,Itanhandu
+Itamonte,Pouso Alto
+Itanhandu,Passa Quatro
+Itanhandu,Pouso Alto
+Itanhandu,São Sebastião do Rio Verde
+Itanhandu,Virgínia
+Itapeva,Munhoz
+Itapeva,Senador Amaral
+Itapeva,Toledo
+Itaú de Minas,Passos
+Itaú de Minas,Pratápolis
+Jacuí,Monte Santo de Minas
+Jacuí,Passos
+Jacuí,São Pedro da União
+Jacuí,São Sebastião do Paraíso
+Jacutinga,Monte Sião
+Jacutinga,Ouro Fino
+Jesuânia,Lambari
+Jesuânia,Natércia
+Jesuânia,Olímpio Noronha
+Juruaia,Monte Belo
+Juruaia,Muzambinho
+Juruaia,Nova Resende
+Juruaia,São Pedro da União
+Lambari,Natércia
+Lambari,São Gonçalo do Sapucaí
+Liberdade,Passa Vinte
+Liberdade,Seritinga
+Machado,Paraguaçu
+Machado,Poço Fundo
+Machado,Serrania
+Machado,Turvolândia
+Maria da Fé,Pedralva
+Maria da Fé,São José do Alegre
+Maria da Fé,Virgínia
+Marmelópolis,Passa Quatro
+Marmelópolis,Virgínia
+Minduri,São Vicente de Minas
+Minduri,Serranos
+Monsenhor Paulo,São Gonçalo do Sapucaí
+Monsenhor Paulo,Três Corações
+Monsenhor Paulo,Varginha
+Monte Belo,Muzambinho
+Monte Belo,Nova Resende
+Monte Santo de Minas,São Sebastião do Paraíso
+Monte Sião,Ouro Fino
+Munhoz,Senador Amaral
+Munhoz,Toledo
+Natércia,Pedralva
+Natércia,Santa Rita do Sapucaí
+Nova Resende,São Pedro da União
+Ouro Fino,Santa Rita de Caldas
+Paraguaçu,Três Pontas
+Passa Quatro,Virgínia
+Passos,São João Batista do Glória
+Pedralva,Santa Rita do Sapucaí
+Pedralva,São José do Alegre
+Piranguçu,Piranguinho
+Piranguçu,Wenceslau Braz
+Piranguinho,Santa Rita do Sapucaí
+Piranguinho,São José do Alegre
+Poço Fundo,São João da Mata
+Poço Fundo,Turvolândia
+Pouso Alegre,Santa Rita do Sapucaí
+Pouso Alegre,São Sebastião da Bela Vista
+Pouso Alegre,Silvianópolis
+Pouso Alto,São Lourenço
+Pouso Alto,São Sebastião do Rio Verde
+Pouso Alto,Soledade de Minas
+Pratápolis,São Sebastião do Paraíso
+Santana da Vargem,Três Pontas
+Santa Rita do Sapucaí,São José do Alegre
+Santa Rita do Sapucaí,São Sebastião da Bela Vista
+São Bento Abade,Três Corações
+São Gonçalo do Sapucaí,Silvianópolis
+São Gonçalo do Sapucaí,Turvolândia
+São João Batista do Glória,São José da Barra
+São João da Mata,Silvianópolis
+São João da Mata,Turvolândia
+São Lourenço,São Sebastião do Rio Verde
+São Lourenço,Soledade de Minas
+São Sebastião da Bela Vista,Silvianópolis
+São Sebastião do Paraíso,São Tomás de Aquino
+São Sebastião do Rio Verde,Virgínia
+São Tomé das Letras,Três Corações
+São Vicente de Minas,Serranos
+Seritinga,Serranos
+Silvianópolis,Turvolândia
+Três Corações,Varginha
+Três Pontas,Varginha

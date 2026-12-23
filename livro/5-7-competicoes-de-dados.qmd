@@ -3,10 +3,180 @@ title: "5.7 Competições de dados"
 subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [29](../aulas/aula-29/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [29](../aulas/aula-29/index.qmd).
 
-## O que vem nesta seção
+Em 2006, a Netflix ofereceu um milhão de dólares a quem melhorasse em 10% as previsões de notas de filmes. Cerca de 40 mil equipes, de 186 países, tentaram durante quase três anos. No fim, duas empataram. Ganhou a que enviou a resposta **24 minutos** antes.
 
-- O que as competições ensinam
-- Vazamento de dados
-- Avaliação de modelos
+E o que a empresa fez com o programa vencedor? Não usou. Segundo a própria Netflix, o ganho de precisão não parecia justificar o esforço de engenharia para colocá-lo no ar.
+
+Essa história tem as duas metades desta seção. Competições são uma ótima escola, e o que elas premiam não é tudo o que importa.
+
+## Como funciona uma competição
+
+O desenho é quase sempre o mesmo, e o site mais conhecido é o Kaggle:
+
+1. A organização entrega uma tabela **com** as respostas, para você treinar.
+2. Entrega outra tabela **sem** as respostas. Você envia as suas previsões.
+3. Um **placar público** mostra a sua nota, calculada em uma parte dessa segunda tabela.
+4. No último dia aparece a nota final, calculada na **outra parte**, que ninguém tinha visto.
+
+Repare no cuidado do item 4. Alguém pensou em como você trapacearia, mesmo sem querer.
+
+O que se aprende competindo: a terminar uma análise, a comparar ideias com um número, a ler a solução dos outros. O que não se aprende: a encontrar a pergunta, a conseguir os dados, a convencer alguém e a manter o programa funcionando. Na competição, alguém já fez essa parte.
+
+## Quem procura, acha
+
+Fiz uma experiência no computador. Duzentos "modelos" respondem sim ou não **por sorteio**, sem olhar para nada. Cada um foi avaliado em 100 casos do placar público e em outros 100, guardados:
+
+![Cada ponto é um modelo que sorteia as respostas. Simulação do autor.](figuras/placar-chutes.svg){fig-alt="Gráfico de dispersão. No eixo horizontal, os acertos no placar público, de 36 a 63. No vertical, os acertos no teste guardado, de 37 a 64. A nuvem não tem direção. O campeão do placar, com 63 acertos, fez 49 no teste final."}
+
+O campeão acertou 63 no placar. Bonito, para quem não sabe nada. No teste guardado, acertou 49: moeda. Repeti a experiência dezenas de vezes, e o campeão sempre ficou entre 60 e 68 no placar e, em média, perto de 50 no fim.
+
+Ninguém trapaceou. Quando se testam muitas coisas e se mostra a melhor, a sorte vai junto. Numa competição, isso acontece com quem envia uma tentativa por dia e fica com a que subiu no placar. No trabalho, acontece com quem testa trinta análises até uma "dar certo". Na seção [3.3](3-3-modelos-e-analise-exploratoria.qmd) chamamos de sobreajuste o modelo que decora os dados. Aqui, quem decora é **a pessoa**, e o placar é o que ela decorou.
+
+A defesa é dividir os dados em três partes:
+
+| Parte | Para quê | Quantas vezes posso olhar |
+|---|---|---|
+| **Treino** | O modelo aprende | Quantas quiser |
+| **Validação** | Eu escolho entre os modelos | Com moderação |
+| **Teste** | Descubro o quanto ele vale | **Uma**, no final |
+
+: {tbl-colwidths="[20,45,35]"}
+
+## Bom demais para ser verdade
+
+Na seção [5.2](5-2-financas-e-dados-no-tempo.qmd), o futuro entrou escondido numa média. Esse é um dos disfarces do **vazamento**. Há outros. Os três casos abaixo são inventados, mas parecidos com histórias reais:
+
+**A pista que vem depois.** Um modelo prevê quais alunos vão abandonar o curso. Acerta 98%. A coluna mais importante é "data de devolução da carteirinha". Claro: quem devolve a carteirinha já saiu. No dia em que a previsão seria útil, essa coluna está vazia.
+
+**O número que sabe demais.** Um modelo encontra pacientes doentes pelo número do prontuário. O hospital juntou duas listas, e os prontuários acima de 50.000 vieram de uma clínica especializada. O modelo aprendeu a reconhecer a clínica, e não a doença.
+
+**A mesma pessoa dos dois lados.** A tabela tem dez exames de cada paciente. Embaralhei as linhas e separei treino e teste. Agora quase todo paciente está nas duas partes, e o modelo pode ir bem só por reconhecer a pessoa. É preciso sortear **pacientes**, e não linhas.
+
+Não é problema de iniciante. Em 2023, dois pesquisadores de Princeton reuniram levantamentos de 17 áreas científicas e contaram 294 artigos afetados por vazamento. Em vários, as conclusões otimistas desapareceram com a correção.
+
+### Como se proteger
+
+1. Escreva em que **momento** a previsão será usada. Para cada coluna, pergunte: nesse momento, eu já saberia isto?
+2. Desconfie do resultado excelente. Antes de comemorar, veja qual coluna pesa mais.
+3. Separe o teste **antes** de limpar, preencher ou escolher colunas.
+4. Prefira dados em que você sabe como cada linha entrou na tabela.
+
+O item 4 é o mais trabalhoso e o mais importante. Nenhum programa descobre sozinho que duas listas foram coladas.
+
+## Uma nota só não basta
+
+O placar resume um modelo num número. Já vimos na seção [5.4](5-4-visualizacao-e-deteccao-de-fraudes.qmd) como a porcentagem de acertos engana. Há duas perguntas melhores, e elas não são a mesma.
+
+**Ele ordena bem?** Uma ONG tem dinheiro para mil cartas e dez mil contatos. Não precisa saber a chance exata de cada um doar. Precisa que os mil mais prováveis estejam no alto da lista.
+
+**Os números são verdadeiros?** Quando a previsão do tempo diz "70% de chance de chuva", deveria chover em 7 de cada 10 dias assim. Se chove, ela é **calibrada** (*calibrated*). Isso importa quando alguém vai fazer uma conta com o número: levar o guarda-chuva, reservar um leito, calcular um seguro.
+
+Um modelo pode ordenar perfeitamente e mentir nos números. Se eu dividir todas as chances por dois, a ordem não muda, e a calibração se perde. Decida o que você precisa antes de escolher a nota que vai perseguir.
+
+## Uma espiada no código
+
+A calibração se confere contando. Um serviço de previsão, inventado, disse a chance de chuva em 12 dias, e eu anotei o que aconteceu:
+
+```python
+from collections import defaultdict
+
+dias = [(80, True), (80, True), (80, False), (80, True), (80, True),
+        (50, True), (50, False), (50, False), (50, True),
+        (10, False), (10, False), (10, True)]
+
+grupos = defaultdict(list)
+for previsto, choveu in dias:
+    grupos[previsto].append(choveu)
+
+for previsto in grupos:
+    lista = grupos[previsto]
+    real = 100 * sum(lista) / len(lista)
+    print(f"disse {previsto}%, choveu em {real:.0f}% de {len(lista)} dias")
+```
+
+```
+disse 80%, choveu em 80% de 5 dias
+disse 50%, choveu em 50% de 4 dias
+disse 10%, choveu em 33% de 3 dias
+```
+
+A soma funciona porque o Python trata `True` como 1 e `False` como 0. Os dois primeiros grupos parecem ótimos. O terceiro parece ruim, mas são três dias. Um único dia de chuva vira 33%. Com tão pouco, não dá para acusar nem elogiar. Eu pediria um ano de previsões.
+
+E o campeão que chuta cabe em poucas linhas:
+
+```python
+import random
+random.seed(2)
+
+respostas = [random.randint(0, 1) for i in range(100)]
+
+def acertos_de_um_chutador():
+    acertos = 0
+    for certa in respostas:
+        if random.randint(0, 1) == certa:
+            acertos = acertos + 1
+    return acertos
+
+for quantos in [1, 10, 100, 1000]:
+    notas = [acertos_de_um_chutador() for i in range(quantos)]
+    print(quantos, "chutadores, o melhor acertou", max(notas))
+```
+
+```
+1 chutadores, o melhor acertou 43
+10 chutadores, o melhor acertou 59
+100 chutadores, o melhor acertou 62
+1000 chutadores, o melhor acertou 67
+```
+
+Quanto mais gente chuta, melhor parece o melhor. Lembre disso quando alguém mostrar o fundo de investimento campeão do ano.
+
+## Pratique
+
+1. Por que o placar público usa só uma parte da tabela sem respostas?
+2. Diga se há vazamento em cada previsão:
+    a. prever se um paciente será internado, usando o número do quarto;
+    b. prever a colheita de café de 2027, usando a chuva de 2026;
+    c. prever se um cliente vai cancelar o serviço, usando o motivo do cancelamento.
+3. Um colega tentou 40 modelos e escolheu o melhor pela nota do teste. Que número ele pode anunciar?
+4. Um modelo diz "20% de chance" para mil clientes, e 350 compram. Ele é calibrado? Pode ser útil mesmo assim?
+5. Você tem as notas de 50 alunos em 8 provas cada, e quer prever a nota de um aluno novo. Como separaria treino e teste?
+6. Entre no Kaggle, escolha uma competição para iniciantes e responda, só pela descrição: qual é a pergunta, qual é a nota usada e que coluna você olharia com desconfiança?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** Para que ninguém ganhe decorando o placar. A outra parte mostra quem aprendeu algo que vale fora dali.
+
+**2.** a) Sim. Só tem quarto quem já foi internado. b) Não. A chuva de 2026 é conhecida antes da colheita de 2027. c) Sim. O motivo só existe depois do cancelamento.
+
+**3.** Nenhum com segurança. O teste virou validação, porque foi usado para escolher. Ele precisa de dados novos, ainda não vistos.
+
+**4.** Não é calibrado: o certo seria perto de 200 compras. Pode ser útil para **ordenar**, se quem recebeu 20% compra mais do que quem recebeu 10%.
+
+**5.** Sorteando alunos. Se um aluno tiver provas nas duas partes, o modelo será testado em alguém que já conhece, e a pergunta é sobre alguém novo.
+
+**6.** Resposta pessoal. Boas suspeitas são números de identificação, datas e colunas com valores vazios só em um dos grupos.
+:::
+
+## Resumo
+
+- Competições ensinam a modelar e a comparar. A pergunta, os dados e o uso ficam por conta de outros.
+- Quem testa muito e mostra o melhor mostra também a sorte. Guarde um teste para usar uma vez.
+- Vazamento é uma pista que não existiria na hora da previsão. Conferir a origem de cada coluna é a melhor defesa.
+- Ordenar bem e dizer chances verdadeiras são qualidades diferentes.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- FORTUNE. [*Box office boffo for brainiacs: the Netflix Prize*](https://fortune.com/2009/09/21/box-office-boffo-for-brainiacs-the-netflix-prize/). 21 set. 2009. (O prêmio, o número de equipes e os 24 minutos.)
+- FLOWINGDATA. [*Netflix never used its $1 million algorithm due to engineering costs*](https://flowingdata.com/?p=23269). 2012. (O trecho em que a Netflix explica por que não usou a solução vencedora.)
+- KAPOOR, Sayash; NARAYANAN, Arvind. [*Leakage and the reproducibility crisis in machine-learning-based science*](https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/). *Patterns*, v. 4, n. 9, 2023. (As 17 áreas e os 294 artigos.)
+
+Para ir além:
+
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Caps. 7 e 13. (Competições, vazamento e avaliação de modelos, em inglês.)
+- KAGGLE. [*Learn*](https://www.kaggle.com/learn). (Cursos curtos e gratuitos, com competições para iniciantes, em inglês.)

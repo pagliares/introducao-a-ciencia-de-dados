@@ -563,3 +563,16 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Seção 4.5: a rede de caronas tem uma ponte entre dois grupos, para mostrar o limite da contagem de contatos.
 - Seção 4.7: os conselhos de estudo se apoiam em pesquisas citadas. A orientação sobre o uso de inteligência artificial nos estudos é uma sugestão, e não uma regra da disciplina.
 - Seção 4.8: o resumo da LGPD cita os artigos da lei. A tabela de saúde do exemplo é inventada.
+
+## 2026-12-23 · Capítulo 5 do livro
+
+**Em avaliação.** Rascunho das seções 5.1 a 5.8. Todo trecho de código foi executado.
+
+- Seção 5.1: o filtro de spam aprende com dez mensagens inventadas, em português, para que cada conta possa ser conferida à mão.
+- Seção 5.2: em lugar de ações, o preço mensal da saca de café exportada por Minas (Comex Stat, 2000 a 2025). O vazamento aparece numa média centrada que "prevê" com o mês seguinte.
+- Seção 5.3: a filtragem colaborativa usa as notas inventadas de cinco amigos para filmes brasileiros.
+- Seção 5.4: a anomalia é procurada nas despesas dos 146 municípios, pela razão entre anos seguidos. O caso de Varginha já tinha aparecido na seção 1.1. As 10 mil transferências são inventadas.
+- Seção 5.5: a rede é a das divisas entre os municípios da região. O texto avisa que ela não mede a influência das cidades.
+- Seção 5.6: o fator de confusão e o paradoxo de Simpson aparecem na mortalidade de 2020 por município (SIM e Censo 2022), em duas faixas de idade. A população é a de 2022, e as taxas são aproximadas.
+- Seção 5.7: o placar com 200 modelos que só chutam é uma simulação. Os três casos de vazamento são inventados.
+- Seção 5.8: o MapReduce é mostrado com três frases. As ferramentas atuais são citadas, sem aula sobre elas.
