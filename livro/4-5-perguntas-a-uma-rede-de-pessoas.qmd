@@ -3,11 +3,295 @@ title: "4.5 Perguntas a uma rede de pessoas"
 subtitle: "Capítulo 4 · Aspectos da formação profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha as aulas [15](../aulas/aula-15/index.qmd) e [18](../aulas/aula-18/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [15](../aulas/aula-15/index.qmd) e [18](../aulas/aula-18/index.qmd).
 
-## O que vem nesta seção
+Dez estudantes de um campus inventado organizam caronas. Quem já viajou com quem está anotado num caderno. Eles pedem a você um pequeno sistema que responda:
 
-- Pessoas e amizades em listas e dicionários
-- Quem são os conectores?
-- Recomendar amigos
-- Salários, experiência e tópicos de interesse
+- Quem é importante para a rede funcionar?
+- Quem deveria conhecer quem?
+- Quanto deve custar uma carona?
+
+Nas aulas, fazemos perguntas parecidas à DataSciencester, a rede social imaginada por Joel Grus no livro *Data science do zero*. Aqui a rede é outra, e o código é novo. Não há nenhum comando que você não tenha visto nas seções 4.1 a 4.4. O que muda é o tamanho do problema: agora as peças trabalham juntas.
+
+## Uma rede vira dados
+
+Cada viagem em comum é um **par** de pessoas:
+
+```python
+pessoas = ["Ana", "Bia", "Caio", "Davi", "Elisa",
+           "Fábio", "Gabi", "Hugo", "Iara", "João"]
+
+pares = [("Ana", "Bia"), ("Ana", "Caio"), ("Ana", "Davi"),
+         ("Bia", "Caio"), ("Caio", "Davi"), ("Davi", "Elisa"),
+         ("Elisa", "Fábio"), ("Fábio", "Gabi"), ("Fábio", "Hugo"),
+         ("Fábio", "Iara"), ("Gabi", "Hugo"), ("Hugo", "Iara"),
+         ("Iara", "João")]
+```
+
+![A rede de caronas. O tamanho do círculo mostra com quantas pessoas cada um já viajou.](figuras/rede-de-caronas.svg){fig-alt="Rede com dez pessoas. Ana, Bia, Caio e Davi formam um grupo à esquerda. Fábio, Gabi, Hugo, Iara e João formam outro à direita. Elisa, em laranja, liga os dois grupos, por Davi e por Fábio."}
+
+Em computação, isso se chama **grafo** (*graph*): pontos ligados por linhas. Os pontos são os **nós** (*nodes*) e as linhas, as **arestas** (*edges*). Ruas, amizades, voos e páginas da internet cabem no mesmo desenho.
+
+A lista de pares é boa para anotar e ruim para consultar. Para saber com quem Fábio viajou, seria preciso ler a lista inteira. Vamos mudar a forma, sem mudar o conteúdo:
+
+```python
+contatos = {p: [] for p in pessoas}
+for a, b in pares:
+    contatos[a].append(b)
+    contatos[b].append(a)
+
+print(contatos["Fábio"])
+```
+
+O resultado é `['Elisa', 'Gabi', 'Hugo', 'Iara']`. Cada par entra duas vezes, porque se Ana viajou com Bia, Bia viajou com Ana. Escolher a forma dos dados conforme a pergunta é metade do trabalho de programar.
+
+## Quem é importante?
+
+A primeira ideia é contar contatos:
+
+```python
+total = {p: len(contatos[p]) for p in pessoas}
+media = sum(total.values()) / len(pessoas)
+print("Média de contatos:", media)
+
+ordem = sorted(pessoas, key=lambda p: total[p], reverse=True)
+for p in ordem[:3]:
+    print(p, total[p])
+```
+
+```
+Média de contatos: 2.6
+Fábio 4
+Ana 3
+Caio 3
+```
+
+Fábio lidera. Essa medida se chama **centralidade de grau** (*degree centrality*). Ela é simples e, muitas vezes, basta. Elisa, com dois contatos, fica entre as últimas.
+
+Mas olhe a figura de novo. O que acontece se Elisa trancar a matrícula?
+
+```python
+def alcanca(inicio, ausente):
+    """Quem recebe um recado que passa de contato em contato, sem a pessoa ausente."""
+    avisados = [inicio]
+    for p in avisados:
+        for c in contatos[p]:
+            if c != ausente and c not in avisados:
+                avisados.append(c)
+    return avisados
+
+print(alcanca("Ana", ausente="Fábio"))
+print(alcanca("Ana", ausente="Elisa"))
+print(alcanca("Ana", ausente="Caio"))
+```
+
+```
+['Ana', 'Bia', 'Caio', 'Davi', 'Elisa']
+['Ana', 'Bia', 'Caio', 'Davi']
+['Ana', 'Bia', 'Davi', 'Elisa', 'Fábio', 'Gabi', 'Hugo', 'Iara', 'João']
+```
+
+Sem Caio, que tem três contatos, o recado de Ana chega a todos os outros. Sem Elisa, que tem dois, a rede se parte em duas. Ela é uma **ponte**.
+
+Quem é mais importante, Fábio ou Elisa? Depende da pergunta. Para reunir muita gente depressa, Fábio. Para que os dois grupos continuem ligados, Elisa. Uma empresa que demitisse "quem tem poucas conexões" poderia estar cortando justamente a ponte.
+
+::: {.callout-note}
+## Como a função percorre a rede
+O laço `for p in avisados` percorre uma lista que cresce enquanto é percorrida. Cada pessoa avisada entra no fim da fila e, na sua vez, avisa os próprios contatos. A condição `c not in avisados` impede que o recado ande em círculos para sempre. Acompanhe com lápis a primeira chamada.
+:::
+
+## Quem deveria conhecer quem?
+
+As redes sociais sugerem "pessoas que talvez você conheça". Uma regra simples é procurar os **contatos dos contatos**: gente com quem você nunca viajou, mas que viajou com colegas seus. E quanto mais colegas em comum, melhor.
+
+```python
+from collections import Counter
+
+def sugestoes(pessoa):
+    em_comum = Counter()
+    for c in contatos[pessoa]:
+        for cc in contatos[c]:
+            if cc != pessoa and cc not in contatos[pessoa]:
+                em_comum[cc] += 1
+    return em_comum.most_common()
+
+print("Gabi:", sugestoes("Gabi"))
+print("João:", sugestoes("João"))
+```
+
+```
+Gabi: [('Iara', 2), ('Elisa', 1)]
+João: [('Fábio', 1), ('Hugo', 1)]
+```
+
+Gabi e Iara têm dois colegas em comum, Fábio e Hugo. É a melhor sugestão.
+
+As duas condições do `if` tiram a própria pessoa e quem já é contato. Experimente apagar uma delas para ver as sugestões ridículas que aparecem.
+
+### Por interesse
+
+Contato em comum não é o único critério. Alguém pode combinar com você sem ter nenhum colega na mesma roda:
+
+```python
+interesses = {
+    "Ana": ["futebol", "café", "estatística"],
+    "Bia": ["música", "cinema"],
+    "Caio": ["futebol", "programação"],
+    "Davi": ["café", "cinema", "música"],
+    "Elisa": ["estatística", "programação", "café"],
+    "Fábio": ["futebol", "churrasco"],
+    "Gabi": ["música", "programação"],
+    "Hugo": ["churrasco", "cinema"],
+    "Iara": ["programação", "estatística", "xadrez"],
+    "João": ["xadrez", "café"],
+}
+
+def parecidos(pessoa):
+    meus = set(interesses[pessoa])
+    notas = [(len(meus & set(interesses[o])), o) for o in pessoas if o != pessoa]
+    return sorted(notas, reverse=True)[:2]
+
+print(parecidos("Ana"))
+```
+
+O resultado é `[(2, 'Elisa'), (1, 'João')]`. Ana e Elisa nunca viajaram juntas e gostam de estatística e de café. O `&` entre dois conjuntos dá o que eles têm em comum, como na seção [4.3](4-3-listas-tuplas-e-dicionarios.qmd).
+
+O segundo lugar esconde um problema. Vários colegas têm **um** interesse em comum com Ana. João apareceu porque, no empate, o Python ordenou pelo nome, de trás para a frente. Ninguém decidiu isso: foi um acidente do código. Num sistema real, um acidente desses poderia dar vantagem permanente a quem se chama João. Pense sempre no que acontece nos empates.
+
+Essa ideia de recomendar pelo que é parecido volta, mais completa, na seção [5.3](5-3-sistemas-de-recomendacao.qmd).
+
+### Do que o grupo mais gosta?
+
+```python
+todos = Counter(i for p in pessoas for i in interesses[p])
+print(todos.most_common(3))
+```
+
+```
+[('café', 4), ('programação', 4), ('futebol', 3)]
+```
+
+São três linhas para uma resposta que serve para escolher o tema de um encontro. E o texto precisa estar padronizado: se alguém tivesse escrito "Café", com maiúscula, o Python contaria outro interesse.
+
+## Quanto custa uma carona?
+
+O caderno traz também a distância e o valor pago em algumas viagens:
+
+```python
+viagens = [(12, 8), (18, 10), (25, 12), (27, 15), (35, 16), (48, 22),
+           (52, 20), (60, 27), (75, 30), (90, 38), (110, 45)]
+```
+
+São pares de quilômetros e reais. Alguém pergunta: "quanto se paga, em média, por cada distância?". Se agruparmos por distância exata, cada grupo terá uma viagem só, e a média não dirá nada. Quando os grupos ficam pequenos demais, a saída é criar **faixas**:
+
+```python
+def faixa(km):
+    if km <= 30:
+        return "até 30 km"
+    elif km <= 60:
+        return "de 31 a 60 km"
+    return "mais de 60 km"
+
+por_faixa = {}
+for km, valor in viagens:
+    por_faixa.setdefault(faixa(km), []).append(valor)
+
+for f in por_faixa:
+    valores = por_faixa[f]
+    print(f"{f}: média de R$ {sum(valores) / len(valores):.2f} em {len(valores)} viagens")
+```
+
+```
+até 30 km: média de R$ 11.25 em 4 viagens
+de 31 a 60 km: média de R$ 21.25 em 4 viagens
+mais de 60 km: média de R$ 37.67 em 3 viagens
+```
+
+`setdefault` faz aqui o mesmo que o `defaultdict`: cria uma lista vazia na primeira vez.
+
+Agora há uma frase útil: "até 30 km, combine uns R$ 11". Os limites de 30 e 60 fui eu que escolhi. Outros limites dariam outras médias, e quem apresenta o resultado deve dizer isso. Mostrar **quantas viagens** há em cada faixa também é obrigação. Uma média de três viagens é um palpite educado.
+
+Outra resposta possível é a reta da seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd):
+
+```python
+from statistics import linear_regression
+
+km = [v[0] for v in viagens]
+reais = [v[1] for v in viagens]
+reta = linear_regression(km, reais)
+print(f"R$ {reta.intercept:.2f} fixos mais R$ {reta.slope:.2f} por km")
+```
+
+```
+R$ 3.19 fixos mais R$ 0.38 por km
+```
+
+A faixa é fácil de decorar. A reta trata melhor quem mora a 31 km, que não paga de repente quase o dobro de quem mora a 30. Para o cartaz do corredor, faixa. Para o aplicativo, reta.
+
+## O que os dados não disseram
+
+Antes de entregar o sistema, releia o que foi feito com o olhar da seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd):
+
+- A rede registra viagens **em comum**, e não amizade nem confiança. Ana pode ter viajado com Davi e jurado nunca mais.
+- João tem um contato. Ele é novo na cidade, mora longe ou foi deixado de lado? O número é o mesmo nos três casos.
+- Sugerir companhia de carona tem consequências. Alguém pode ter um bom motivo para não querer viajar com certa pessoa. O sistema precisa de um jeito fácil de dizer "esta sugestão, não", sem pedir explicação.
+
+São dez pessoas. Numa rede com dez milhões, os mesmos pontos valem, e ninguém consegue conferir os casos um a um.
+
+## Pratique
+
+1. Quem é a pessoa com menos contatos? Escreva o código com `min` e `key`.
+2. Sem executar, diga quem `sugestoes("Bia")` devolve. Depois confira.
+3. Crie um par novo, `("Bia", "Gabi")`, refaça o dicionário `contatos` e repita o teste da ausência de Elisa. O que mudou?
+4. Escreva a função `quem_gosta(tema)`, que devolve a lista de pessoas com aquele interesse.
+5. Mude os limites das faixas para 50 e 100 km. As médias contam a mesma história?
+6. Uma empresa quer usar a rede de mensagens internas para descobrir "os funcionários mais importantes". Que dois problemas você apontaria?
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.**
+
+```python
+print(min(pessoas, key=lambda p: total[p]))
+```
+
+Mostra `João`.
+
+**2.** `[('Davi', 2)]`. Bia viajou com Ana e com Caio, e os dois viajaram com Davi.
+
+**3.** Agora há dois caminhos entre os grupos, e a falta de Elisa não parte mais a rede. Uma única ligação nova tirou dela o papel de ponte.
+
+**4.**
+
+```python
+def quem_gosta(tema):
+    return [p for p in pessoas if tema in interesses[p]]
+
+print(quem_gosta("xadrez"))
+```
+
+Mostra `['Iara', 'João']`.
+
+**5.** Até 50 km, são seis viagens com média de R$ 13,83. De 51 a 100, quatro, com média de R$ 28,75. Acima de 100, sobra uma, de R$ 45,00. A história geral é a mesma, preço maior para mais longe, mas a última faixa não é média de nada.
+
+**6.** Por exemplo: quem escreve muito não é necessariamente quem mais contribui, e quem liga dois setores pode trocar poucas mensagens. Além disso, as pessoas escreveram para trabalhar, e não para serem avaliadas. Usar as mensagens para isso exige informar os funcionários e ter uma base legal, como veremos na seção [4.8](4-8-etica-e-responsabilidade.qmd).
+:::
+
+## Resumo
+
+- Escolha a forma dos dados pela pergunta: pares para anotar, dicionário para consultar.
+- Contar contatos mostra quem conhece muita gente. Não mostra quem é ponte entre grupos.
+- Contatos em comum e interesses em comum são duas formas de sugerir pessoas.
+- Quando os grupos ficam pequenos demais, use faixas, e diga quantos casos há em cada uma.
+- Empates, limites e critérios são decisões. Tome-as de propósito.
+
+## Fontes
+
+As pessoas, os interesses e as viagens são inventados. As perguntas seguem a ideia do primeiro capítulo de Grus:
+
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 1. (A DataSciencester, a rede social das aulas 15 e 18.)
+
+Para ir além:
+
+- EASLEY, David; KLEINBERG, Jon. [*Networks, crowds, and markets*](https://www.cs.cornell.edu/home/kleinber/networks-book/). Cambridge: Cambridge University Press, 2010. (Redes de pessoas, com pontes e laços fracos. Em inglês, com leitura gratuita no site.)

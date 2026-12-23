@@ -3,11 +3,306 @@ title: "4.2 Funções e textos"
 subtitle: "Capítulo 4 · Aspectos da formação profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [12](../aulas/aula-12/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [12](../aulas/aula-12/index.qmd).
 
-## O que vem nesta seção
+Uma loja anotou as vendas do dia assim:
 
-- Módulos
-- Funções
-- Textos (*strings*)
-- Exceções: o que fazer quando algo dá errado
+```
+"R$ 1.234,56"
+"r$ 89,90"
+" R$ 15,00 "
+```
+
+Para uma pessoa, são três valores em reais. Para o Python, são três textos, e somá-los daria uma colagem. O problema é comum: boa parte dos dados brasileiros chega com `R$`, com ponto nos milhares e com vírgula nos centavos.
+
+Ao fim desta seção, você vai ter uma ferramenta que transforma qualquer texto desses em número. Para isso, precisamos aprender a criar ferramentas, que são as **funções**, e a mexer em **textos**.
+
+## Funções: ferramentas com nome
+
+Uma **função** (*function*) é um pedaço de código com nome, que recebe algo e devolve um resultado. Você já usou algumas: `print`, `int`, `round`. Agora vai criar as suas:
+
+```python
+def lucro(sacas, preco, custos):
+    """Devolve o lucro de uma venda de café, em reais."""
+    receita = sacas * preco
+    return receita - custos
+
+print(lucro(312, 1850, 420000))
+print(lucro(95, 1850, 160000))
+```
+
+```
+157200
+15750
+```
+
+As partes são:
+
+- `def` anuncia que vem uma função, e `lucro` é o nome;
+- entre parênteses ficam os **parâmetros**, o que a função precisa receber;
+- o texto entre três aspas explica para que ela serve;
+- `return` diz o que ela devolve.
+
+Definir a função não calcula nada. Ela só trabalha quando é **chamada**, com os valores entre parênteses.
+
+### `return` não é `print`
+
+É a confusão mais comum desta aula. `print` mostra na tela, para você ler. `return` entrega o valor ao programa, para ser usado depois:
+
+```python
+def dobro_mostra(x):
+    print(x * 2)
+
+def dobro_devolve(x):
+    return x * 2
+
+a = dobro_mostra(5)
+b = dobro_devolve(5)
+print("a vale", a)
+print("b vale", b)
+```
+
+```
+10
+a vale None
+b vale 10
+```
+
+`None` quer dizer "nada". A primeira função mostrou 10 e não entregou coisa alguma. Pense numa padaria: `print` é a foto do pão na vitrine, e `return` é o pão na sua mão. Quase sempre você quer `return`.
+
+### Valores padrão e nomes
+
+Um parâmetro pode ter um valor **padrão** (*default*), usado quando você não diz nada:
+
+```python
+def preco_final(valor, desconto=0, frete=20):
+    return valor * (1 - desconto) + frete
+
+print(preco_final(100))
+print(preco_final(100, desconto=0.1))
+print(preco_final(100, frete=0))
+```
+
+Os resultados são `120`, `110.0` e `100`. Escrever o nome na chamada, como em `desconto=0.1`, deixa claro o que é cada número.
+
+### Por que se dar ao trabalho?
+
+- **Conserto num lugar só.** Se a regra do frete mudar, você muda uma linha, e não vinte.
+- **Leitura.** `lucro(312, 1850, 420000)` se explica sozinho.
+- **Teste.** Dá para conferir a peça antes de montar a máquina.
+
+Uma função deve fazer **uma** coisa. Se o nome precisar de um "e", como em `le_arquivo_e_calcula_media`, talvez sejam duas.
+
+### Funções que recebem funções
+
+No Python, uma função é um valor como os outros. Dá para entregá-la a outra função:
+
+```python
+def aplica(f, x):
+    return f(x)
+
+print(aplica(dobro_devolve, 21))
+print(aplica(lambda x: x + 1, 21))
+```
+
+O resultado é `42` e `22`. O `lambda` cria uma função curta, sem nome, para usar uma vez. Vai ser útil na seção [4.4](4-4-decisoes-e-repeticoes.qmd), para pôr listas em ordem.
+
+## Módulos: ferramentas dos outros
+
+O Python vem com muitas funções guardadas em **módulos** (*modules*), que você traz com `import`:
+
+```python
+import math
+from statistics import mean
+
+print(math.sqrt(144))        # raiz quadrada
+print(mean([7, 8, 6]))       # média
+```
+
+Há duas formas. Com `import math`, você escreve `math.sqrt`, e fica claro de onde veio. Com `from statistics import mean`, você usa `mean` direto. Existe ainda o apelido, que verá em quase todo código de ciência de dados: `import pandas as pd`.
+
+Evite `from math import *`, que traz tudo de uma vez. Um dos nomes trazidos pode apagar um que você criou, sem aviso.
+
+## Textos
+
+Um texto, em programação, se chama ***string***. Escreva entre aspas simples ou duplas, tanto faz. Se o texto tiver uma aspa dentro, use o outro tipo por fora: `"copo d'água"`.
+
+Um texto vem com ferramentas próprias, chamadas com um ponto. São os **métodos** (*methods*):
+
+```python
+cidade = "  três pontas "
+
+print(cidade.strip())                  # tira os espaços das pontas
+print(cidade.strip().title())          # primeira letra maiúscula
+print(cidade.strip().upper())          # tudo maiúsculo
+print(cidade.replace("três", "3"))     # troca um pedaço por outro
+print(len(cidade))                     # quantos caracteres, com os espaços
+```
+
+```
+três pontas
+Três Pontas
+TRÊS PONTAS
+  3 pontas 
+14
+```
+
+Repare que `cidade` não mudou. Os métodos devolvem um texto **novo**. Se quiser guardar, escreva `cidade = cidade.strip()`.
+
+Mais dois que você usará sempre: `split` corta um texto em pedaços, e `join` cola os pedaços.
+
+```python
+linha = "Varginha;136467;395.40"
+partes = linha.split(";")
+print(partes)
+print(" | ".join(partes))
+```
+
+```
+['Varginha', '136467', '395.40']
+Varginha | 136467 | 395.40
+```
+
+Foi assim que os primeiros programas leram planilhas: cada linha é um texto, e o ponto e vírgula separa as colunas. Os números continuam sendo textos até você convertê-los.
+
+### Montar frases com f-strings
+
+Para misturar valores num texto, ponha um `f` antes das aspas e os valores entre chaves:
+
+```python
+nome = "Varginha"
+populacao = 136467
+area = 395.40
+
+print(f"{nome} tem {populacao} habitantes.")
+print(f"São {populacao / area:.1f} habitantes por km².")
+```
+
+```
+Varginha tem 136467 habitantes.
+São 345.1 habitantes por km².
+```
+
+O `:.1f` pede uma casa decimal. O valor não muda, só a forma de mostrar.
+
+## Juntar tudo: ler dinheiro
+
+Voltamos à loja. O plano, em português, antes do código:
+
+1. deixar tudo em minúsculas e tirar o `r$`;
+2. tirar os espaços das pontas;
+3. tirar os pontos dos milhares;
+4. trocar a vírgula por ponto;
+5. converter para número.
+
+```python
+def le_reais(texto):
+    """Transforma um texto como 'R$ 1.234,56' no número 1234.56."""
+    limpo = texto.lower().replace("r$", "").strip()
+    limpo = limpo.replace(".", "").replace(",", ".")
+    return float(limpo)
+
+print(le_reais("R$ 1.234,56") + le_reais("r$ 89,90") + le_reais(" R$ 15,00 "))
+```
+
+O resultado é `1339.46`. A ordem dos passos 3 e 4 importa. Trocando a vírgula antes, o ponto que acabamos de criar também seria apagado, e 1.234,56 viraria 123456.
+
+### Quando o texto não é um número
+
+E se alguém tiver escrito "a combinar"? O `float` não sabe o que fazer, e o programa para com um `ValueError`. Podemos nos preparar:
+
+```python
+def le_reais_ou_none(texto):
+    try:
+        return le_reais(texto)
+    except ValueError:
+        return None
+
+print(le_reais_ou_none("R$ 40,00"))
+print(le_reais_ou_none("a combinar"))
+```
+
+```
+40.0
+None
+```
+
+O Python tenta executar o que está em `try`. Se der um `ValueError`, executa o que está em `except`. A escolha do que devolver é sua, e ela tem consequências. Devolver `None` diz "não sei". Devolver `0` diria que a venda foi de graça, e a média do dia ficaria errada sem ninguém perceber. É a questão do zero e do vazio, da seção [3.3](3-3-modelos-e-analise-exploratoria.qmd), agora dentro do código.
+
+## Pratique
+
+1. Escreva a função `imc(peso, altura)`, que devolve o peso dividido pela altura ao quadrado. Teste com 70 kg e 1,75 m.
+2. O que o programa mostra?
+
+    ```python
+    def soma(a, b):
+        a + b
+
+    print(soma(2, 3))
+    ```
+
+3. Escreva a função `iniciais(nome)`, que recebe `"ana lima"` e devolve `"A.L."`. Dica: `split` e depois a primeira letra de cada parte, com `parte[0]`.
+4. Deixe estes três textos iguais, com uma linha de código: `"VARGINHA"`, `" varginha"`, `"Varginha "`.
+5. O que `le_reais("1234.56")` devolve? Por que isso é perigoso?
+6. Crie `conta(valor, pessoas=2, gorjeta=0.1)`, que devolve quanto cada pessoa paga num restaurante.
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.**
+
+```python
+def imc(peso, altura):
+    return peso / altura ** 2
+
+print(round(imc(70, 1.75), 1))
+```
+
+Mostra `22.9`.
+
+**2.** `None`. A função calcula a soma e joga fora, porque falta o `return`.
+
+**3.** Uma solução para nomes de duas partes:
+
+```python
+def iniciais(nome):
+    partes = nome.upper().split()
+    return f"{partes[0][0]}.{partes[1][0]}."
+
+print(iniciais("ana lima"))
+```
+
+**4.** `texto.strip().title()` devolve `"Varginha"` nos três casos. `lower()` no lugar de `title()` também serve, desde que se use sempre o mesmo.
+
+**5.** Devolve `123456.0`, cem vezes mais. A função supõe que o ponto separa milhares. Um valor no formato americano passa sem erro nenhum. Antes de usar a função num arquivo novo, olhe em que formato ele está.
+
+**6.**
+
+```python
+def conta(valor, pessoas=2, gorjeta=0.1):
+    return valor * (1 + gorjeta) / pessoas
+
+print(conta(100))
+```
+
+Mostra `55.00000000000001`. O computador guarda números decimais com uma precisão limitada, e às vezes sobra uma sujeira no fim. Use `round(..., 2)` ao mostrar dinheiro.
+:::
+
+## Resumo
+
+- Uma função recebe valores, faz uma coisa e devolve um resultado com `return`.
+- `print` mostra na tela. `return` entrega o valor ao programa.
+- Valores padrão e nomes na chamada deixam o código mais claro.
+- `import` traz ferramentas prontas.
+- Métodos como `strip`, `replace`, `split` e `join` limpam textos e devolvem um texto novo.
+- Com `try` e `except`, você decide o que fazer quando o dado vem errado. Não troque "não sei" por zero.
+
+## Fontes
+
+- PYTHON SOFTWARE FOUNDATION. [*O tutorial de Python*](https://docs.python.org/pt-br/3/tutorial/). (Funções estão no cap. 4, módulos no 6 e exceções no 8. Em português.)
+- PYTHON SOFTWARE FOUNDATION. [*Métodos de string*](https://docs.python.org/pt-br/3/library/stdtypes.html#string-methods). (A lista completa, em português.)
+
+Para ir além:
+
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 2. (Funções, *strings* e exceções, em ritmo mais rápido.)
+- PERKOVIC, Ljubomir. *Introdução à computação usando Python*. Rio de Janeiro: LTC, 2016. Caps. 3 e 4. (Funções e textos, com muitos exercícios.)

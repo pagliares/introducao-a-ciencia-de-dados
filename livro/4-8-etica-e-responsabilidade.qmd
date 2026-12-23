@@ -3,10 +3,191 @@ title: "4.8 Ética e responsabilidade"
 subtitle: "Capítulo 4 · Aspectos da formação profissional"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [20](../aulas/aula-20/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [20](../aulas/aula-20/index.qmd).
 
-## O que vem nesta seção
+Hospitais dos Estados Unidos usavam um programa para decidir quais pacientes receberiam um acompanhamento especial. O programa dava uma nota de risco a cada um. A cor da pele não entrava na conta.
 
-- Arrogância e responsabilidade
-- Privacidade e a LGPD
-- O que se espera de quem trabalha com dados
+Em 2019, quatro pesquisadores compararam pacientes com a **mesma nota**. Os negros estavam bem mais doentes do que os brancos. Se a nota medisse de fato a doença, a parcela de negros entre os escolhidos para o programa subiria de 17,7% para 46,5%.
+
+O que houve? Os criadores precisavam de um número que representasse "precisar de cuidado", e escolheram **quanto o paciente custou** no ano. Parece razoável: quem está mais doente gasta mais. Só que, naquele país, os negros têm menos acesso a médicos e hospitais, e por isso gastam menos com a mesma doença. O programa aprendeu a prever gasto e foi usado como se previsse doença.
+
+Ninguém quis prejudicar ninguém. A escolha estava numa linha de código, e a conta estava certa. É assim que a maior parte dos problemas éticos aparece neste trabalho: não como um vilão, e sim como uma decisão técnica que ninguém discutiu.
+
+## Onde as escolhas se escondem
+
+Já vimos várias. A tabela junta algumas, com a pergunta que ajuda a enxergá-las:
+
+| Escolha técnica | A pergunta por trás | Onde vimos |
+|---|---|---|
+| O que a coluna mede | Custo representa doença? Domicílio fiscal representa lavoura? | [3.2](3-2-pensamento-estatistico.qmd) |
+| Quem está nos dados | Quem não usa o aplicativo tem voz? | [2.1](2-1-big-data-e-datificacao.qmd) |
+| O que o modelo tenta acertar | Repetir as contratações do passado é o que queremos? | [3.2](3-2-pensamento-estatistico.qmd) |
+| Por qual critério ordenar | Quem é atendido primeiro? | [4.4](4-4-decisoes-e-repeticoes.qmd) |
+| Quanta folga somar | Qual dos dois erros prejudica mais, e a quem? | [3.4](3-4-o-processo-de-ciencia-de-dados.qmd) |
+
+: {tbl-colwidths="[28,52,20]"}
+
+O passo mais arriscado do caso dos hospitais tem nome. Quando não dá para medir o que interessa, usamos um **substituto** (*proxy*). Notas substituem aprendizado, curtidas substituem interesse, prisões substituem crimes. Substitutos são inevitáveis. O perigo é esquecer que são substitutos.
+
+## Quando o erro tem endereço
+
+Um modelo com 95% de acerto parece bom. Falta perguntar **em quem** ele erra.
+
+Em 2019, polícias de alguns estados brasileiros começaram a usar câmeras com reconhecimento facial. A Rede de Observatórios da Segurança acompanhou os casos divulgados entre março e outubro daquele ano e contou 151 prisões. Entre as pessoas cuja cor era informada, 90,5% eram negras.
+
+O que dá para concluir? Com cuidado: o levantamento foi feito a partir de notícias e publicações das polícias, porque não havia dados oficiais, e em muitos casos faltava informação. O número não prova que as câmeras erram mais com pessoas negras. Ele pode refletir também onde as câmeras foram postas e quem já estava na lista de procurados. Seja qual for a combinação, o resultado recaiu sobre um grupo, e o pedido de dados oficiais, que permitiriam explicar por quê, ficou sem resposta.
+
+Fica uma regra: **meça o erro em cada grupo, e não só no total.** Um erro total de 5% pode ser de 1% para uns e 30% para outros.
+
+## Quando o modelo cria a prova
+
+Imagine um banco que nega crédito a moradores de um bairro porque, no passado, ali houve muitos atrasos. Sem crédito, as lojas não abrem, os empregos vão embora, e mais gente atrasa as contas. No ano seguinte, os dados confirmam que o bairro é arriscado.
+
+A matemática Cathy O'Neil, uma das autoras do livro que usamos nas aulas, estudou casos assim e deu um nome aos piores: **algoritmos de destruição em massa**. Eles têm três marcas: são **opacos**, porque quem é avaliado não sabe como; agem em **grande escala**; e causam **dano**, muitas vezes realimentado por eles mesmos.
+
+As três marcas servem de teste para qualquer sistema, inclusive os seus.
+
+## Privacidade não é segredo
+
+Você conta um problema de saúde ao médico e não o conta ao chefe. O fato é o mesmo, e não é bem um segredo, já que o médico sabe. O que importa é a informação circular **onde você espera que circule**. Quando a farmácia vende o seu histórico a uma seguradora, a informação saiu do lugar.
+
+### Tirar o nome não basta
+
+Uma pesquisa sobre saúde publica esta tabela, sem os nomes. As pessoas são inventadas:
+
+| Cidade | Sexo | Nascimento | Diagnóstico |
+|---|:-:|:-:|---|
+| Varginha | F | 1998 | Asma |
+| Varginha | F | 1998 | Diabetes |
+| Varginha | M | 1975 | Hipertensão |
+| Cidade pequena | M | 1941 | Depressão |
+
+: {tbl-colwidths="[30,14,22,34]"}
+
+Quantos homens nascidos em 1941 moram numa cidade de 1.500 habitantes? Talvez uns cinco. Quem conhece a cidade precisa de mais um detalhe, e já sabe de quem é o diagnóstico.
+
+Nos Estados Unidos, a pesquisadora Latanya Sweeney calculou, com o censo de 1990, que sexo, data de nascimento completa e código postal bastavam para identificar 87% da população. Outro pesquisador refez a conta com o censo de 2000 e chegou a 63%. De um jeito ou de outro, é a maioria.
+
+Dá para reduzir o risco, e cada medida custa um pouco de informação: publicar a faixa de idade em vez do ano, juntar cidades pequenas numa região, publicar contagens em vez de linhas ou esconder grupos com menos de cinco pessoas.
+
+## O que diz a lei brasileira
+
+A **Lei Geral de Proteção de Dados** (LGPD), de 2018, vale para empresas, governos e para o seu estágio. O essencial, em cinco ideias:
+
+- **Dado pessoal** é qualquer informação ligada a uma pessoa identificada ou que possa ser identificada. A linha da tabela acima pode ser um dado pessoal, mesmo sem nome.
+- **Dado sensível** tem proteção maior: saúde, cor ou raça, religião, opinião política, vida sexual, biometria, entre outros.
+- **É preciso um motivo previsto na lei** para usar dados pessoais. O consentimento é um deles, e há outros, como cumprir uma obrigação legal, executar uma política pública ou fazer pesquisa.
+- **A finalidade amarra o uso.** Dado coletado para entregar uma encomenda não pode ser usado para qualquer outra coisa. E só se deve coletar o **necessário**.
+- **A pessoa tem direitos**: saber que dados existem, corrigi-los e pedir a revisão de uma decisão tomada só por computador, como a negativa de um empréstimo.
+
+Quem fiscaliza é a Autoridade Nacional de Proteção de Dados (ANPD). Em julho de 2024, ela mandou a Meta, dona do Facebook e do Instagram, parar de usar publicações de brasileiros para treinar inteligência artificial. No fim de agosto, liberou o uso sob condições: avisar as pessoas, facilitar a recusa e deixar de fora os menores de 18 anos.
+
+Este resumo não substitui a leitura da lei nem a orientação de um advogado. E a lei é o piso. Muita coisa permitida continua sendo uma má ideia.
+
+## Um dilema sem resposta pronta
+
+Uma cidade tem um pronto-socorro e um serviço de saúde mental. Os sistemas não conversam. Às vezes chega à emergência alguém em crise, e a equipe não sabe que remédios a pessoa toma.
+
+Ligar os dois sistemas pode salvar vidas. Pode também fazer com que qualquer funcionário curioso descubra quem faz tratamento, numa cidade em que todos se conhecem. E, se as pessoas souberem disso, algumas deixarão de procurar ajuda.
+
+Não existe a opção "sem risco". Não ligar também é uma escolha, com vítimas que ninguém contabiliza. O que melhora a decisão é detalhar: **quem** pode ver, **o quê**, **em que situação**, com que **registro** de cada consulta, e **quem foi ouvido** antes, inclusive os pacientes.
+
+## O vício da certeza
+
+O caso do Google Flu, na seção [2.1](2-1-big-data-e-datificacao.qmd), mostrou uma equipe brilhante que confiou demais no próprio modelo. A história da ciência tem muitos outros exemplos. A ferramenta nova funciona tão bem num problema que parece servir para todos, e quem conhece o assunto passa a ser visto como atrasado.
+
+O remédio é a dúvida organizada:
+
+- **Procure onde o seu modelo falha**, antes que outra pessoa encontre. Dê a tarefa a um colega que não gosta da sua ideia.
+- **Diga "não sei".** É difícil, sobretudo no primeiro emprego. "Não sei, e para saber eu precisaria de tais dados" é uma resposta profissional.
+- **Ouça quem conhece o assunto**, a começar por quem será atingido.
+- **Deixe um caminho de volta.** Quem recebe uma decisão automática precisa poder contestá-la com uma pessoa.
+
+## Sete perguntas antes de entregar
+
+1. O que o modelo tenta prever é mesmo **o que importa**, ou um substituto?
+2. **Quem** não está nos dados?
+3. O erro é **parecido** entre os grupos?
+4. As pessoas **sabem** que os dados delas estão sendo usados assim? Ficariam surpresas?
+5. O que acontece quando o modelo **erra**, e com quem?
+6. Alguém pode **contestar** o resultado?
+7. Eu aceitaria ser **avaliado** por este sistema?
+
+Se alguma resposta incomodar, converse com a equipe. E se mandarem seguir mesmo assim? Registre por escrito o que apontou, procure quem na organização responde por isso e lembre-se de que recusar é uma possibilidade. É fácil escrever essa frase num livro e difícil vivê-la no primeiro emprego, com contas a pagar. Por isso vale pensar **agora** em que você não faria.
+
+## Uma espiada no código
+
+Medir o erro por grupo é simples. Aqui, cada par diz o grupo da pessoa e se o modelo acertou. Os dados são inventados:
+
+```python
+from collections import defaultdict
+
+casos = ([("A", True)] * 76 + [("A", False)] * 4
+         + [("B", True)] * 14 + [("B", False)] * 6)
+
+por_grupo = defaultdict(list)
+for grupo, acertou in casos:
+    por_grupo[grupo].append(acertou)
+
+print("Total:", sum(acertou for _, acertou in casos) / len(casos))
+for grupo, lista in por_grupo.items():
+    print(grupo, sum(lista) / len(lista), "em", len(lista), "pessoas")
+```
+
+```
+Total: 0.9
+A 0.95 em 80 pessoas
+B 0.7 em 20 pessoas
+```
+
+O modelo acerta 90% no total. No grupo B, erra com três em cada dez. Como o grupo é menor, o problema quase some na média. Se você só publicar o primeiro número, ninguém ficará sabendo, talvez nem você.
+
+## Pratique
+
+1. Que substituto está sendo usado, e o que ele deixa de fora?
+    a. Uma escola mede a qualidade dos professores pela nota média dos alunos.
+    b. Uma plataforma mede o interesse por um vídeo pelo tempo em que ele ficou na tela.
+2. Uma prefeitura quer publicar a lista de atendimentos de um posto de saúde, sem os nomes, com data, bairro, idade e diagnóstico. O que você sugere?
+3. Uma academia coletou o telefone dos alunos para avisar de aulas canceladas. Agora quer vender a lista a uma loja de suplementos. Que ideia da LGPD isso contraria?
+4. No código, troque os 14 acertos e 6 erros do grupo B por 18 e 2. O que muda no total e em cada grupo?
+5. Escreva uma frase que comece com "Como profissional de dados, eu não...". Compare com a de dois colegas.
+
+::: {.callout-tip collapse="true"}
+## Respostas
+
+**1.** a) A nota substitui o ensino. Fica de fora o ponto de partida: um professor pode ensinar muito a uma turma que chegou com mais dificuldades. b) O tempo substitui o interesse. Ficam de fora quem dormiu com o celular ligado e quem assistiu com raiva.
+
+**2.** Publicar contagens, e não linhas: por mês, por região maior e por faixa de idade, sem grupos muito pequenos. Antes, perguntar para que a lista será usada, porque talvez um total já baste.
+
+**3.** A finalidade. O telefone foi dado para um uso, e a venda é outro, que os alunos não esperam. Seria preciso um novo motivo previsto na lei e informar as pessoas.
+
+**4.** O total sobe para 0,94 e o grupo B, para 0,9. O A continua em 0,95. O total mudou só quatro pontos, e o grupo B, vinte.
+
+**5.** Não há resposta única. As mais úteis são concretas: "não publico tabela com linhas de pessoas" orienta mais do que "não faço o mal".
+:::
+
+## Resumo
+
+- A maior parte dos problemas éticos nasce de escolhas técnicas que ninguém discutiu.
+- Um substituto (*proxy*) não é a coisa que interessa. Custo não é doença.
+- Meça o erro em cada grupo, e não só no total.
+- Tirar o nome não torna uma tabela anônima.
+- A LGPD exige motivo, finalidade e o mínimo necessário, e dá direitos às pessoas. Ela é o piso.
+- Desconfie da própria certeza, ouça quem será atingido e deixe um caminho para contestar.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- OBERMEYER, Ziad; POWERS, Brian; VOGELI, Christine; MULLAINATHAN, Sendhil. Dissecting racial bias in an algorithm used to manage the health of populations. *Science*, v. 366, n. 6464, p. 447–453, 2019. [Resumo](https://pubmed.ncbi.nlm.nih.gov/31649194/). (O programa que confundia custo com doença. Em inglês.)
+- INTERCEPT BRASIL. [*Exclusivo: levantamento revela que 90,5% dos presos por monitoramento facial no Brasil são negros*](https://intercept.com.br/2019/11/21/presos-monitoramento-facial-brasil-negros/). 21 nov. 2019. (O levantamento da Rede de Observatórios da Segurança e os seus limites.)
+- SWEENEY, Latanya. [*Simple demographics often identify people uniquely*](https://dataprivacylab.org/projects/identifiability/paper1.pdf). Pittsburgh: Carnegie Mellon University, 2000. (Os 87%. Em inglês.)
+- GOLLE, Philippe. [*Revisiting the uniqueness of simple demographics in the US population*](https://crypto.stanford.edu/~pgolle/papers/census.html). 2006. (Os 63%. Em inglês.)
+- BRASIL. [*Lei nº 13.709, de 14 de agosto de 2018*](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm). Lei Geral de Proteção de Dados Pessoais. (Definições no art. 5º, princípios no 6º, motivos nos arts. 7º e 11, direitos nos arts. 18 e 20.)
+- FUTURE OF PRIVACY FORUM. [*Processing of personal data for AI training in Brazil*](https://fpf.org/blog/processing-of-personal-data-for-ai-training-in-brazil-takeaways-from-anpds-preliminary-decisions-in-the-meta-case/). 2024. (As decisões da ANPD no caso da Meta. Em inglês. Em português, há a [notícia da decisão de julho](https://agenciagov.ebc.com.br/noticias/202407/anpd-determina-suspensao-cautelar-do-tratamento-de-dados-pessoais-para-treinamento-da-ia-da-meta).)
+
+Para ir além:
+
+- O'NEIL, Cathy. *Algoritmos de destruição em massa*. [S. l.]: Rua do Sabão, 2020. (A edição brasileira de *Weapons of math destruction*, com muitos casos.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 16. (O que se espera da próxima geração. É a leitura da aula 20. Em inglês.)
+- NISSENBAUM, Helen. *Privacy in context: technology, policy, and the integrity of social life*. Stanford: Stanford University Press, 2010. (A privacidade como informação que circula no lugar esperado. Em inglês.)

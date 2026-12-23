@@ -56,14 +56,14 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 
 | Seção | Aulas | Situação |
 |---|:-:|:-:|
-| [4.1 Primeiros passos em Python](4-1-primeiros-passos-em-python.qmd) | 11 | [Em breve]{.selo .selo-breve} |
-| [4.2 Funções e textos](4-2-funcoes-e-textos.qmd) | 12 | [Em breve]{.selo .selo-breve} |
-| [4.3 Listas, tuplas e dicionários](4-3-listas-tuplas-e-dicionarios.qmd) | 13⁠–⁠14 | [Em breve]{.selo .selo-breve} |
-| [4.4 Decisões e repetições](4-4-decisoes-e-repeticoes.qmd) | 17 | [Em breve]{.selo .selo-breve} |
-| [4.5 Perguntas a uma rede de pessoas](4-5-perguntas-a-uma-rede-de-pessoas.qmd) | 15 e 18 | [Em breve]{.selo .selo-breve} |
-| [4.6 Aleatoriedade e próximos passos](4-6-aleatoriedade-e-proximos-passos.qmd) | 19 | [Em breve]{.selo .selo-breve} |
-| [4.7 Aprender ciência de dados](4-7-aprender-ciencia-de-dados.qmd) | 16 | [Em breve]{.selo .selo-breve} |
-| [4.8 Ética e responsabilidade](4-8-etica-e-responsabilidade.qmd) | 20 | [Em breve]{.selo .selo-breve} |
+| [4.1 Primeiros passos em Python](4-1-primeiros-passos-em-python.qmd) | 11 | [Em construção]{.selo .selo-construcao} |
+| [4.2 Funções e textos](4-2-funcoes-e-textos.qmd) | 12 | [Em construção]{.selo .selo-construcao} |
+| [4.3 Listas, tuplas e dicionários](4-3-listas-tuplas-e-dicionarios.qmd) | 13⁠–⁠14 | [Em construção]{.selo .selo-construcao} |
+| [4.4 Decisões e repetições](4-4-decisoes-e-repeticoes.qmd) | 17 | [Em construção]{.selo .selo-construcao} |
+| [4.5 Perguntas a uma rede de pessoas](4-5-perguntas-a-uma-rede-de-pessoas.qmd) | 15 e 18 | [Em construção]{.selo .selo-construcao} |
+| [4.6 Aleatoriedade e próximos passos](4-6-aleatoriedade-e-proximos-passos.qmd) | 19 | [Em construção]{.selo .selo-construcao} |
+| [4.7 Aprender ciência de dados](4-7-aprender-ciencia-de-dados.qmd) | 16 | [Em construção]{.selo .selo-construcao} |
+| [4.8 Ética e responsabilidade](4-8-etica-e-responsabilidade.qmd) | 20 | [Em construção]{.selo .selo-construcao} |
 
 : {tbl-colwidths="[62,16,22]"}
 
@@ -98,5 +98,6 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 | 23/12/2026 | Seção 1.1 publicada, que completa o capítulo 1 |
 | 23/12/2026 | Rascunho das seções 2.1 e 2.2, o capítulo 2 completo |
 | 23/12/2026 | Rascunho das seções 3.1 a 3.5, o capítulo 3 completo |
+| 23/12/2026 | Rascunho das seções 4.1 a 4.8, o capítulo 4 completo |
 
 : {tbl-colwidths="[22,78]"}

@@ -553,3 +553,13 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Seção 3.3: o PIB por habitante de Extrema abre a seção. O sobreajuste usa oito municípios produtores de café e testa nos outros.
 - Seção 3.4: o caso do começo ao fim é a previsão de refeições de um restaurante universitário inventado, com dados simulados. A RealDirect continua só nos slides.
 - Seção 3.5: regressão linear, k-NN e k-médias respondem a três perguntas sobre os 146 municípios da região. O limite de 10% do território para chamar um município de cafeeiro é uma escolha do livro.
+
+## 2026-12-23 · Capítulo 4 do livro
+
+**Em avaliação.** Rascunho das seções 4.1 a 4.8.
+
+- Nas seções de Python (4.1 a 4.6), o código é próprio, com nomes em português. Os trechos de Grus, com nomes em inglês, continuam só nos slides e nos notebooks. Todo trecho foi executado, e as saídas do texto são as que apareceram.
+- Cada seção de Python parte de um problema e termina resolvendo-o: a conta de uma produtora de café (4.1), valores em reais escritos como texto (4.2), uma feira (4.3), as temperaturas de um posto de saúde (4.4), uma rede de caronas (4.5) e a coincidência de aniversários (4.6). As pessoas e os valores são inventados.
+- Seção 4.5: a rede de caronas tem uma ponte entre dois grupos, para mostrar o limite da contagem de contatos.
+- Seção 4.7: os conselhos de estudo se apoiam em pesquisas citadas. A orientação sobre o uso de inteligência artificial nos estudos é uma sugestão, e não uma regra da disciplina.
+- Seção 4.8: o resumo da LGPD cita os artigos da lei. A tabela de saúde do exemplo é inventada.
