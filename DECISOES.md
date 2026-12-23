@@ -591,3 +591,10 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 - Sai o arquivo `professor.qmd`. No lugar dele, `professor.html` redireciona o endereço antigo para o site pessoal.
 - A foto e os dados do professor continuam na capa, no rodapé e nos slides.
+
+## 2026-12-23 · Uso de inteligência artificial no livro
+
+**Decidido.** O livro declara o que foi feito com o Claude (Opus 5.6), da Anthropic, e que a revisão é do professor. O texto partiu da nota de outro livro dele e foi adaptado a este: inclui os dados, as contas, os códigos e os exercícios, e aponta para a seção 4.7, sobre IA nos estudos.
+
+- A nota fica na página inicial do livro, antes do registro de mudanças. O PDF usa o mesmo texto, logo depois do sumário.
+- O selo "Em construção" passa a dizer que a seção é um rascunho em revisão.

@@ -82,12 +82,14 @@ function prepara(texto) {
     return linha
       .replace(/^(#{2,5}) /, "#$1 ")
       .replace(/\[([^\]]+)\]\{\.selo \.selo-(\w+)\}/g, selo)
-      .replace(/(^|[^!])(\[[^\]]*\])\((?!https?:|mailto:|#)([^)\s]+)\)/g, (_, antes, rotulo, alvo) =>
+      .replace(/(^|[^!])(\[[^\]]*\])\((?!https?:|mailto:)([^)\s]+)\)/g, (_, antes, rotulo, alvo) =>
         `${antes}${rotulo}(${new URL(alvo.replace(/\.qmd(?=#|$)/, ".html"), site + "livro/")})`);
   }).join("\n");
 }
 
-let corpo = "";
+// A nota sobre o uso de IA fica em livro/index.qmd e abre também o PDF.
+const nota = campo(ler("livro/index.qmd"), /^(## Uso de inteligência artificial\n[\s\S]*?)(?=^## )/m, "a nota sobre o uso de IA");
+let corpo = `\n${prepara(nota).replace(/^### /m, "## ")}\n`;
 for (const cap of capitulos) {
   corpo += `\n# ${cap.titulo}\n`;
   for (const arquivo of cap.secoes) {
