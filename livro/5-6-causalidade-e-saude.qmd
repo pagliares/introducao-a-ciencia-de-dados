@@ -29,13 +29,13 @@ No total, a mortalidade é maior em Ouro Fino. Entre os mais novos, é maior em 
 
 Leia de novo. Três Corações tem a taxa mais alta em **cada um** dos grupos e a mais baixa no conjunto. Não há erro de conta. Ouro Fino tem mais idosos (22% contra 17%), e o grupo em que se morre mais pesa mais no total.
 
-É o **paradoxo de Simpson**. Ele aparece sempre que juntamos grupos de tamanhos diferentes. As diferenças dentro de cada faixa são pequenas aqui e podem ser só acaso. O alerta vale do mesmo jeito: um total pode dizer o contrário de todas as suas partes.
+É o **paradoxo de Simpson**. Ele pode aparecer quando a mistura de grupos muda de um lugar para o outro. As diferenças dentro de cada faixa são pequenas aqui e podem ser só acaso. O alerta vale do mesmo jeito: um total pode dizer o contrário de todas as suas partes.
 
 Então basta sempre separar em grupos? Também não. Separar pela idade faz sentido porque a idade vem **antes** e influencia a morte. Separar por algo que é consequência pode criar um erro novo. Que grupos usar é uma decisão sobre como o mundo funciona, e a tabela não a toma por você.
 
 ## Uma pergunta que aponta para uma mudança
 
-"Quem toma café vive mais?" é uma pergunta sobre associação. Uma pergunta causal tem outra forma: **se eu mudar isto, o que acontece com aquilo?** Se eu, que não tomo café, passar a tomar, viverei mais?
+"Quem toma café vive mais?" é uma pergunta sobre associação. Uma pergunta causal tem outra forma: **se eu mudar isto, o que acontece com aquilo?** Se alguém que não toma café passar a tomar, viverá mais?
 
 A dificuldade é que só temos um mundo. Quando tomo o remédio e melhoro, nunca saberei se teria melhorado sem ele. O resultado que não aconteceu é o **contrafactual** (*counterfactual*).
 
