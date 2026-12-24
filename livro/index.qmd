@@ -1,11 +1,12 @@
 ---
-title: "Ciência de Dados: uma introdução com Python"
+title: "Introdução à Ciência de Dados"
+pagetitle: "Livro"
 subtitle: "O livro da disciplina · Prof. Rodrigo Martins Pagliares"
 ---
 
 Parte da bibliografia da disciplina está em inglês. Este livro traz os temas das aulas em português, com as minhas explicações e os meus exemplos. Escrevo o livro ao longo do semestre e publico cada seção aqui assim que fica pronta. Uma seção já publicada pode ganhar exemplos e correções depois das aulas, então vale voltar a ela.
 
-[Baixar o livro em PDF](livro.pdf){.btn .btn-primary .botao-livro download="ciencia-de-dados-uma-introducao-com-python.pdf"}
+[Baixar o livro em PDF](livro.pdf){.btn .btn-primary .botao-livro download="introducao-a-ciencia-de-dados.pdf"}
 
 O PDF é gerado de novo a cada mudança no site. A capa traz a data da versão.
 
@@ -110,5 +111,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 23/12/2026 | Rascunho do capítulo 5: as oito seções, com sete figuras, quatro conjuntos de dados e exercícios resolvidos |
 | 23/12/2026 | Rascunho do capítulo 6: o mercado de dados no Brasil. O livro tem agora um primeiro rascunho completo |
 | 23/12/2026 | Nota sobre o uso de inteligência artificial na escrita do livro |
+| 24/12/2026 | O livro muda de título: de *Ciência de Dados: uma introdução com Python* para *Introdução à Ciência de Dados* |
 
 : {tbl-colwidths="[22,78]"}

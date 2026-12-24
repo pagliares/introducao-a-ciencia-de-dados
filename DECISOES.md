@@ -598,3 +598,10 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 - A nota fica na página inicial do livro, antes do registro de mudanças. O PDF usa o mesmo texto, logo depois do sumário.
 - O selo "Em construção" passa a dizer que a seção é um rascunho em revisão.
+
+## 2026-12-24 · Novo título do livro
+
+**Decidido.** O livro passa a se chamar *Introdução à Ciência de Dados*, o mesmo nome da disciplina, sem subtítulo. Antes era *Ciência de Dados: uma introdução com Python*.
+
+- O endereço do livro e o do PDF (`livro/livro.pdf`) não mudam. Muda só o nome com que o arquivo é salvo.
+- Na capa do PDF, a linha "Livro da disciplina" não repete mais o nome.

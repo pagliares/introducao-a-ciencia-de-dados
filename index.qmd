@@ -9,7 +9,7 @@ title-block-banner-color: "#ffffff"
 Bem-vindo ao site da disciplina. Aqui ficam o livro, o cronograma, os slides, os notebooks e os enunciados dos exercícios e do projeto final.
 
 ::: {.chamada-livro}
-**Ciência de Dados: uma introdução com Python** é o livro da disciplina, em português. Escrevo e publico cada seção aqui no site, ao longo do semestre. Também dá para baixar em PDF.
+**Introdução à Ciência de Dados** é também o nome do livro da disciplina, em português. Escrevo e publico cada seção aqui no site, ao longo do semestre. Também dá para baixar em PDF.
 
 [Abrir o livro](livro/index.qmd){.btn .btn-primary}
 :::
