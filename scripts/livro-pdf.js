@@ -25,7 +25,6 @@ const campo = (texto, re, nome) => {
   return m[1];
 };
 const site = campo(config, /site-url: "([^"]+)"/, "site-url no _quarto.yml");
-const disciplina = campo(config, /website:\n  title: "([^"]+)"/, "o título do site");
 const semestre = campo(config, /description: ".*?(\d{4}\/\d{2})"/, "o semestre");
 const corMenu = campo(config, /background: "(#[0-9a-fA-F]{6})"/, "a cor do menu");
 const titulo = campo(ler("livro/index.qmd"), /^title: "([^"]+)"/m, "o título do livro");
@@ -122,7 +121,7 @@ const capa = `
   #text(size: 16pt)[Prof. Rodrigo Martins Pagliares]
   #v(1fr)
   #text(size: 11pt)[
-    Livro da disciplina #${txt(disciplina)} · #${txt(semestre)} \\
+    Livro da disciplina · #${txt(semestre)} \\
     Bacharelado em Ciência de Dados · ICSA/UNIFAL-MG, campus Varginha \\
     Versão de ${data}
   ]
