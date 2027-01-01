@@ -131,19 +131,7 @@ O resultado é 27.3, 24.8, 27.5, 18.8 e 24.5. Quatro amostras chegam perto de 25
 4. "Analisamos todas as 2 milhões de mensagens enviadas na nossa rede social e concluímos que o brasileiro está mais triste." Aponte dois problemas.
 5. No código, troque 400 por 25 e depois por 4000. O que acontece com a variação entre as cinco amostras?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) População: as 10 mil lâmpadas do lote. Amostra: as 50 testadas. b) População: todos os alunos da universidade. Amostra: os 200 entrevistados.
-
-**2.** a) De sobrevivência: quem não viu resultado provavelmente já saiu. b) De não resposta: escreve quem ficou muito satisfeito ou muito irritado. c) De medida: quase ninguém sabe responder de cabeça.
-
-**3.** Cerca de 400. Para reduzir o erro à metade, a amostra precisa ser quatro vezes maior.
-
-**4.** Quem usa a rede não representa os brasileiros, e quem escreve muito pesa mais do que quem só lê. Além disso, "triste" foi medido de algum jeito, talvez pela contagem de palavras, que não entende ironia. Falta também dizer mais triste do que quando.
-
-**5.** Com 25, os resultados pulam muito de um sorteio para outro. Com 4000, ficam quase iguais, todos perto de 25,4%.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-2).
 
 ## Resumo
 

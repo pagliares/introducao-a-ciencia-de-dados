@@ -189,41 +189,7 @@ O computador aceita qualquer bagunça que funcione. Pessoas não. Três hábitos
 
 6. Escreva dois `assert` para a função `le_reais` da seção [4.2](4-2-funcoes-e-textos.qmd).
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.**
-
-```python
-random.seed(7)
-grupos = ["A", "B", "C", "D", "E"]
-random.shuffle(grupos)
-print(grupos)
-```
-
-Quem usar a mesma semente e a mesma lista obtém a mesma ordem.
-
-**2.**
-
-```python
-random.seed(5)
-sete = 0
-for _ in range(10000):
-    if random.randint(1, 6) + random.randint(1, 6) == 7:
-        sete = sete + 1
-print(sete / 10000)
-```
-
-Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,167. Com outras sementes, você verá valores um pouco acima e um pouco abaixo.
-
-**3.** Os seus números serão diferentes dos dele, e você não saberá se a diferença vem do sorteio ou de um erro.
-
-**4.** A chance fica perto de 0,51. Com 23 pessoas, a coincidência já é mais provável do que o contrário.
-
-**5.** Mostra `[('seg', 100), ('ter', 200)]`. A quarta-feira sumiu, sem nenhum aviso.
-
-**6.** Por exemplo, `assert le_reais("R$ 1.234,56") == 1234.56` e `assert le_reais("15,00") == 15`.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-6).
 
 ## Resumo
 

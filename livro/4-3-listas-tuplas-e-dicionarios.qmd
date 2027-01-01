@@ -291,36 +291,7 @@ Conjuntos têm outra vantagem: perguntar se algo está lá dentro é quase insta
 5. Com a lista `municipios` desta seção, calcule a população somada das três cidades.
 6. Uma pesquisa tem 500 respostas e 480 nomes diferentes. Cite duas explicações.
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) `notas[0]` e `notas[-1]`. b) `notas[:3]`. c) `sum(notas) / len(notas)`, que dá `7.5`.
-
-**2.** `[100, 2]`. `a` e `b` são duas etiquetas da mesma lista.
-
-**3.** a) Dicionário, com o nome como chave. b) Lista, porque a ordem importa. c) Conjunto. d) Tupla.
-
-**4.**
-
-```python
-print(Counter("varginha"))
-```
-
-A letra `a` aparece duas vezes, e as outras seis, uma vez cada.
-
-**5.**
-
-```python
-total = 0
-for m in municipios:
-    total = total + m["populacao"]
-print(total)
-```
-
-Mostra `245204`.
-
-**6.** Vinte respostas repetem um nome já visto. Pode ser a mesma pessoa que respondeu duas vezes ou pessoas diferentes com o mesmo nome. Só o nome não decide. É preciso outra informação, como a data de nascimento.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-3).
 
 ## Resumo
 

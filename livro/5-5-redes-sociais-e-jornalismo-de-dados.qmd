@@ -140,21 +140,7 @@ print(dias_ate("Três Corações"))
 5. No mapa da água, um município aparece "sem dados". Escreva duas explicações possíveis e o que perguntaria à empresa.
 6. Mude o código para consultar a população de Alfenas (3101607).
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** Porque os caminhos entre outros municípios não precisam passar por eles. Também porque recortei a região: os vizinhos de São Paulo e do resto de Minas ficaram fora do desenho. Pequeno na rede de divisas não é pequeno na vida das pessoas.
-
-**2.** Resposta pessoal. A linha pode ser "está no mesmo grupo" ou "conversou neste mês", e as duas redes são diferentes. Quem liga dois lados da família tem intermediação alta.
-
-**3.** A hora de cada compartilhamento, a data de criação das contas, quantas postagens cada uma faz por dia e de quem cada uma recebeu.
-
-**4.** Resposta pessoal. Por exemplo: "quanto a prefeitura gastou com transporte escolar?". Primeiro o arquivo pronto, no portal da transparência. Se não houver, um pedido pela Lei de Acesso à Informação.
-
-**5.** A empresa pode não ter feito os testes ou pode ter feito e não enviado. Eu perguntaria: "os testes foram feitos? Podem me mandar os laudos?".
-
-**6.** Troque `3170701` por `3101607`. A resposta é 78.970 habitantes.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-5).
 
 ## Resumo
 

@@ -176,17 +176,7 @@ Dois cuidados evitam os erros mais comuns. Divida sempre pelo valor **inicial**:
 3. Uma manchete diz: "Cidade registra o dobro de casos de dengue em um mês". Que informações você pediria antes de concluir que há um surto?
 4. Um aplicativo de corridas quer saber se os moradores de uma cidade estão satisfeitos com o transporte e pergunta isso aos próprios usuários. Quem ficou de fora?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** Basta trocar os valores: `(521753 - 566911) / 566911 * 100`. O resultado é `-8.0`, uma queda de 8%.
-
-**2.** a) Descritiva. b) Causal, porque pergunta o efeito de uma ação. c) Preditiva. d) Exploratória, porque procura um padrão.
-
-**3.** Não há resposta única. Boas perguntas: quantos casos eram antes (de 2 para 4 também é o dobro)? Como foi o mesmo mês nos anos anteriores, já que a dengue aumenta na estação chuvosa? A cidade passou a fazer mais testes? De onde vem o dado?
-
-**4.** Quem não usa o aplicativo: pessoas sem celular ou internet, quem anda de ônibus ou a pé e quem desistiu do aplicativo por estar insatisfeito. A resposta vale para os usuários, e não para a cidade.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-1-1).
 
 ## Resumo
 

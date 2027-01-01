@@ -164,21 +164,7 @@ for maquinas in [1, 10, 100, 1000, 10000]:
 5. A tabela de hoje tem 200 linhas, e a de todos os outros dias, perto de 3.000. Escreva um `if` que avise. Que outras conferências você faria?
 6. Volte às vagas da seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd). O que uma engenheira de dados faz que um analista não faz?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** As de a e c. No romance, cada capítulo depende do anterior.
-
-**2.** `mapear` devolve `max(texto.split(), key=len)`, e `reduzir` faz o mesmo com as finalistas. Não é preciso juntar por palavra, porque há um resultado só.
-
-**3.** O número de clientes de cada loja. Com ele, calcula-se o gasto total e se divide pelo total de clientes.
-
-**4.** a) Tempo real. b) Lote. c) Tempo real, ou pelo menos de poucos em poucos minutos.
-
-**5.** Por exemplo: `if linhas < 1500: print("Conferir a carga de hoje")`. Outras: há datas no futuro? Valores negativos? Lojas que sumiram? Linhas repetidas?
-
-**6.** Ela constrói o caminho por onde os dados chegam, limpos e no horário. O analista parte daí para responder às perguntas. Em empresas pequenas, a mesma pessoa faz as duas coisas.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-8).
 
 ## Resumo
 

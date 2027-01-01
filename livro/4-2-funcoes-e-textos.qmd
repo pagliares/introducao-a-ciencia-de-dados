@@ -248,47 +248,7 @@ O Python tenta executar o que está em `try`. Se der um `ValueError`, executa o 
 5. O que `le_reais("1234.56")` devolve? Por que isso é perigoso?
 6. Crie `conta(valor, pessoas=2, gorjeta=0.1)`, que devolve quanto cada pessoa paga num restaurante.
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.**
-
-```python
-def imc(peso, altura):
-    return peso / altura ** 2
-
-print(round(imc(70, 1.75), 1))
-```
-
-Mostra `22.9`.
-
-**2.** `None`. A função calcula a soma e joga fora, porque falta o `return`.
-
-**3.** Uma solução para nomes de duas partes:
-
-```python
-def iniciais(nome):
-    partes = nome.upper().split()
-    return f"{partes[0][0]}.{partes[1][0]}."
-
-print(iniciais("ana lima"))
-```
-
-**4.** `texto.strip().title()` devolve `"Varginha"` nos três casos. `lower()` no lugar de `title()` também serve, desde que se use sempre o mesmo.
-
-**5.** Devolve `123456.0`, cem vezes mais. A função supõe que o ponto separa milhares. Um valor no formato americano passa sem erro nenhum. Antes de usar a função num arquivo novo, olhe em que formato ele está.
-
-**6.**
-
-```python
-def conta(valor, pessoas=2, gorjeta=0.1):
-    return valor * (1 + gorjeta) / pessoas
-
-print(conta(100))
-```
-
-Mostra `55.00000000000001`. O computador guarda números decimais com uma precisão limitada, e às vezes sobra uma sujeira no fim. Use `round(..., 2)` ao mostrar dinheiro.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-2).
 
 ## Resumo
 

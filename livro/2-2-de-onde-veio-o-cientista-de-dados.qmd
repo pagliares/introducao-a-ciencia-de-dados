@@ -148,19 +148,7 @@ O resultado é 375, −313 e 97. Quase tudo o que entra em maio e junho sai até
 4. Uma prefeitura quer usar os dados de vacinação para descobrir por que alguns pais não vacinam os filhos. Que pergunta um cientista social faria antes de abrir a tabela?
 5. Procure três vagas de cientista de dados na internet e conte quantos dos requisitos pertencem a cada círculo do diagrama. Sobrou algum que não cabe em nenhum?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) Estatística. b) Computação. c) Negócios, embora ele trabalhasse numa empresa de computadores. d) Estatística.
-
-**2.** a) Pesquisa tradicional: tem estatística e conhecimento do assunto. b) Zona de perigo: entre dez tentativas, a mais bonita pode ter vencido por sorte. c) Aprendizado de máquina: falta o conhecimento do assunto.
-
-**3.** O número está certo, e a manchete engana. A queda acontece todo ano, depois das contratações de maio e junho. Uma versão honesta compararia agosto com os agostos anteriores.
-
-**4.** Há mais de uma boa resposta. Por exemplo: "não vacinar" é uma escolha ou uma dificuldade? A tabela mostra quem não foi ao posto, e não o motivo. Pode ser medo da vacina, falta de transporte ou um horário de atendimento que coincide com o do trabalho. Para saber, é preciso conversar com as famílias.
-
-**5.** Depende das vagas. Comunicação, trabalho em equipe e inglês costumam ficar de fora dos três círculos.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-2-2).
 
 ## Resumo
 

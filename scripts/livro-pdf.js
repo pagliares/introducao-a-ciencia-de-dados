@@ -32,10 +32,12 @@ const titulo = campo(ler("livro/index.qmd"), /^title: "([^"]+)"/m, "o título do
 const menu = config.slice(config.indexOf("- id: livro"), config.indexOf("page-footer:"));
 const abertura = []; // páginas antes do capítulo 1: prefácio e "Como usar este livro"
 const capitulos = [];
+const apendices = []; // páginas depois do último capítulo: arquivos apendice-*.qmd
 for (const linha of menu.split("\n")) {
   const cap = linha.match(/- section: "([^"]+)"/);
   const sec = linha.match(/- livro\/(\S+\.qmd)/);
   if (cap) capitulos.push({ titulo: cap[1], secoes: [] });
+  else if (sec && sec[1].startsWith("apendice-")) apendices.push(sec[1]);
   else if (sec) (capitulos.length ? capitulos[capitulos.length - 1].secoes : abertura).push(sec[1]);
 }
 if (!capitulos.length) throw new Error("O sidebar do livro não tem capítulos.");
@@ -83,8 +85,10 @@ function prepara(texto) {
     if (/^\[[^\]]+\]\{\.selo /.test(linha)) linha = `::: {.situacao}\n${linha}\n:::`;
     return linha
       .replace(/^(#{2,5}) /, "#$1 ")
+      // Links para uma resposta do apêndice levam à página do próprio PDF.
+      .replace(/\]\(apendice-[\w-]+\.qmd(#[\w-]+)\)/g, "]($1)")
       .replace(/\[([^\]]+)\]\{\.selo \.selo-(\w+)\}/g, selo)
-      .replace(/(^|[^!])(\[[^\]]*\])\((?!https?:|mailto:)([^)\s]+)\)/g, (_, antes, rotulo, alvo) =>
+      .replace(/(^|[^!])(\[[^\]]*\])\((?!https?:|mailto:|#respostas-)([^)\s]+)\)/g, (_, antes, rotulo, alvo) =>
         `${antes}${rotulo}(${new URL(alvo.replace(/\.qmd(?=#|$)/, ".html"), site + "livro/")})`);
   }).join("\n");
 }
@@ -124,6 +128,11 @@ for (const cap of capitulos) {
     }
     corpo += `\n## ${titulo}\n${texto}\n`;
   });
+}
+
+for (const arquivo of apendices) {
+  const { titulo, texto } = pagina(arquivo);
+  corpo += `\n# ${titulo}\n${texto}\n`;
 }
 
 // ---------- Capa, sumário e estilo (Typst) ----------

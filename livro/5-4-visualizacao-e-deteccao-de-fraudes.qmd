@@ -159,21 +159,7 @@ São seis linhas depois da importação. Troque `plt.ylim(0, 800)` por `plt.ylim
 5. Num hospital, a agulha no palheiro é uma doença rara. Você escolheria um limite alto ou baixo no primeiro exame da doença? Por quê?
 6. Por que comparar cada município com ele mesmo, e não com os outros? Dê um exemplo da mesma ideia no seu extrato bancário.
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) Linhas. b) Barras. c) Pontos, um para cada pessoa.
-
-**2.** Resposta pessoal. Em geral a mensagem encolhe: o "salto" vira uma diferença modesta.
-
-**3.** Havia 30 + 20 = 50 fraudes. Revocação: 30 ÷ 50 = 60%. Precisão: 30 ÷ 40 = 75%.
-
-**4.** 4.950 ÷ 5.000 = 99%.
-
-**5.** Baixo, para não deixar um doente passar. Quem for apontado faz um segundo exame, mais preciso, que desfaz os alarmes falsos.
-
-**6.** Porque os municípios têm tamanhos muito diferentes, e o que é normal para um seria estranho para outro. No extrato, uma compra de R$ 500 no mercado pode ser rotina para uma família e um sinal de alerta para um estudante.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-4).
 
 ## Resumo
 

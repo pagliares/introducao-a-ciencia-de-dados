@@ -24,10 +24,7 @@ print(sum(idades) / len(idades))
 
 1. Exercício curto.
 
-::: {.callout-tip collapse="true"}
-## Resposta
-Texto da resposta.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-X-Y).
 
 ## Resumo
 

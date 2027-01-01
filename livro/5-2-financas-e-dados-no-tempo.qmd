@@ -135,21 +135,7 @@ A função `erro_medio` recebe **outra função** como argumento. Assim a conta 
 5. Um site promete um robô que "teria rendido 300% nos últimos dois anos". Escreva três perguntas para o vendedor.
 6. Baixe os dados da figura, calcule o preço por saca de cada mês de 2011 e diga em que mês ele foi maior.
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** As de b e c. A de a tem uma data só, e a ordem das linhas não importa.
-
-**2.** 25%. De 100 cai para 80, e 80 × 1,25 = 100.
-
-**3.** O risco. Na segunda, o mês escolhido para vender faz muita diferença, para o bem e para o mal.
-
-**4.** Na terça-feira, a média da semana já contém quarta, quinta, sexta, sábado e domingo, que ainda não aconteceram.
-
-**5.** Por exemplo: "quantos robôs vocês testaram antes de escolher este?", "quanto teria rendido simplesmente comprar e esperar?" e "quanto ele rendeu **depois** de pronto, com dinheiro de verdade?".
-
-**6.** Divida `valor_dolares` por `peso_kg` e multiplique por 60. O maior valor de 2011 foi o de setembro, com 312 dólares por saca.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-2).
 
 ## Resumo
 

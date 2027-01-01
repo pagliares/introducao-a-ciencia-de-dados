@@ -249,36 +249,7 @@ São dez pessoas. Numa rede com dez milhões, os mesmos pontos valem, e ninguém
 5. Mude os limites das faixas para 50 e 100 km. As médias contam a mesma história?
 6. Uma empresa quer usar a rede de mensagens internas para descobrir "os funcionários mais importantes". Que dois problemas você apontaria?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.**
-
-```python
-print(min(pessoas, key=lambda p: total[p]))
-```
-
-Mostra `João`.
-
-**2.** `[('Davi', 2)]`. Bia viajou com Ana e com Caio, e os dois viajaram com Davi.
-
-**3.** Agora há dois caminhos entre os grupos, e a falta de Elisa não parte mais a rede. Uma única ligação nova tirou dela o papel de ponte.
-
-**4.**
-
-```python
-def quem_gosta(tema):
-    return [p for p in pessoas if tema in interesses[p]]
-
-print(quem_gosta("xadrez"))
-```
-
-Mostra `['Iara', 'João']`.
-
-**5.** Até 50 km, são seis viagens com média de R$ 13,83. De 51 a 100, quatro, com média de R$ 28,75. Acima de 100, sobra uma, de R$ 45,00. A história geral é a mesma, preço maior para mais longe, mas a última faixa não é média de nada.
-
-**6.** Por exemplo: quem escreve muito não é necessariamente quem mais contribui, e quem liga dois setores pode trocar poucas mensagens. Além disso, as pessoas escreveram para trabalhar, e não para serem avaliadas. Usar as mensagens para isso exige informar os funcionários e ter uma base legal, como veremos na seção [4.8](4-8-etica-e-responsabilidade.qmd).
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-5).
 
 ## Resumo
 

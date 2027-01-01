@@ -101,6 +101,7 @@ website:
         - section: "Capítulo 6 · Interação com o mercado de trabalho"
           contents:
             - livro/6-1-o-mercado-de-dados-no-brasil.qmd
+        - livro/apendice-a-respostas.qmd
   page-footer:
     # Foto do professor em círculo, à esquerda da identificação em duas linhas
     # (disciplina; professor, instituto e semestre). Tamanho, forma e arranjo

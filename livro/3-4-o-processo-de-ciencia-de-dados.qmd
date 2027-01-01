@@ -157,19 +157,7 @@ O resultado é `[36, 3, 20, 2, 1]`, com erro médio de 12,4. A função `abs` ti
 4. Um aplicativo prevê quais ruas terão trânsito e manda todos os usuários para um caminho alternativo. O que pode acontecer?
 5. Escolha uma pergunta do seu dia a dia e escreva uma frase para cada uma das sete etapas. Em qual delas você teve mais dificuldade?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) Limpeza. b) Pergunta. c) Exploração. d) Uso.
-
-**2.** Por exemplo, "amanhã vende o mesmo que hoje" ou "vende o mesmo que no mesmo dia da semana passada". A segunda costuma ser melhor, porque respeita a diferença entre um sábado e uma segunda.
-
-**3.** Vai aprender que a procura naquele tipo de dia é de 480, quando era maior. A cozinha fará 480 de novo, a comida acabará de novo, e o registro parecerá confirmar a previsão.
-
-**4.** O caminho alternativo fica congestionado, porque todos receberam o mesmo conselho. A previsão mudou o trânsito.
-
-**5.** Não há resposta única. É comum travar na primeira, porque transformar curiosidade em pergunta dá trabalho.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-4).
 
 ## Resumo
 

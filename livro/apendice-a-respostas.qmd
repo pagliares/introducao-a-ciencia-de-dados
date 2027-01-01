@@ -1,0 +1,522 @@
+---
+title: "Apêndice A · Respostas do Pratique"
+---
+
+Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta é um exemplo, e a sua pode ser diferente e boa.
+
+## Seção 1.1 · O que é ciência de dados? {#respostas-1-1}
+
+**1.** Basta trocar os valores: `(521753 - 566911) / 566911 * 100`. O resultado é `-8.0`, uma queda de 8%.
+
+**2.** a) Descritiva. b) Causal, porque pergunta o efeito de uma ação. c) Preditiva. d) Exploratória, porque procura um padrão.
+
+**3.** Não há resposta única. Boas perguntas: quantos casos eram antes (de 2 para 4 também é o dobro)? Como foi o mesmo mês nos anos anteriores, já que a dengue aumenta na estação chuvosa? A cidade passou a fazer mais testes? De onde vem o dado?
+
+**4.** Quem não usa o aplicativo: pessoas sem celular ou internet, quem anda de ônibus ou a pé e quem desistiu do aplicativo por estar insatisfeito. A resposta vale para os usuários, e não para a cidade.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 1.1](1-1-o-que-e-ciencia-de-dados.qmd#pratique)
+:::
+
+## Seção 2.1 · Big Data, “hype” e datificação {#respostas-2-1}
+
+**1.** a) Variedade. b) Velocidade. c) Volume.
+
+**2.** a) Digitalizar: o PDF é uma cópia da página. b) Datificar: agora dá para perguntar qual assunto derruba mais gente.
+
+**3.** Quem avaliou? Quem comprou e gostou, quem teve um problema e quem desistiu da compra não avaliam com a mesma frequência. A loja também pode ter pedido avaliação só depois das vendas que deram certo. O número 12 mil não responde a isso.
+
+**4.** A música A passa a vencer na maioria dos mundos, embora não seja melhor do que as outras. Uma pequena vantagem no começo é ampliada pelo ciclo.
+
+**5.** Não há resposta única. Por exemplo, conversas: hoje, um aplicativo guarda com quem você falou, quando e por quanto tempo. O tom de voz e o motivo da conversa se perdem.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 2.1](2-1-big-data-e-datificacao.qmd#pratique)
+:::
+
+## Seção 2.2 · De onde veio o cientista de dados {#respostas-2-2}
+
+**1.** a) Estatística. b) Computação. c) Negócios, embora ele trabalhasse numa empresa de computadores. d) Estatística.
+
+**2.** a) Pesquisa tradicional: tem estatística e conhecimento do assunto. b) Zona de perigo: entre dez tentativas, a mais bonita pode ter vencido por sorte. c) Aprendizado de máquina: falta o conhecimento do assunto.
+
+**3.** O número está certo, e a manchete engana. A queda acontece todo ano, depois das contratações de maio e junho. Uma versão honesta compararia agosto com os agostos anteriores.
+
+**4.** Há mais de uma boa resposta. Por exemplo: "não vacinar" é uma escolha ou uma dificuldade? A tabela mostra quem não foi ao posto, e não o motivo. Pode ser medo da vacina, falta de transporte ou um horário de atendimento que coincide com o do trabalho. Para saber, é preciso conversar com as famílias.
+
+**5.** Depende das vagas. Comunicação, trabalho em equipe e inglês costumam ficar de fora dos três círculos.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd#pratique)
+:::
+
+## Seção 3.1 · O perfil do cientista de dados {#respostas-3-1}
+
+**1.** a) Comunicação, apoiada na estatística. b) Conhecimento do assunto. c) Programação. d) Estatística.
+
+**2.** Por exemplo: "Nos dias mais quentes, o senhor vende mais sorvete. Vale conferir a previsão do tempo antes de fazer o pedido da semana."
+
+**3.** Os dados chegam certos e na hora, e ninguém os transforma em resposta. A equipe tende a construir sistemas que os outros setores não usam, porque falta quem converse com eles.
+
+**4.** Analista de dados. O título diz uma coisa e as tarefas, outra. Isso não faz da vaga uma vaga ruim, mas é bom saber antes.
+
+**5.** Não há resposta única. Quando as notas diferem muito, os exemplos ajudam a descobrir quem está usando outra régua.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 3.1](3-1-o-perfil-do-cientista-de-dados.qmd#pratique)
+:::
+
+## Seção 3.2 · Pensamento estatístico na era do Big Data {#respostas-3-2}
+
+**1.** a) População: as 10 mil lâmpadas do lote. Amostra: as 50 testadas. b) População: todos os alunos da universidade. Amostra: os 200 entrevistados.
+
+**2.** a) De sobrevivência: quem não viu resultado provavelmente já saiu. b) De não resposta: escreve quem ficou muito satisfeito ou muito irritado. c) De medida: quase ninguém sabe responder de cabeça.
+
+**3.** Cerca de 400. Para reduzir o erro à metade, a amostra precisa ser quatro vezes maior.
+
+**4.** Quem usa a rede não representa os brasileiros, e quem escreve muito pesa mais do que quem só lê. Além disso, "triste" foi medido de algum jeito, talvez pela contagem de palavras, que não entende ironia. Falta também dizer mais triste do que quando.
+
+**5.** Com 25, os resultados pulam muito de um sorteio para outro. Com 4000, ficam quase iguais, todos perto de 25,4%.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 3.2](3-2-pensamento-estatistico.qmd#pratique)
+:::
+
+## Seção 3.3 · Modelos e análise exploratória de dados {#respostas-3-3}
+
+**1.** Não há resposta única. a) Pode ignorar o nome dos clientes; não pode ignorar o dia da semana e os feriados. b) Pode ignorar a cor do ônibus; não pode ignorar o horário, por causa do trânsito.
+
+**2.** A soma é 36.100, e a média, cerca de 6.017. A mediana é 2.300, o meio entre 2.200 e 2.400. A mediana descreve melhor o que um funcionário típico recebe. Ninguém na empresa ganha perto da média.
+
+**3.** "E nos casos que ele não viu?" Acertar tudo no ajuste é sinal de que ele pode ter decorado.
+
+**4.** Provavelmente 999 é um código para "não informado". Confira na documentação do sistema. Se for isso, trate como vazio, sem apagar as pessoas, e registre a decisão. Se entrar na média, o 999 estraga a conta.
+
+**5.** Depende da coluna. Em "cafe_area_ha", por exemplo, os menores são zero, e vale lembrar o que esse zero quer dizer.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 3.3](3-3-modelos-e-analise-exploratoria.qmd#pratique)
+:::
+
+## Seção 3.4 · O processo de ciência de dados {#respostas-3-4}
+
+**1.** a) Limpeza. b) Pergunta. c) Exploração. d) Uso.
+
+**2.** Por exemplo, "amanhã vende o mesmo que hoje" ou "vende o mesmo que no mesmo dia da semana passada". A segunda costuma ser melhor, porque respeita a diferença entre um sábado e uma segunda.
+
+**3.** Vai aprender que a procura naquele tipo de dia é de 480, quando era maior. A cozinha fará 480 de novo, a comida acabará de novo, e o registro parecerá confirmar a previsão.
+
+**4.** O caminho alternativo fica congestionado, porque todos receberam o mesmo conselho. A previsão mudou o trânsito.
+
+**5.** Não há resposta única. É comum travar na primeira, porque transformar curiosidade em pergunta dá trabalho.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 3.4](3-4-o-processo-de-ciencia-de-dados.qmd#pratique)
+:::
+
+## Seção 3.5 · Algoritmos e modelos {#respostas-3-5}
+
+**1.** a) Regressão. b) Classificação. c) Agrupamento.
+
+**2.** 61 + 1,47 × 10.000 = 14.761, cerca de 14,8 mil toneladas.
+
+**3.** Com *k* = 1, gostei. Com *k* = 3, não gostei, por 2 a 1. Com *k* = 5, gostei, por 3 a 2. A escolha de *k* muda a resposta.
+
+**4.** Rodada 1, centros 18 e 19: grupos {18} e {19, 21, 45, 50}. Novos centros: 18 e 33,75. Rodada 2: {18, 19, 21} e {45, 50}. Novos centros: 19,3 e 47,5. Rodada 3: ninguém muda.
+
+**5.** Não. O algoritmo separou clientes parecidos nas medidas que recebeu. O nome foi dado por alguém, e um nome desses pode prejudicar pessoas. É preciso conferir se quem está no grupo de fato deixou de pagar.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 3.5](3-5-algoritmos-em-linguagem-simples.qmd#pratique)
+:::
+
+## Seção 4.1 · Primeiros passos em Python {#respostas-4-1}
+
+**1.** `print(7 * 24 * 60)` mostra `10080`.
+
+**2.** `cafe = 6.5`, `dias = 22` e `print(cafe * dias)` mostram `143.0`.
+
+**3.** a) `16`. b) `36`. c) `102`, porque são textos colados. d) `2`: 7 cabe 14 vezes em 100, e sobram 2.
+
+**4.** `9 5`. Na segunda linha, `b` recebeu o valor que `a` tinha naquele momento. Mudar `a` depois não muda `b`.
+
+**5.** O nome da variável tem um espaço; use `preco_saca`. O 312 está entre aspas e é texto. Falta fechar o parêntese do `print`.
+
+**6.** Com 312 sacas a R$ 1.300, a receita é 405.600, e falta dinheiro: o prejuízo é de R$ 14.400. O menor preço é `420000 / 312`, cerca de R$ 1.346,15 por saca.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 4.1](4-1-primeiros-passos-em-python.qmd#pratique)
+:::
+
+## Seção 4.2 · Funções e textos {#respostas-4-2}
+
+**1.**
+
+```python
+def imc(peso, altura):
+    return peso / altura ** 2
+
+print(round(imc(70, 1.75), 1))
+```
+
+Mostra `22.9`.
+
+**2.** `None`. A função calcula a soma e joga fora, porque falta o `return`.
+
+**3.** Uma solução para nomes de duas partes:
+
+```python
+def iniciais(nome):
+    partes = nome.upper().split()
+    return f"{partes[0][0]}.{partes[1][0]}."
+
+print(iniciais("ana lima"))
+```
+
+**4.** `texto.strip().title()` devolve `"Varginha"` nos três casos. `lower()` no lugar de `title()` também serve, desde que se use sempre o mesmo.
+
+**5.** Devolve `123456.0`, cem vezes mais. A função supõe que o ponto separa milhares. Um valor no formato americano passa sem erro nenhum. Antes de usar a função num arquivo novo, olhe em que formato ele está.
+
+**6.**
+
+```python
+def conta(valor, pessoas=2, gorjeta=0.1):
+    return valor * (1 + gorjeta) / pessoas
+
+print(conta(100))
+```
+
+Mostra `55.00000000000001`. O computador guarda números decimais com uma precisão limitada, e às vezes sobra uma sujeira no fim. Use `round(..., 2)` ao mostrar dinheiro.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 4.2](4-2-funcoes-e-textos.qmd#pratique)
+:::
+
+## Seção 4.3 · Listas, tuplas e dicionários {#respostas-4-3}
+
+**1.** a) `notas[0]` e `notas[-1]`. b) `notas[:3]`. c) `sum(notas) / len(notas)`, que dá `7.5`.
+
+**2.** `[100, 2]`. `a` e `b` são duas etiquetas da mesma lista.
+
+**3.** a) Dicionário, com o nome como chave. b) Lista, porque a ordem importa. c) Conjunto. d) Tupla.
+
+**4.**
+
+```python
+print(Counter("varginha"))
+```
+
+A letra `a` aparece duas vezes, e as outras seis, uma vez cada.
+
+**5.**
+
+```python
+total = 0
+for m in municipios:
+    total = total + m["populacao"]
+print(total)
+```
+
+Mostra `245204`.
+
+**6.** Vinte respostas repetem um nome já visto. Pode ser a mesma pessoa que respondeu duas vezes ou pessoas diferentes com o mesmo nome. Só o nome não decide. É preciso outra informação, como a data de nascimento.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 4.3](4-3-listas-tuplas-e-dicionarios.qmd#pratique)
+:::
+
+## Seção 4.4 · Decisões e repetições {#respostas-4-4}
+
+**1.** O primeiro mostra 2, 3 e 4, um por linha. O segundo mostra `11`: 4 mais 7. O 1 não passa no teste.
+
+**2.**
+
+```python
+def situacao(nota, faltas):
+    if faltas > 15:
+        return "reprovado por falta"
+    if nota >= 6:
+        return "aprovado"
+    return "em exame"
+
+print(situacao(8, 20), "/", situacao(8, 2), "/", situacao(5, 2))
+```
+
+A falta vem primeiro. Do contrário, o aluno com nota 8 e 20 faltas apareceria como aprovado.
+
+**3.** Mostra `0`, que nem está na lista. Como todos são negativos, nenhum supera o valor inicial. Comece com o primeiro item da lista ou use `max`.
+
+**4.** `[n * 2 for n in [3, 8, 5, 12] if n > 4]` dá `[16, 10, 24]`.
+
+**5.** `sorted(pacientes, key=lambda p: p["idade"])`.
+
+**6.** Não há resposta única. Uma regra possível soma pontos por febre alta e por idade acima de 60. Qualquer regra curta esquece algo: outras doenças, dor, gravidez, há quanto tempo a pessoa espera. É por isso que a classificação de risco nos hospitais tem protocolo próprio e é feita por profissionais.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 4.4](4-4-decisoes-e-repeticoes.qmd#pratique)
+:::
+
+## Seção 4.5 · Perguntas a uma rede de pessoas {#respostas-4-5}
+
+**1.**
+
+```python
+print(min(pessoas, key=lambda p: total[p]))
+```
+
+Mostra `João`.
+
+**2.** `[('Davi', 2)]`. Bia viajou com Ana e com Caio, e os dois viajaram com Davi.
+
+**3.** Agora há dois caminhos entre os grupos, e a falta de Elisa não parte mais a rede. Uma única ligação nova tirou dela o papel de ponte.
+
+**4.**
+
+```python
+def quem_gosta(tema):
+    return [p for p in pessoas if tema in interesses[p]]
+
+print(quem_gosta("xadrez"))
+```
+
+Mostra `['Iara', 'João']`.
+
+**5.** Até 50 km, são seis viagens com média de R$ 13,83. De 51 a 100, quatro, com média de R$ 28,75. Acima de 100, sobra uma, de R$ 45,00. A história geral é a mesma, preço maior para mais longe, mas a última faixa não é média de nada.
+
+**6.** Por exemplo: quem escreve muito não é necessariamente quem mais contribui, e quem liga dois setores pode trocar poucas mensagens. Além disso, as pessoas escreveram para trabalhar, e não para serem avaliadas. Usar as mensagens para isso exige informar os funcionários e ter uma base legal, como veremos na seção [4.8](4-8-etica-e-responsabilidade.qmd).
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 4.5](4-5-perguntas-a-uma-rede-de-pessoas.qmd#pratique)
+:::
+
+## Seção 4.6 · Aleatoriedade e próximos passos {#respostas-4-6}
+
+**1.**
+
+```python
+random.seed(7)
+grupos = ["A", "B", "C", "D", "E"]
+random.shuffle(grupos)
+print(grupos)
+```
+
+Quem usar a mesma semente e a mesma lista obtém a mesma ordem.
+
+**2.**
+
+```python
+random.seed(5)
+sete = 0
+for _ in range(10000):
+    if random.randint(1, 6) + random.randint(1, 6) == 7:
+        sete = sete + 1
+print(sete / 10000)
+```
+
+Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,167. Com outras sementes, você verá valores um pouco acima e um pouco abaixo.
+
+**3.** Os seus números serão diferentes dos dele, e você não saberá se a diferença vem do sorteio ou de um erro.
+
+**4.** A chance fica perto de 0,51. Com 23 pessoas, a coincidência já é mais provável do que o contrário.
+
+**5.** Mostra `[('seg', 100), ('ter', 200)]`. A quarta-feira sumiu, sem nenhum aviso.
+
+**6.** Por exemplo, `assert le_reais("R$ 1.234,56") == 1234.56` e `assert le_reais("15,00") == 15`.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 4.6](4-6-aleatoriedade-e-proximos-passos.qmd#pratique)
+:::
+
+## Seção 4.7 · Aprender ciência de dados {#respostas-4-7}
+
+**1.** a) Nenhum dos dois: é uma forma de releitura. b) Os dois ao mesmo tempo. c) Nenhum dos dois, e de véspera.
+
+**2.** Por exemplo: "Abri o notebook da aula 13 e executei a primeira célula com Shift+Enter. O círculo gira há cinco minutos e não aparece resultado. Já recarreguei a página. Uso o Firefox no Windows. A tela mostra 'Conectando'."
+
+**3.** Concluiria que não há efeito. Faria falta saber quais decisões a equipe tomou e se o resultado mudaria com outras escolhas igualmente razoáveis.
+
+**4.** Não há resposta única. Anote o ponto em que travou e tente de novo amanhã.
+
+**5.** Não há resposta única. Se a pergunta não couber numa frase, ela ainda está grande demais.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 4.7](4-7-aprender-ciencia-de-dados.qmd#pratique)
+:::
+
+## Seção 4.8 · Ética e responsabilidade {#respostas-4-8}
+
+**1.** a) A nota substitui o ensino. Fica de fora o ponto de partida: um professor pode ensinar muito a uma turma que chegou com mais dificuldades. b) O tempo substitui o interesse. Ficam de fora quem dormiu com o celular ligado e quem assistiu com raiva.
+
+**2.** Publicar contagens, e não linhas: por mês, por região maior e por faixa de idade, sem grupos muito pequenos. Antes, perguntar para que a lista será usada, porque talvez um total já baste.
+
+**3.** A finalidade. O telefone foi dado para um uso, e a venda é outro, que os alunos não esperam. Seria preciso um novo motivo previsto na lei e informar as pessoas.
+
+**4.** O total sobe para 0,94 e o grupo B, para 0,9. O A continua em 0,95. O total mudou só quatro pontos, e o grupo B, vinte.
+
+**5.** Não há resposta única. As mais úteis são concretas: "não publico tabela com linhas de pessoas" orienta mais do que "não faço o mal".
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 4.8](4-8-etica-e-responsabilidade.qmd#pratique)
+:::
+
+## Seção 5.1 · Filtros de spam {#respostas-5-1}
+
+**1.** Mensagens honestas também usam as palavras proibidas, e quem manda spam aprende a desviar das regras. Além disso, alguém teria de mantê-las para sempre.
+
+**2.** Nos spams: (0 + 1) ÷ 6 = 0,17. Nas boas: (2 + 1) ÷ 8 = 0,375. A força é 0,44: pista de mensagem boa.
+
+**3.** 0,67 × 2,67 × 0,27 = 0,47. Está abaixo de 1, e o filtro diz que é boa.
+
+**4.** a) Não tocar quando há fogo. Um alarme falso incomoda, e o silêncio pode matar. b) Depende do jornal: um erro cala um leitor, e o outro expõe alguém a uma ofensa. O importante é decidir de propósito. c) Os dois custam caro. Para o candidato, ser descartado sem motivo, e ele nem fica sabendo.
+
+**5.** Basta tirar o `.lower()`. Ganha-se a pista de quem grita. Perde-se contagem: "Clique" no começo da frase e "clique" no meio passam a ser palavras diferentes, cada uma com menos exemplos.
+
+**6.** Por exemplo: "das mensagens boas, quantas foram para o lixo?" e "em que mensagens isso foi medido, e elas se parecem com as nossas?".
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 5.1](5-1-filtros-de-spam.qmd#pratique)
+:::
+
+## Seção 5.2 · Finanças e dados no tempo {#respostas-5-2}
+
+**1.** As de b e c. A de a tem uma data só, e a ordem das linhas não importa.
+
+**2.** 25%. De 100 cai para 80, e 80 × 1,25 = 100.
+
+**3.** O risco. Na segunda, o mês escolhido para vender faz muita diferença, para o bem e para o mal.
+
+**4.** Na terça-feira, a média da semana já contém quarta, quinta, sexta, sábado e domingo, que ainda não aconteceram.
+
+**5.** Por exemplo: "quantos robôs vocês testaram antes de escolher este?", "quanto teria rendido simplesmente comprar e esperar?" e "quanto ele rendeu **depois** de pronto, com dinheiro de verdade?".
+
+**6.** Divida `valor_dolares` por `peso_kg` e multiplique por 60. O maior valor de 2011 foi o de setembro, com 312 dólares por saca.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 5.2](5-2-financas-e-dados-no-tempo.qmd#pratique)
+:::
+
+## Seção 5.3 · Sistemas de recomendação {#respostas-5-3}
+
+**1.** Em comum: Auto (5 e 4), Cidade (1 e 2), Que Horas (4 e 5) e Lisbela (5 e 4). As quatro diferenças são 1, e a semelhança é 1 ÷ 2 = 0,5.
+
+**2.** Espera-se um número mais baixo do que a média, porque Elisa, a mais parecida, deu 2. O programa responde com `prever("Célia", "Bacurau")`, que dá 3,2, contra 3,7 da média.
+
+**3.** As receitas mais populares, com variedade: um prato rápido, um vegetariano, um doce. O que elas escolherem começa a encher a tabela.
+
+**4.** a) A pessoa pode ter saído da sala. b) Um título exagerado ganha o clique e decepciona. c) Talvez ela nem tenha visto a sugestão, ou já tivesse o produto.
+
+**5.** Troque a condição por `if len(diferencas) < 2:`.
+
+**6.** Resposta pessoal. "Livros retirados" é fácil de medir e favorece os livros obrigatórios das disciplinas. "Livros lidos até o fim" é melhor, mas a biblioteca não tem como saber, e talvez não deva.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 5.3](5-3-sistemas-de-recomendacao.qmd#pratique)
+:::
+
+## Seção 5.4 · Visualização e detecção de fraudes {#respostas-5-4}
+
+**1.** a) Linhas. b) Barras. c) Pontos, um para cada pessoa.
+
+**2.** Resposta pessoal. Em geral a mensagem encolhe: o "salto" vira uma diferença modesta.
+
+**3.** Havia 30 + 20 = 50 fraudes. Revocação: 30 ÷ 50 = 60%. Precisão: 30 ÷ 40 = 75%.
+
+**4.** 4.950 ÷ 5.000 = 99%.
+
+**5.** Baixo, para não deixar um doente passar. Quem for apontado faz um segundo exame, mais preciso, que desfaz os alarmes falsos.
+
+**6.** Porque os municípios têm tamanhos muito diferentes, e o que é normal para um seria estranho para outro. No extrato, uma compra de R$ 500 no mercado pode ser rotina para uma família e um sinal de alerta para um estudante.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 5.4](5-4-visualizacao-e-deteccao-de-fraudes.qmd#pratique)
+:::
+
+## Seção 5.5 · Redes sociais e jornalismo de dados {#respostas-5-5}
+
+**1.** Porque os caminhos entre outros municípios não precisam passar por eles. Também porque recortei a região: os vizinhos de São Paulo e do resto de Minas ficaram fora do desenho. Pequeno na rede de divisas não é pequeno na vida das pessoas.
+
+**2.** Resposta pessoal. A linha pode ser "está no mesmo grupo" ou "conversou neste mês", e as duas redes são diferentes. Quem liga dois lados da família tem intermediação alta.
+
+**3.** A hora de cada compartilhamento, a data de criação das contas, quantas postagens cada uma faz por dia e de quem cada uma recebeu.
+
+**4.** Resposta pessoal. Por exemplo: "quanto a prefeitura gastou com transporte escolar?". Primeiro o arquivo pronto, no portal da transparência. Se não houver, um pedido pela Lei de Acesso à Informação.
+
+**5.** A empresa pode não ter feito os testes ou pode ter feito e não enviado. Eu perguntaria: "os testes foram feitos? Podem me mandar os laudos?".
+
+**6.** Troque `3170701` por `3101607`. A resposta é 78.970 habitantes.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 5.5](5-5-redes-sociais-e-jornalismo-de-dados.qmd#pratique)
+:::
+
+## Seção 5.6 · Causalidade e saúde {#respostas-5-6}
+
+**1.** a) O calor. b) A idade. c) O número de moradores, ou a presença de um hospital por perto.
+
+**2.** O hospital grande recebe os casos mais graves. É preciso comparar cirurgias parecidas em pacientes parecidos.
+
+**3.** Provavelmente a seta aponta para o outro lado: quem tem dificuldade é encaminhado ao reforço. Para saber se ele ajuda, compare alunos que estavam no mesmo nível antes.
+
+**4.** O vizinho talvez sarasse sem tomar. É preciso comparar um grupo que tomou com outro, parecido, que não tomou.
+
+**5.** Quando cada um escolhe, quem toma continua parecendo muito pior. No sorteio, os dois números ficam quase iguais, que é a verdade.
+
+**6.** Dá. Sorteie metade dos pacientes para receber o lembrete durante três meses e compare as faltas. Ninguém é prejudicado, porque o outro grupo recebe o atendimento de sempre. Peça autorização e avise as pessoas.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 5.6](5-6-causalidade-e-saude.qmd#pratique)
+:::
+
+## Seção 5.7 · Competições de dados {#respostas-5-7}
+
+**1.** Para que ninguém ganhe decorando o placar. A outra parte mostra quem aprendeu algo que vale fora dali.
+
+**2.** a) Sim. Só tem quarto quem já foi internado. b) Não. A chuva de 2026 é conhecida antes da colheita de 2027. c) Sim. O motivo só existe depois do cancelamento.
+
+**3.** Nenhum com segurança. O teste virou validação, porque foi usado para escolher. Ele precisa de dados novos, ainda não vistos.
+
+**4.** Não é calibrado: o certo seria perto de 200 compras. Pode ser útil para **ordenar**, se quem recebeu 20% compra mais do que quem recebeu 10%.
+
+**5.** Sorteando alunos. Se um aluno tiver provas nas duas partes, o modelo será testado em alguém que já conhece, e a pergunta é sobre alguém novo.
+
+**6.** Resposta pessoal. Boas suspeitas são números de identificação, datas e colunas com valores vazios só em um dos grupos.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 5.7](5-7-competicoes-de-dados.qmd#pratique)
+:::
+
+## Seção 5.8 · Engenharia de dados {#respostas-5-8}
+
+**1.** As de a e c. No romance, cada capítulo depende do anterior.
+
+**2.** `mapear` devolve `max(texto.split(), key=len)`, e `reduzir` faz o mesmo com as finalistas. Não é preciso juntar por palavra, porque há um resultado só.
+
+**3.** O número de clientes de cada loja. Com ele, calcula-se o gasto total e se divide pelo total de clientes.
+
+**4.** a) Tempo real. b) Lote. c) Tempo real, ou pelo menos de poucos em poucos minutos.
+
+**5.** Por exemplo: `if linhas < 1500: print("Conferir a carga de hoje")`. Outras: há datas no futuro? Valores negativos? Lojas que sumiram? Linhas repetidas?
+
+**6.** Ela constrói o caminho por onde os dados chegam, limpos e no horário. O analista parte daí para responder às perguntas. Em empresas pequenas, a mesma pessoa faz as duas coisas.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 5.8](5-8-engenharia-de-dados.qmd#pratique)
+:::
+
+## Seção 6.1 · O mercado de dados no Brasil {#respostas-6-1}
+
+**1.** Por exemplo: "média de quem, e quantas pessoas?", "com carteira ou PJ, e em que cidades?" e "de que ano, e qual é a mediana?".
+
+**2.** O segundo. O primeiro passou de 200 para 500: 300 pessoas a mais. O segundo passou de cerca de 190 mil para 200 mil: perto de 9.500 a mais.
+
+**3.** Resposta pessoal. Procure ferramentas citadas nos requisitos que nenhuma tarefa usa.
+
+**4.** Resposta pessoal. Uma coisa só, com um prazo, tem mais chance de acontecer do que cinco.
+
+**5.** Quem trabalha com dados sem se ver como "da área", como a pessoa do setor de orçamento de uma prefeitura, quem não frequenta grupos on-line e quem está sem tempo para responder.
+
+**6.** Resposta pessoal. Por exemplo: "em que meses a minha cidade mais contrata?", com os dados do Novo CAGED, e a limitação de que só aparece o trabalho com carteira.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 6.1](6-1-o-mercado-de-dados-no-brasil.qmd#pratique)
+:::

@@ -64,6 +64,8 @@ O livro tem capítulos (um por unidade da disciplina) e seções numeradas (1.1,
 4. Anote a publicação no **Registro de mudanças** de `livro/index.qmd`.
 5. No **Estudo da semana** correspondente, troque a leitura em inglês pela seção, mantendo o total de 3h20.
 
+As respostas do **Pratique** ficam em `livro/apendice-a-respostas.qmd`, uma parte por seção, com o identificador `{#respostas-4-1}`. A seção traz o link para elas.
+
 Os notebooks do livro ficam em `livro/notebooks/`, um por capítulo (`capitulo-1.ipynb`). São gerados a partir dos códigos das seções: ao mudar um código no livro, execute `python3 scripts/gerar_notebooks_livro.py` e inclua os notebooks no commit.
 
 Para criar uma seção nova, inclua o arquivo também no `sidebar` do `_quarto.yml`. O site mostra o código das seções sem executá-lo.

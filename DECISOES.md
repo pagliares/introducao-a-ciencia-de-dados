@@ -658,3 +658,10 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Os notebooks são gerados por `scripts/gerar_notebooks_livro.py`, a partir das seções, para o código não ficar diferente nos dois lugares.
 - Os códigos do "Pratique" e das respostas ficam só no livro. O notebook tem, em cada seção, uma célula vazia para os exercícios.
 - No capítulo 4, a orientação continua a ser digitar: o notebook serve para conferir ou destravar.
+
+## 2027-01-01 · Apêndice A com as respostas
+
+**Decidido.** As respostas do "Pratique" saem das seções e ficam no Apêndice A, no fim do livro, organizadas por seção. Cada "Pratique" termina com um link para as suas respostas.
+
+- No site, o apêndice é uma página própria, com link de volta para os exercícios. No PDF, o link leva à página do apêndice.
+- As respostas ficam à vista. A caixa que abria com um clique deixa de existir.
