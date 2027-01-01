@@ -643,3 +643,10 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - O parágrafo fica no início da primeira seção do capítulo, num bloco `.abertura-capitulo`. No PDF, ele aparece logo depois do título do capítulo. Se faltar, `scripts/livro-pdf.js` interrompe a geração e diz em qual arquivo.
 - O recuo vale também para o primeiro parágrafo depois de um título. Listas, tabelas, citações, caixas, legendas, código e a linha com a situação da seção não têm recuo.
 - As outras páginas do site não mudam.
+
+## 2026-12-31 · Três níveis de numeração no livro
+
+**Decidido.** O livro tem três níveis numerados: capítulo (1), seção (1.1) e subtítulo (1.1.1). O quarto nível, quando existe, fica sem número. Vale para o PDF e para o site.
+
+- Em avaliação: "Pratique", "Respostas", "Resumo" e "Fontes" ficam sem número, porque se repetem em toda seção.
+- O filtro `recursos/livro-numeracao.lua` põe os números na geração do site e do PDF. Incluir ou mover um subtítulo não exige renumerar os outros, e os endereços não mudam.

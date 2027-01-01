@@ -51,7 +51,7 @@ Use o site. Cada notebook tem um botão **Abrir no Colab**, que roda o código n
 
 O livro tem capítulos (um por unidade da disciplina) e seções numeradas (1.1, 1.2...). Cada seção é um arquivo.
 
-1. Abra o arquivo da seção em `livro/` e use `_modelo-secao.qmd` como ponto de partida. Mantenha o número no título (`"4.1 ..."`).
+1. Abra o arquivo da seção em `livro/` e use `_modelo-secao.qmd` como ponto de partida. Mantenha o número no título (`"4.1 ..."`). Os subtítulos `##` recebem o número (4.1.1, 4.1.2...) na publicação, então não o escreva; os `###` ficam sem número.
 2. Escreva texto e exemplos próprios. Os livros da bibliografia são citados em **Fontes**; não traduza nem parafraseie trechos longos deles.
 3. Troque o selo no alto da seção e no sumário (`livro/index.qmd`):
 
