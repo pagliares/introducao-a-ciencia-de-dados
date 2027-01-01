@@ -137,7 +137,9 @@ Você também produz dados. Pense numa quinta-feira de aula:
 : {tbl-colwidths="[23,27,22,28]"}
 :::
 
-As perguntas da última coluna parecem inofensivas. Mas os mesmos registros, juntos, dizem onde você mora, a que horas sai de casa e com quem anda. No Brasil, a Lei Geral de Proteção de Dados (LGPD) trata como dado pessoal qualquer informação ligada a uma pessoa identificada ou que possa ser identificada, e põe regras para quem usa esses dados. Guarde uma pergunta para o resto do curso: além de "o que dá para descobrir com estes dados?", pergunte "eu deveria?". Ela volta na seção [4.8](4-8-etica-e-responsabilidade.qmd).
+As perguntas da última coluna parecem inofensivas. Mas os mesmos registros, juntos, dizem onde você mora, a que horas sai de casa e com quem anda. No Brasil, a Lei Geral de Proteção de Dados (LGPD) trata como dado pessoal qualquer informação ligada a uma pessoa **identificada ou identificável**, e põe regras para quem usa esses dados. A pessoa é identificada quando o dado já diz quem ela é, como o nome completo ou o CPF. É identificável quando dá para descobrir quem ela é combinando informações, como data de nascimento, CEP e profissão.
+
+Guarde uma pergunta para o resto do curso: além de "o que dá para descobrir com estes dados?", pergunte "eu deveria?". Ela volta na seção [4.8](4-8-etica-e-responsabilidade.qmd).
 
 ## Uma espiada no código
 

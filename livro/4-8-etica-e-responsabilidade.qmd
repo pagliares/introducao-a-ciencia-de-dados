@@ -74,7 +74,7 @@ Dá para reduzir o risco, e cada medida custa um pouco de informação: publicar
 
 A **Lei Geral de Proteção de Dados** (LGPD), de 2018, vale para empresas, governos e para o seu estágio. O essencial, em cinco ideias:
 
-- **Dado pessoal** é qualquer informação ligada a uma pessoa identificada ou que possa ser identificada. A linha da tabela acima pode ser um dado pessoal, mesmo sem nome.
+- **Dado pessoal** é qualquer informação ligada a uma pessoa identificada ou identificável. A linha da tabela acima pode ser um dado pessoal, mesmo sem nome.
 - **Dado sensível** tem proteção maior: saúde, cor ou raça, religião, opinião política, vida sexual, biometria, entre outros.
 - **É preciso um motivo previsto na lei** para usar dados pessoais. O consentimento é um deles, e há outros, como cumprir uma obrigação legal, executar uma política pública ou fazer pesquisa.
 - **A finalidade amarra o uso.** Dado coletado para entregar uma encomenda não pode ser usado para qualquer outra coisa. E só se deve coletar o **necessário**.
