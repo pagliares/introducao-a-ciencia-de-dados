@@ -5,7 +5,7 @@ subtitle: "Qui 10/06/2027 · 19h · Unidade V · Contextos de aplicação de Ci�
 
 ## Conteúdo
 
-Lições de competições de dados: vazamento de dados e avaliação de modelos.
+Lições de competições de dados: a sorte do campeão, vazamento de dados, avaliação e calibração de modelos.
 
 ## Materiais
 
@@ -22,10 +22,12 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler O'Neil e Schutt caps. 11, 12 e 13, só as ideias principais e os exemplos | 1h |
+| Ler a [seção 5.6](../../livro/5-6-causalidade-e-saude.qmd) e a [seção 5.7](../../livro/5-7-competicoes-de-dados.qmd) do nosso livro | 1h |
 | Montar os slides da sua parte | 1h30 |
 | Juntar os slides do grupo e revisar a sequência | 30 min |
 | Listar o que falta para a apresentação | 20 min |
 | **Total** | **3h20** |
+
+**Para ir além** (opcional, fora das 3h20): O'Neil e Schutt caps. 11, 12 e 13, só as ideias principais e os exemplos.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

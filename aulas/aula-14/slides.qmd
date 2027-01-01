@@ -28,319 +28,289 @@ Aula 14
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Dicionários\
-  [cap. 2, *Dictionaries*]{.secao-inline}
-- `defaultdict`\
-  [cap. 2, *defaultdict*]{.secao-inline}
-- `Counter`\
-  [cap. 2, *Counters*]{.secao-inline}
-- Conjuntos\
-  [cap. 2, *Sets*]{.secao-inline}
+- Quanto custa o queijo?
+- Dicionários
+- Uma lista de dicionários é uma tabela
+- Contar e agrupar
+- Conjuntos: quantos diferentes?
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 2. Seções com os nomes do original, *Data Science from Scratch*
+*Introdução à Ciência de Dados*, [seção 4.3](../../livro/4-3-listas-tuplas-e-dicionarios.qmd)
 :::
 :::
 ::::
 
-# Dicionários
+# Quanto custa o queijo?
 
 ::: {.secao-livro}
-Grus cap. 2 · *Dictionaries*
+Nosso livro, seção 4.3
 :::
 
-## Chaves e valores
+## Uma chave e um valor
 
 ::: {.secao-livro}
-Grus cap. 2 · *Dictionaries*
+Nosso livro 4.3 · *Dicionários*
 :::
 
-Outra estrutura de dados fundamental é o **dicionário**, que associa **valores** a **chaves** e permite recuperar rapidamente o valor de uma chave:
+Uma lista responde “o que está na posição 3?”. Na feira, a pergunta é outra: “quanto custa o queijo?”.
+
+Um **dicionário** liga uma **chave** (*key*) a um **valor** (*value*):
 
 ```python
-empty_dict = {}                     # pythônico
-empty_dict2 = dict()                # menos pythônico
-grades = {"Joel": 80, "Tim": 95}    # dicionário literal
+precos = {"queijo": 45, "café": 32, "mel": 28}
+
+print(precos["café"])
+precos["doce"] = 18              # acrescenta
+precos["mel"] = 30               # muda
+print(precos)
+print("queijo" in precos)        # procura entre as chaves
 ```
 
-Consultamos o valor de uma chave com colchetes:
-
-```python
-joels_grade = grades["Joel"]        # igual a 80
+```
+32
+{'queijo': 45, 'café': 32, 'mel': 30, 'doce': 18}
+True
 ```
 
-## Chaves que não existem
+## Quando a chave não existe
 
 ::: {.secao-livro}
-Grus cap. 2 · *Dictionaries*
+Nosso livro 4.3 · *Dicionários*
 :::
 
-Pedir uma chave que não está no dicionário levanta um `KeyError`:
+`precos["ovo"]` dá `KeyError`. Se você não tem certeza, use `get`:
 
 ```python
-try:
-    kates_grade = grades["Kate"]
-except KeyError:
-    print("no grade for Kate!")
+print(precos.get("ovo"))
+print(precos.get("ovo", "não vendemos"))
 ```
 
-Verificamos se uma chave existe com `in`. Essa verificação é rápida mesmo em dicionários grandes:
-
-```python
-joel_has_grade = "Joel" in grades     # True
-kate_has_grade = "Kate" in grades     # False
+```
+None
+não vendemos
 ```
 
-## `get` e atribuição
+Cada chave aparece **uma vez**. Atribuir a uma chave que existe troca o valor antigo.
+
+**O que pode dar errado se a chave for o nome de uma pessoa?**
+
+# Uma linha de tabela
 
 ::: {.secao-livro}
-Grus cap. 2 · *Dictionaries*
+Nosso livro, seção 4.3
 :::
 
-O método `get` devolve um valor padrão (em vez de levantar uma exceção) quando a chave não está no dicionário:
-
-```python
-joels_grade = grades.get("Joel", 0)   # igual a 80
-kates_grade = grades.get("Kate", 0)   # igual a 0
-no_ones_grade = grades.get("No One")  # o padrão é None
-```
-
-Atribuímos pares chave/valor com os mesmos colchetes:
-
-```python
-grades["Tim"] = 99                    # substitui o valor antigo
-grades["Kate"] = 100                  # acrescenta uma terceira entrada
-num_students = len(grades)            # igual a 3
-```
-
-## Dados estruturados
+## Uma lista de dicionários
 
 ::: {.secao-livro}
-Grus cap. 2 · *Dictionaries*
+Nosso livro 4.3 · *Dicionários*
 :::
-
-Como no cap. 1, podemos usar dicionários para representar dados estruturados (embora o livro vá mostrar, mais adiante, uma abordagem melhor):
 
 ```python
-tweet = {
-    "user" : "joelgrus",
-    "text" : "Data Science is Awesome",
-    "retweet_count" : 100,
-    "hashtags" : ["#data", "#science", "#datascience", "#awesome", "#yolo"]
-}
+municipios = [
+    {"nome": "Varginha", "populacao": 136467, "cafe_ha": 7950},
+    {"nome": "Três Pontas", "populacao": 55255, "cafe_ha": 17571},
+    {"nome": "Extrema", "populacao": 53482, "cafe_ha": 2},
+]
+
+print(municipios[1]["nome"])
+for m in municipios:
+    por_pessoa = round(m["cafe_ha"] / m["populacao"], 2)
+    print(m["nome"], por_pessoa, "ha por habitante")
 ```
 
-## Todas as chaves
+```
+Três Pontas
+Varginha 0.06 ha por habitante
+Três Pontas 0.32 ha por habitante
+Extrema 0.0 ha por habitante
+```
+
+## Leia da esquerda para a direita
 
 ::: {.secao-livro}
-Grus cap. 2 · *Dictionaries*
+Nosso livro 4.3 · *Dicionários*
 :::
 
-Além de procurar chaves específicas, podemos olhar todas elas:
+`municipios[1]["nome"]`
+
+1. da lista, o item 1;
+2. desse item, o nome.
+
+**Traduza para Python:**
+
+- a população de Varginha;
+- a área de café do último município;
+- a soma das populações dos dois primeiros.
+
+O `for` repete o bloco para cada município. Ele volta, com calma, na aula 17.
+
+# Contar e agrupar
+
+::: {.secao-livro}
+Nosso livro, seção 4.3
+:::
+
+## De onde vieram os clientes?
+
+::: {.secao-livro}
+Nosso livro 4.3 · *Contar com dicionários*
+:::
 
 ```python
-tweet_keys   = tweet.keys()     # iterável com as chaves
-tweet_values = tweet.values()   # iterável com os valores
-tweet_items  = tweet.items()    # iterável com as tuplas (chave, valor)
+respostas = ["Varginha", "Três Pontas", "Varginha", "Elói Mendes",
+             "Varginha", "Três Pontas", "Machado"]
 
-"user" in tweet_keys            # True, mas não é pythônico
-"user" in tweet                 # jeito pythônico de verificar as chaves
-"joelgrus" in tweet_values      # True (lento, mas é o único jeito)
+contagem = {}
+for cidade in respostas:
+    contagem[cidade] = contagem.get(cidade, 0) + 1
+print(contagem)
 ```
 
-As chaves de um dicionário precisam ser “*hashable*”; em particular, **listas não podem ser chaves**. Se precisar de uma chave com várias partes, use uma tupla ou transforme a chave numa *string*.
+```
+{'Varginha': 3, 'Três Pontas': 2, 'Elói Mendes': 1, 'Machado': 1}
+```
 
-# defaultdict
+Leia a linha do meio: pegue a contagem atual dessa cidade, ou **zero** se for a primeira vez, some 1 e guarde.
 
-::: {.secao-livro}
-Grus cap. 2 · *defaultdict*
-:::
-
-## Contar as palavras de um documento
+## Com lápis e papel
 
 ::: {.secao-livro}
-Grus cap. 2 · *defaultdict*
+Nosso livro 4.3 · *Contar com dicionários*
 :::
 
-Imagine que você quer contar as palavras de um documento. Um caminho óbvio é criar um dicionário com as palavras como chaves e as contagens como valores. Para cada palavra, aumentamos a contagem se ela já estiver no dicionário, ou a acrescentamos se não estiver:
+Em duplas (5 min), completem a tabela **sem executar**:
+
+| Volta | `cidade` | `contagem` depois da volta |
+|:-:|---|---|
+| 1 | Varginha | `{'Varginha': 1}` |
+| 2 | Três Pontas | |
+| 3 | Varginha | |
+| 4 | Elói Mendes | |
+
+Quando essa linha fizer sentido, você terá entendido dicionários.
+
+## A ferramenta pronta
+
+::: {.secao-livro}
+Nosso livro 4.3 · *Contar com dicionários*
+:::
+
+Como todo mundo precisa contar, já existe o `Counter`:
 
 ```python
-word_counts = {}
-for word in document:
-    if word in word_counts:
-        word_counts[word] += 1
-    else:
-        word_counts[word] = 1
+from collections import Counter
+
+contagem = Counter(respostas)
+print(contagem.most_common(2))
 ```
 
-## Pedir perdão ou usar `get`
+```
+[('Varginha', 3), ('Três Pontas', 2)]
+```
+
+Então por que fizemos à mão? Para saber o que a ferramenta faz e desconfiar quando o resultado for estranho.
+
+## Agrupar
 
 ::: {.secao-livro}
-Grus cap. 2 · *defaultdict*
+Nosso livro 4.3 · *Contar com dicionários*
 :::
 
-Também dá para seguir a ideia “é melhor pedir perdão do que permissão” e tratar a exceção de procurar uma chave que falta:
-
-```python
-word_counts = {}
-for word in document:
-    try:
-        word_counts[word] += 1
-    except KeyError:
-        word_counts[word] = 1
-```
-
-Uma terceira forma é usar `get`, que lida bem com chaves que faltam:
-
-```python
-word_counts = {}
-for word in document:
-    previous_count = word_counts.get(word, 0)
-    word_counts[word] = previous_count + 1
-```
-
-## `defaultdict`
-
-::: {.secao-livro}
-Grus cap. 2 · *defaultdict*
-:::
-
-Todas essas formas são um pouco desajeitadas, e por isso o `defaultdict` é útil. Ele é como um dicionário comum, mas, quando procuramos uma chave que ele não tem, primeiro acrescenta um valor para ela usando uma função sem argumentos que informamos ao criá-lo:
+O `defaultdict` cria uma lista vazia na primeira vez que uma chave aparece:
 
 ```python
 from collections import defaultdict
 
-word_counts = defaultdict(int)          # int() produz 0
-for word in document:
-    word_counts[word] += 1
+gastos = [("Varginha", 80), ("Machado", 45),
+          ("Varginha", 120), ("Machado", 55)]
+
+por_cidade = defaultdict(list)
+for cidade, valor in gastos:
+    por_cidade[cidade].append(valor)
+
+for cidade in por_cidade:
+    lista = por_cidade[cidade]
+    print(cidade, lista, sum(lista) / len(lista))
 ```
 
-## Com listas, dicionários e funções
-
-::: {.secao-livro}
-Grus cap. 2 · *defaultdict*
-:::
-
-O `defaultdict` também é útil com `list`, com `dict` ou até com as nossas próprias funções:
-
-```python
-dd_list = defaultdict(list)             # list() produz uma lista vazia
-dd_list[2].append(1)                    # agora dd_list contém {2: [1]}
-
-dd_dict = defaultdict(dict)             # dict() produz um dicionário vazio
-dd_dict["Joel"]["City"] = "Seattle"     # {"Joel": {"City": "Seattle"}}
-
-dd_pair = defaultdict(lambda: [0, 0])
-dd_pair[2][1] = 1                       # agora dd_pair contém {2: [0, 1]}
+```
+Varginha [80, 120] 100.0
+Machado [45, 55] 50.0
 ```
 
-Eles serão úteis quando usarmos dicionários para “juntar” resultados por alguma chave sem precisar verificar, toda vez, se a chave já existe.
-
-# Counter
-
-::: {.secao-livro}
-Grus cap. 2 · *Counters*
-:::
-
-## Contar com `Counter`
-
-::: {.secao-livro}
-Grus cap. 2 · *Counters*
-:::
-
-Um `Counter` transforma uma sequência de valores num objeto parecido com um `defaultdict(int)`, que liga chaves a contagens:
-
-```python
-from collections import Counter
-c = Counter([0, 1, 2, 0])          # c é (basicamente) {0: 2, 1: 1, 2: 1}
-```
-
-Isso resolve de um jeito bem simples o nosso problema de `word_counts`:
-
-```python
-# lembrete: document é uma lista de palavras
-word_counts = Counter(document)
-```
-
-Um `Counter` tem o método `most_common`, muito útil:
-
-```python
-# mostra as 10 palavras mais comuns e as suas contagens
-for word, count in word_counts.most_common(10):
-    print(word, count)
-```
+Separar, calcular em cada grupo e juntar: você vai repetir esse movimento a vida toda.
 
 # Conjuntos
 
 ::: {.secao-livro}
-Grus cap. 2 · *Sets*
+Nosso livro, seção 4.3
 :::
 
-## Elementos distintos
+## Sem repetição e sem ordem
 
 ::: {.secao-livro}
-Grus cap. 2 · *Sets*
+Nosso livro 4.3 · *Conjuntos*
 :::
 
-Outra estrutura de dados útil é o **conjunto** (`set`), uma coleção de elementos **distintos**. Definimos um conjunto listando os elementos entre chaves:
-
 ```python
-primes_below_10 = {2, 3, 5, 7}
+cidades_dos_clientes = set(respostas)
+print(len(respostas), "respostas de", len(cidades_dos_clientes), "cidades")
+
+manha = {"Ana", "Bruno", "Célia"}
+tarde = {"Célia", "Davi"}
+print(manha & tarde)             # nos dois
+print(len(manha | tarde))        # em pelo menos um
+print("Davi" in manha)
 ```
 
-Isso não funciona para conjuntos vazios, porque `{}` já significa “dicionário vazio”. Nesse caso, usamos `set()`:
-
-```python
-s = set()
-s.add(1)       # s agora é {1}
-s.add(2)       # s agora é {1, 2}
-s.add(2)       # s continua {1, 2}
-x = len(s)     # igual a 2
-y = 2 in s     # igual a True
-z = 3 in s     # igual a False
+```
+7 respostas de 4 cidades
+{'Célia'}
+4
+False
 ```
 
-## Para que usar conjuntos
+## Acessos não são visitantes
 
 ::: {.secao-livro}
-Grus cap. 2 · *Sets*
+Nosso livro 4.3 · *Conjuntos*
 :::
 
-O primeiro motivo: `in` é uma operação muito rápida em conjuntos. Para testar se um item pertence a uma coleção grande, o conjunto é mais adequado que a lista:
+“Tivemos 10 mil **acessos**” e “tivemos 10 mil **visitantes**” são frases muito diferentes. A primeira conta uma lista, e a segunda, um conjunto.
 
-```python
-stopwords_list = ["a", "an", "at"] + hundreds_of_other_words + \
-                 ["yet", "you"]
+Conjuntos têm outra vantagem: perguntar se algo está lá dentro é quase instantâneo, mesmo com milhões de itens.
 
-"zip" in stopwords_list     # False, mas verifica elemento por elemento
+**Para conversar:** uma pesquisa tem 500 respostas e 480 nomes diferentes. O que pode ter acontecido?
 
-stopwords_set = set(stopwords_list)
-"zip" in stopwords_set      # verificação muito rápida
-```
+## Que caixa você usaria?
 
-## Itens distintos
+Levantem a mão direita para lista, a esquerda para dicionário, as duas para conjunto:
 
-::: {.secao-livro}
-Grus cap. 2 · *Sets*
-:::
-
-O segundo motivo é encontrar os itens **distintos** de uma coleção:
-
-```python
-item_list = [1, 2, 3, 1, 2, 3]
-num_items = len(item_list)                # 6
-item_set = set(item_list)                 # {1, 2, 3}
-num_distinct_items = len(item_set)        # 3
-distinct_item_list = list(item_set)       # [1, 2, 3]
-```
-
-Usaremos conjuntos com menos frequência que dicionários e listas.
+1. o estoque de cada produto de uma loja;
+2. os gols de cada rodada, na ordem do campeonato;
+3. os bairros atendidos por uma linha de ônibus, sem repetir;
+4. a senha do Wi-Fi de cada laboratório.
 
 ## Mão na massa
 
-Abra o notebook da aula no Colab:
+No notebook da aula, em dupla (30 min). Perguntem a sete colegas a cidade onde cada um nasceu e anotem numa lista.
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-14/notebook.ipynb)
+1. Contem as cidades à mão, com `get`, e depois com `Counter`. Deu igual?
+2. Quantas cidades **diferentes** apareceram?
+3. Montem uma lista de dicionários com `nome`, `cidade` e `minutos` até o campus, para quatro colegas.
+4. Agrupem os minutos por cidade e mostrem a média de cada uma.
+5. Alguém escreveu “varginha” e outra pessoa “Varginha”? O que fazer, com o que vimos na aula 12?
+
+Abra o notebook da aula: [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-14/notebook.ipynb)
+
+## Resumo
+
+- Um **dicionário** liga uma chave a um valor. Use `get` quando a chave puder faltar.
+- Uma **lista de dicionários** é uma tabela.
+- **Contar** e **agrupar** com dicionários resolve boa parte das perguntas simples.
+- Um **conjunto** guarda valores sem repetição.
+- Itens e itens **diferentes** são contagens diferentes.

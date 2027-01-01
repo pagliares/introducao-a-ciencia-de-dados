@@ -155,5 +155,5 @@ Para os dados e os fatos:
 
 Para ir além:
 
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 2. (Modelos, distribuições e a filosofia da análise exploratória. É a leitura da aula 8. Em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 2. (Modelos, distribuições e a filosofia da análise exploratória. Leitura complementar da aula 8. Em inglês.)
 - WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. [*R for data science*](https://r4ds.hadley.nz/eda.html). 2. ed. Sebastopol: O'Reilly Media, 2023. Cap. 10. (Uma análise exploratória passo a passo. Em inglês, com leitura gratuita no site.)

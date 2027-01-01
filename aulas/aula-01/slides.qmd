@@ -122,7 +122,7 @@ Ao final da disciplina, você estará apto a:
 - Laboratórios de Python no Google Colab: notebooks, variáveis, módulos, funções e textos.
 - Python: listas, tuplas, dicionários, contagens e conjuntos.
 - Python: decisões, repetições, ordenação, compreensões de lista e aleatoriedade.
-- Estudo de caso DataSciencester: conectores-chave, recomendação de amigos, salários e tópicos de interesse.
+- Estudo de caso com uma rede de caronas: quem é importante, quem sugerir a quem e quanto cobrar.
 - A experiência de estudantes de ciência de dados: dificuldades, descobertas e trabalho em equipe.
 - Ética e responsabilidade de quem trabalha com dados.
 :::
@@ -253,10 +253,10 @@ O cronograma completo, aula a aula, está no site.
 
 ## Como vamos usar os livros
 
-- **O'Neil e Schutt** (*Doing data science*) conduz os temas da ementa: evolução da área, atuação do profissional e contextos de aplicação.
-- **Grus** (*Data science do zero*), caps. 1 e 2, guia os laboratórios de Python e o estudo de caso DataSciencester.
+- **O livro da disciplina** (*Introdução à Ciência de Dados*), escrito por mim e publicado no site, é a base dos slides, dos laboratórios e do estudo em casa.
+- **O'Neil e Schutt** (*Doing data science*) e **Grus** (*Data science do zero*) completam o assunto, quase sempre como leitura opcional.
 - Zumel e Mount, Wickham et al. e Braun usam a linguagem R: servem como leitura sobre o **processo** de ciência de dados. A prática da disciplina é em **Python**, linguagem central do curso.
-- Para o mercado brasileiro, que os livros não cobrem, usaremos relatórios recentes de mercado de trabalho, indicados no site.
+- Para o mercado brasileiro, usaremos também relatórios recentes de mercado de trabalho, indicados no site.
 
 # Conta no Google Colab
 
@@ -284,9 +284,9 @@ O botão **Novo notebook** fica no alto, à esquerda. Os notebooks de exemplo, c
 
 ## Um notebook no Colab
 
-![](imagens/colab-notebook.png){height="420" fig-alt="Notebook da aula 11 aberto no Google Colab, com os menus Arquivo, Editar, Ver e Inserir, os botões Código e Texto e células de código como 2 + 3 e 10 / 4."}
+![](imagens/colab-notebook.png){height="420" fig-alt="Notebook de Python aberto no Google Colab, com os menus Arquivo, Editar, Ver e Inserir, os botões Código e Texto e células de código como 2 + 3 e 10 / 4."}
 
-O notebook da aula 11 aberto no Colab: células de texto, células de código e o menu **Arquivo**.
+Um notebook de Python aberto no Colab: células de texto, células de código e o menu **Arquivo**.
 
 ## Para a próxima aula
 

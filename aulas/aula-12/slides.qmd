@@ -28,280 +28,384 @@ Aula 12
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Módulos\
-  [cap. 2, *Modules*]{.secao-inline}
-- Funções\
-  [cap. 2, *Functions*]{.secao-inline}
-- Textos (*strings*)\
-  [cap. 2, *Strings*]{.secao-inline}
-- Exceções\
-  [cap. 2, *Exceptions*]{.secao-inline}
+- Três valores que não são números
+- Funções: ferramentas com nome
+- Módulos: ferramentas dos outros
+- Textos
+- Juntar tudo: ler dinheiro
+- Quando o texto não é um número
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 2. Seções com os nomes do original, *Data Science from Scratch*
+*Introdução à Ciência de Dados*, [seção 4.2](../../livro/4-2-funcoes-e-textos.qmd)
 :::
 :::
 ::::
 
-# Módulos
+# Três valores que não são números
 
 ::: {.secao-livro}
-Grus cap. 2 · *Modules*
+Nosso livro, seção 4.2
 :::
 
-## Importar um módulo
+## As vendas de uma loja
 
 ::: {.secao-livro}
-Grus cap. 2 · *Modules*
+Nosso livro 4.2
 :::
 
-- Alguns recursos do Python não são carregados por padrão: tanto recursos que fazem parte da linguagem quanto recursos de terceiros, que você baixa por conta própria.
-- Para usá-los, é preciso **importar** os módulos que os contêm. Um jeito é importar o próprio módulo:
-
-```python
-import re
-my_regex = re.compile("[0-9]+", re.I)
+```
+"R$ 1.234,56"
+"r$ 89,90"
+" R$ 15,00 "
 ```
 
-- Aqui, `re` é o módulo com funções e constantes para trabalhar com expressões regulares. Depois desse tipo de `import`, é preciso colocar `re.` antes dessas funções para acessá-las.
+- Para uma pessoa, são três valores em reais.
+- Para o Python, são três **textos**. Somá-los daria uma colagem.
 
-## Apelidos
+Boa parte dos dados brasileiros chega assim. Ao fim da aula, você vai ter uma ferramenta que transforma qualquer texto desses em número.
 
-::: {.secao-livro}
-Grus cap. 2 · *Modules*
-:::
-
-Se o seu código já tivesse outro `re`, daria para usar um apelido:
-
-```python
-import re as regex
-my_regex = regex.compile("[0-9]+", regex.I)
-```
-
-Também fazemos isso quando o módulo tem um nome comprido ou quando vamos digitá-lo muitas vezes. Por exemplo, uma convenção padrão ao visualizar dados com a matplotlib é:
-
-```python
-import matplotlib.pyplot as plt
-
-plt.plot(...)
-```
-
-## Importar só o necessário
-
-::: {.secao-livro}
-Grus cap. 2 · *Modules*
-:::
-
-Se você precisa de alguns valores específicos de um módulo, pode importá-los explicitamente e usá-los sem o prefixo:
-
-```python
-from collections import defaultdict, Counter
-lookup = defaultdict(int)
-my_counter = Counter()
-```
-
-Se você fosse uma pessoa má, poderia importar todo o conteúdo de um módulo, o que pode sobrescrever sem querer variáveis que você já definiu:
-
-```python
-match = 10
-from re import *    # ih, o re tem uma função chamada match
-print(match)        # "<function match at 0x10281e6a8>"
-```
-
-Como você não é uma pessoa má, nunca vai fazer isso.
+**O que você faria, passo a passo, para limpar o primeiro?**
 
 # Funções
 
 ::: {.secao-livro}
-Grus cap. 2 · *Functions*
+Nosso livro, seção 4.2
 :::
 
-## Definir uma função
+## Ferramentas com nome
 
 ::: {.secao-livro}
-Grus cap. 2 · *Functions*
+Nosso livro 4.2 · *Funções: ferramentas com nome*
 :::
 
-Uma **função** é uma regra que recebe zero ou mais entradas e devolve uma saída correspondente. Em Python, em geral definimos funções com `def`:
+Você já usou algumas: `print`, `int`, `round`. Agora vai criar as suas:
 
 ```python
-def double(x):
-    """
-    Aqui você coloca uma docstring opcional, que explica o que
-    a função faz. Por exemplo, esta função multiplica a entrada por 2.
-    """
+def lucro(sacas, preco, custos):
+    """Devolve o lucro de uma venda de café, em reais."""
+    receita = sacas * preco
+    return receita - custos
+
+print(lucro(312, 1850, 420000))
+print(lucro(95, 1850, 160000))
+```
+
+```
+157200
+15750
+```
+
+## As partes de uma função
+
+::: {.secao-livro}
+Nosso livro 4.2 · *Funções: ferramentas com nome*
+:::
+
+- `def` anuncia que vem uma função, e `lucro` é o nome.
+- Entre parênteses ficam os **parâmetros**, o que a função precisa receber.
+- O texto entre três aspas explica para que ela serve.
+- `return` diz o que ela **devolve**.
+
+Definir a função não calcula nada. Ela só trabalha quando é **chamada**, com os valores entre parênteses.
+
+## `return` não é `print`
+
+::: {.secao-livro}
+Nosso livro 4.2 · *Funções: ferramentas com nome*
+:::
+
+```python
+def dobro_mostra(x):
+    print(x * 2)
+
+def dobro_devolve(x):
     return x * 2
+
+a = dobro_mostra(5)
+b = dobro_devolve(5)
+print("a vale", a)
+print("b vale", b)
 ```
 
-## Funções são de primeira classe
+**O que aparece na tela?** Escrevam a resposta antes de executar.
+
+## A foto do pão e o pão na mão
 
 ::: {.secao-livro}
-Grus cap. 2 · *Functions*
+Nosso livro 4.2 · *Funções: ferramentas com nome*
 :::
 
-As funções em Python são de **primeira classe**: podemos atribuí-las a variáveis e passá-las para outras funções, como qualquer outro argumento:
-
-```python
-def apply_to_one(f):
-    """Chama a função f com 1 como argumento"""
-    return f(1)
-
-my_double = double             # refere-se à função definida antes
-x = apply_to_one(my_double)    # igual a 2
+```
+10
+a vale None
+b vale 10
 ```
 
-## Funções anônimas (*lambdas*)
+- `print` mostra na tela, para **você** ler. É a foto do pão na vitrine.
+- `return` entrega o valor ao **programa**, para ser usado depois. É o pão na sua mão.
+
+`None` quer dizer “nada”. Quase sempre você quer `return`.
+
+## Valores padrão
 
 ::: {.secao-livro}
-Grus cap. 2 · *Functions*
+Nosso livro 4.2 · *Funções: ferramentas com nome*
 :::
 
-Também é fácil criar funções anônimas curtas, as **lambdas**:
-
 ```python
-y = apply_to_one(lambda x: x + 4)      # igual a 5
+def preco_final(valor, desconto=0, frete=20):
+    return valor * (1 - desconto) + frete
+
+print(preco_final(100))
+print(preco_final(100, desconto=0.1))
+print(preco_final(100, frete=0))
 ```
 
-Dá para atribuir uma lambda a uma variável, mas a maioria das pessoas vai dizer que é melhor usar `def`:
-
-```python
-another_double = lambda x: 2 * x       # não faça isso
-
-def another_double(x):
-    """Faça isto"""
-    return 2 * x
+```
+120
+110.0
+100
 ```
 
-## Argumentos padrão e por nome
+O valor **padrão** (*default*) é usado quando você não diz nada. Escrever o nome na chamada deixa claro o que é cada número.
+
+## Por que se dar ao trabalho?
 
 ::: {.secao-livro}
-Grus cap. 2 · *Functions*
+Nosso livro 4.2 · *Funções: ferramentas com nome*
 :::
 
-Os parâmetros podem ter **argumentos padrão**, que só precisam ser informados quando queremos outro valor:
+- **Conserto num lugar só.** Se a regra do frete mudar, você muda uma linha, e não vinte.
+- **Leitura.** `lucro(312, 1850, 420000)` se explica sozinho.
+- **Teste.** Dá para conferir a peça antes de montar a máquina.
 
-```python
-def my_print(message = "my default message"):
-    print(message)
+Uma função deve fazer **uma** coisa. Se o nome precisar de um “e”, como em `le_arquivo_e_calcula_media`, talvez sejam duas.
 
-my_print("hello")   # mostra 'hello'
-my_print()          # mostra 'my default message'
-```
-
-Às vezes é útil informar os argumentos **pelo nome**:
-
-```python
-def full_name(first = "What's-his-name", last = "Something"):
-    return first + " " + last
-
-full_name("Joel", "Grus")     # "Joel Grus"
-full_name("Joel")             # "Joel Something"
-full_name(last="Grus")        # "What's-his-name Grus"
-```
-
-Vamos criar muitas, muitas funções.
-
-# Textos (*strings*)
+## Funções que recebem funções
 
 ::: {.secao-livro}
-Grus cap. 2 · *Strings*
+Nosso livro 4.2 · *Funções: ferramentas com nome*
 :::
 
-## Aspas e caracteres especiais
+```python
+def aplica(f, x):
+    return f(x)
+
+print(aplica(dobro_devolve, 21))
+print(aplica(lambda x: x + 1, 21))
+```
+
+```
+42
+22
+```
+
+No Python, uma função é um valor como os outros. O `lambda` cria uma função curta, sem nome, para usar uma vez. Ele será útil na aula 17, para pôr listas em ordem.
+
+# Módulos
 
 ::: {.secao-livro}
-Grus cap. 2 · *Strings*
+Nosso livro, seção 4.2
 :::
 
-As *strings* podem ser delimitadas por aspas simples ou duplas (mas as aspas precisam combinar):
-
-```python
-single_quoted_string = 'data science'
-double_quoted_string = "data science"
-```
-
-O Python usa a barra invertida para codificar caracteres especiais:
-
-```python
-tab_string = "\t"        # representa o caractere de tabulação
-len(tab_string)          # é 1
-```
-
-Para usar barras invertidas como barras invertidas (por exemplo, em nomes de pastas do Windows ou em expressões regulares), criamos *strings* cruas com `r""`:
-
-```python
-not_tab_string = r"\t"   # representa os caracteres '\' e 't'
-len(not_tab_string)      # é 2
-```
-
-## Várias linhas
+## Ferramentas dos outros
 
 ::: {.secao-livro}
-Grus cap. 2 · *Strings*
+Nosso livro 4.2 · *Módulos: ferramentas dos outros*
 :::
 
-Criamos *strings* de várias linhas com três aspas duplas:
-
 ```python
-multi_line_string = """This is the first line.
-and this is the second line
-and this is the third line"""
+import math
+from statistics import mean
+
+print(math.sqrt(144))        # raiz quadrada
+print(mean([7, 8, 6]))       # média
 ```
 
-## *f-strings*
+```
+12.0
+7
+```
+
+- Com `import math`, você escreve `math.sqrt`, e fica claro de onde veio.
+- Com `from statistics import mean`, você usa `mean` direto.
+- O apelido você verá em quase todo código da área: `import pandas as pd`.
+
+Evite `from math import *`: um dos nomes trazidos pode apagar um que você criou, sem aviso.
+
+# Textos
 
 ::: {.secao-livro}
-Grus cap. 2 · *Strings*
+Nosso livro, seção 4.2
 :::
 
-Um recurso novo do Python 3.6 é a ***f-string***, um jeito simples de colocar valores dentro de *strings*. Se tivermos o nome e o sobrenome separados:
-
-```python
-first_name = "Joel"
-last_name = "Grus"
-```
-
-podemos querer juntá-los num nome completo. Há várias formas de montar essa *string*:
-
-```python
-full_name1 = first_name + " " + last_name             # soma de strings
-full_name2 = "{0} {1}".format(first_name, last_name)  # string.format
-```
-
-mas a *f-string* é bem menos trabalhosa, e o livro a prefere em todos os capítulos:
-
-```python
-full_name3 = f"{first_name} {last_name}"
-```
-
-# Exceções
+## Os métodos de um texto
 
 ::: {.secao-livro}
-Grus cap. 2 · *Exceptions*
+Nosso livro 4.2 · *Textos*
 :::
 
-## `try` e `except`
-
-::: {.secao-livro}
-Grus cap. 2 · *Exceptions*
-:::
-
-Quando algo dá errado, o Python levanta uma **exceção**. Se não for tratada, a exceção faz o programa parar. Podemos tratá-las com `try` e `except`:
+Um texto, em programação, se chama ***string***. Ele vem com ferramentas próprias, os **métodos** (*methods*):
 
 ```python
-try:
-    print(0 / 0)
-except ZeroDivisionError:
-    print("cannot divide by zero")
+cidade = "  três pontas "
+
+print(cidade.strip())                  # tira os espaços das pontas
+print(cidade.strip().title())          # primeira letra maiúscula
+print(cidade.strip().upper())          # tudo maiúsculo
+print(cidade.replace("três", "3"))     # troca um pedaço por outro
+print(len(cidade))                     # quantos caracteres
 ```
 
-Em muitas linguagens as exceções são vistas como algo ruim, mas em Python não há vergonha em usá-las para deixar o código mais limpo, e o livro às vezes faz isso.
+**Depois disso, quanto vale `cidade`?** O mesmo de antes. Os métodos devolvem um texto **novo**. Para guardar, escreva `cidade = cidade.strip()`.
+
+## Cortar e colar
+
+::: {.secao-livro}
+Nosso livro 4.2 · *Textos*
+:::
+
+```python
+linha = "Varginha;136467;395.40"
+partes = linha.split(";")
+print(partes)
+print(" | ".join(partes))
+```
+
+```
+['Varginha', '136467', '395.40']
+Varginha | 136467 | 395.40
+```
+
+- `split` corta um texto em pedaços, e `join` cola os pedaços.
+- Foi assim que os primeiros programas leram planilhas: cada linha é um texto.
+- Os números continuam sendo **textos** até você convertê-los.
+
+## Montar frases com *f-strings*
+
+::: {.secao-livro}
+Nosso livro 4.2 · *Textos*
+:::
+
+Ponha um `f` antes das aspas e os valores entre chaves:
+
+```python
+nome = "Varginha"
+populacao = 136467
+area = 395.40
+
+print(f"{nome} tem {populacao} habitantes.")
+print(f"São {populacao / area:.1f} habitantes por km².")
+```
+
+```
+Varginha tem 136467 habitantes.
+São 345.1 habitantes por km².
+```
+
+O `:.1f` pede uma casa decimal. O valor não muda, só a forma de mostrar.
+
+# Juntar tudo: ler dinheiro
+
+::: {.secao-livro}
+Nosso livro, seção 4.2
+:::
+
+## O plano, em português
+
+::: {.secao-livro}
+Nosso livro 4.2 · *Juntar tudo: ler dinheiro*
+:::
+
+De `"R$ 1.234,56"` até `1234.56`:
+
+1. deixar tudo em minúsculas e tirar o `r$`;
+2. tirar os espaços das pontas;
+3. tirar os pontos dos milhares;
+4. trocar a vírgula por ponto;
+5. converter para número.
+
+**O que acontece se trocarmos a ordem dos passos 3 e 4?**
+
+## O código
+
+::: {.secao-livro}
+Nosso livro 4.2 · *Juntar tudo: ler dinheiro*
+:::
+
+```python
+def le_reais(texto):
+    """Transforma um texto como 'R$ 1.234,56' no número 1234.56."""
+    limpo = texto.lower().replace("r$", "").strip()
+    limpo = limpo.replace(".", "").replace(",", ".")
+    return float(limpo)
+
+print(le_reais("R$ 1.234,56") + le_reais("r$ 89,90") + le_reais(" R$ 15,00 "))
+```
+
+```
+1339.46
+```
+
+Trocando a vírgula antes, o ponto que acabamos de criar também seria apagado, e 1.234,56 viraria 123456.
+
+## Quando o texto não é um número
+
+::: {.secao-livro}
+Nosso livro 4.2 · *Juntar tudo: ler dinheiro*
+:::
+
+E se alguém tiver escrito “a combinar”? O `float` não sabe o que fazer, e o programa para com um `ValueError`.
+
+```python
+def le_reais_ou_none(texto):
+    try:
+        return le_reais(texto)
+    except ValueError:
+        return None
+
+print(le_reais_ou_none("R$ 40,00"))
+print(le_reais_ou_none("a combinar"))
+```
+
+```
+40.0
+None
+```
+
+O Python tenta o que está em `try`. Se der um `ValueError`, executa o que está em `except`.
+
+## “Não sei” não é zero
+
+::: {.secao-livro}
+Nosso livro 4.2 · *Juntar tudo: ler dinheiro*
+:::
+
+A escolha do que devolver é sua, e ela tem consequências:
+
+- `None` diz “**não sei**”;
+- `0` diria que a venda foi **de graça**, e a média do dia ficaria errada sem ninguém perceber.
+
+**Para conversar:** numa tabela de notas, um aluno faltou à prova. Zero ou `None`? Quem decide?
 
 ## Mão na massa
 
-Abra o notebook da aula no Colab:
+No notebook da aula, em dupla (25 min):
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-12/notebook.ipynb)
+1. Escreva `toneladas(sacas)`, que devolve o peso em toneladas, com 60 quilos por saca.
+2. Escreva `apresenta(nome, cidade="Varginha")`, que devolve uma frase como `"Ana mora em Varginha."`.
+3. Escreva `le_numero(texto)`, que transforma `"1.234 kg"` em `1234.0`.
+4. Teste a sua função com três textos difíceis, inventados pela dupla ao lado.
+
+Abra o notebook da aula: [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-12/notebook.ipynb)
+
+## Resumo
+
+- Uma **função** recebe valores, faz uma coisa e devolve um resultado com `return`.
+- `print` mostra na tela. `return` entrega o valor ao programa.
+- `import` traz ferramentas prontas.
+- `strip`, `replace`, `split` e `join` limpam textos e devolvem um texto **novo**.
+- Com `try` e `except`, você decide o que fazer quando o dado vem errado. Não troque “não sei” por zero.

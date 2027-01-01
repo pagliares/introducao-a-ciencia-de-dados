@@ -43,7 +43,7 @@ Fica uma regra: **meça o erro em cada grupo, e não só no total.** Um erro tot
 
 Imagine um banco que nega crédito a moradores de um bairro porque, no passado, ali houve muitos atrasos. Sem crédito, as lojas não abrem, os empregos vão embora, e mais gente atrasa as contas. No ano seguinte, os dados confirmam que o bairro é arriscado.
 
-A matemática Cathy O'Neil, uma das autoras do livro que usamos nas aulas, estudou casos assim e deu um nome aos piores: **algoritmos de destruição em massa**. Eles têm três marcas: são **opacos**, porque quem é avaliado não sabe como; agem em **grande escala**; e causam **dano**, muitas vezes realimentado por eles mesmos.
+A matemática Cathy O'Neil, uma das autoras de *Doing data science*, estudou casos assim e deu um nome aos piores: **algoritmos de destruição em massa**. Eles têm três marcas: são **opacos**, porque quem é avaliado não sabe como; agem em **grande escala**; e causam **dano**, muitas vezes realimentado por eles mesmos.
 
 As três marcas servem de teste para qualquer sistema, inclusive os seus.
 
@@ -179,5 +179,5 @@ Para os dados e os fatos:
 Para ir além:
 
 - O'NEIL, Cathy. *Algoritmos de destruição em massa*. [S. l.]: Rua do Sabão, 2020. (A edição brasileira de *Weapons of math destruction*, com muitos casos.)
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 16. (O que se espera da próxima geração. É a leitura da aula 20. Em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 16. (O que se espera da próxima geração. Leitura complementar da aula 20. Em inglês.)
 - NISSENBAUM, Helen. *Privacy in context: technology, policy, and the integrity of social life*. Stanford: Stanford University Press, 2010. (A privacidade como informação que circula no lugar esperado. Em inglês.)

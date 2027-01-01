@@ -155,5 +155,5 @@ Para os dados e os fatos:
 
 Para ir além:
 
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 15. (O relato dos alunos de um dos primeiros cursos da área. É a leitura da aula 16. Em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 15. (O relato dos alunos de um dos primeiros cursos da área. Leitura complementar da aula 16. Em inglês.)
 - BROWN, Peter C.; ROEDIGER, Henry L.; McDANIEL, Mark A. *Fixe o conhecimento: a ciência da aprendizagem bem-sucedida*. Porto Alegre: Penso, 2018. (As técnicas de estudo explicadas para o público geral, em português.)

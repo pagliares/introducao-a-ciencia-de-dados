@@ -5,7 +5,7 @@ subtitle: "Qui 25/03/2027 · 19h · Unidade III · Noções de atuação do prof
 
 ## Conteúdo
 
-O que é um modelo; modelagem estatística, distribuições, ajuste e sobreajuste; análise exploratória de dados como atitude.
+O que é um modelo; distribuições, média e mediana; ajuste e sobreajuste; análise exploratória de dados como atitude.
 
 ## Materiais
 
@@ -28,6 +28,6 @@ Nesta aula não há nada para me entregar.
 | Revisar e entregar | 10 min |
 | **Total** | **3h20** |
 
-**Para ir além (opcional):** O cap. 2 de O'Neil e Schutt, base das aulas 7 a 9, entra no estudo da semana 5.
+**Para ir além (opcional):** As seções 3.2 e 3.3 do nosso livro, base das aulas 7 e 8, entram no estudo da semana 5.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

@@ -28,248 +28,355 @@ Aula 11
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Um curso relâmpago de Python\
-  [cap. 2, *A Crash Course in Python*]{.secao-inline}
-- O Zen do Python\
-  [cap. 2, *The Zen of Python*]{.secao-inline}
-- Como obter o Python e ambientes virtuais\
-  [cap. 2, *Getting Python* e *Virtual Environments*]{.secao-inline}
-- Notebooks no Colab e Python como calculadora
-- Indentação\
-  [cap. 2, *Whitespace Formatting*]{.secao-inline}
+- Uma conta que se repete
+- O notebook, no Google Colab
+- Python como calculadora
+- Variáveis: dar nome aos valores
+- Blocos e indentação
+- Erros são mensagens
+- O jeito Python de fazer
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 2. Seções com os nomes do original, *Data Science from Scratch*
+*Introdução à Ciência de Dados*, [seção 4.1](../../livro/4-1-primeiros-passos-em-python.qmd)
 :::
 :::
 ::::
 
-## {.center}
-
-> As pessoas ainda são loucas por Python depois de vinte e cinco anos, o que eu acho difícil de acreditar.
->
-> — Michael Palin
-
-# Um curso relâmpago de Python
+# Uma conta que se repete
 
 ::: {.secao-livro}
-Grus cap. 2 · *A Crash Course in Python*
+Nosso livro, seção 4.1
 :::
 
-## A orientação dos novos funcionários
+## A produtora de Três Pontas
 
 ::: {.secao-livro}
-Grus cap. 2 · *A Crash Course in Python*
+Nosso livro 4.1
 :::
 
-- Todos os novos funcionários da DataSciencester, a empresa fictícia do livro, passam por uma orientação, e a parte mais interessante dela é um **curso relâmpago de Python**.
-- Não é um tutorial completo de Python: o objetivo é destacar as partes da linguagem que serão mais importantes para nós (algumas delas costumam ficar de fora dos tutoriais de Python).
-- Quem nunca usou Python provavelmente vai querer complementar com algum tutorial para iniciantes.
+Ela colheu **312 sacas** de café, de 60 quilos cada, e quer saber:
 
-Nos laboratórios de Python I a VI, faremos esse curso juntos, seção por seção.
+- quantas toneladas isso dá;
+- quanto recebe se vender tudo a R$ 1.850 a saca;
+- quanto sobra depois de pagar R$ 420 mil de custos.
 
-# O Zen do Python
+Uma calculadora resolve. Mas amanhã o preço muda, o vizinho quer a mesma conta, e a cooperativa pede o cálculo para 200 produtores.
+
+> Um **programa** é uma conta que você escreve uma vez e usa quantas quiser.
+
+Os preços e os custos são inventados.
+
+## Como funcionam os laboratórios
+
+- Abra o notebook da aula e **digite** os exemplos numa célula nova. Use os prontos para conferir ou quando travar.
+- Antes de executar, **diga o que espera ver**.
+- Trabalhe em dupla: uma pessoa digita, a outra lê em voz alta. Depois troquem.
+
+Ler código sem executar é como aprender a nadar por correspondência.
+
+Abra o notebook da aula: [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-11/notebook.ipynb)
+
+# O notebook
 
 ::: {.secao-livro}
-Grus cap. 2 · *The Zen of Python*
+Nosso livro, seção 4.1
 :::
 
-## Os princípios da linguagem
+## Onde escrever: o Google Colab
 
 ::: {.secao-livro}
-Grus cap. 2 · *The Zen of Python*
+Nosso livro 4.1 · *Onde escrever: o Google Colab*
 :::
 
-O Python tem uma descrição um tanto “zen” dos seus princípios de projeto, que também pode ser encontrada no próprio interpretador digitando:
+O **Python** é uma linguagem de programação: um conjunto de regras para dar instruções ao computador. Usaremos o **Google Colab**, que roda no navegador.
+
+Um **notebook** é feito de **células** (*cells*):
+
+- **de código**, que o computador executa;
+- **de texto**, para as suas explicações.
+
+Clique na célula de código e aperte **Shift+Enter**:
+
+```python
+print("Olá, Varginha!")
+```
+
+## A armadilha da ordem
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Onde escrever: o Google Colab*
+:::
+
+O notebook lembra o que você **executou**, na ordem em que executou, e não o que está escrito de cima para baixo.
+
+Se você mudar uma célula e esquecer de executá-la de novo, o resto continua usando o valor antigo.
+
+::: {.callout-warning appearance="simple"}
+Quando algo parecer impossível, use **Ambiente de execução → Reiniciar e executar tudo**. Faça isso também antes de entregar um trabalho.
+:::
+
+# Python como calculadora
+
+::: {.secao-livro}
+Nosso livro, seção 4.1
+:::
+
+## As operações
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Python como calculadora*
+:::
+
+```python
+print(312 * 60)        # vezes
+print(312 * 60 / 1000) # dividido por
+print(2 ** 10)         # potência: 2 elevado a 10
+print(17 // 5)         # divisão inteira: quantas vezes cabe
+print(17 % 5)          # o resto da divisão
+```
+
+```
+18720
+18.72
+1024
+3
+2
+```
+
+As 312 sacas pesam **18,72 toneladas**.
+
+## Três observações
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Python como calculadora*
+:::
+
+- O Python usa **ponto** para separar os decimais. `3,5` não é três e meio.
+- O que vem depois de `#` é um **comentário**. O Python ignora, e as pessoas agradecem.
+- A ordem das operações é a da matemática. Na dúvida, use parênteses.
+
+**Responda antes de executar:** quanto dá cada linha?
+
+```python
+print(8 - 2 * 3)
+print((8 - 2) * 3)
+```
+
+# Variáveis
+
+::: {.secao-livro}
+Nosso livro, seção 4.1
+:::
+
+## Dar nome aos valores
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Variáveis: dar nome aos valores*
+:::
+
+```python
+sacas = 312
+preco = 1850
+custos = 420000
+
+receita = sacas * preco
+lucro = receita - custos
+
+print("Receita:", receita)
+print("Lucro:", lucro)
+```
+
+```
+Receita: 577200
+Lucro: 157200
+```
+
+O sinal `=` não é o “igual” da matemática. Leia “**recebe**”: `sacas` recebe 312.
+
+## Chegaram mais 50 sacas
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Variáveis: dar nome aos valores*
+:::
+
+```python
+sacas = sacas + 50
+print(sacas)
+print(receita)
+```
+
+**Quanto vale `receita` agora?**
+
+```
+362
+577200
+```
+
+Ela foi calculada antes, e o Python não volta para refazer a conta. Para ter o valor novo, execute de novo a linha que calcula a receita.
+
+## Bons nomes
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Variáveis: dar nome aos valores*
+:::
+
+Compare `x = 312` com `sacas = 312`. Os dois funcionam. O segundo você ainda vai entender daqui a um mês.
+
+- Use letras, números e `_`, sem espaços: `preco_da_saca`.
+- Não comece com número.
+- `Sacas` e `sacas` são duas variáveis diferentes.
+- Evite acentos nos nomes.
+
+**Quais destes nomes funcionam?** `preco2`, `2preco`, `preco da saca`, `preco_final`
+
+## Tipos de valor
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Variáveis: dar nome aos valores*
+:::
+
+| Tipo | O que é | Exemplo |
+|---|---|---|
+| `int` | Número inteiro | `312` |
+| `float` | Número com casas decimais | `18.72` |
+| `str` | Texto, sempre entre aspas | `"Três Pontas"` |
+| `bool` | Verdadeiro ou falso | `True`, `False` |
+
+O tipo decide o que cada operação faz. **O que aparece?**
+
+```python
+print(2 + 2)
+print("2" + "2")
+print(int("2") + int("2"))
+```
+
+## Com textos, `+` cola
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Variáveis: dar nome aos valores*
+:::
+
+```
+4
+22
+4
+```
+
+É um erro comum com dados de verdade: a planilha guarda "2" como texto, e a soma vira uma colagem.
+
+Para converter, use `int("2")` ou `float("2.5")`.
+
+# Blocos e indentação
+
+::: {.secao-livro}
+Nosso livro, seção 4.1
+:::
+
+## O recuo marca o grupo
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Blocos e indentação*
+:::
+
+```python
+for produtor in ["Rosa", "Tião", "Neide"]:
+    print("Calculando para", produtor)
+    print("...pronto")
+print("Terminei todos")
+```
+
+**Quantas linhas aparecem na tela?**
+
+- As linhas **recuadas** pertencem ao `for` e se repetem para cada nome. A última acontece uma vez só.
+- A linha que abre o bloco termina com **dois-pontos**.
+- O padrão é recuar **quatro espaços**. O Colab faz isso sozinho.
+
+O `for` é assunto da aula 17. Por ora, repare só no recuo.
+
+# Erros são mensagens
+
+::: {.secao-livro}
+Nosso livro, seção 4.1
+:::
+
+## Leia de baixo para cima
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Erros são mensagens*
+:::
+
+Quem programa há vinte anos também vê mensagens em vermelho. Elas não são uma bronca, são uma pista. A última linha diz o que aconteceu, e a seta mostra onde.
+
+| Mensagem | O que costuma ser |
+|------------|----------------|
+| `NameError: name 'sacsa' is not defined` | Nome digitado errado ou célula que não foi executada |
+| `SyntaxError` | Faltou fechar aspas ou parênteses, ou faltaram os dois-pontos |
+| `IndentationError` | Recuo faltando ou sobrando |
+| `TypeError` | Tipos que não combinam, como somar texto com número |
+
+**Provoque os quatro** no seu notebook, de propósito (5 min).
+
+## O erro que não aparece
+
+::: {.secao-livro}
+Nosso livro 4.1 · *Erros são mensagens*
+:::
+
+O mais perigoso é o que **não** aparece em vermelho:
+
+```python
+sacas = 312
+print(sacas + preco)    # queria dizer sacas * preco
+```
+
+```
+2162
+```
+
+O Python respondeu sem reclamar. Por isso, antes de executar, **adivinhe a ordem de grandeza**: trezentas sacas a quase dois mil reais têm de dar perto de 600 mil.
+
+# O jeito Python de fazer
+
+::: {.secao-livro}
+Nosso livro, seção 4.1
+:::
+
+## O Zen do Python
+
+::: {.secao-livro}
+Nosso livro 4.1 · *O jeito Python de fazer*
+:::
 
 ```python
 import this
 ```
 
-Um dos princípios mais discutidos é:
+Aparece um pequeno texto em inglês, escrito por Tim Peters em 1999. Fico com três ideias:
 
-> Deve haver um, e de preferência apenas um, jeito óbvio de fazer as coisas.
+- **O simples é melhor do que o complicado.**
+- **A leitura conta.** Você escreve o código uma vez e o lê muitas.
+- **Diante da dúvida, não adivinhe.** Teste, imprima, confira.
 
-## Código “pythônico”
-
-::: {.secao-livro}
-Grus cap. 2 · *The Zen of Python*
-:::
-
-- O código escrito nesse jeito “óbvio” (que pode não ser nada óbvio para um iniciante) é chamado de **pythônico**.
-- Grus vai comparar, de vez em quando, formas pythônicas e não pythônicas de fazer a mesma coisa, e que em geral vai preferir as pythônicas.
-- Outros princípios tratam de estética e são ideais que buscaremos no código:
-
-> Bonito é melhor que feio. Explícito é melhor que implícito. Simples é melhor que complexo.
-
-# Como obter o Python
-
-::: {.secao-livro}
-Grus cap. 2 · *Getting Python* e *Virtual Environments*
-:::
-
-## Python 3
-
-::: {.secao-livro}
-Grus cap. 2 · *Getting Python*
-:::
-
-- O Python pode ser baixado em [python.org](https://www.python.org). Grus recomenda instalar a distribuição **Anaconda**, que já traz a maioria das bibliotecas necessárias para ciência de dados.
-- A primeira edição do livro usava o Python 2.7, a versão preferida dos cientistas de dados na época.
-- Hoje, praticamente todo mundo migrou para o **Python 3**, que tem muitos recursos para escrever código limpo. O livro usa recursos que só existem a partir do Python 3.6.
-- Como as instruções de instalação mudam e o livro impresso não, as instruções atualizadas ficam no repositório do livro no GitHub.
-
-## Ambientes virtuais
-
-::: {.secao-livro}
-Grus cap. 2 · *Virtual Environments*
-:::
-
-- Bibliotecas como a matplotlib, de gráficos, não fazem parte do núcleo do Python: é preciso instalá-las.
-- Cada projeto de ciência de dados usa uma combinação de bibliotecas externas, às vezes em versões diferentes das usadas em outros projetos. Com uma única instalação do Python, essas bibliotecas entrariam em conflito.
-- A solução padrão são os **ambientes virtuais**: ambientes isolados do Python, cada um com as suas próprias versões das bibliotecas (e, dependendo da configuração, do próprio Python).
-
-## Criar o ambiente
-
-::: {.secao-livro}
-Grus cap. 2 · *Virtual Environments*
-:::
-
-```bash
-# cria um ambiente com Python 3.6 chamado "dsfs"
-conda create -n dsfs python=3.6
-# ativa o ambiente
-source activate dsfs
-```
-
-- Com o ambiente ativado, vale instalar o **IPython**, um *shell* de Python completo:
-
-```bash
-python -m pip install ipython
-```
-
-- O Anaconda tem o seu próprio gerenciador de pacotes, o `conda`, mas o livro usa o gerenciador padrão do Python, o `pip`.
-- Por boa disciplina, Grus recomenda trabalhar sempre num ambiente virtual, e nunca na instalação “base” do Python.
-
-## E na nossa disciplina?
-
-- Não vamos instalar nada: usaremos o **Google Colab**, que roda Python 3 no navegador, já com as principais bibliotecas de ciência de dados.
-- Cada notebook do Colab roda numa máquina separada, então funciona, na prática, como um ambiente isolado.
-- Quando quiser instalar o Python no seu computador, siga as instruções do livro e a página [Ambiente](../../ambiente.qmd) do site.
-
-# Notebooks no Colab
-
-## O notebook
-
-- Um **notebook** mistura células de texto e células de código, que executamos uma a uma.
-- Para executar uma célula de código, use **Shift+Enter**. O resultado da última linha aparece logo abaixo da célula.
-- Para guardar as suas alterações, use **Arquivo → Salvar uma cópia no Drive**.
-- Todo laboratório tem um notebook pronto, aberto pelo botão **Abrir no Colab** da página da aula.
-
-## Python como calculadora
-
-```python
-2 + 3          # 5
-10 / 4         # 2.5
-2 ** 10        # potência: 2 elevado a 10 = 1024
-```
-
-Uma **variável** guarda um valor com um nome, para usarmos depois:
-
-```python
-salario = 3500
-meses = 12
-salario * meses                              # 42000
-print("Salário anual:", salario * meses)     # mostra o resultado na tela
-```
-
-# Indentação
-
-::: {.secao-livro}
-Grus cap. 2 · *Whitespace Formatting*
-:::
-
-## Blocos pela indentação
-
-::: {.secao-livro}
-Grus cap. 2 · *Whitespace Formatting*
-:::
-
-Muitas linguagens usam chaves para delimitar os blocos de código. O Python usa a **indentação**:
-
-```python
-# O sinal # marca o início de um comentário. O Python ignora
-# os comentários, mas eles ajudam quem lê o código.
-for i in [1, 2, 3, 4, 5]:
-    print(i)                    # primeira linha do bloco "for i"
-    for j in [1, 2, 3, 4, 5]:
-        print(j)                # primeira linha do bloco "for j"
-        print(i + j)            # última linha do bloco "for j"
-    print(i)                    # última linha do bloco "for i"
-print("done looping")
-```
-
-Isso deixa o código Python muito legível, mas também exige muito cuidado com a formatação.
-
-## Espaços, nunca tabulações
-
-::: {.secao-livro}
-Grus cap. 2 · *Whitespace Formatting*
-:::
-
-- Os programadores costumam discutir se a indentação deve usar tabulações ou espaços. Em muitas linguagens isso não importa tanto.
-- O Python, porém, considera tabulações e espaços indentações diferentes e **não consegue executar o código** se os dois forem misturados.
-- Ao escrever Python, use sempre espaços, nunca tabulações. Os editores podem ser configurados para que a tecla Tab insira espaços (o Colab já faz isso).
-
-## Dentro de parênteses e colchetes
-
-::: {.secao-livro}
-Grus cap. 2 · *Whitespace Formatting*
-:::
-
-Os espaços em branco são ignorados dentro de parênteses e colchetes, o que ajuda em contas longas:
-
-```python
-long_winded_computation = (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 + 11 + 12 +
-                           13 + 14 + 15 + 16 + 17 + 18 + 19 + 20)
-```
-
-e deixa o código mais fácil de ler:
-
-```python
-list_of_lists = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-
-easier_to_read_list_of_lists = [[1, 2, 3],
-                                [4, 5, 6],
-                                [7, 8, 9]]
-```
-
-## A barra invertida e o *shell*
-
-::: {.secao-livro}
-Grus cap. 2 · *Whitespace Formatting*
-:::
-
-Também dá para usar uma barra invertida para indicar que o comando continua na linha seguinte, embora o livro quase nunca faça isso:
-
-```python
-two_plus_three = 2 + \
-                 3
-```
-
-Uma consequência da formatação por espaços é que pode ser difícil copiar e colar código no *shell* do Python. Se colarmos um laço com uma linha em branco no meio do bloco, o interpretador reclama:
-
-```
-IndentationError: expected an indented block
-```
-
-porque entende a linha em branco como o fim do bloco do `for`. O IPython tem a função mágica `%paste`, que cola corretamente o que estiver na área de transferência, com espaços e tudo.
+Primeiro faça funcionar, depois deixe claro.
 
 ## Mão na massa
 
-Abra o notebook da aula no Colab:
+No notebook da aula, em dupla (25 min):
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-11/notebook.ipynb)
+1. Mude o preço da saca para R$ 1.300. A produtora ainda tem lucro?
+2. Qual é o menor preço que cobre os custos?
+3. Um caminhão leva 250 sacas. Quantos caminhões cheios saem com 1.100 sacas, e quantas sacas sobram? Use `//` e `%`.
+4. Escreva a mesma conta da produtora para um produto que alguém da sua família vende.
+
+Abra o notebook da aula: [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-11/notebook.ipynb)
+
+## Resumo
+
+- Um **notebook** é feito de células, e a ordem em que você as executa importa.
+- Uma **variável** dá nome a um valor. Leia `=` como “recebe”.
+- O **tipo** decide o que a operação faz: `2 + 2` é 4, e `"2" + "2"` é `22`.
+- O **recuo** marca o que pertence a cada bloco.
+- Leia as mensagens de erro de baixo para cima, e desconfie também dos resultados **sem** erro.

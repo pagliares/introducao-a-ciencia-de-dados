@@ -9,7 +9,7 @@ Rascunho do enunciado.
 
 ## Objetivo
 
-Usar o que vimos nos laboratórios de Python e DataSciencester (aulas 11 a 18) para responder, com código, perguntas de uma empresa fictícia (Grus, cap. 1).
+Usar o que vimos nos laboratórios de Python e na rede de caronas (aulas 11 a 18) para responder, com código, perguntas da DataSciencester, uma rede social fictícia criada por Joel Grus (*Data science do zero*, cap. 1). As perguntas são parecidas com as da aula. A rede é outra.
 
 ## O que fazer
 

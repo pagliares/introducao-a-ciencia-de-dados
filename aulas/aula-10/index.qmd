@@ -22,10 +22,12 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler O'Neil e Schutt cap. 2, partes sobre o processo de ciência de dados e a análise exploratória | 1h20 |
-| Ler O'Neil e Schutt cap. 3, só as explicações e exemplos (pule as fórmulas) | 1h20 |
-| Desenhar à mão o processo de ciência de dados para uma pergunta da sua escolha, da coleta à comunicação | 20 min |
+| Ler as seções [3.2](../../livro/3-2-pensamento-estatistico.qmd) e [3.3](../../livro/3-3-modelos-e-analise-exploratoria.qmd) do nosso livro, base das aulas 7 e 8 | 1h10 |
+| Ler as seções [3.4](../../livro/3-4-o-processo-de-ciencia-de-dados.qmd) e [3.5](../../livro/3-5-algoritmos-em-linguagem-simples.qmd), base das aulas 9 e 10 | 1h10 |
+| Fazer o [Pratique](../../livro/3-5-algoritmos-em-linguagem-simples.qmd#pratique) da seção 3.5 e só depois conferir no [Apêndice A](../../livro/apendice-a-respostas.qmd#respostas-3-5) | 40 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
+
+**Para ir além** (opcional, fora das 3h20): o Pratique das seções 3.2 a 3.4 e, em inglês, os caps. 2 e 3 de O'Neil e Schutt, só as explicações e exemplos.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

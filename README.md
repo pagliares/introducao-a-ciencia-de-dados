@@ -68,6 +68,8 @@ As respostas do **Pratique** ficam em `livro/apendice-a-respostas.qmd`, uma part
 
 Os notebooks do livro ficam em `livro/notebooks/`, um por capítulo (`capitulo-1.ipynb`). São gerados a partir dos códigos das seções: ao mudar um código no livro, execute `python3 scripts/gerar_notebooks_livro.py` e inclua os notebooks no commit.
 
+Os notebooks dos laboratórios (`aulas/aula-11/notebook.ipynb` e outros) são gerados a partir dos slides: ao mudar um código, execute `python3 scripts/gerar_notebooks_aulas.py 11`.
+
 Para criar uma seção nova, inclua o arquivo também no `sidebar` do `_quarto.yml`. O site mostra o código das seções sem executá-lo.
 
 ### Livro em PDF

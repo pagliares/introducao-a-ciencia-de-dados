@@ -175,5 +175,5 @@ Para os dados e os fatos:
 
 Para ir além:
 
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 1. (O perfil de competências e o cientista de dados na academia e na indústria. É a leitura da aula 6. Em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 1. (O perfil de competências e o cientista de dados na academia e na indústria. Leitura complementar da aula 6. Em inglês.)
 - PATIL, DJ. [*Building data science teams*](https://oreilly.com/content/building-data-science-teams). O'Reilly Radar, 2011. (Como se montaram as primeiras equipes. Em inglês.)

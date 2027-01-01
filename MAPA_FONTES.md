@@ -22,6 +22,8 @@ Este documento cruza cada tópico da ementa com os capítulos da bibliografia b�
 
 ## 1. Mapa por tópico da ementa
 
+> Desde 01/01/2027, a base dos slides das aulas 2 a 20 e 23 a 32 é o livro da disciplina (ver `DECISOES.md`). Nas tabelas 1.1 a 1.5, "base dos slides" descreve a versão anterior, que continua no histórico do repositório.
+
 ### 1.1 Evolução da área de Ciência de Dados
 
 | Livro | Onde | Observação |

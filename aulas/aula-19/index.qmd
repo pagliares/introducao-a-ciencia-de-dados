@@ -5,7 +5,7 @@ subtitle: "Seg 03/05/2027 · 21h · Unidade IV · Aspectos da formação profiss
 
 ## Conteúdo
 
-O módulo `random`; `zip`; revisão do curso intensivo; como continuar estudando Python.
+O módulo `random`; simular para responder; `zip` e `assert`; revisão do curso intensivo; como continuar estudando Python.
 
 ## Materiais
 

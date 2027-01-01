@@ -27,236 +27,286 @@ Aula 03
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Abertura do capítulo\
-  [cap. 1, *Introduction: What Is Data Science?*]{.secao-inline}
-- Big Data e o *hype* da ciência de dados\
-  [cap. 1, *Big Data and Data Science Hype*]{.secao-inline}
-- Superando o *hype*\
-  [cap. 1, *Getting Past the Hype*]{.secao-inline}
+- Da caixa de talões à nota eletrônica
+- Quão grande é “grande”?
+- O que é exagero: três frases que aparecem sempre
+- Quem desconfiou primeiro
+- Atividade: um teste para notícias
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 1
+*Introdução à Ciência de Dados*, [seção 2.1](../../livro/2-1-big-data-e-datificacao.qmd)
 :::
 :::
 ::::
 
-## Ceticismo e confusão
+# Da caixa de talões à nota eletrônica
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Introduction: What Is Data Science?*
+Nosso livro, seção 2.1
 :::
 
-- Nos últimos anos, houve muito *hype* na mídia sobre “ciência de dados” e “Big Data”.
-- Uma primeira reação razoável pode ser uma combinação de ceticismo e confusão; de fato, nós, Cathy e Rachel, tivemos exatamente essa reação.
-- Mas não conseguíamos nos livrar da sensação de que havia algo real ali, talvez uma **mudança de paradigma** na nossa cultura em torno dos dados.
-- Em vez de ignorar isso, decidimos explorá-lo mais.
-
-## De onde veio o livro
+## Quantos pacotes de café a cidade comprou?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Introduction: What Is Data Science?*
+Nosso livro 2.1
 :::
 
-Antes, vamos examinar o que nos pareceu confuso e vago. Depois, explicaremos o que nos fez superar nossas próprias dúvidas, a ponto de:
+Até uns vinte anos atrás, uma loja de Varginha anotava a venda num talão de papel. Uma via ia para o cliente e a outra ficava numa caixa, no fundo da loja.
 
-- Rachel criar um curso de ciência de dados na Universidade Columbia,
-- Cathy escrever sobre o curso em seu blog,
-- e você estar agora lendo um livro baseado nele.
+**Pergunta:** como você descobriria quantos pacotes de café a cidade comprou em março?
 
-# Big Data e o *hype* da ciência de dados
+Alguém teria de abrir as caixas de todas as lojas. Ninguém fazia isso.
+
+## A mesma venda, outro registro
+
+::: {.secao-livro}
+Nosso livro 2.1
+:::
+
+- A primeira nota fiscal eletrônica do Brasil foi emitida em setembro de **2006**.
+- Desde então, só o sistema do Rio Grande do Sul, que atende também outros estados, autorizou **147 bilhões** de documentos fiscais.
+- O volume passa de **65 milhões por dia**.
+
+A venda de café é a mesma. Agora ela deixa um registro que um computador consegue ler, somar e comparar com milhões de outros.
+
+## Três perguntas para hoje e quinta
+
+1. O que há de **exagero** no que se fala dessa mudança? (hoje)
+2. O que ela tem de **novo**? (aula 4)
+3. O que acontece quando os dados passam a **mexer com a gente**? (aula 4)
+
+# Quão grande é “grande”?
+
+::: {.secao-livro}
+Nosso livro, seção 2.1
+:::
+
+## Três dificuldades com V
+
+::: {.secao-livro}
+Nosso livro 2.1 · *Quão grande é "grande"?*
+:::
+
+***Big Data*** quer dizer “dados grandes”. Em 2001, o analista Doug Laney descreveu três dificuldades:
+
+| Dificuldade | O problema | Exemplo |
+|-----|---------|---------|
+| **Volume** | Há registros demais para uma máquina só | Todas as transferências por Pix de um ano |
+| **Velocidade** | A resposta não pode esperar | Bloquear uma compra suspeita antes de o cartão ser aprovado |
+| **Variedade** | Os formatos são diferentes e não se encaixam | Juntar exames, receitas escritas à mão e fotos de um paciente |
+
+## Vamos fazer a conta
+
+::: {.secao-livro}
+Nosso livro 2.1 · *Quão grande é "grande"?*
+:::
+
+| | Tabela do café (aula 2) | Pix em 2025 |
+|---|---:|---:|
+| Linhas | 3.650 | quase 80 bilhões |
+| Tamanho | cerca de 200 KB | cerca de 16 TB |
+
+- A tabela do café é menor do que uma foto do seu celular.
+- A do Pix não cabe no seu notebook. (Estou supondo 200 bytes por transação.)
+
+## Uma definição prática
+
+::: {.secao-livro}
+Nosso livro 2.1 · *Quão grande é "grande"?*
+:::
+
+> Os dados são **grandes** quando a quantidade, a velocidade ou a variedade obrigam você a mudar o jeito de trabalhar.
+
+- “Grande” depende de quem trabalha e de quando. O que era grande em 2005 cabe hoje num pen drive.
+- A maior parte dos problemas que você vai encontrar tem dados **pequenos**.
+
+## Volume, velocidade ou variedade?
+
+Classifiquem em duplas (3 min):
+
+1. Uma escola quer cruzar boletins em papel, planilhas e gravações de reuniões.
+2. Um aplicativo avisa o motorista do acidente que acabou de acontecer à frente.
+3. Um satélite fotografa todas as lavouras do país, todos os dias, há dez anos.
+
+**Respostas:** 1. variedade. 2. velocidade. 3. volume. Um caso real pode ter mais de uma dificuldade.
+
+# O que é exagero
+
+::: {.secao-livro}
+Nosso livro, seção 2.1
+:::
+
+## O que é *hype*
+
+::: {.secao-livro}
+Nosso livro 2.1 · *O que é exagero*
+:::
+
+> ***Hype*** é a empolgação que a propaganda alimenta e que os fatos ainda não sustentam.
+
+Já aconteceu com o Big Data e acontece hoje com a inteligência artificial. Três frases aparecem sempre:
+
+1. “Com dados suficientes, não é preciso teoria.”
+2. “Se há muitos dados, a resposta está certa.”
+3. “Isso nunca existiu antes.”
+
+**Você concorda com alguma delas?**
+
+## “Não é preciso teoria”: a gripe do Google
+
+::: {.secao-livro}
+Nosso livro 2.1 · *O que é exagero*
+:::
+
+- Em 2008, o Google passou a estimar os casos de gripe nos Estados Unidos pelas buscas das pessoas. Testou **50 milhões** de termos.
+- Funcionou por um tempo. A partir de agosto de 2011, a estimativa ficou acima do valor oficial em **100 de 108 semanas**.
+- No inverno de 2012 para 2013, chegou a mais do que o dobro.
+
+**O que pode ter dado errado?**
+
+## O que deu errado
+
+::: {.secao-livro}
+Nosso livro 2.1 · *O que é exagero*
+:::
+
+- Com 50 milhões de termos e pouco mais de mil observações de gripe, muitos termos combinam com a doença **por acaso**. Buscas sobre basquete escolar também acontecem no inverno.
+- O próprio Google mudava o buscador, e isso mudava o que as pessoas digitavam.
+
+Os dados não eram inúteis: ajudavam quando eram **somados** aos dados tradicionais da saúde. O erro foi tratá-los como substitutos.
+
+## “Muitos dados, resposta certa”: faça a sua aposta
+
+::: {.secao-livro}
+Nosso livro 2.1 · *O que é exagero*
+:::
+
+Uma cidade inventada tem 100 mil adultos, e **64%** deles estão satisfeitos com o transporte. Duas pesquisas tentam descobrir esse número:
+
+| | Quem responde | Quantas pessoas |
+|---|---|---:|
+| Aplicativo de corridas | Todos os usuários do aplicativo | 60.000 |
+| Pesquisadora | Moradores sorteados | 500 |
+
+**Em qual você confia mais?** Levante a mão.
+
+## Quem chegou mais perto?
+
+::: {.secao-livro}
+Nosso livro 2.1 · *O que é exagero*
+:::
+
+![](../../livro/figuras/amostra-grande.svg){.figura-livro .figura-larga fig-alt="Gráfico de pontos. As 200 pesquisas pequenas se espalham entre 58% e 71%, em torno do valor verdadeiro, 64%. A pesquisa do aplicativo, com 60 mil pessoas, dá 80%, longe do valor verdadeiro."}
+
+::: {.legenda-figura .legenda-abaixo}
+Simulação numa cidade inventada. Cada ponto azul é uma pesquisa com 500 moradores sorteados. O ponto laranja é a pesquisa com 60 mil usuários do aplicativo.
+:::
+
+## Viés de seleção
+
+::: {.secao-livro}
+Nosso livro 2.1 · *O que é exagero*
+:::
+
+- Entre os usuários do aplicativo, a satisfação é de 80%. Entre quem depende do ônibus, é de 40%.
+- As pesquisas pequenas erram um pouco, para mais ou para menos. A grande erra muito, e **sempre para o mesmo lado**.
+
+> **Viés de seleção** (*selection bias*): quem entrou nos dados é diferente de quem ficou de fora.
+
+Quantidade não corrige viés. Antes de contar as linhas, pergunte **quem está na tabela e quem falta**.
+
+## Já aconteceu de verdade
+
+::: {.secao-livro}
+Nosso livro 2.1 · *O que é exagero*
+:::
+
+Em 1936, a revista americana *Literary Digest* perguntou em quem os eleitores votariam para presidente.
+
+- Recebeu **2,4 milhões** de respostas e previu a vitória de Alf Landon.
+- Ganhou Franklin Roosevelt, com **61%** dos votos.
+- Os eleitores de Landon tinham devolvido a cédula com mais frequência do que os de Roosevelt.
+
+## “Isso nunca existiu antes”
+
+::: {.secao-livro}
+Nosso livro 2.1 · *O que é exagero*
+:::
+
+- O Brasil fez o primeiro censo em **1872**, e o IBGE existe desde os anos 1930.
+- Bancos, seguradoras e astrônomos lidam com muitos dados há bastante tempo.
+- Boa parte dos métodos que hoje aparecem como novidade tem décadas, e quem os criou merece o crédito.
+
+Vamos conhecer algumas dessas pessoas na aula 5.
+
+# Quem desconfiou primeiro
+
+::: {.secao-livro}
+O'Neil e Schutt cap. 1
+:::
+
+## Duas autoras céticas
 
 ::: {.secao-livro}
 O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
 :::
 
-## Estamos com você
+Em 2014, Cathy O'Neil e Rachel Schutt começaram um livro de ciência de dados pelas próprias dúvidas:
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
-:::
+- os termos básicos não tinham **definição**;
+- faltava **respeito** por quem já trabalhava com isso havia décadas;
+- o *hype* escondia o que pudesse haver de bom.
 
-- Muitos de vocês provavelmente já estão céticos em relação à ciência de dados, por muitos dos mesmos motivos que nós.
-- Queremos dizer logo de início: **estamos com vocês**.
-- Se você também é cético, provavelmente tem algo útil a contribuir para tornar a ciência de dados um campo mais legítimo, com o poder de ter um impacto positivo na sociedade.
-
-Então, o que causa estranheza em Big Data e ciência de dados? Vamos contar.
-
-## 1. Falta de definições
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
-:::
-
-Falta definição até para a terminologia mais básica.
-
-- O que é “Big Data”, afinal? O que significa “ciência de dados”?
-- Qual é a relação entre os dois? A ciência de dados é a ciência do Big Data?
-- Ciência de dados é só o que acontece em empresas como Google e Facebook?
-
-## 1. Falta de definições (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
-:::
-
-- Por que muitos dizem que Big Data atravessa disciplinas (astronomia, finanças, tecnologia etc.), mas que a ciência de dados só acontece na tecnologia?
-- Quão grande é grande? Ou é só um termo relativo?
-
-Esses termos são tão ambíguos que são praticamente sem sentido.
-
-## 2. Falta de respeito
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
-:::
-
-- Há uma clara falta de respeito pelos pesquisadores da academia e da indústria que trabalham com isso há anos.
-- Esse trabalho se apoia em décadas (às vezes, séculos) de trabalho de estatísticos, cientistas da computação, matemáticos, engenheiros e cientistas de todo tipo.
-- Pela mídia, parece que os algoritmos de aprendizado de máquina foram inventados semana passada e que os dados nunca foram “grandes” até o Google aparecer. **Isso simplesmente não é verdade.**
-
-## 2. Falta de respeito (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
-:::
-
-- Muitos dos métodos e técnicas que usamos, e os desafios que enfrentamos agora, fazem parte da evolução de tudo o que veio antes.
-- Isso não quer dizer que não haja coisas novas e empolgantes acontecendo.
-- Mas achamos importante mostrar um respeito básico por tudo o que veio antes.
-
-## 3. O *hype* é absurdo
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
-:::
-
-- As pessoas usam expressões batidas, do auge da era anterior à crise financeira, como “Mestres do Universo”, para descrever cientistas de dados, e isso não é um bom sinal.
-- Em geral, o *hype* mascara a realidade e aumenta a razão ruído/sinal.
-- Quanto mais o *hype* durar, mais gente vai se desinteressar e mais difícil será enxergar o que há de bom por baixo de tudo isso, se é que há alguma coisa.
-
-## 4. Os estatísticos
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
-:::
-
-- Os estatísticos já sentem que estudam e trabalham com a “Ciência dos Dados”. Esse é o ganha-pão deles.
-- Talvez você, caro leitor, não seja estatístico e não se importe com isso.
-- Mas imagine que, para o estatístico, isso se parece um pouco com o que um roubo de identidade seria para você.
-
-## 4. Os estatísticos (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
-:::
-
-- Vamos argumentar que a ciência de dados não é só uma nova marca para a estatística ou o aprendizado de máquina, mas **um campo próprio**.
-- Ainda assim, a mídia costuma descrever a ciência de dados como se ela fosse simplesmente estatística ou aprendizado de máquina no contexto da indústria de tecnologia.
-
-## 5. Ciência ou ofício?
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Big Data and Data Science Hype*
-:::
-
-> Já nos disseram: “Tudo o que precisa se chamar de ciência não é ciência.”
-
-- Pode haver alguma verdade nisso, mas não significa que o termo “ciência de dados” em si não represente nada.
-- É claro que o que ele representa pode não ser ciência, mas algo mais próximo de um **ofício**.
-
-# Superando o *hype*
+## Por que elas não desistiram
 
 ::: {.secao-livro}
 O'Neil e Schutt cap. 1 · *Getting Past the Hype*
 :::
 
-## Do doutorado ao Google
+Rachel saiu de um doutorado em estatística para trabalhar no Google. A formação deu a base, mas ela precisou aprender no trabalho computação, programação, visualização e conhecimento do assunto.
+
+- Cada colega tinha forças e lacunas diferentes. Juntos, numa **equipe**, resolviam os problemas.
+- A conclusão dela: em volta do exagero, há um fundo de verdade. **Algo ali é novo.**
+
+O que é esse “algo” é o tema da próxima aula.
+
+# Um teste para notícias
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+Nosso livro, seção 2.1
 :::
 
-A experiência de Rachel, que saiu de um doutorado em estatística para trabalhar no Google, mostra por que achamos que havia algo de substância nesse “sanduíche” da ciência de dados. Nas palavras dela:
-
-> Logo ficou claro para mim que o que eu fazia no Google era diferente de tudo o que eu tinha aprendido na escola quando fiz meu doutorado em estatística.
-
-## O que a escola ensinou
+## Quatro perguntas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Getting Past the Hype*
+Nosso livro 2.1 · *O que é exagero*
 :::
 
-> Isso não quer dizer que meu diploma tenha sido inútil; longe disso. O que aprendi na escola me deu uma estrutura e um modo de pensar em que eu me apoiava diariamente, e boa parte do conteúdo me deu a base teórica e prática sólida necessária para fazer meu trabalho.
->
-> Mas também houve muitas habilidades que tive de adquirir no trabalho, no Google, e que não tinha aprendido na escola.
+Quando ler que uma tecnologia “vai mudar tudo”, pergunte:
 
-## Lacunas diferentes
+1. **Qual é a afirmação exata?** “Revoluciona a saúde” não dá para conferir. “Acerta 90% dos diagnósticos” dá.
+2. **Comparado com o quê?** Acertar 90% é pouco se o método atual acerta 95%.
+3. **De onde vieram os dados**, e quem ficou de fora?
+4. **Quem conta a história** ganha dinheiro com ela?
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Getting Past the Hype*
-:::
+## Atividade: aplique o teste
 
-> Claro, minha experiência é específica: eu tinha formação em estatística e adquiri mais habilidades de computação, programação e visualização, além de conhecimento do domínio, enquanto estava no Google.
->
-> Outra pessoa que chegasse como cientista da computação, cientista social ou físico teria lacunas diferentes e as preencheria de acordo.
+Em grupos de três ou quatro (15 min), apliquem as quatro perguntas a esta notícia, que inventei:
 
-## Uma equipe de dados
+> “Inteligência artificial revoluciona a contratação: sistema treinado com 1 milhão de currículos acerta 9 em cada 10 escolhas, diz a empresa que o criou.”
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Getting Past the Hype*
-:::
+Depois, cada grupo conta à turma (1 min):
 
-> Mas o importante aqui é que, como indivíduos, cada um de nós tinha forças e lacunas diferentes, e mesmo assim conseguíamos resolver problemas juntando-nos em uma **equipe de dados** bem preparada para os problemas de dados que apareciam.
+- a pergunta que a notícia **não** responde e que mais faz falta;
+- como reescreveria a manchete para ela ficar honesta.
 
-## Uma resposta razoável
+## Resumo
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Getting Past the Hype*
-:::
-
-Uma resposta razoável a essa história:
-
-- É uma verdade geral que, sempre que você sai da escola para um emprego de verdade, percebe que há uma distância entre o que aprendeu na escola e o que faz no trabalho.
-- Em outras palavras, você estaria apenas diante da diferença entre a estatística acadêmica e a estatística da indústria.
-
-## Nossas respostas
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Getting Past the Hype*
-:::
-
-- Claro, existe uma diferença entre a indústria e a academia. Mas precisa mesmo ser assim? Por que tantos cursos na escola precisam ser tão desligados da realidade?
-- Mesmo assim, a distância não é só uma diferença entre a estatística da indústria e a acadêmica. No trabalho, os cientistas de dados têm acesso a mais conhecimentos e métodos, e a um processo, o **processo de ciência de dados** (cap. 2), com bases na estatística e na ciência da computação.
-
-## Um fundo de verdade
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Getting Past the Hype*
-:::
-
-- Em volta de todo o *hype*, em outras palavras, há um fundo de verdade: **isso é algo novo**.
-- Mas, ao mesmo tempo, é uma ideia frágil e nascente, sob risco real de ser rejeitada prematuramente.
-- Para começar, ela está sendo exibida como uma solução mágica, o que cria expectativas irreais que certamente serão frustradas.
-
-## A investigação de Rachel
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Getting Past the Hype*
-:::
-
-- Rachel se deu a tarefa de entender o fenômeno cultural da ciência de dados e como outras pessoas o vivenciavam.
-- Reuniu-se com pessoas no Google, em *startups* e empresas de tecnologia e em universidades, principalmente de departamentos de estatística.
-- Dessas conversas, começou a formar uma imagem mais clara da novidade que estava surgindo.
-
-## O curso em Columbia
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Getting Past the Hype*
-:::
-
-- Por fim, Rachel decidiu continuar a investigação dando um curso em Columbia chamado “Introdução à Ciência de Dados”, que Cathy acompanhou em seu blog.
-- Imaginamos que, ao fim do semestre, nós, e com sorte os alunos, saberíamos o que tudo isso realmente significava.
-- Com este livro, esperamos fazer o mesmo para muito mais pessoas.
+- Os dados são “grandes” quando obrigam a **mudar o jeito de trabalhar**.
+- *Hype* é empolgação que os fatos ainda não sustentam.
+- Com dados demais e poucas observações, muita coisa combina **por acaso**.
+- Muitos dados **não corrigem um viés**. Pergunte quem está na tabela e quem falta.
+- Passou no teste das quatro perguntas? Pode haver algo de novo ali.

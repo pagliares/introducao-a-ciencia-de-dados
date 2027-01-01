@@ -28,208 +28,263 @@ Aula 13
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Criar, acessar e fatiar listas\
-  [cap. 2, *Lists*]{.secao-inline}
-- Tuplas\
-  [cap. 2, *Tuples*]{.secao-inline}
+- Uma feira com 300 barracas
+- Que caixa usar?
+- Listas: criar, acessar, fatiar, mudar
+- Duas etiquetas na mesma caixa
+- Tuplas
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 2. Seções com os nomes do original, *Data Science from Scratch*
+*Introdução à Ciência de Dados*, [seção 4.3](../../livro/4-3-listas-tuplas-e-dicionarios.qmd)
 :::
 :::
 ::::
 
+# Uma feira com 300 barracas
+
+::: {.secao-livro}
+Nosso livro, seção 4.3
+:::
+
+## Muitos valores
+
+::: {.secao-livro}
+Nosso livro 4.3
+:::
+
+Até aqui, cada variável guardou um valor. Agora imagine as vendas de uma feira com 300 barracas.
+
+Criar `venda1`, `venda2`, `venda3` até `venda300` não tem cabimento.
+
+Precisamos de **caixas** em que caibam muitos valores.
+
+## Que caixa usar?
+
+::: {.secao-livro}
+Nosso livro 4.3
+:::
+
+| Caixa | Pergunta que ela responde bem | Exemplo |
+|-----|----------|---------|
+| **Lista** (*list*) | O que vem em cada posição? | As vendas de cada dia, na ordem |
+| **Tupla** (*tuple*) | Que valores andam sempre juntos? | Latitude e longitude |
+| **Dicionário** (*dictionary*) | Que valor está ligado a este nome? | O preço de cada produto |
+| **Conjunto** (*set*) | Está ou não está? Quantos diferentes? | As cidades de onde vieram os clientes |
+
+Hoje, listas e tuplas. Na aula 14, dicionários e conjuntos.
+
 # Listas
 
 ::: {.secao-livro}
-Grus cap. 2 · *Lists*
+Nosso livro, seção 4.3
 :::
 
-## Uma coleção ordenada
+## Valores em ordem
 
 ::: {.secao-livro}
-Grus cap. 2 · *Lists*
+Nosso livro 4.3 · *Listas*
 :::
 
-Provavelmente a estrutura de dados mais fundamental do Python é a **lista**, que é simplesmente uma coleção ordenada (parecida com o que outras linguagens chamam de *array*, mas com algumas funcionalidades a mais):
-
 ```python
-integer_list = [1, 2, 3]
-heterogeneous_list = ["string", 0.1, True]
-list_of_lists = [integer_list, heterogeneous_list, []]
+vendas = [320, 410, 275, 390, 520]
 
-list_length = len(integer_list)     # igual a 3
-list_sum    = sum(integer_list)     # igual a 6
+print(len(vendas))     # quantos valores
+print(sum(vendas))     # a soma
+print(max(vendas))     # o maior
 ```
 
-## Acessar um elemento
+```
+5
+1915
+520
+```
+
+**Como calcular a média com o que você já tem aqui?**
+
+## A contagem começa no zero
 
 ::: {.secao-livro}
-Grus cap. 2 · *Lists*
+Nosso livro 4.3 · *Listas*
 :::
 
-Podemos ler ou alterar o n-ésimo elemento de uma lista com colchetes:
+![](../../livro/figuras/posicoes-da-lista.svg){.figura-livro .figura-larga fig-alt="Cinco caixas com Alfenas, Itajubá, Lavras, Passos e Varginha. Acima, as posições de 0 a 4. Abaixo, as posições contadas do fim, de menos 5 a menos 1. As caixas 1 e 2 estão destacadas, com a legenda cidades 1 dois-pontos 3 pega as posições 1 e 2."}
 
-```python
-x = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Pense na posição como a **distância até o começo**. O primeiro elemento está a zero passos do início.
 
-zero = x[0]          # igual a 0, as listas começam no índice 0
-one = x[1]           # igual a 1
-nine = x[-1]         # igual a 9, jeito 'pythônico' de pegar o último
-eight = x[-2]        # igual a 8, jeito 'pythônico' de pegar o penúltimo
-x[0] = -1            # agora x é [-1, 1, 2, 3, ..., 9]
-```
-
-## Fatiar
+## Acessar e fatiar
 
 ::: {.secao-livro}
-Grus cap. 2 · *Lists*
+Nosso livro 4.3 · *Listas*
 :::
 
-Também usamos colchetes para **fatiar** listas. A fatia `i:j` traz todos os elementos de `i` (incluído) até `j` (excluído). Sem o início, a fatia começa no começo da lista; sem o fim, vai até o final:
-
 ```python
-first_three = x[:3]                 # [-1, 1, 2]
-three_to_end = x[3:]                # [3, 4, ..., 9]
-one_to_four = x[1:5]                # [1, 2, 3, 4]
-last_three = x[-3:]                 # [7, 8, 9]
-without_first_and_last = x[1:-1]    # [1, 2, ..., 8]
-copy_of_x = x[:]                    # [-1, 1, 2, ..., 9]
+cidades = ["Alfenas", "Itajubá", "Lavras", "Passos", "Varginha"]
+
+print(cidades[0])
+print(cidades[2])
+print(cidades[-1])
+print(cidades[1:3])
 ```
 
-Dá para fatiar *strings* e outros tipos “sequenciais” do mesmo jeito.
+**Responda antes de executar.**
 
-## O passo da fatia
+```
+Alfenas
+Lavras
+Varginha
+['Itajubá', 'Lavras']
+```
+
+## A fatia para antes
 
 ::: {.secao-livro}
-Grus cap. 2 · *Lists*
+Nosso livro 4.3 · *Listas*
 :::
 
-Uma fatia pode ter um terceiro argumento, o **passo**, que pode ser negativo:
+- `cidades[1:3]` começa na posição 1 e para **antes** da 3. O tamanho da fatia é 3 − 1 = 2.
+- `cidades[:2]` são os dois primeiros.
+- `cidades[-2:]` são os dois últimos.
+- `cidades[5]` dá `IndexError`: com cinco elementos, a última posição é a 4.
 
-```python
-every_third = x[::3]                 # [-1, 3, 6, 9]
-five_to_three = x[5:2:-1]            # [5, 4, 3]
-```
+## Jogo rápido: cinco cadeiras
 
-## Pertence à lista?
+Cinco pessoas vêm à frente, em fila. A turma é o computador.
+
+1. Quem é `fila[0]`? E `fila[-1]`? E `fila[3]`?
+2. `fila[1:4]`: dê um passo à frente.
+3. `fila[:2]`: levante a mão.
+4. `fila[7]`: o que a turma responde?
+
+## Mudar a lista
 
 ::: {.secao-livro}
-Grus cap. 2 · *Lists*
+Nosso livro 4.3 · *Listas*
 :::
 
-O Python tem o operador `in` para verificar se um elemento está na lista:
-
 ```python
-1 in [1, 2, 3]    # True
-0 in [1, 2, 3]    # False
+cidades.append("Machado")          # acrescenta no fim
+cidades[1] = "Extrema"             # troca o que está na posição 1
+print(cidades)
+print("Lavras" in cidades)         # está na lista?
+print([1, 2] + [3, 4])             # junta duas listas
 ```
 
-Essa verificação examina os elementos da lista um de cada vez. Por isso, é melhor não usá-la a menos que você saiba que a lista é bem pequena (ou que não se importe com o tempo que a verificação leva).
+```
+['Alfenas', 'Extrema', 'Lavras', 'Passos', 'Varginha', 'Machado']
+True
+[1, 2, 3, 4]
+```
 
-## Juntar listas
+# Duas etiquetas na mesma caixa
 
 ::: {.secao-livro}
-Grus cap. 2 · *Lists*
+Nosso livro, seção 4.3
 :::
 
-É fácil concatenar listas. Para modificar a lista no lugar, use `extend`, que acrescenta os itens de outra coleção:
-
-```python
-x = [1, 2, 3]
-x.extend([4, 5, 6])     # agora x é [1, 2, 3, 4, 5, 6]
-```
-
-Se não quiser modificar `x`, use a soma de listas:
-
-```python
-x = [1, 2, 3]
-y = x + [4, 5, 6]       # y é [1, 2, 3, 4, 5, 6]; x não muda
-```
-
-Mais frequentemente, acrescentaremos um item de cada vez:
-
-```python
-x = [1, 2, 3]
-x.append(0)      # agora x é [1, 2, 3, 0]
-y = x[-1]        # igual a 0
-z = len(x)       # igual a 4
-```
-
-## Desempacotar
+## Este programa surpreende todo mundo
 
 ::: {.secao-livro}
-Grus cap. 2 · *Lists*
+Nosso livro 4.3 · *Listas*
 :::
 
-Muitas vezes é conveniente **desempacotar** uma lista quando sabemos quantos elementos ela tem:
-
 ```python
-x, y = [1, 2]    # agora x é 1 e y é 2
+original = [10, 20, 30]
+copia = original
+copia.append(99)
+print(original)
 ```
 
-mas o Python levanta um `ValueError` se não houver o mesmo número de elementos dos dois lados.
+**O que aparece?** Votação: `[10, 20, 30]` ou `[10, 20, 30, 99]`?
 
-Uma convenção comum é usar um sublinhado para um valor que vamos descartar:
+## Para ter outra caixa, peça uma cópia
+
+::: {.secao-livro}
+Nosso livro 4.3 · *Listas*
+:::
+
+O resultado é `[10, 20, 30, 99]`. A linha `copia = original` não copiou nada: colou uma segunda **etiqueta** na mesma caixa.
 
 ```python
-_, y = [1, 2]    # agora y == 2, não nos importamos com o primeiro elemento
+original = [10, 20, 30]
+copia = original.copy()
+copia.append(99)
+print(original, copia)
 ```
+
+```
+[10, 20, 30] [10, 20, 30, 99]
+```
+
+Se um dado seu mudar “sozinho”, procure por isso.
 
 # Tuplas
 
 ::: {.secao-livro}
-Grus cap. 2 · *Tuples*
+Nosso livro, seção 4.3
 :::
 
-## As primas imutáveis das listas
+## Valores que formam uma coisa só
 
 ::: {.secao-livro}
-Grus cap. 2 · *Tuples*
+Nosso livro 4.3 · *Tuplas*
 :::
 
-As **tuplas** são as primas imutáveis das listas. Quase tudo o que fazemos com uma lista sem modificá-la também dá para fazer com uma tupla. Uma tupla é escrita com parênteses (ou sem nada) no lugar dos colchetes:
-
 ```python
-my_list = [1, 2]
-my_tuple = (1, 2)
-other_tuple = 3, 4
-my_list[1] = 3      # agora my_list é [1, 3]
-
-try:
-    my_tuple[1] = 3
-except TypeError:
-    print("cannot modify a tuple")
+varginha = (-21.557, -45.409)      # latitude e longitude
+latitude, longitude = varginha     # desempacotar
+print(latitude)
 ```
 
-## Devolver vários valores
+```
+-21.557
+```
+
+- Uma tupla usa parênteses e **não pode ser alterada**.
+- **Desempacotar** distribui os valores pelas variáveis, na ordem. O número de variáveis tem de ser igual ao de valores.
+- Se um valor não interessa, o costume é usar o nome `_`.
+
+## Devolver mais de um resultado
 
 ::: {.secao-livro}
-Grus cap. 2 · *Tuples*
+Nosso livro 4.3 · *Tuplas*
 :::
 
-As tuplas são um jeito prático de uma função devolver vários valores:
-
 ```python
-def sum_and_product(x, y):
-    return (x + y), (x * y)
+def extremos(valores):
+    return min(valores), max(valores)
 
-sp = sum_and_product(2, 3)      # sp é (5, 6)
-s, p = sum_and_product(5, 10)   # s é 15, p é 50
+menor, maior = extremos(vendas)
+print(menor, maior)
 ```
 
-As tuplas (e as listas) também servem para a **atribuição múltipla**:
-
-```python
-x, y = 1, 2     # agora x é 1, y é 2
-x, y = y, x     # jeito pythônico de trocar as variáveis; agora x é 2, y é 1
 ```
+275 520
+```
+
+**Lista ou tupla?**
+
+1. As notas de um aluno ao longo do semestre
+2. Dia, mês e ano de uma prova
+3. Os nomes de quem chegou, na ordem de chegada
 
 ## Mão na massa
 
-Abra o notebook da aula no Colab:
+No notebook da aula, em dupla (30 min). As chuvas de uma semana, em milímetros, foram `chuva = [0, 12, 5, 0, 31, 8, 2]`, de segunda a domingo.
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-13/notebook.ipynb)
+1. Mostre a chuva de segunda, a de domingo e a do fim de semana.
+2. Calcule o total e a média da semana.
+3. A medida de quinta estava errada: era 4. Corrija **sem perder** a lista original.
+4. Escreva `resumo(valores)`, que devolve o menor, o maior e a média. Desempacote o resultado em três variáveis.
+
+Abra o notebook da aula: [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-13/notebook.ipynb)
+
+## Resumo
+
+- Escolha a caixa pela **pergunta**.
+- A contagem das posições começa no **zero**, e a fatia para **antes** do segundo número.
+- `b = a` não copia uma lista. Use `a.copy()`.
+- Uma **tupla** guarda valores que andam juntos e não muda.
+- Uma função pode devolver vários resultados, e você os **desempacota**.

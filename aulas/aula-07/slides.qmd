@@ -27,427 +27,332 @@ Aula 07
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Abertura do capítulo e pensamento estatístico na era do Big Data\
-  [cap. 2, *Statistical Thinking in the Age of Big Data*]{.secao-inline}
-- Inferência estatística\
-  [cap. 2, *Statistical Inference*]{.secao-inline}
-- População e amostra, e o que muda com o Big Data\
-  [cap. 2, *Populations and Samples (of Big Data)*]{.secao-inline}
-- Big Data pode significar grandes suposições\
-  [cap. 2, *Big Data Can Mean Big Assumptions*]{.secao-inline}
+- 42 vezes mais café
+- Do mundo aos dados, e de volta
+- População e amostra: a colher e a panela
+- Quando a colher é ruim: os vieses
+- “Mas agora temos todos os dados”
+- E quando n = 1?
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 2
+*Introdução à Ciência de Dados*, [seção 3.2](../../livro/3-2-pensamento-estatistico.qmd)
 :::
 :::
 ::::
 
-## O que vem neste capítulo
+# 42 vezes mais café
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Inference, Exploratory Data Analysis, and the Data Science Process*
+Nosso livro, seção 3.2
 :::
 
-O capítulo 2 se chama **Inferência estatística, análise exploratória de dados e o processo de ciência de dados**. Ele segue esta ordem, e nós também:
-
-1. inferência e pensamento estatístico (aula 7) e modelos (aula 8);
-2. o que todo cientista de dados deveria fazer assim que tem os dados em mãos: a **análise exploratória de dados** (aula 8);
-3. o **processo de ciência de dados**, um pouco mais detalhado (aula 9);
-4. um experimento mental e um estudo de caso (aula 9).
-
-# Pensamento estatístico na era do Big Data
+## Dois números oficiais
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Thinking in the Age of Big Data*
+Nosso livro 3.2
 :::
 
-## {.center}
+Varginha, 2024:
 
-> Big Data é um termo vago, usado de forma frouxa, ainda que frequente, hoje em dia. Mas, de forma simples, essa expressão genérica significa três coisas. Primeiro, é um conjunto de tecnologias. Segundo, é uma possível revolução na medição. E terceiro, é um ponto de vista, ou filosofia, sobre como as decisões serão (e talvez devam ser) tomadas no futuro.
->
-> --- Steve Lohr, *The New York Times*
+| | Café |
+|---|---:|
+| Colhido nas lavouras do município | 11 mil toneladas |
+| Exportado por empresas do município | 464 mil toneladas |
+
+Os dois números são oficiais, e **os dois estão certos**. Como isso é possível?
+
+## Onde a empresa tem endereço
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Thinking in the Age of Big Data*
+Nosso livro 3.2
 :::
 
-## Várias habilidades ao mesmo tempo
+A exportação é registrada no município em que a empresa tem o seu **domicílio fiscal**, e Varginha é uma cidade de exportadores. O café vem de dezenas de municípios.
+
+O pensamento estatístico começa aí, antes de qualquer conta. Ele é o hábito de perguntar:
+
+1. **Como estes dados chegaram até aqui?**
+2. **O que posso concluir além deles?**
+
+# Do mundo aos dados, e de volta
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Thinking in the Age of Big Data*
+Nosso livro, seção 3.2
 :::
 
-- Para formar o seu conjunto de habilidades de cientista de dados, algumas bases precisam vir primeiro: **estatística, álgebra linear e um pouco de programação**.
-- Mesmo com essas bases, parte do desafio é desenvolver várias habilidades em paralelo, que dependem umas das outras: preparação e tratamento de dados (*munging*), modelagem, programação, visualização e comunicação.
-- Ao longo do livro esses fios se entrelaçam. Mas é preciso começar por algum lugar, e o livro começa pela **inferência estatística**.
-
-## Leitores de origens diferentes
+## Uma viagem de ida e volta
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Thinking in the Age of Big Data*
+Nosso livro 3.2 · *Do mundo aos dados, e de volta*
 :::
 
-- As autoras esperam leitores com formações diversas: engenheiros de *software* que constroem fluxos de dados mas sabem pouco de estatística; analistas de marketing que ainda não sabem programar; pessoas curiosas que querem saber o que é essa tal ciência de dados.
-- Mesmo quem fez Introdução à Estatística (uma disciplina que, segundo elas, 99% das pessoas temeram e queriam não ter cursado) provavelmente não sentiu a profundidade e a beleza da inferência estatística.
+- **Ida:** o mundo produz acontecimentos, e alguém escolhe quais registrar. O que sobra é a tabela.
+- **Volta:** a partir da tabela, tentamos dizer algo sobre o mundo.
 
-## Leitores de origens diferentes (cont.)
+> Essa volta se chama **inferência estatística** (*statistical inference*).
+
+A secretaria da saúde não quer saber quantas pessoas faltaram às consultas de março. Quer saber quantas devem faltar **em abril**.
+
+## Uma incerteza em cada trecho
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Thinking in the Age of Big Data*
+Nosso livro 3.2 · *Do mundo aos dados, e de volta*
 :::
 
-- E mesmo um estatístico com doutorado ganha ao voltar aos fundamentos.
-- Na era do Big Data, os métodos da estatística clássica precisam ser **revisitados e reimaginados** em novos contextos.
+- **Na ida**, os dados dependem de quem foi registrado e de como. Outro dia ou outro entrevistador dariam uma tabela diferente.
+- **Na volta**, a conclusão depende das suposições que fizemos. Dois analistas cuidadosos podem partir da mesma tabela e discordar.
 
-# Inferência estatística
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Inference*
-:::
-
-## Uma grande máquina de gerar dados
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Inference*
-:::
-
-- O mundo em que vivemos é complexo, aleatório e incerto. Ao mesmo tempo, é **uma grande máquina de gerar dados**.
-- No trajeto para o trabalho, no sangue correndo pelo corpo, nas compras, nos *e-mails*, na distração navegando na internet, no mercado de ações, ao construir coisas, comer, conversar com amigos e família, nas fábricas produzindo: tudo isso, ao menos potencialmente, produz dados.
-
-## Imagine…
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Inference*
-:::
-
-- passar 24 horas olhando pela janela e, a cada minuto, contar e anotar quantas pessoas passam;
-- reunir todos que moram a até 1,6 km da sua casa e pedir que contem quantos *e-mails* recebem por dia, durante um ano;
-- ir ao hospital da sua cidade e vasculhar as amostras de sangue à procura de padrões no DNA.
-
-Pareceu assustador, mas não era essa a intenção. A ideia é que **os processos da nossa vida são processos geradores de dados**.
-
-## Dados são vestígios do mundo
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Inference*
-:::
-
-- Queremos descrever, entender e dar sentido a esses processos: como cientistas, porque queremos entender melhor o mundo, e muitas vezes porque entendê-los faz parte da solução do problema.
-- **Os dados representam os vestígios dos processos do mundo real.** Quais vestígios coletamos é decidido pelo nosso método de coleta ou de amostragem.
-- Você, cientista de dados, o observador, está transformando o mundo em dados, e esse é um processo **totalmente subjetivo, e não objetivo**.
-
-## Duas fontes de incerteza
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Inference*
-:::
-
-Separando o processo da coleta de dados, vemos com clareza que há duas fontes de aleatoriedade e incerteza:
-
-1. a aleatoriedade e a incerteza **do próprio processo**;
-2. a incerteza associada ao **método de coleta dos dados**.
-
-## Do mundo aos dados, e de volta ao mundo
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Inference*
-:::
-
-- Com todos esses dados, você capturou o mundo, ou certos vestígios dele. Mas não dá para andar por aí com uma planilha enorme, ou um banco com milhões de transações, olhar para ela e, num estalar de dedos, entender o mundo e o processo que a gerou.
-- A ideia nova é **simplificar** esses vestígios em algo mais compreensível e conciso: modelos matemáticos ou funções dos dados, chamados **estimadores estatísticos**.
-- Esse processo de ir do mundo aos dados e, depois, dos dados de volta ao mundo é o campo da **inferência estatística**.
-
-## Definição
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Statistical Inference*
-:::
-
-> Inferência estatística é a disciplina que se ocupa de desenvolver procedimentos, métodos e teoremas que nos permitem extrair significado e informação de dados gerados por processos estocásticos (aleatórios).
+**Para pensar:** a lista de presença desta aula. O que ela registra? O que ela não diz sobre quem aprendeu?
 
 # População e amostra
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples*
+Nosso livro, seção 3.2
 :::
 
-## População
+## A colher e a panela
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples*
+Nosso livro 3.2 · *População e amostra*
 :::
 
-- A literatura estatística clássica distingue **população** e **amostra**.
-- A palavra população logo nos faz pensar em todas as pessoas de um país, ou nos 7 bilhões de habitantes do mundo. Esqueça essa imagem: em inferência estatística, população não descreve só pessoas.
-- Pode ser qualquer conjunto de objetos ou unidades, como *tweets*, fotografias ou estrelas.
-- Se pudéssemos medir as características de todos esses objetos, teríamos um conjunto completo de observações. Por convenção, usamos **N** para o número total de observações da população.
+- **População** (*population*): o conjunto completo sobre o qual queremos concluir. Podem ser pessoas, municípios ou notas fiscais.
+- **Amostra** (*sample*): a parte que observamos.
 
-## Exemplo: os *e-mails* da BigCorp
+A cozinheira prova uma colher e decide se falta sal na panela inteira. Funciona porque a sopa foi **mexida**. Se ninguém mexeu, a colher diz como está a parte de cima.
+
+**E se a panela for dez vezes maior?** A colher precisa ser maior também?
+
+## O tamanho da panela quase não importa
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples*
+Nosso livro 3.2 · *População e amostra*
 :::
 
-Suponha que a população seja todos os *e-mails* enviados no ano passado pelos funcionários de uma grande empresa, a BigCorp. Uma única observação poderia ser uma lista de coisas:
+Uma colher bem tirada serve para uma panela pequena ou para o caldeirão da festa. O que importa é:
 
-:::: {.columns}
-::: {.column width="50%"}
-- nome do remetente
-- lista de destinatários
-- data de envio
-- texto do *e-mail*
-:::
-::: {.column width="50%"}
-- número de caracteres
-- número de frases
-- número de verbos
-- tempo até a primeira resposta
-:::
-::::
+- **como** a colher foi tirada;
+- **quanto** cabe nela.
 
-## Amostra
+Vamos ver isso com dados.
+
+## Uma população que conhecemos inteira
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples*
+Nosso livro 3.2 · *População e amostra*
 :::
 
-- Uma **amostra** é um subconjunto de tamanho **n** das unidades, que examinamos para tirar conclusões e fazer inferências sobre a população.
-- Há várias formas de obter esse subconjunto, e é preciso conhecer esse **mecanismo de amostragem**, porque ele pode introduzir **vieses** e distorcer os dados.
-- Aí a amostra deixa de ser uma miniatura da população, e qualquer conclusão tirada dela estará simplesmente errada e distorcida.
+Em 2020, morreram **19.926** moradores dos 146 municípios do Sul de Minas. É um assunto triste e muito importante para a saúde pública, a previdência e os seguros. A idade média ao morrer foi de **68,7 anos**.
 
-## Duas amostras razoáveis, duas respostas
+Como temos todos os registros, sabemos a resposta certa. Agora vamos fingir que não sabemos e que só podemos consultar alguns, sorteados.
+
+Repeti o sorteio **mil vezes** com 25, 100 e 400 registros. **O que você espera ver?**
+
+## Mil sorteios de cada tamanho
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples*
+Nosso livro 3.2 · *População e amostra*
 :::
 
-Na BigCorp, poderíamos:
+![](../../livro/figuras/medias-de-amostras.svg){.figura-livro .figura-larga fig-alt="Três histogramas empilhados. Com amostras de 25 registros, as médias se espalham de cerca de 60 a 77 anos. Com 100, de 64 a 73. Com 400, ficam entre 66 e 71. Os três têm o centro em 68,7."}
 
-1. sortear 1/10 dos funcionários e pegar todos os *e-mails* que eles enviaram; ou
-2. sortear 1/10 de todos os *e-mails* enviados a cada dia.
+::: {.legenda-figura .legenda-abaixo}
+Médias de mil amostras sorteadas entre os 19.926 óbitos de 2020 no Sul de Minas. Fonte: Ministério da Saúde, SIM.
+:::
 
-Os dois métodos são razoáveis e dão amostras do mesmo tamanho. Mas, se contássemos quantos *e-mails* cada pessoa enviou para estimar a distribuição na BigCorp inteira, **poderíamos obter respostas completamente diferentes**.
-
-## Se até contar pode distorcer…
+## Três coisas para notar
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples*
+Nosso livro 3.2 · *População e amostra*
 :::
 
-- Se até uma contagem simples pode sair distorcida com um método de amostragem que parece razoável…
-- …imagine o que acontece com algoritmos e modelos mais complicados quando você **não leva em conta o processo que trouxe os dados até você**.
+1. As amostras erram **em volta do valor certo**, umas para cima e outras para baixo.
+2. Amostras maiores **erram menos**. Com 25 registros, 95 de cada 100 sorteios deram entre 60,6 e 76,2. Com 400, entre 66,8 e 70,6.
+3. O ganho **diminui**: para reduzir o erro à metade, é preciso quadruplicar a amostra.
 
-# População e amostra no Big Data
+Essa é a ideia por trás da **margem de erro**. “42%, com margem de 2 pontos” avisa que outro sorteio, feito do mesmo jeito, daria um número um pouco diferente.
+
+## Sorteie a sua amostra
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
+Nosso livro 3.2 · *Uma espiada no código*
 :::
 
-## Mas não observamos tudo?
+Entre os óbitos de 2020, 25,4% foram de pessoas com menos de 60 anos. O que dizem cinco amostras de 400?
+
+```python
+import random
+
+obitos = [1] * 5061 + [0] * 14865   # 1: menos de 60 anos
+random.seed(3)
+
+for vez in range(5):
+    amostra = random.sample(obitos, 400)
+    print(round(sum(amostra) / 400 * 100, 1))
+```
+
+O resultado é 27.3, 24.8, 27.5, **18.8** e 24.5. A quarta errou por quase 7 pontos, e ninguém fez nada de errado. Foi azar.
+
+Abra o [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb) e troque o 3 de `random.seed(3)` pela sua idade. Quem na sala teve mais azar?
+
+# Quando a colher é ruim
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
+Nosso livro, seção 3.2
 :::
 
-- Na era do Big Data, em que registramos todas as ações de todos os usuários o tempo todo, **não observamos tudo**?
-- Ainda existe a noção de população e amostra? Se tivéssemos todos os *e-mails*, por que precisaríamos de uma amostra?
-- Com essas perguntas, chegamos ao coração do assunto. Há vários aspectos a tratar: amostragem como solução de engenharia, viés, o que é amostra e população em cada contexto, e novos tipos de dados.
-
-## A amostragem resolve desafios de engenharia
+## Viés não é azar
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
+Nosso livro 3.2 · *Quando a colher é ruim*
 :::
 
-- A discussão popular sobre Big Data foca em soluções corporativas, como o Hadoop, para os desafios de engenharia e computação causados por dados demais, e esquece a **amostragem** como solução legítima.
-- No Google, por exemplo, engenheiros de *software*, cientistas de dados e estatísticos fazem amostragem o tempo todo.
+> **Viés** (*bias*) é um erro que empurra o resultado sempre para o mesmo lado. Ele não diminui quando a amostra cresce.
 
-## A amostragem resolve desafios de engenharia (cont.)
+A margem de erro mede só o azar do sorteio. Ela não diz nada sobre viés.
+
+Na aula 3, vimos o **viés de seleção**, com o aplicativo de corridas. Há outros três muito comuns.
+
+## Mais três vieses
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
+Nosso livro 3.2 · *Quando a colher é ruim*
 :::
 
-- Quantos dados você precisa ter à mão depende do objetivo:
-  - para **análise ou inferência**, em geral não é preciso guardar todos os dados o tempo todo;
-  - para **servir** o usuário, talvez seja: para mostrar a informação certa na tela de um usuário, é preciso ter todas as informações dele.
+| Viés | Como acontece | Exemplo |
+|-----|-------|---------|
+| **De não resposta** | Quem responde é diferente de quem não responde | A pesquisa por telefone às 15h encontra poucos trabalhadores |
+| **De sobrevivência** | Só vemos quem chegou até o fim | Estudar as lojas abertas há 30 anos, sem olhar as que fecharam |
+| **De medida** | O instrumento ou a pergunta distorce | “Você costuma beber antes de dirigir?” recebe menos “sim” do que deveria |
 
-## Viés
+“Larguei a faculdade e fiquei rico” é a história de quem ficou rico. **Quem falta nessa amostra?**
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
-:::
-
-Mesmo com acesso a todos os dados do Facebook, do Google ou do Twitter, as inferências feitas a partir deles **não devem ser estendidas** a pessoas além desses usuários, nem mesmo a esses usuários em outro dia.
-
-## O furacão Sandy no Twitter
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
-:::
-
-- Kate Crawford, da Microsoft Research, mostra na palestra *Hidden Biases of Big Data* que, analisando os *tweets* logo antes e logo depois do furacão Sandy (2012), você acharia que a maioria das pessoas foi ao supermercado antes e saiu para festejar depois.
-- Mas a maioria desses *tweets* veio de nova-iorquinos: eles usam mais o Twitter do que os moradores do litoral de Nova Jersey, e estes estavam preocupados com outras coisas, como a casa desabando, e não tinham tempo para tuitar.
-
-## O furacão Sandy no Twitter (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
-:::
-
-- Ou seja, você concluiria que o Sandy não foi tão ruim. A única conclusão possível é que **foi assim para o subconjunto de usuários do Twitter** (que não representam a população dos EUA) cuja situação não era tão ruim a ponto de não poderem tuitar.
-- E sem contexto, sem saber do furacão, você nem saberia interpretar esses dados.
-
-## Amostragem
+## O furacão no Twitter
 
 ::: {.secao-livro}
 O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
 :::
 
-- Em estatística, muitas vezes modelamos a relação entre população e amostra com um processo matemático subjacente: fazemos **suposições simplificadoras** sobre a verdade, a estrutura e a forma do **processo gerador** que criou os dados.
-- Observamos apenas **uma realização** desse processo: a amostra.
-- Se lemos alguns *e-mails* da BigCorp, sorteados, temos uma amostra. Se sortearmos de novo, teremos outro conjunto de observações.
-- A incerteza criada por esse sorteio tem nome: **distribuição amostral**.
+A pesquisadora Kate Crawford conta que, só pelas mensagens do Twitter antes e depois do furacão Sandy, em 2012, pareceria que as pessoas foram ao supermercado antes e saíram para festejar depois.
 
-## Um sonho dentro de um sonho
+**O furacão foi tão leve assim? Quem falta nesses dados?**
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
-:::
+- A maioria das mensagens vinha de Nova York, onde mais gente usava o Twitter.
+- No litoral de Nova Jersey, muita gente estava com a casa desabando e não tinha tempo para publicar.
 
-- Como no filme *A Origem* (2010), com Leonardo DiCaprio, em que há um sonho dentro de um sonho dentro de um sonho, podemos pensar que **todos** os *e-mails* da BigCorp não são a população, mas uma amostra.
-- Esse conjunto pode ser só uma realização de uma **superpopulação** maior: se o “Grande Lançador de Moedas” lá no céu tivesse girado a moeda de novo naquele dia, outro conjunto de *e-mails* teria sido observado.
-- Nessa interpretação, usamos os *e-mails* como amostra para fazer inferências sobre o processo gerador por trás deles: **os hábitos de escrita de *e-mail* de todos os funcionários da BigCorp**.
+## Que viés aparece?
 
-## Novos tipos de dados
+Em duplas (5 min):
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
-:::
+1. Uma escola pergunta aos formandos se o curso é difícil demais.
+2. Um hospital pede aos pacientes que avaliem o atendimento por um formulário na internet.
+3. Uma enquete pergunta: “Quantos livros você leu no ano passado?”.
 
-Dados já não são só números e categorias. Um bom cientista de dados lida com vários tipos:
+**Respostas:** 1. sobrevivência: quem desistiu não está lá. 2. não resposta. 3. medida: a resposta tende a subir, porque ler “pega bem”.
 
-:::: {.columns}
-::: {.column width="50%"}
-- **Tradicionais**: numéricos, categóricos ou binários
-- **Texto**: *e-mails*, *tweets*, artigos do *New York Times*
-- **Registros**: dados por usuário, eventos com data e hora, arquivos de *log* em JSON
-- **Localização geográfica**
-:::
-::: {.column width="50%"}
-- **Redes**
-- **Dados de sensores**
-- **Imagens**
-:::
-::::
-
-## O que é amostrar nesses contextos?
+# “Mas agora temos todos os dados”
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Populations and Samples of Big Data*
+Nosso livro, seção 3.2
 :::
 
-- Esses novos tipos de dados exigem pensar com mais cuidado no que amostrar significa.
-- Com o jorro contínuo de dados em tempo real: se você analisa uma semana de atividade de usuários do Facebook, agregada de *logs* de eventos, suas conclusões valerão na próxima semana? E no próximo ano?
-- Como amostrar uma rede e preservar a sua estrutura complexa?
-- Muitas dessas são **questões de pesquisa em aberto** na estatística e na computação: é a fronteira! Na prática, os cientistas de dados fazem o melhor que podem e muitas vezes inventam métodos novos no próprio trabalho.
-
-## Terminologia: Big Data
+## N = todos?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Terminology: Big Data*
+Nosso livro 3.2 · *"Mas agora temos todos os dados"*
 :::
 
-- **“Big” é um alvo móvel.** Um limite fixo, como 1 petabyte, não tem sentido, porque soa absoluto. Os dados são “grandes” quando o tamanho vira um desafio, isto é, quando ultrapassa as soluções computacionais disponíveis (memória, armazenamento, complexidade, velocidade). Nos anos 1970 isso queria dizer outra coisa.
-- **“Big” é quando não cabe em uma máquina.** Para uma cientista, os dados são grandes se não cabem na máquina dela, porque a partir daí ela precisa aprender uma série de ferramentas e métodos novos.
+Essa é a promessa do Big Data: em vez da colher, a panela inteira. Há três motivos para desconfiar:
 
-## Terminologia: Big Data (cont.)
+1. **Quase nunca são todos.**
+2. **Todos de quando?**
+3. **Os dados não falam por si.**
+
+## Nem o Censo alcança todo mundo
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Terminology: Big Data*
+Nosso livro 3.2 · *"Mas agora temos todos os dados"*
 :::
 
-- **Big Data é um fenômeno cultural**: descreve quanto os dados fazem parte da nossa vida, impulsionado pelos avanços acelerados da tecnologia.
-- **Os 4 Vs**: volume, variedade, velocidade e valor. Muita gente usa isso para caracterizar o Big Data. Tire daí o que quiser.
+Depois do Censo de 2022, o IBGE voltou a uma amostra de lugares para avaliar o próprio trabalho:
 
-# Big Data pode significar grandes suposições
+| | Estimativa |
+|---|---:|
+| Pessoas que deixaram de ser contadas onde deveriam | 12,2% |
+| Pessoas contadas quando não deveriam | 3,3% |
+| Erro líquido | 8,3% |
+
+O IBGE mede e publica o próprio erro. E foi uma **amostra** bem feita que mediu a qualidade da contagem de “todos”.
+
+## Todos de quando?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Big Data Can Mean Big Assumptions*
+Nosso livro 3.2 · *"Mas agora temos todos os dados"*
 :::
 
-## A revolução do Big Data?
+Os 19.926 óbitos são todos os de **2020**. Mas 2020 é um ano só, e um ano estranho, o primeiro da pandemia de COVID-19.
+
+O que queremos entender é o **processo** que gera esses números ano após ano. Dele, continuamos tendo uma amostra.
+
+## “Os números não mentem”
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Big Data Can Mean Big Assumptions*
+Nosso livro 3.2 · *"Mas agora temos todos os dados"*
 :::
 
-No artigo *The Rise of Big Data*, Cukier e Mayer-Schoenberger dizem que a revolução do Big Data consiste em três coisas:
+Alguém decidiu o que contar. Suponha que uma empresa use o histórico de contratações para ensinar um programa a escolher currículos.
 
-- coletar e usar muitos dados, em vez de pequenas amostras;
-- aceitar a bagunça nos dados;
-- desistir de conhecer as causas.
+Se nos últimos vinte anos ela só promoveu homens, **o que o programa vai aprender?**
 
-Eles afirmam que o Big Data não precisa entender causas, porque os dados são enormes, nem se preocupar com erro amostral, porque está literalmente registrando a verdade. É o que o artigo chama de **“N = TODOS”**.
+> O dado registra o que **foi feito**, e não o que era justo.
 
-## N pode ser igual a TODOS?
+# E quando n = 1?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Big Data Can Mean Big Assumptions*
+Nosso livro, seção 3.2
 :::
 
-- A questão é: **quase nunca é todos**. E muitas vezes faltam justamente as coisas que mais importam.
-- A vigilância na internet nunca vai funcionar de verdade, porque os criminosos espertos, que mais queremos pegar, são os que sempre estão um passo à frente.
-- Pesquisas de boca de urna: mesmo entrevistando todos que saem da seção eleitoral, não contamos quem decidiu não votar. E talvez sejam essas as pessoas que precisaríamos ouvir para entender os problemas eleitorais do país.
-
-## Vozes que ficam de fora
+## Do grupo para você
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Big Data Can Mean Big Assumptions*
+Nosso livro 3.2 · *E quando n = 1?*
 :::
 
-- Para as autoras, supor que N = TODOS é **um dos maiores problemas da era do Big Data**: exclui as vozes de quem não tem tempo, energia ou acesso para “votar” em todo tipo de eleição informal.
-- Pessoas que trabalham em dois empregos e passam tempo esperando ônibus ficam **invisíveis** quando contamos os votos sem elas.
-- Para você, talvez isso signifique só que as recomendações da Netflix não parecem boas, porque quem se dá ao trabalho de avaliar filmes é mais jovem e tem outros gostos. Mas há consequências bem mais traiçoeiras.
+- Um serviço de música tem milhões de usuários. Para recomendar algo a **você**, interessam os seus registros.
+- Um médico conhece os resultados de milhares de pacientes e trata uma pessoa por vez.
 
-## Dados não são objetivos
+Se 70% das pessoas com o seu perfil gostaram de um filme, três em cada dez não gostaram. **Você pode ser uma delas.**
+
+## Quatro perguntas antes de concluir
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Big Data Can Mean Big Assumptions*
+Nosso livro 3.2 · *Quatro perguntas antes de concluir*
 :::
 
-- Supor N = TODOS costuma virar a ideia de que **os dados são objetivos**. É errado acreditar que os dados são objetivos ou que “os dados falam”, e desconfie de quem diz o contrário.
-- Um artigo do *New York Times* sobre Big Data e recrutamento cita um cientista de dados: “Vamos colocar tudo e deixar os dados falarem por si.”
-- O algoritmo procurava “diamantes brutos” para contratar. Um esforço válido, mas que precisa ser pensado.
+Diante de qualquer tabela, grande ou pequena:
 
-## O exemplo da contratação
+1. Sobre **quem** quero concluir? Essa é a população.
+2. **Quem** está na tabela, e como entrou? Essa é a amostra.
+3. Quem ficou de fora é **diferente** de quem entrou?
+4. O que cada coluna mede **de verdade**?
+
+## Atividade: aplique as quatro perguntas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Big Data Can Mean Big Assumptions*
+Nosso livro 3.2 · *Pratique*
 :::
 
-- Suponha que você compare mulheres e homens contratados no passado, com as mesmas qualificações, e descubra que as mulheres saíram mais da empresa, foram menos promovidas e avaliaram pior o ambiente.
-- Seu modelo tenderia a contratar o homem na próxima vez que dois candidatos parecidos aparecessem, em vez de investigar se **a empresa trata mal as funcionárias**.
-- Ignorar a causalidade pode ser um defeito, e não uma vantagem. Modelos que ignoram causas podem **agravar problemas históricos** em vez de resolvê-los.
+> “Analisamos todas as 2 milhões de mensagens enviadas na nossa rede social e concluímos que o brasileiro está mais triste.”
 
-## {.center}
+Em grupos (10 min), respondam às quatro perguntas e proponham uma conclusão que os dados **sustentem**.
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Big Data Can Mean Big Assumptions*
-:::
+## Resumo
 
-> Os dados não falam por si. Os dados são apenas um eco quantitativo e pálido dos acontecimentos da nossa sociedade.
-
-## n = 1
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *n=1*
-:::
-
-- No outro extremo de N = TODOS está **n = 1**, uma amostra de tamanho 1.
-- Antigamente, isso seria ridículo: ninguém tiraria conclusões sobre uma população inteira olhando um único indivíduo. E continua ridículo.
-- Mas n = 1 ganha novo sentido na era do Big Data: para **uma única pessoa**, podemos registrar uma quantidade enorme de informação, e até amostrar entre todos os eventos ou ações dela (ligações telefônicas, teclas digitadas) para fazer inferências sobre ela.
-- É disso que trata a **modelagem no nível do usuário**.
+- **Inferência** é concluir algo sobre o mundo a partir de um registro parcial dele.
+- Uma amostra sorteada erra **em volta** do valor certo, e erra menos quando cresce.
+- O **viés** empurra sempre para o mesmo lado, e aumentar a amostra não o corrige.
+- “Todos os dados” quase nunca são todos.
+- Toda coluna mede o que **alguém decidiu** medir.

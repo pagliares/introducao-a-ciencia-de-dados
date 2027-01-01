@@ -27,382 +27,324 @@ Aula 09
 
 :::: {.columns}
 ::: {.column width="74%"}
-- O processo de ciência de dados\
-  [cap. 2, *The Data Science Process*]{.secao-inline}
-- O papel do cientista de dados no processo\
-  [cap. 2, *A Data Scientist's Role in This Process*]{.secao-inline}
-- Experimento mental: como você simularia o caos?\
-  [cap. 2, *Thought Experiment: How Would You Simulate Chaos?*]{.secao-inline}
-- Estudo de caso: RealDirect\
-  [cap. 2, *Case Study: RealDirect*]{.secao-inline}
+- Quantas refeições preparar amanhã?
+- O caminho inteiro, em sete etapas
+- Quando a previsão muda o que ela prevê
+- Onde entra o cientista de dados
+- E quando tudo está confuso?
+- Atividade: um projeto em sete frases
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 2
+*Introdução à Ciência de Dados*, [seção 3.4](../../livro/3-4-o-processo-de-ciencia-de-dados.qmd)
 :::
 :::
 ::::
 
-# O processo de ciência de dados
+# Quantas refeições preparar amanhã?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *The Data Science Process*
+Nosso livro, seção 3.4
 :::
 
-## Juntando tudo
+## Seis da manhã, na cozinha
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *The Data Science Process*
+Nosso livro 3.4
 :::
 
-- Vamos juntar o que vimos nas duas últimas aulas (inferência, modelos e análise exploratória) no que as autoras chamam de **processo de ciência de dados**.
-- Quanto mais exemplos você vê de pessoas fazendo ciência de dados, mais percebe que eles se encaixam no esquema geral da figura 2-2.
-- O livro volta às etapas desse processo, e a exemplos delas, ao longo de todos os capítulos.
+A cozinheira-chefe de um restaurante universitário decide quantas refeições preparar.
 
-## Figura 2-2
+- Se fizer demais, a comida vai para o lixo.
+- Se fizer de menos, os últimos da fila ficam sem almoço.
+
+Ela decide pela experiência, e acerta bastante. **Mas vai se aposentar em julho.** Dá para usar os registros do restaurante para fazer essa previsão?
+
+O restaurante e os números são inventados. Escondi dois defeitos nos dados de propósito.
+
+## O caminho inteiro
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *The Data Science Process*
+Nosso livro 3.4 · *O caminho inteiro*
 :::
 
-![](imagens/fig-2-2-processo.png){.figura-livro .figura-larga fig-alt="Fluxograma: do mundo real, dados brutos são coletados, processados e viram dados limpos; dos dados limpos saem setas para a análise exploratória, que pode voltar à coleta, e para algoritmos de aprendizado de máquina e modelos estatísticos; daí saem a comunicação, as visualizações e o relatório de resultados, que levam a decisões, e a construção de um produto de dados, que volta ao mundo real por uma seta tracejada"}
+![](../../livro/figuras/processo-ciclo.svg){.figura-livro .figura-larga fig-alt="Diagrama com sete etapas ligadas por setas: pergunta, coleta, limpeza, exploração, modelo, decisão e uso. Uma seta tracejada volta da exploração para a coleta. Outra vai do uso para a pergunta, porque o uso gera dados e perguntas novas."}
+
+Não existe um desenho oficial. O mais conhecido nas empresas, o **CRISP-DM**, tem seis fases. O que todos têm em comum são as **setas que voltam**.
+
+# As sete etapas
+
+::: {.secao-livro}
+Nosso livro, seção 3.4
+:::
+
+## 1. Pergunta
+
+::: {.secao-livro}
+Nosso livro 3.4 · *1. Pergunta*
+:::
+
+“Usar os dados do restaurante” não é uma pergunta. **Que pergunta você faria à cozinha antes de começar?**
+
+Conversando com a equipe, chegamos a:
+
+> Quantas refeições serão servidas amanhã, com um erro pequeno o bastante para ajudar a cozinha?
+
+- **Prazo:** até as 17h do dia anterior, porque o feijão fica de molho.
+- **Erro aceitável:** até 20 refeições, porque cabe nas panelas.
+
+## 2. Coleta
+
+::: {.secao-livro}
+Nosso livro 3.4 · *2. Coleta*
+:::
+
+Conseguimos 16 semanas de registros, de segunda a sexta: **80 linhas**. O calendário da universidade diz quais semanas são de prova.
+
+**O que essa coluna mede?** Refeições **servidas**, e não quantas pessoas **queriam** almoçar.
+
+Se num dia a comida acabou às 12h30, o registro mostra 480, e talvez a procura fosse 550. Perguntamos à cozinha: nessas semanas, a comida não acabou.
+
+## 3. Limpeza
+
+::: {.secao-livro}
+Nosso livro 3.4 · *3. Limpeza*
+:::
+
+Duas linhas chamaram a atenção:
+
+| Semana | Dia | Refeições |
+|:-:|:-:|:-:|
+| 5 | quinta | 0 |
+| 10 | terça | 4.480 |
+
+**O que pode ter acontecido em cada caso? O que você faria?**
+
+## Dois defeitos, duas soluções
+
+::: {.secao-livro}
+Nosso livro 3.4 · *3. Limpeza*
+:::
+
+- **O zero** era feriado, e o restaurante não abriu. A linha **sai** da conta.
+- **O 4.480** era 448, segundo o caderno. O valor é **corrigido**, e só porque existia um caderno para conferir.
+
+| Média das 12 primeiras semanas | Refeições por dia |
+|---|:-:|
+| Com os defeitos | 486 |
+| Sem os defeitos | 426 |
+
+Anote cada decisão: o que mudou, por quê e quem confirmou. Daqui a seis meses, ninguém vai lembrar.
+
+## 4. Exploração
+
+::: {.secao-livro}
+Nosso livro 3.4 · *4. Exploração*
+:::
+
+![](../../livro/figuras/restaurante.svg){.figura-livro .figura-larga fig-alt="Gráfico de refeições por dia em 16 semanas. De segunda a quinta, os valores ficam entre 390 e 490. Nas sextas, caem para cerca de 300. Nas semanas 7, 8, 14 e 15, de provas, tudo sobe."}
 
 ::: {.legenda-figura .legenda-abaixo}
-Figura 2-2. O processo de ciência de dados.
-
-*Real World*: mundo real · *Raw Data is Collected*: dados brutos são coletados · *Data is Processed*: dados são processados · *Clean Data*: dados limpos · *Exploratory Data Analysis*: análise exploratória de dados · *Machine Learning Algorithms, Statistical Models*: algoritmos de aprendizado de máquina, modelos estatísticos · *Build Data Product*: construir produto de dados · *Communicate, Visualizations, Report Findings*: comunicar, visualizações, relatar resultados · *Make Decisions*: tomar decisões
+Dados simulados.
 :::
 
-## Do mundo real aos dados brutos
+**Que padrões você vê?**
+
+## A cozinheira já sabia
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *The Data Science Process*
+Nosso livro 3.4 · *4. Exploração*
 :::
 
-- Primeiro, o **mundo real**: muitas pessoas ocupadas em atividades diversas. Umas usam redes sociais, outras competem nas Olimpíadas; há quem envie *spam* e quem esteja tirando sangue. Digamos que temos dados sobre uma dessas coisas.
-- Começamos com **dados brutos**: *logs*, recordes olímpicos, *e-mails* dos funcionários da Enron, material genético. Note que muitos aspectos dessas atividades já se perderam, mesmo com os dados brutos em mãos.
+- Às **sextas**, o movimento cai: muita gente viaja para casa.
+- As semanas de **prova** têm mais movimento.
+- Fora isso, um dia se parece com o **mesmo dia da semana anterior**.
 
-## Do mundo real aos dados brutos (cont.)
+Quando os dados concordam com quem tem experiência, os dois ganham confiança.
+
+## 5. Modelo
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *The Data Science Process*
+Nosso livro 3.4 · *5. Modelo*
 :::
 
-- Queremos processá-los para deixá-los limpos para análise. Construímos e usamos **fluxos de tratamento de dados** (*pipelines*): juntar, raspar, organizar, como você quiser chamar. Para isso usamos ferramentas como Python, *scripts* de *shell*, R ou SQL, ou todas elas.
+Ajustei três modelos com as semanas 1 a 12 e testei nas semanas 13 a 16:
 
-## Dados limpos e análise exploratória
+| Modelo | Como prevê | Erro médio no teste |
+|-----|----------|:----:|
+| A. Média geral | Sempre 426 | 67 refeições |
+| B. Média do dia | A média daquele dia da semana | 35 refeições |
+| C. Dia e prova | A média do dia e, em semana de prova, 16% a mais | 13 refeições |
+
+O modelo A é a **linha de base** (*baseline*). Sem ela, “erro de 13” não quer dizer nada.
+
+**Vale a pena tentar um modelo D, com clima e cardápio?**
+
+## Saber a hora de parar
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *The Data Science Process*
+Nosso livro 3.4 · *5. Modelo*
 :::
 
-- Um dia os dados chegam a um formato bom, com colunas:\
-  `nome | prova | ano | sexo | tempo`
-- É daqui que uma aula comum de estatística costuma partir, com um conjunto de dados limpo e organizado. **Mas não é daqui que se parte no mundo real.**
-- Com os dados limpos, fazemos **análise exploratória**. E, ao fazê-la, podemos perceber que eles não estão tão limpos: duplicatas, valores faltantes, valores atípicos absurdos, dados que não foram registrados, ou foram registrados errado.
-- Aí talvez seja preciso **voltar e coletar mais dados**, ou gastar mais tempo na limpeza.
+- O modelo C já fica dentro do limite de 20 que a cozinha tolera.
+- Com mais trabalho, o erro talvez caísse para 11. **A cozinha não notaria.**
+- Ele cabe num cartão colado na parede, e isso é uma vantagem.
 
-## Modelo e comunicação
+## Como calcular o erro médio
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *The Data Science Process*
+Nosso livro 3.4 · *Uma espiada no código*
 :::
 
-- Em seguida, projetamos o **modelo** com algum algoritmo: k-vizinhos mais próximos (k-NN), regressão linear, Naive Bayes ou outro.
-- O modelo depende do tipo de problema: **classificação**, **previsão** ou simples **descrição**.
-- Depois, podemos **interpretar, visualizar, relatar ou comunicar** os resultados: levar os resultados ao chefe ou aos colegas, ou publicar um artigo e apresentá-lo em congressos.
+```python
+previsto = [417, 458, 460, 437, 304]   # modelo C, semana 13
+servido  = [453, 461, 440, 439, 303]
 
-## O produto de dados
+erros = []
+for i in range(5):
+    erros.append(abs(previsto[i] - servido[i]))
+
+print(erros)
+print("Erro médio:", sum(erros) / 5)
+```
+
+```
+[36, 3, 20, 2, 1]
+Erro médio: 12.4
+```
+
+A função `abs` tira o sinal de menos. **O que aconteceria sem ela?** Teste no [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb).
+
+## 6. Decisão
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *The Data Science Process*
+Nosso livro 3.4 · *6. Decisão*
 :::
 
-- Ou o objetivo pode ser construir ou prototipar um **produto de dados**: um classificador de *spam*, um algoritmo de ordenação de buscas, um sistema de recomendação.
-- O que torna a ciência de dados especial e diferente da estatística é que **esse produto volta para o mundo real**: os usuários interagem com ele, isso gera mais dados, e cria-se um **ciclo de retroalimentação**.
+> Prepare a quantidade da tabela para o dia da semana. Em semana de prova, some 16%. Faça mais 20, por segurança. Em semana de feriado, a tabela não vale: decidam como sempre decidiram.
 
-## Seus modelos causam o futuro
+- **Por que somar 20?** Sobrar comida custa dinheiro. Faltar deixa um aluno sem almoço. Os dois erros não custam o mesmo.
+- Quem decide o tamanho da folga é a **direção**, e não o modelo.
+- A última frase é a que mais gente esquece: dizer **quando não usar**.
+
+## 7. Uso
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *The Data Science Process*
+Nosso livro 3.4 · *7. Uso*
 :::
 
-- Isso é muito diferente de prever o tempo, em que o modelo não influencia o resultado: você pode prever chuva para a semana que vem, mas, a menos que tenha poderes desconhecidos, não vai fazer chover.
-- Já um sistema de recomendação que mostra que “muita gente adora este livro” **provoca** esse ciclo.
+O cartão vai para a parede, e o projeto começa a **envelhecer**: um curso novo abre à noite, o preço muda, um concorrente se instala na rua.
 
-## Seus modelos causam o futuro (cont.)
+Alguém precisa comparar a previsão com o que aconteceu e avisar quando o erro crescer.
+
+E a seta volta para a **pergunta**.
+
+# Quando a previsão muda o que ela prevê
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *The Data Science Process*
+Nosso livro, seção 3.4
 :::
 
-- Leve esse ciclo em conta em qualquer análise, ajustando os vieses que o seu modelo causou. **Seus modelos não só preveem o futuro: eles o causam!**
-- Entre os dois extremos (um produto em uso e a previsão do tempo), seja uma política pública definida por um modelo, um seguro saúde ou uma pesquisa eleitoral muito divulgada, pergunte-se **quanto o seu modelo influencia o próprio fenômeno** que você quer observar.
-
-# O papel do cientista de dados no processo
+## “Hoje o restaurante estará lotado”
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *A Data Scientist's Role in This Process*
+Nosso livro 3.4 · *Quando a previsão muda o que ela prevê*
 :::
 
-## Alguém tem que decidir
+Suponha que a universidade mostre essa mensagem num aplicativo. **O que você faz?**
+
+- Se muita gente almoçar em outro lugar, o restaurante fica vazio.
+- A previsão erra, e o motivo do erro foi **a própria previsão**.
+
+A chuva não lê o jornal. Pessoas leem. É o ciclo de retroalimentação da aula 4, agora do ponto de vista de quem constrói.
+
+# Onde entra o cientista de dados
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *A Data Scientist's Role in This Process*
+Nosso livro, seção 3.4
 :::
 
-- Do jeito que está, o modelo parece sugerir que tudo acontece magicamente, sem intervenção humana. E “humano” aqui quer dizer **cientista de dados**.
-- Alguém precisa decidir **quais dados coletar, e por quê**.
-- Essa pessoa formula perguntas e hipóteses e faz um plano para atacar o problema.
-- Essa pessoa é o cientista de dados, ou a nossa querida equipe de ciência de dados, que participa de todo o processo: tanto da programação quanto das decisões de mais alto nível (figura 2-3).
-
-## Figura 2-3
+## Em todas as etapas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *A Data Scientist's Role in This Process*
+Nosso livro 3.4 · *Onde entra o cientista de dados*
 :::
 
-:::: {.columns}
-::: {.column width="68%"}
-![](imagens/fig-2-3-papel-cientista.png){.figura-livro fig-alt="O começo do fluxograma da figura 2-2, do mundo real aos dados limpos, com perguntas que o cientista de dados faz em cada etapa: que dados precisam ser registrados, quais hipóteses formular, como quero que os dados limpos fiquem e que pergunta de pesquisa vou responder; abaixo de cada etapa, exemplos de domínios, fontes, tarefas de processamento e de limpeza"}
-:::
-::: {.column width="32%"}
-::: {.legenda-figura}
-Figura 2-3. O cientista de dados participa de todas as partes do processo.
+O computador fez as contas da etapa 5 em menos de um segundo. Mas foi uma pessoa que:
 
-*Ask question - what data needs to be recorded or collected?*: faça a pergunta: que dados precisam ser registrados ou coletados? · *Formulate hypotheses*: formule hipóteses · *What do I want it to look like?*: como quero que fiquem? · *Why? What research question am I going to answer?*: por quê? Que pergunta de pesquisa vou responder?
+- transformou “usar os dados” numa pergunta com prazo e limite de erro;
+- perguntou o que a coluna media;
+- foi procurar o caderno;
+- parou no modelo C;
+- escreveu quando não usar.
 
-*Humans behaving*: pessoas agindo · *Medical records*: prontuários · *Web-scraping*: raspagem da web · *Outliers*: valores atípicos · *Missing values*: valores faltantes
-:::
-:::
-::::
-
-## Ligação com o método científico
+## Parente do método científico
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Connection to the Scientific Method*
+Nosso livro 3.4 · *Onde entra o cientista de dados*
 :::
 
-O processo de ciência de dados estende o **método científico**:
+O caminho lembra o da escola: observar, levantar uma hipótese, testar, concluir e publicar para que outros confiram.
 
-:::: {.columns}
-::: {.column width="42%"}
-1. Faça uma pergunta.
-2. Pesquise o que já se sabe.
-3. Construa uma hipótese.
-4. Teste-a com um experimento.
-5. Analise os dados e conclua.
-6. Comunique os resultados.
-:::
-::: {.column width="58%"}
-- Nos dois, nem todo problema exige todas as etapas, mas quase todos usam alguma combinação delas.
-- Para uma visualização (também um produto de dados), talvez não haja modelo, mas haverá dados limpos e análise exploratória.
-:::
-::::
+A diferença principal é o fim:
 
-# Experimento mental: como você simularia o caos?
+- a **ciência** quer saber se a hipótese é verdadeira;
+- muitos **projetos de dados** querem saber se a decisão melhora.
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Thought Experiment: How Would You Simulate Chaos?*
-:::
-
-## Criar ordem a partir do caos
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Thought Experiment: How Would You Simulate Chaos?*
-:::
-
-- A maioria dos problemas de dados começa com uma boa dose de **dados sujos, perguntas mal definidas e urgência**.
-- Como cientistas de dados, tentamos, em certo sentido, **criar ordem a partir do caos**.
-- A turma fez uma pausa na aula para discutir:
-
-> Como vocês simulariam o caos?
-
-## Ideias da turma
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Thought Experiment: How Would You Simulate Chaos?*
-:::
-
-- **A roda-d'água de Lorenz**: uma roda, como uma roda-gigante, com baldes igualmente espaçados. Pinga água no topo, cada balde tem um furo e vaza no balde de baixo. Conforme a vazão, o sistema tem um comportamento caótico, que depende até das interações das moléculas de água com as paredes dos baldes.
-- Muitos sistemas podem ter caos inerente. Binder e Jensen escreveram sobre simular comportamento caótico em computadores digitais com máquinas de estados finitos.
-
-## Ideias da turma (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Thought Experiment: How Would You Simulate Chaos?*
-:::
-
-- Um programa do MIT, de Harvard e de Tufts ensinava com a técnica “simular o caos para ensinar a ordem”: uma emergência na fronteira entre o Chade e Darfur, no Sudão, com alunos no papel de Médicos Sem Fronteiras e outras agências humanitárias.
-- E o ensaio de Joel Gascoigne sobre criar ordem a partir do caos numa *startup*.
-
-## Notas da professora (1)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Instructor Notes*
-:::
-
-- Ser cientista de dados numa organização costuma ser uma experiência caótica, e é trabalho do cientista de dados tentar criar ordem a partir desse caos.
-- Por isso, Rachel quis simular essa experiência caótica para a turma ao longo do semestre, mas quis também que os alunos soubessem que as coisas seriam um pouco caóticas **por um motivo pedagógico**, e não por incompetência dela!
-
-## Notas da professora (2)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Instructor Notes*
-:::
-
-- Ela quis extrair interpretações diferentes da palavra “caos” para pensar na **importância do vocabulário**.
-- Cientistas de dados conversam com especialistas do domínio que podem não saber o que é “regressão logística”, mas fingem saber para não parecer bobos, e não perguntam. Aí a conversa não é uma comunicação de verdade.
-
-## Notas da professora (2, cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Instructor Notes*
-:::
-
-- Da mesma forma, o cientista de dados deve perguntar para entender a terminologia do especialista, seja ele astrofísico, especialista em redes sociais ou climatologista.
-- **Não há nada de errado em não saber o que uma palavra significa, mas há algo errado em não perguntar!** Perguntar sobre o vocabulário costuma revelar ainda mais sobre o problema de dados.
-
-## Notas da professora (3)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Instructor Notes*
-:::
-
-- **Simulação** é uma técnica útil em ciência de dados.
-- Simular conjuntos de dados falsos a partir de um modelo ajuda a **entender melhor o processo gerador** dos dados.
-- E também ajuda a **depurar código**.
-
-# Estudo de caso: RealDirect
+## Um caso real: a RealDirect
 
 ::: {.secao-livro}
 O'Neil e Schutt cap. 2 · *Case Study: RealDirect*
 :::
 
-## RealDirect
+A RealDirect era uma empresa de Nova York que queria usar dados para mudar a venda de imóveis. Os corretores guardavam as informações para si, e os dados públicos de vendas chegavam com três meses de atraso.
+
+**Em grupos (8 min),** imaginem que vocês são a equipe de dados dela:
+
+1. Qual é a **pergunta**, com prazo e erro aceitável?
+2. Que dados vocês **coletariam**? O que cada coluna mede de verdade?
+3. Com quem vocês conversariam antes de escrever a primeira linha de código?
+
+# E quando tudo está confuso?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Case Study: RealDirect*
+Nosso livro, seção 3.4
 :::
 
-- Doug Perlson, CEO da RealDirect, tem experiência em direito imobiliário, *startups* e publicidade *online*. O objetivo dele é usar todos os dados disponíveis sobre imóveis para **melhorar a forma como as pessoas compram e vendem casas**.
-- Em geral, as pessoas vendem a casa uma vez a cada sete anos, com a ajuda de corretores e dos dados disponíveis. Mas há problemas tanto com o sistema de corretores quanto com a qualidade dos dados.
-
-## O problema dos corretores
+## Quatro saídas para começar
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Case Study: RealDirect*
+Nosso livro 3.4 · *E quando tudo está confuso?*
 :::
 
-- Os corretores costumam ser autônomos, como consultores de venda. Por isso **guardam seus dados a sete chaves**, e os melhores têm muita experiência. Mas, no fundo, isso quer dizer que têm só um pouco mais de dados do que os inexperientes.
-- A RealDirect contratou uma equipe de corretores licenciados que trabalham juntos e **compartilham o que sabem**.
-- Para isso, criou uma interface que dá aos vendedores dicas baseadas em dados sobre como vender a casa, e usa os dados de interação para recomendar, em tempo real, o que fazer em seguida.
-- Os corretores também viram especialistas em dados, usando ferramentas para acompanhar dados novos e dados públicos.
+Você recebe uma pasta com vinte arquivos, sem explicação, e o pedido “vê o que dá para tirar daí”.
 
-## O problema dos dados
+1. **Volte à pergunta.** Que decisão alguém vai tomar com isso?
+2. **Desenhe à mão** como os dados nascem: quem registra, quando e por quê.
+3. **Escolha uma fatia.** Um mês, uma cidade, um produto. Leve-a até o fim antes de abrir o resto.
+4. **Converse** com quem usa os dados todo dia.
+
+Um projeto pequeno que chega à etapa 7 ensina mais do que um enorme que morre na etapa 3.
+
+## Atividade: um projeto em sete frases
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Case Study: RealDirect*
+Nosso livro 3.4 · *Pratique*
 :::
 
-- Os dados públicos são notícia velha: há um atraso de **três meses** entre uma venda e a publicação dos dados dela.
-- A RealDirect trabalha com dados em tempo real: quando as pessoas começam a procurar um imóvel, qual a oferta inicial, o tempo entre a oferta e o fechamento, e como as pessoas procuram imóveis na internet.
-- No fim, boa informação ajuda comprador e vendedor. Pelo menos se forem honestos.
+Individual (12 min). Escolha uma pergunta do seu dia a dia e escreva **uma frase para cada etapa**:
 
-## Como a RealDirect ganha dinheiro?
+pergunta · coleta · limpeza · exploração · modelo · decisão · uso
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Case Study: RealDirect · How Does RealDirect Make Money?*
-:::
+Depois, troque com um colega (5 min). Ele marca a etapa menos clara e sugere uma **linha de base** para o seu modelo.
 
-- Uma **assinatura** para os vendedores, cerca de US$ 395 por mês, para usar as ferramentas de venda.
-- Os vendedores podem usar os corretores da RealDirect com **comissão menor**: em geral 2% da venda, em vez dos 2,5% ou 3% usuais. É aqui que entra a mágica de juntar os dados: com um processo mais otimizado, a empresa cobra menos e ganha em volume.
-- O *site* é uma plataforma para compradores e vendedores gerenciarem a compra ou a venda. Cada pessoa tem um status (ativo, oferta feita, oferta rejeitada, visita, em contrato etc.) e, conforme o status, o *software* sugere ações diferentes.
+## Resumo
 
-## Desafios
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Case Study: RealDirect · How Does RealDirect Make Money?*
-:::
-
-- Uma lei de Nova York exige cadastro para mostrar todos os imóveis à venda. É um obstáculo para compradores, mas os sérios aceitam. *Sites* sem cadastro, como o Zillow, só mostram anúncios, sem serviço adicional, e não são concorrentes de verdade. E o Pinterest também exige cadastro e tem muitos usuários.
-
-## Desafios (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Case Study: RealDirect · How Does RealDirect Make Money?*
-:::
-
-- Corretores tradicionais mandaram mensagens de ódio por causa da comissão mais baixa: a RealDirect está entrando numa **corporação de ofício**. Mas eles não têm muita escolha: se recusarem mostrar casas da RealDirect, os compradores veem os anúncios em outro lugar e reclamam.
-- O que importa para quem compra: parques, metrô e escolas por perto, e o preço por metro quadrado de imóveis vendidos no mesmo prédio ou quarteirão. São dados que a RealDirect quer cobrir cada vez mais.
-
-## Exercício: estratégia de dados da RealDirect
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
-:::
-
-No livro, a turma recebe este cenário:
-
-> Você foi contratado como cientista de dados-chefe da RealDirect e responde diretamente ao CEO. A empresa (hipoteticamente) ainda não tem um plano de dados e espera que você proponha uma **estratégia de dados**.
-
-Lembra da cientista de dados-chefe do capítulo 1? É exatamente o trabalho dela.
-
-## Por onde começar
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
-:::
-
-1. **Explorar o *site*** pensando em como compradores e vendedores navegam, entender o modelo de negócio e listar perguntas de pesquisa que os dados poderiam responder:
-   - que dados os engenheiros deveriam registrar, e como seriam os conjuntos de dados ideais?
-   - como os dados serviriam para relatórios e para acompanhar o uso do produto?
-   - como os dados voltariam para o produto?
-
-## Por onde começar (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
-:::
-
-2. Sem dados próprios ainda (comum numa *startup* que constrói o produto), **buscar dados auxiliares** para criar intuição sobre o mercado: o livro usa as vendas de imóveis de Nova York (*Rolling Sales*), começando por Manhattan, de agosto de 2012 a agosto de 2013.
-3. **Resumir as descobertas** num relatório curto para o CEO.
-
-## Com os dados de vendas
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
-:::
-
-- **Primeiro desafio:** carregar e limpar os dados. Fazer análise exploratória para achar valores atípicos e faltantes e decidir o que fazer com eles; garantir que as datas estão no formato certo e que os números são tratados como números.
-- Com os dados em ordem, fazer **análise exploratória** para visualizar e comparar (i) bairros e (ii) períodos de tempo. Se der tempo, procurar padrões que façam sentido.
-- O exemplo de código em R do livro, de Benjamin Reddy, faz isso para o Brooklyn: converte preços de texto em números, olha os histogramas, acha muitas “vendas” com preço zero e fica só com as vendas de verdade.
-
-## Falar com quem não é cientista de dados
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
-:::
-
-- Ser “o cientista de dados” envolve conversar com pessoas que não são cientistas de dados. Que estratégias de comunicação ajudariam a conseguir a informação de que você precisa? Com quem mais você deveria conversar?
-- A maioria de nós não é especialista em imóveis nem em negócios *online*. Sair da zona de conforto e pensar em como “coletar dados” noutro cenário ajuda a ver como fazer isso na sua própria área?
-
-## Falar com quem não é cientista de dados (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
-:::
-
-- Especialistas têm vocabulário próprio. Doug usou palavras que você não entendeu (*comps*, *open houses*, *CPC*)? Não entender o vocabulário pode impedir você de entender o problema. **Crie o hábito de perguntar**: uma hora você chega a algo que entende. Isso exige persistência.
-
-## Não existe receita pronta
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 2 · *Exercise: RealDirect Data Strategy*
-:::
-
-- Doug contou que a empresa não tinha exatamente uma estratégia de dados.
-- **Não há um padrão da indústria** para criar uma.
-- Que boas práticas você recomendaria para desenvolver a estratégia de dados de um negócio *online*, ou da sua própria área?
+- Um projeto passa por **sete etapas**, com muitas voltas no caminho.
+- A pergunta precisa de um **prazo**, de um **uso** e de um **limite de erro**.
+- Compare todo modelo com uma **linha de base**, em dados que ele não viu.
+- Erros para mais e para menos têm **custos diferentes**.
+- Diga **quando o modelo não deve ser usado**.
+- Uma previsão que as pessoas veem pode mudar o que elas fazem.

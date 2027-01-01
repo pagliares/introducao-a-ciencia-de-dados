@@ -27,199 +27,88 @@ Aula 25
 
 :::: {.columns}
 ::: {.column width="74%"}
-- O produto de dados que todo mundo já usou
-- Uma rede de gostos [cap. 6, *Kyle Teague and GetGlue*]{.secao-inline}
-- Um caso real: o Hunch
-- Recomendar pelo gosto de gente parecida\
-  [cap. 8, *Nearest Neighbor Algorithm Review*]{.secao-inline}
-- Ensinar a máquina a descobrir o gosto\
-  [cap. 8, *Beyond Nearest Neighbor* · *The Dimensionality Problem*]{.secao-inline}
-- Produtos de dados em grande escala [caps. 8 e 14]{.secao-inline}
-- As bolhas de filtro [cap. 8, *Filter Bubbles*]{.secao-inline}
+- Quem escolheu o seu filme?
+- O problema é uma tabela com buracos
+- Primeira tentativa: o mais popular
+- Segunda tentativa: gente parecida
+- Onde complica
+- Acertar o quê?
+- Bolhas de filtro
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 6, 8 e 14
+*Introdução à Ciência de Dados*, [seção 5.3](../../livro/5-3-sistemas-de-recomendacao.qmd)
 :::
 :::
 ::::
 
-# O produto de dados que todo mundo já usou
+# Quem escolheu o seu filme?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Recommendation Engines: Building a User-Facing Data Product at Scale*
+Nosso livro, seção 5.3
 :::
 
-## Explique a área à sua família
+## Oito de cada dez horas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Recommendation Engines: Building a User-Facing Data Product at Scale*
+Nosso livro 5.3
 :::
 
-- Quer mostrar a alguém de fora da área o que você estuda? O livro sugere começar pelos **sistemas de recomendação**.
-- Quase todo mundo já recebeu uma sugestão de livro na Amazon ou de filme na Netflix.
-- O que pouca gente percebe: ao comprar ou dar uma nota, a pessoa **gera os dados** que vão melhorar as próximas sugestões, para ela e para os outros.
+Em 2015, dois diretores da Netflix publicaram um número: de cada dez horas assistidas, cerca de **oito** começavam numa sugestão do próprio serviço. Só **duas** vinham da busca.
 
-É um produto que usa dados como **combustível**. Que recomendação você recebeu hoje? Você seguiu?
+Quase ninguém chegava com o filme escolhido. Um **sistema de recomendação** (*recommender system*) escolhia, e a pessoa aceitava.
 
-## O problema, em uma tabela
+**Em duplas (3 min):** listem três sistemas de recomendação com que vocês conversaram hoje. Algum acertou? Algum errou feio?
+
+# O problema é uma tabela com buracos
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *A Real-World Recommendation Engine*
+Nosso livro, seção 5.3
 :::
 
-Você conhece **algumas** opiniões de **algumas** pessoas. Quer prever as que faltam.
-
-| | *Central do Brasil* | *Cidade de Deus* | *Bacurau* | *Ainda Estou Aqui* |
-|---|:-:|:-:|:-:|:-:|
-| **Ana** | 5 | 2 | **?** | **?** |
-| **Beto** | 5 | **?** | 1 | 5 |
-| **Caio** | **?** | 5 | 5 | **?** |
-
-- Na vida real, quase todas as casas estão **vazias**: ninguém viu tudo.
-- Às vezes também se sabe algo sobre a pessoa (a idade) ou sobre o item (o gênero do filme).
-
-::: {.legenda-figura}
-As notas e as pessoas são inventadas por mim.
-:::
-
-## O que conta como opinião?
+## As notas de cinco amigos
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *A Real-World Recommendation Engine*
+Nosso livro 5.3 · *O problema é uma tabela com buracos*
 :::
 
-| Tipo | Exemplo |
-|---|---|
-| Só positiva | Curtiu |
-| Positiva ou negativa | Gostei / não gostei |
-| Uma escala | De uma a cinco estrelas |
+| | Auto da Compadecida | Cidade de Deus | Tropa de Elite | Que Horas Ela Volta? | Lisbela | Bacurau |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| **Ana** | 5 | 2 | 1 | 5 | **?** | **?** |
+| **Bruno** | 3 | 5 | 5 | – | – | 4 |
+| **Célia** | 5 | 1 | – | 4 | 5 | – |
+| **Davi** | – | 5 | 4 | – | 2 | 5 |
+| **Elisa** | 4 | 2 | – | 5 | 4 | 2 |
 
-- A escolha pesa. Com o “curtiu”, o silêncio pode ser “não gostei”, “não vi” ou “esqueci de avisar”.
+Recomendar é **adivinhar os pontos de interrogação** e sugerir o de maior nota. As notas são inventadas.
 
-Ver um filme até o fim é uma opinião? E abandonar no meio?
+**O que você sugeriria a Ana? Por quê?**
 
-::: {.legenda-figura}
-O livro diz que essa escolha traz consequências grandes, mas não entra nelas. Os exemplos são meus.
-:::
-
-# Pessoas e programas ligados numa rede
+## Casas vazias
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
+Nosso livro 5.3 · *O problema é uma tabela com buracos*
 :::
 
-## O que está passando na TV?
+- Num serviço com milhões de pessoas e milhares de títulos, mais de **99%** das casas ficam vazias.
+- Uma casa vazia não quer dizer “não gostou”. Quase sempre quer dizer “nem sabe que existe”.
+- Pouca gente dá notas. Então os serviços observam o comportamento. São as opiniões **implícitas**.
+
+**Por que cada sinal pode enganar?**
+
+1. Assistiu ao vídeo até o fim
+2. Clicou na notícia
+3. Não comprou o produto sugerido
+
+## Perguntar ou observar?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
+O'Neil e Schutt cap. 8 · *Building a User-Facing Data Product at Scale*
 :::
 
-- Nos anos 1950, bastava olhar a grade de programação. Com **milhares de canais**, achar algo bom ficou difícil.
-- O **GetGlue**, uma *startup* de Nova York, queria resolver isso com um guia **personalizado** de filmes e programas de TV.
-- Quem contou foi **Kyle Teague**, vice-presidente de ciência e engenharia de dados: formado em engenharia elétrica, programa desde criança e usa Python.
-
-Como você escolhe o que assistir hoje? Quem escolhe primeiro: você ou o aplicativo?
-
-## Três informações para começar
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
-:::
-
-As pessoas avisavam no aplicativo o que estavam vendo, curtiam e comentavam. Cada ação era guardada assim:
-
-| Pessoa | Ação | Item |
-|---|---|---|
-| Ana | curtiu | *True Blood* |
-| Ana | está assistindo | *Buffy* |
-| Beto | curtiu | *Buffy* |
-
-A **data e a hora** também são guardadas, como nos eventos da aula 24. Com elas, dá para ver como a influência de uma pessoa **se espalha** entre as outras.
-
-::: {.legenda-figura}
-As linhas da tabela são exemplos meus.
-:::
-
-## Figura 6-1: a tabela vira uma rede
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
-:::
-
-:::: {.columns}
-::: {.column width="40%"}
-![](imagens/fig-6-1-grafo-bipartido.png){.figura-livro fig-alt="Duas colunas de círculos: à esquerda os usuários, à direita os programas. Linhas ligam usuários a programas; os primeiros programas recebem muitas linhas e outros não recebem nenhuma"}
-:::
-::: {.column width="60%"}
-- Cada círculo é um **nó**: pessoas de um lado, programas do outro.
-- Cada linha é uma **aresta**: aquela pessoa curtiu aquele programa.
-- Não há linhas entre duas pessoas nem entre dois programas. É um **grafo bipartido**.
-
-Quais são os programas mais populares?
-
-::: {.legenda-figura}
-Figura 6-1. Usuários e itens (programas) como nós.
-:::
-:::
-::::
-
-## Novas ligações
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
-:::
-
-O GetGlue enriquecia a rede com outros tipos de linha:
-
-| Ligação | De onde vem | Tem direção? |
-|---|---|---|
-| Pessoa **segue** pessoa | Do próprio aplicativo | Sim: você pode seguir quem não segue você |
-| Pessoas de **gosto parecido** | Calculada pelas preferências | Provavelmente não |
-| Programas **parecidos** | De avaliadores humanos | Às vezes |
-
-Se alguém com o seu gosto adorou um programa que você ainda não viu, já existe um caminho na rede até a **recomendação**.
-
-## Parecido nos dois sentidos?
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 6 · *Kyle Teague and GetGlue*
-:::
-
-- Pessoas contratadas ligavam programas semelhantes, como *Buffy, a Caça-Vampiros* e *True Blood*, duas séries de vampiros.
-- A seta podia ir de *Buffy* para *True Blood* e **não** voltar. Para eles, “parecido” misturava o **conteúdo** e a **popularidade**.
-- Repare: por trás de um algoritmo de recomendação pode haver **trabalho e opinião de gente**.
-
-Pense num filme famoso e num pouco conhecido, do mesmo gênero. Você indicaria um a quem gosta do outro? E o contrário?
-
-# Um caso real: o Hunch
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Recommendation Engines: Building a User-Facing Data Product at Scale*
-:::
-
-## Vinte perguntas
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Recommendation Engines: Building a User-Facing Data Product at Scale*
-:::
-
-- O **Hunch** (“palpite”, em inglês) dava conselhos sobre **qualquer coisa**: que celular comprar, para onde viajar.
-- Como não sabia nada sobre você, começava **perguntando**. As perguntas eram divertidas, e as pessoas adoravam responder.
-- A descoberta: com umas **20 respostas**, dava para prever as **outras** respostas da pessoa com **80%** de acerto.
-
-Que três perguntas você faria a um desconhecido para adivinhar de que filmes ele gosta?
-
-## De perguntar a observar
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Recommendation Engines: Building a User-Facing Data Product at Scale*
-:::
-
-- Depois, o Hunch deixou de depender das perguntas: passou a **coletar dados na web**.
-- Outros *sites* podiam usar o serviço para **personalizar** o próprio conteúdo. O negócio deu certo, e o **eBay** comprou a empresa.
+O **Hunch** (“palpite”) dava conselhos sobre qualquer coisa. Com umas **20 perguntas** divertidas, previa as outras respostas da pessoa com 80% de acerto. Depois, passou a coletar dados na *web*, e as perguntas deixaram de ser necessárias.
 
 | | Perguntar | Observar |
 |---|---|---|
@@ -228,459 +117,208 @@ O'Neil e Schutt cap. 8 · *Recommendation Engines: Building a User-Facing Data P
 
 Qual dos dois você prefere que façam com você?
 
-::: {.legenda-figura}
-A comparação da tabela é minha.
-:::
-
-## Quem construiu
+# Primeira tentativa: o mais popular
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Recommendation Engines: Building a User-Facing Data Product at Scale*
+Nosso livro, seção 5.3
 :::
 
-- **Matt Gattis**, um dos fundadores do Hunch, formou-se em computação no MIT e programa desde criança.
-- O seu forte é a **engenharia de *software***. Ele só se diz especialista num domínio: os próprios sistemas de recomendação.
-
-> Montar uma equipe de dados é mais ou menos como planejar um assalto.
-
-Como nos filmes, cada um tem a sua especialidade, e ninguém faz tudo sozinho. Pelo perfil que você montou na aula 6, qual seria o seu papel no grupo?
-
-# Recomendar pelo gosto de gente parecida
+## A mesma lista para todos
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Nearest Neighbor Algorithm Review*
+Nosso livro 5.3 · *Primeira tentativa: o mais popular*
 :::
 
-## Os vizinhos estão de volta
+Para Ana, as médias dos dois filmes que faltam:
+
+- *Lisbela e o Prisioneiro*: (5 + 2 + 4) ÷ 3 = **3,7**
+- *Bacurau*: (4 + 5 + 2) ÷ 3 = **3,7**
+
+Empate. A média não sabe nada **sobre Ana**.
+
+Mesmo assim, é o nosso ponto de comparação, como o “igual ao mês passado” da aula 24. Um sistema que não ganhe do “mais popular” não vale o trabalho.
+
+# Segunda tentativa: gente parecida
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Nearest Neighbor Algorithm Review*
+Nosso livro, seção 5.3
 :::
 
-É a ideia do **k-NN**, da aula 10, agora com pessoas:
-
-1. Quero saber do que **Ana** vai gostar.
-2. Procuro a pessoa de gosto **mais parecido** com o dela: Beto.
-3. Vejo do que Beto gostou e que Ana **ainda não conhece**.
-4. Recomendo isso a Ana.
-
-Você já faz isso quando pede uma indicação **àquele** amigo, e não a outro.
-
-## Quão parecidos?
+## Quem se parece com Ana?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Nearest Neighbor Algorithm Review*
+Nosso livro 5.3 · *Segunda tentativa: gente parecida*
 :::
 
-| | Curtiu |
-|-|---------|
-| **Ana** | *O Auto da Compadecida*, *Central do Brasil*, *Que Horas Ela Volta?* |
-| **Beto** | *O Auto da Compadecida*, *Central do Brasil*, *Que Horas Ela Volta?*, *Ainda Estou Aqui* |
-| **Duda** | *O Auto da Compadecida*, *Cidade de Deus*, *Tropa de Elite* |
+| Ana e... | Filmes em comum | Diferenças | Média |
+|---|---|:-:|:-:|
+| **Elisa** | Auto, Cidade, Que Horas | 1, 0, 0 | 0,33 |
+| **Célia** | Auto, Cidade, Que Horas | 0, 1, 1 | 0,67 |
+| **Bruno** | Auto, Cidade, Tropa | 2, 3, 4 | 3,00 |
+| **Davi** | Cidade, Tropa | 3, 3 | 3,00 |
 
-- **Ana e Beto:** 3 em comum, de 4 filmes ao todo.
-- **Ana e Duda:** 1 em comum, de 5 filmes ao todo.
+São os **vizinhos mais próximos** da aula 10. Lá a distância estava no mapa. Aqui está no **gosto**.
 
-É a distância de **Jaccard**, da aula 10: 0 é gosto igual, 1 é nada em comum.
+**Com a calculadora (3 min):** qual é a diferença média entre Célia e Elisa?
 
-::: {.legenda-figura}
-As pessoas e as curtidas são inventadas por mim.
-:::
-
-## A distância em Python {.codigo-compacto}
+## Um voto que pesa mais
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Nearest Neighbor Algorithm Review*
+Nosso livro 5.3 · *Segunda tentativa: gente parecida*
+:::
+
+- Diferença pequena é semelhança grande: **1 ÷ (1 + diferença)**. Quem concorda em tudo tem semelhança 1.
+- A nota prevista é uma **média ponderada**: cada amigo vota, e o voto de quem é mais parecido vale mais.
+
+Esse método se chama **filtragem colaborativa** (*collaborative filtering*). Os gostos de uns ajudam a filtrar as opções dos outros.
+
+Ninguém precisou dizer ao computador o que é uma comédia.
+
+## Quão parecidos? {.codigo-compacto}
+
+::: {.secao-livro}
+Nosso livro 5.3 · *Uma espiada no código*
 :::
 
 ```python
-curtiu = {
-    "Ana":  {"O Auto da Compadecida", "Central do Brasil", "Que Horas Ela Volta?"},
-    "Beto": {"O Auto da Compadecida", "Central do Brasil", "Que Horas Ela Volta?",
-             "Ainda Estou Aqui"},
-    "Duda": {"O Auto da Compadecida", "Cidade de Deus", "Tropa de Elite"},
+notas = {
+    "Ana":   {"Auto": 5, "Cidade": 2, "Tropa": 1, "Que Horas": 5},
+    "Bruno": {"Auto": 3, "Cidade": 5, "Tropa": 5, "Bacurau": 4},
+    "Célia": {"Auto": 5, "Cidade": 1, "Que Horas": 4, "Lisbela": 5},
+    "Davi":  {"Cidade": 5, "Tropa": 4, "Bacurau": 5, "Lisbela": 2},
+    "Elisa": {"Auto": 4, "Cidade": 2, "Que Horas": 5, "Lisbela": 4, "Bacurau": 2},
 }
 
-def distancia(a, b):
-    return 1 - len(a & b) / len(a | b)    # &: nos dois   |: em pelo menos um
-
-for pessoa in ["Beto", "Duda"]:
-    print(pessoa, distancia(curtiu["Ana"], curtiu[pessoa]))
-
-print(curtiu["Beto"] - curtiu["Ana"])     # só Beto curtiu
+def semelhanca(a, b):
+    diferencas = []
+    for filme in notas[a]:
+        if filme in notas[b]:
+            diferencas.append(abs(notas[a][filme] - notas[b][filme]))
+    if len(diferencas) == 0:
+        return 0                       # nada em comum
+    media = sum(diferencas) / len(diferencas)
+    return 1 / (1 + media)
 ```
 
-```
-Beto 0.25
-Duda 0.8
-{'Ainda Estou Aqui'}
-```
+**Que caixa é esta, que guarda uma caixa dentro da outra?**
 
-::: {.legenda-figura}
-O código é meu. Ele usa os conjuntos da aula 14, com três operações novas: `&`, `|` e `-`.
-:::
-
-## Parece simples. Onde complica?
+## A nota prevista {.codigo-compacto}
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Some Problems with Nearest Neighbors*
+Nosso livro 5.3 · *Uma espiada no código*
 :::
-
-O livro lista **dez** problemas. Os dois maiores:
-
-- **Perto de ninguém.** Quanto mais características você compara, mais longe todos ficam uns dos outros. É a **maldição da dimensionalidade**.
-- **Coincidência.** O vizinho mais próximo pode ser parecido por **acaso**. Seguir uma pessoa só é decorar ruído: o **sobreajuste**, da aula 8. Ouvir uns cinco vizinhos ajuda.
-
-Com 20 perguntas de sim ou não, há **mais de um milhão** de combinações de respostas. Quem responderia tudo igual a você?
-
-::: {.legenda-figura}
-A conta das 20 perguntas é minha.
-:::
-
-## Os dados atrapalham
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Some Problems with Nearest Neighbors*
-:::
-
-| Problema | O que acontece |
-|---|---|
-| **Dados esparsos** | Duas pessoas não viram nenhum filme em comum. Não há o que comparar |
-| **Erros de medida** | As pessoas **mentem** ou se enganam ao responder |
-| **O gosto muda** | Quem comprou uma impressora quer tinta, mas só por um tempo |
-
-Você já comprou um presente e passou semanas recebendo sugestões daquele produto? O sistema não sabia que **não era para você**.
-
-::: {.legenda-figura}
-A impressora é exemplo do livro; o presente é meu.
-:::
-
-## Nem toda característica vale o mesmo
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Some Problems with Nearest Neighbors*
-:::
-
-| Problema | O que acontece |
-|---|---|
-| **Importância diferente** | A sua idade pode não dizer nada sobre um certo item |
-| **Características repetidas** | Se idade e opinião política andam juntas, contar as duas é contar **em dobro** |
-| **Escalas diferentes** | Idade vai de 0 a 100; “gostei” vai de 0 a 1. Na conta, a idade **engole** o resto |
-
-E há o **custo**: comparar todo mundo com todo mundo demora, e tudo precisa ser refeito quando chegam dados novos.
-
-# Ensinar a máquina a descobrir o gosto
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Beyond Nearest Neighbor: Machine Learning Classification*
-:::
-
-## Um modelo para cada item
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Beyond Nearest Neighbor: Machine Learning Classification*
-:::
-
-Outra ideia: usar a **regressão linear**, da aula 10. Para cada filme, um modelo que prevê a nota a partir do que se sabe da pessoa.
-
-| Boa notícia | Má notícia |
-|---|---|
-| Você já conhece o método | É preciso **um modelo por item**: mil filmes, mil modelos |
-| Ele descobre sozinho o **peso** de cada característica | O que se aprende com um filme **não ajuda** nos outros |
-| | Com poucas opiniões sobre o filme, ele **decora** os exemplos |
-
-## Quando o modelo exagera
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Beyond Nearest Neighbor: Machine Learning Classification*
-:::
-
-- Um sinal de que o modelo está decorando: pesos **enormes**.
-- Se duas características dizem quase a mesma coisa, uma pode receber peso **+100.000** e a outra, **−100.000**. Uma cancela a outra, e as duas não informam nada.
-- O remédio é um **freio**: o modelo paga uma “multa” por usar pesos grandes.
-
-| Freio | Resultado |
-|---|---|
-| Fraco | O modelo continua decorando |
-| Forte demais | Todos os pesos vão a zero, e **não sobra modelo** |
-| Na medida | Achado **testando** valores em dados separados |
-
-## O que é ser “descolado”?
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *The Dimensionality Problem*
-:::
-
-- Não existe aparelho que meça o quanto alguém é **descolado**. Mesmo assim, você sabe apontar quem é.
-- Você observa **muitas** coisas (a roupa, o jeito de falar, as músicas) e resume tudo em **uma** ideia.
-- Uma ideia assim é uma **característica latente**: não aparece nos dados, mas ajuda a explicá-los.
-
-O **gosto** de uma pessoa também é latente. Ninguém o vê diretamente, só as pistas que ele deixa: notas, curtidas, compras.
-
-## A máquina escolhe as características
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *The Dimensionality Problem*
-:::
-
-- Nós **não** dizemos à máquina quais gostos existem. Ela procura as poucas características que **melhor explicam** as notas conhecidas.
-- Elas vêm **em ordem de importância**, e as últimas podem ser jogadas fora. Sobra um bom **resumo**.
-- Elas também vêm **sem nome**. Quem olha depois é que tenta interpretar: “isto parece gosto por comédia”.
-
-O livro conta que a mais importante costuma ser algo como a pessoa ser **homem ou mulher**. Ninguém perguntou isso à máquina. Isso incomoda você?
-
-::: {.legenda-figura}
-A ordem de importância e o exemplo final estão em *Important Properties of SVD*. O nome “gosto por comédia” é exemplo meu.
-:::
-
-## Combinar gosto e filme
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Principal Component Analysis (PCA)*
-:::
-
-Suponha só duas características, que chamaremos de **humor** e **ação**.
-
-Para Ana, o humor pesa **90%** e a ação, **10%**.
-
-| O que o filme oferece | Humor | Ação | Nota prevista para Ana |
-|---|:-:|:-:|:-:|
-| Uma comédia | 5 | 1 | **4,6** |
-| Um filme de perseguição | 1 | 5 | **1,4** |
-
-A nota prevista é uma **média**, com os pesos da Ana: 90% de 5 mais 10% de 1 dá 4,6. A máquina procura os números, das pessoas e dos filmes, que mais se aproximam das notas **conhecidas**. Depois, usa-os nas casas vazias.
-
-::: {.legenda-figura}
-Os números e os nomes das características são meus. O livro usa cerca de **100** características.
-:::
-
-## E as casas vazias?
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Singular Value Decomposition (SVD) · Important Properties of SVD*
-:::
-
-Na tabela de notas, o que colocar onde não há nota?
-
-- **Zero?** Não: pareceria que a pessoa **detestou** o filme.
-- **A média do filme?** É uma saída comum, mas inventa dados, e quase a tabela inteira é vazia.
-- **Nada?** É o melhor caminho do capítulo: aprender **só com as notas que existem**.
-
-Vazio não é zero. Esse cuidado vale para qualquer tabela, e não só para filmes.
-
-::: {.legenda-figura}
-O último caminho está na seção seguinte do livro, *Principal Component Analysis (PCA)*.
-:::
-
-# Produtos de dados em grande escala
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Alternating Least Squares*
-:::
-
-## Do caderno para o mundo real
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Principal Component Analysis (PCA)*
-:::
-
-Imagine um milhão de pessoas e dez mil filmes:
-
-| O que guardar | Quantos números |
-|---|--:|
-| A tabela completa de notas | 10 bilhões |
-| 100 características de cada pessoa e de cada filme | 101 milhões |
-
-- O resumo é quase **cem vezes menor** do que a tabela. Por isso se fala em **compressão**.
-- Por que umas 100 características? Vinte perguntas já diziam bastante, e muito mais que 100 seria **trabalho demais** para o computador.
-
-::: {.legenda-figura}
-As quantidades de pessoas e filmes são minhas. A palavra “compressão” aparece em *Important Properties of SVD*.
-:::
-
-## Um lado de cada vez
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Alternating Least Squares*
-:::
-
-A máquina não conhece nem o gosto das pessoas nem as características dos filmes. Como achar os dois?
-
-1. **Chute** as características dos filmes, ao acaso.
-2. Com os filmes parados, **acerte as pessoas**.
-3. Com as pessoas paradas, **acerte os filmes**.
-4. **Repita** até quase nada mudar.
-
-Parece trapaça começar por um chute. Mas cada volta costuma deixar as previsões um pouco mais perto das notas conhecidas.
-
-## Dividir o trabalho
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Fix V and Update U*
-:::
-
-- Para acertar o gosto da **Ana**, bastam as notas **da Ana**. As de Beto não entram nessa conta.
-- E a Ana só avaliou alguns filmes, então a conta é **pequena**.
-- Logo, dá para entregar as pessoas a **muitos computadores ao mesmo tempo**. O nome disso é **processamento em paralelo**.
-
-É como corrigir provas: com dez professores, cada um leva uma pilha, e ninguém precisa esperar o outro.
-
-::: {.legenda-figura}
-A comparação com as provas é minha.
-:::
-
-## O produto nunca fica pronto
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Last Thoughts on These Algorithms*
-:::
-
-- Todo dia chegam **pessoas e notas novas**. O sistema continua ajustando.
-- Para economizar, atualiza primeiro **quem precisa mais**. Quem já deu muitas notas pode esperar.
-- Para saber se funciona, **esconda** algumas notas conhecidas, peça a previsão e compare. É o teste com dados guardados, das aulas 10 e 24.
-
-Quem usa só vê uma lista de sugestões. Por trás dela há coleta, limpeza, modelo, teste, muitos computadores e uma equipe.
-
-## Três caminhos, três compromissos
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Last Thoughts on These Algorithms*
-:::
-
-| Caminho | Ponto forte | Ponto fraco |
-|---|---|---|
-| **Pessoas parecidas** | Fácil de entender e de explicar | Sofre com casas vazias e muitas características |
-| **Um modelo por item** | Descobre o peso de cada característica | Um item não aprende com o outro |
-| **Características latentes** | Resume o gosto e funciona em grande escala | Difícil de **explicar** por que recomendou |
-
-Não há um vencedor: escolhe-se o que se aceita perder.
-
-::: {.legenda-figura}
-O quadro é meu, a partir das comparações do capítulo.
-:::
-
-## Acertar o quê, exatamente?
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 14 · *Designing Models · Mind the gap*
-:::
-
-Josh Wills, autor da definição de cientista de dados da aula 10, avisa: o que o modelo **mede** nem sempre é o que você **quer**.
-
-| Onde | O que se mede | O que importaria |
-|---|---|---|
-| **Sugestão de amigos** | O tempo que você passa na rede social | Você fazer bons amigos |
-| **Remédio** | O efeito do remédio | A saúde da pessoa |
-| **Cirurgia** | A operação deu certo | O paciente vive bem depois |
-
-O exemplo dele é o Facebook. Um sistema pode estar **acertando muito** e, mesmo assim, não estar a seu favor.
-
-::: {.legenda-figura}
-“Você fazer bons amigos” e a última frase são meus.
-:::
-
-# As bolhas de filtro
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Thought Experiment: Filter Bubbles*
-:::
-
-## Experimento mental
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Thought Experiment: Filter Bubbles*
-:::
-
-> Mostrar certos itens primeiro dá a eles uma vantagem injusta? Algumas coisas ficam populares só por sorte?
-
-- O sistema aprende com o que você clica. Mas você só pode clicar **no que ele mostrou**.
-- Se ele acerta sempre com “mais do mesmo”, quando você vai descobrir algo diferente?
-
-Cercado só do que combina com você, você está numa **bolha de filtro**.
-
-::: {.legenda-figura}
-O livro usa o termo só no título da seção. Ele ficou conhecido com o livro *The Filter Bubble* (2011), de Eli Pariser.
-:::
-
-## Quatro músicas igualmente boas {.codigo-compacto}
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Thought Experiment: Filter Bubbles*
-:::
-
-Cada pessoa que chega ouve uma música sorteada entre as que **já foram tocadas**:
 
 ```python
-import random
-from collections import Counter
+def prever(pessoa, filme):
+    soma = 0
+    pesos = 0
+    for outra in notas:
+        if outra != pessoa and filme in notas[outra]:
+            s = semelhanca(pessoa, outra)
+            soma = soma + s * notas[outra][filme]
+            pesos = pesos + s
+    return soma / pesos
 
-random.seed(1)
-tocadas = ["A", "B", "C", "D"]              # todas começam iguais
-
-for i in range(1000):
-    tocadas.append(random.choice(tocadas))  # mais tocada, mais chance
-
-print(Counter(tocadas))
+for filme in ["Lisbela", "Bacurau"]:
+    print(filme, round(prever("Ana", filme), 1))
 ```
 
 ```
-Counter({'C': 378, 'A': 364, 'B': 219, 'D': 43})
+Lisbela 4.1
+Bacurau 3.0
 ```
 
-Quem saiu na frente, por sorte, aparece mais, e por isso continua na frente.
+A média empatava os dois em 3,7. Ouvindo mais quem se parece com Ana, a recomendação agora é **dela**.
 
-::: {.legenda-figura}
-A simulação é minha.
-:::
-
-## Mude a sorte, mude o sucesso
+# Onde complica
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Thought Experiment: Filter Bubbles*
+Nosso livro, seção 5.3
 :::
 
-O mesmo programa, trocando só a semente (aula 19):
-
-| Semente | A | B | C | D | Sucesso |
-|:-:|:-:|:-:|:-:|:-:|:-:|
-| 1 | 364 | 219 | **378** | 43 | C |
-| 2 | **806** | 56 | 107 | 35 | A |
-| 3 | 93 | **799** | 71 | 41 | B |
-
-- Nenhuma música é melhor do que a outra. Mesmo assim, há um “sucesso” e um “fracasso”.
-- É o efeito **“o rico fica mais rico”**. Quem visse só a segunda linha diria que A é um fenômeno.
-
-## Como corrigir?
+## Quatro problemas do mundo real
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 8 · *Thought Experiment: Filter Bubbles*
+Nosso livro 5.3 · *Onde complica*
 :::
 
-O livro deixa a pergunta aberta. Algumas ideias para discutir:
+- **A chegada:** uma pessoa nova não deu nota, e um filme novo não recebeu nenhuma. É a **partida a frio** (*cold start*).
+- **Poucos filmes em comum:** dois 5 num único filme não fazem duas pessoas idênticas.
+- **O jeito de dar nota:** para uns, 3 é “bom”. Para outros, é ofensa.
+- **O tamanho:** com 5 pessoas há 10 pares. Com 1 milhão, quase **500 bilhões**.
 
-| Ideia | O que se perde? |
-|---|---|
-| Reservar um espaço para **novidades** | Algumas sugestões vão errar |
-| **Variar a ordem** da lista | O melhor palpite nem sempre vem primeiro |
-| Deixar a pessoa ver e **mudar** o que o sistema pensa dela | Dá trabalho, e poucos vão usar |
-| Medir **variedade**, e não só acerto | É preciso decidir quanto vale a variedade |
+**Seis pessoas acabaram de entrar num aplicativo de receitas.** O que você mostraria a elas no primeiro dia?
 
-Quem deveria decidir: a empresa, a pessoa ou a lei?
+## De noite e na hora
 
-::: {.legenda-figura}
-As ideias da tabela são minhas.
+::: {.secao-livro}
+Nosso livro 5.3 · *Onde complica*
 :::
 
-## Para conversar em sala
+Os sistemas grandes **dividem o trabalho**:
 
-1. Abra um aplicativo que você usa. O que a tela inicial dele “acha” que você é? Acertou?
-2. O que esse aplicativo parece **medir** para decidir o que mostrar? O que você gostaria que ele medisse?
-3. Um *site* de vagas mostra empregos parecidos com os que pessoas como você já tiveram. Que problema isso pode causar?
+- durante a noite, um programa pesado aprende os gostos e guarda um **resumo**;
+- quando você abre o aplicativo, outro programa, leve, só **consulta** o resumo.
+
+O resumo pode guardar **características escondidas** que o computador descobre sozinho. Uma delas talvez separe comédia de drama, e outra, filme antigo de novo. Ele não dá nome a nenhuma.
+
+# Acertar o quê?
+
+::: {.secao-livro}
+Nosso livro, seção 5.3
+:::
+
+## Um acerto inútil
+
+::: {.secao-livro}
+Nosso livro 5.3 · *Acertar o quê?*
+:::
+
+Você ouviu os cinco discos de uma banda. Sugerir o sexto é um acerto fácil e quase inútil. Uma boa recomendação também tem **novidade**, **variedade** e, às vezes, **surpresa**.
+
+**O que o sistema tenta aumentar?**
+
+- a sua satisfação?
+- as horas de tela?
+- a venda do produto que dá mais lucro?
+
+São alvos diferentes. **O alvo é escolhido por gente**, antes da primeira linha de código.
+
+## Que alvo você daria?
+
+**Grupos de três (7 min).** A biblioteca da universidade quer recomendar livros.
+
+1. O que o sistema deve tentar aumentar?
+2. Que dados ele usaria? Os alunos sabem disso?
+3. Que problema o seu alvo pode causar?
+
+Cada grupo diz o seu alvo numa frase. A turma procura o efeito indesejado.
+
+# Bolhas de filtro
+
+::: {.secao-livro}
+Nosso livro, seção 5.3
+:::
+
+## Cada vez mais do mesmo
+
+::: {.secao-livro}
+Nosso livro 5.3 · *Bolhas de filtro*
+:::
+
+Ana vê comédias, o sistema sugere comédias, ela vê mais comédias, e o sistema fica mais convencido. *Bacurau* some da tela dela. Talvez ela gostasse.
+
+- Eli Pariser chamou isso, em 2011, de **bolha de filtro** (*filter bubble*).
+- Com filmes, o prejuízo é pequeno. **E com notícias?**
+- O tamanho do efeito é **discutido**: também escolhemos amigos e jornais parecidos conosco sem algoritmo nenhum.
+
+**O que fazer?** Quem constrói pode reservar lugar para itens fora do padrão. Quem usa pode buscar por conta própria.
 
 ## Resumo
 
-- Recomendar é **prever as casas vazias** de uma enorme tabela de opiniões.
-- Dá para usar **gente parecida**, mas os dados são poucos, imperfeitos e mudam.
-- O **gosto** não aparece nos dados. A máquina o resume em poucas características **latentes**.
-- Em grande escala, o segredo é **resumir** e **dividir o trabalho**, e o produto nunca fica pronto.
-- O que o sistema mostra muda o que as pessoas escolhem. Popularidade pode ser só **sorte amplificada**.
+- Recomendar é prever as **casas vazias** de uma tabela de pessoas e itens.
+- A **filtragem colaborativa** dá mais peso à opinião de quem tem gosto parecido.
+- Compare sempre com “o **mais popular**”.
+- Pessoas novas, poucos dados em comum e o tamanho complicam a vida real.
+- O **alvo** do sistema é uma escolha humana.
+- A recomendação pode estreitar o que vemos: a **bolha de filtro**.

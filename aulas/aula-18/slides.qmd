@@ -1,7 +1,7 @@
 ---
 title: "Introdução à Ciência de Dados"
 subtitle: "Bacharelado em Ciência de Dados · 2027/01"
-pagetitle: "Aula 18 · DataSciencester II: salários e interesses"
+pagetitle: "Aula 18 · Rede de caronas II: sugestões e preços"
 author:
   - name: "Prof. Rodrigo Martins Pagliares"
     affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
@@ -18,7 +18,7 @@ format:
     css: ../../recursos/slides.css
 ---
 
-# DataSciencester II: salários e interesses {.titulo-aula background-color="#0a1830"}
+# Rede de caronas II: sugestões e preços {.titulo-aula background-color="#0a1830"}
 
 ::: {.aula-numero}
 Aula 18
@@ -28,502 +28,313 @@ Aula 18
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Recomendar amigos\
-  [cap. 1, *Data Scientists You May Know*]{.secao-inline}
-- Salários e experiência\
-  [cap. 1, *Salaries and Experience*]{.secao-inline}
-- Contas pagas\
-  [cap. 1, *Paid Accounts*]{.secao-inline}
-- Tópicos de interesse\
-  [cap. 1, *Topics of Interest* e *Onward*]{.secao-inline}
+- De volta às caronas
+- Quem deveria conhecer quem?
+- Do que o grupo mais gosta?
+- Quanto custa uma carona?
+- O que os dados não disseram
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 1. Seções com os nomes do original, *Data Science from Scratch*
+*Introdução à Ciência de Dados*, [seção 4.5](../../livro/4-5-perguntas-a-uma-rede-de-pessoas.qmd)
 :::
 :::
 ::::
 
-# Recomendar amigos
+# De volta às caronas
 
 ::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
+Nosso livro, seção 4.5
 :::
 
-## Amigos de amigos
+## O que já temos
 
 ::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
+Nosso livro 4.5 · *Uma rede vira dados*
 :::
-
-Enquanto você ainda preenche a papelada de contratação, a **vice-presidente de Fraternização** passa pela sua mesa. Ela quer incentivar mais conexões entre os membros e pede que você crie um sugestor **"Cientistas de Dados Que Você Talvez Conheça"**.
-
-Seu primeiro instinto é sugerir que os usuários talvez conheçam os amigos dos seus amigos. Então você escreve um código que percorre os amigos e reúne os amigos deles:
 
 ```python
-def foaf_ids_bad(user):
-    """foaf é a sigla de "friend of a friend" (amigo de um amigo)"""
-    return [foaf_id
-            for friend_id in friendships[user["id"]]
-            for foaf_id in friendships[friend_id]]
+pessoas = ["Ana", "Bia", "Caio", "Davi", "Elisa",
+           "Fábio", "Gabi", "Hugo", "Iara", "João"]
+
+pares = [("Ana", "Bia"), ("Ana", "Caio"), ("Ana", "Davi"),
+         ("Bia", "Caio"), ("Caio", "Davi"), ("Davi", "Elisa"),
+         ("Elisa", "Fábio"), ("Fábio", "Gabi"), ("Fábio", "Hugo"),
+         ("Fábio", "Iara"), ("Gabi", "Hugo"), ("Hugo", "Iara"),
+         ("Iara", "João")]
+
+contatos = {p: [] for p in pessoas}
+for a, b in pares:
+    contatos[a].append(b)
+    contatos[b].append(a)
 ```
 
-## O que sai para Hero
+Na aula 15, perguntamos quem é importante. Hoje faltam duas perguntas: **quem deveria conhecer quem**, e **quanto deve custar** uma carona.
+
+# Quem deveria conhecer quem?
 
 ::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
+Nosso livro, seção 4.5
 :::
 
-Quando chamamos a função com `users[0]` (Hero), ela produz:
+## Contatos dos contatos
+
+::: {.secao-livro}
+Nosso livro 4.5 · *Quem deveria conhecer quem?*
+:::
+
+As redes sociais sugerem “pessoas que talvez você conheça”. Uma regra simples:
+
+> gente com quem você nunca viajou, mas que viajou com **colegas seus**. Quanto mais colegas em comum, melhor.
+
+![](../../livro/figuras/rede-de-caronas.svg){.figura-livro .figura-larga style="max-height: 300px;" fig-alt="Rede com dez pessoas. Ana, Bia, Caio e Davi formam um grupo à esquerda. Fábio, Gabi, Hugo, Iara e João formam outro à direita. Elisa, em laranja, liga os dois grupos, por Davi e por Fábio."}
+
+**Pela figura, quem você sugeriria a Gabi?**
+
+## A regra em código
+
+::: {.secao-livro}
+Nosso livro 4.5 · *Quem deveria conhecer quem?*
+:::
 
 ```python
-[0, 2, 3, 0, 1, 3]
+from collections import Counter
+
+def sugestoes(pessoa):
+    em_comum = Counter()
+    for c in contatos[pessoa]:
+        for cc in contatos[c]:
+            if cc != pessoa and cc not in contatos[pessoa]:
+                em_comum[cc] += 1
+    return em_comum.most_common()
+
+print("Gabi:", sugestoes("Gabi"))
+print("João:", sugestoes("João"))
 ```
 
-- Inclui o usuário 0 **duas vezes**, já que Hero é, de fato, amigo dos seus dois amigos.
-- Inclui os usuários 1 e 2, embora os dois **já sejam amigos** de Hero.
-- E inclui o usuário 3 duas vezes, porque Chi pode ser alcançada por **dois amigos diferentes**:
-
-```python
-print(friendships[0])  # [1, 2]
-print(friendships[1])  # [0, 2, 3]
-print(friendships[2])  # [0, 1, 3]
+```
+Gabi: [('Iara', 2), ('Elisa', 1)]
+João: [('Fábio', 1), ('Hugo', 1)]
 ```
 
-## Contando amigos em comum
+Gabi e Iara têm dois colegas em comum, Fábio e Hugo.
+
+**Apague uma das condições do `if`.** Que sugestões ridículas aparecem?
+
+## Por interesse
 
 ::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
+Nosso livro 4.5 · *Quem deveria conhecer quem?*
 :::
 
-Saber que duas pessoas são amigas de amigos de várias formas parece uma informação interessante, então talvez devêssemos produzir uma **contagem** de amigos em comum. E provavelmente devemos excluir as pessoas que o usuário já conhece:
+Alguém pode combinar com você sem ter nenhum colega na mesma roda:
 
 ```python
-from collections import Counter                   # não é carregado por padrão
-
-def friends_of_friends(user):
-    user_id = user["id"]
-    return Counter(
-        foaf_id
-        for friend_id in friendships[user_id]     # Para cada um dos meus amigos,
-        for foaf_id in friendships[friend_id]     # acha os amigos dele
-        if foaf_id != user_id                     # que não sejam eu
-        and foaf_id not in friendships[user_id]   # e não sejam meus amigos.
-    )
-```
-
-## O resultado para Chi
-
-::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
-:::
-
-```python
-print(friends_of_friends(users[3]))               # Counter({0: 2, 5: 1})
-```
-
-Isso diz corretamente a Chi (`id` 3) que ela tem dois amigos em comum com Hero (`id` 0), mas só um com Clive (`id` 5).
-
-## Interesses em comum
-
-::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
-:::
-
-Como cientista de dados, você sabe que também pode ser bom conhecer usuários com **interesses parecidos**. (Esse é um bom exemplo do aspecto de "conhecimento do domínio" da ciência de dados.) Depois de perguntar por aí, você consegue esses dados, como uma lista de pares `(user_id, interest)`.
-
-## Os dados de interesses {.codigo-compacto}
-
-::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
-:::
-
-```python
-interests = [
-    (0, "Hadoop"), (0, "Big Data"), (0, "HBase"), (0, "Scala"),
-    (0, "Spark"), (0, "Storm"), (0, "Cassandra"),
-    (1, "NoSQL"), (1, "MongoDB"), (1, "Cassandra"), (1, "HBase"),
-    (1, "Postgres"), (2, "Python"), (2, "scikit-learn"), (2, "scipy"),
-    (2, "numpy"), (2, "statsmodels"), (2, "pandas"), (3, "R"), (3, "Python"),
-    (3, "statistics"), (3, "regression"), (3, "probability"),
-    (4, "machine learning"), (4, "regression"), (4, "decision trees"),
-    (4, "libsvm"), (5, "Python"), (5, "R"), (5, "Scala"), (5, "C++"),
-    (5, "Haskell"), (5, "programming languages"), (6, "statistics"),
-    (6, "probability"), (6, "mathematics"), (6, "theory"),
-    (7, "machine learning"), (7, "scikit-learn"), (7, "Mahout"),
-    (7, "neural networks"), (8, "neural networks"), (8, "deep learning"),
-    (8, "Big Data"), (8, "artificial intelligence"), (9, "Hadoop"),
-    (9, "Scala"), (9, "MapReduce"), (9, "Big Data")
-]
-```
-
-Por exemplo, Hero (`id` 0) não tem nenhum amigo em comum com Klein (`id` 9), mas os dois compartilham o interesse em Scala e em *big data*.
-
-## Quem gosta de um tema?
-
-::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
-:::
-
-É fácil escrever uma função que acha os usuários com um certo interesse:
-
-```python
-def data_scientists_who_like(target_interest):
-    """Acha os ids de todos os usuários que gostam do interesse procurado."""
-    return [user_id
-            for user_id, user_interest in interests
-            if user_interest == target_interest]
-```
-
-Isso funciona, mas precisa examinar **a lista inteira** de interesses a cada busca. Se tivermos muitos usuários e interesses (ou se quisermos fazer muitas buscas), provavelmente é melhor construir um **índice**.
-
-## Dois índices
-
-::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
-:::
-
-Um índice dos interesses para os usuários:
-
-```python
-from collections import defaultdict
-
-# As chaves são interesses, os valores são listas de user_ids com esse interesse
-user_ids_by_interest = defaultdict(list)
-
-for user_id, interest in interests:
-    user_ids_by_interest[interest].append(user_id)
-```
-
-E outro dos usuários para os interesses:
-
-```python
-# As chaves são user_ids, os valores são listas de interesses desse user_id.
-interests_by_user_id = defaultdict(list)
-
-for user_id, interest in interests:
-    interests_by_user_id[user_id].append(interest)
-```
-
-## Quem tem mais interesses em comum?
-
-::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
-:::
-
-Agora é fácil achar quem tem mais interesses em comum com um usuário:
-
-1. Percorra os interesses do usuário.
-2. Para cada interesse, percorra os outros usuários com esse interesse.
-3. Conte quantas vezes vemos cada um dos outros usuários.
-
-## Em código
-
-::: {.secao-livro}
-Grus cap. 1 · *Data Scientists You May Know*
-:::
-
-```python
-def most_common_interests_with(user):
-    return Counter(
-        interested_user_id
-        for interest in interests_by_user_id[user["id"]]
-        for interested_user_id in user_ids_by_interest[interest]
-        if interested_user_id != user["id"]
-    )
-```
-
-Com isso, daria para construir um recurso "Cientistas de Dados Que Você Talvez Conheça" mais rico, que **combine amigos em comum e interesses em comum**. O cap. 23 do livro explora esse tipo de aplicação.
-
-# Salários e experiência
-
-::: {.secao-livro}
-Grus cap. 1 · *Salaries and Experience*
-:::
-
-## Os dados de salário
-
-::: {.secao-livro}
-Grus cap. 1 · *Salaries and Experience*
-:::
-
-Quando você está prestes a sair para o almoço, o **vice-presidente de Relações Públicas** pergunta se você pode fornecer algumas curiosidades sobre quanto ganham os cientistas de dados.
-
-Dados de salário são, claro, **sensíveis**, mas ele consegue um conjunto de dados **anônimo** com o salário (`salary`, em dólares) e o tempo de experiência como cientista de dados (`tenure`, em anos) de cada usuário:
-
-```python
-salaries_and_tenures = [(83000, 8.7), (88000, 8.1),
-                        (48000, 0.7), (76000, 6),
-                        (69000, 6.5), (76000, 7.5),
-                        (60000, 2.5), (83000, 10),
-                        (48000, 1.9), (63000, 4.2)]
-```
-
-## Figura 1-3
-
-::: {.secao-livro}
-Grus cap. 1 · *Salaries and Experience*
-:::
-
-:::: {.columns}
-::: {.column width="62%"}
-![](imagens/fig-1-3-salarios.png){.figura-livro fig-alt="Gráfico de dispersão com os anos de experiência no eixo horizontal, de 0 a 12, e o salário no eixo vertical, de 40 mil a 100 mil dólares; os dez pontos sobem da esquerda para a direita, de 48 mil dólares com menos de 2 anos até 83 a 88 mil dólares com 8 a 10 anos"}
-:::
-::: {.column width="38%"}
-::: {.legenda-figura}
-Figura 1-3. Salário por anos de experiência.
-
-- *Salary by Years Experience*: salário por anos de experiência
-- *Salary*: salário (em dólares)
-- *Years Experience*: anos de experiência
-
-O primeiro passo natural é colocar os dados num gráfico (o livro mostra como no cap. 3).
-
-Parece claro que **quem tem mais experiência tende a ganhar mais**. Como transformar isso numa curiosidade?
-:::
-:::
-::::
-
-## Salário médio por tempo de experiência
-
-::: {.secao-livro}
-Grus cap. 1 · *Salaries and Experience*
-:::
-
-Sua primeira ideia é olhar o salário médio para cada tempo de experiência:
-
-```python
-# As chaves são anos, os valores são listas dos salários de cada tempo de experiência.
-salary_by_tenure = defaultdict(list)
-
-for salary, tenure in salaries_and_tenures:
-    salary_by_tenure[tenure].append(salary)
-
-# As chaves são anos, cada valor é o salário médio para esse tempo de experiência.
-average_salary_by_tenure = {
-    tenure: sum(salaries) / len(salaries)
-    for tenure, salaries in salary_by_tenure.items()
+interesses = {
+    "Ana": ["futebol", "café", "estatística"],
+    "Bia": ["música", "cinema"],
+    "Caio": ["futebol", "programação"],
+    "Davi": ["café", "cinema", "música"],
+    "Elisa": ["estatística", "programação", "café"],
+    "Fábio": ["futebol", "churrasco"],
+    "Gabi": ["música", "programação"],
+    "Hugo": ["churrasco", "cinema"],
+    "Iara": ["programação", "estatística", "xadrez"],
+    "João": ["xadrez", "café"],
 }
 ```
 
-## Não muito útil
+**Quem mais se parece com Ana?** Que caixa da aula 14 ajuda a achar o que duas pessoas têm em comum?
+
+## Os mais parecidos
 
 ::: {.secao-livro}
-Grus cap. 1 · *Salaries and Experience*
-:::
-
-Isso acaba **não sendo muito útil**: nenhum usuário tem o mesmo tempo de experiência que outro, então estamos só repetindo o salário de cada um:
-
-```python
-{0.7: 48000.0, 1.9: 48000.0, 2.5: 60000.0, 4.2: 63000.0, 6: 76000.0,
- 6.5: 69000.0, 7.5: 76000.0, 8.1: 88000.0, 8.7: 83000.0, 10: 83000.0}
-```
-
-## Faixas de experiência
-
-::: {.secao-livro}
-Grus cap. 1 · *Salaries and Experience*
-:::
-
-Pode ajudar mais agrupar os tempos de experiência em **faixas**:
-
-```python
-def tenure_bucket(tenure):
-    if tenure < 2:
-        return "less than two"
-    elif tenure < 5:
-        return "between two and five"
-    else:
-        return "more than five"
-```
-
-Depois, agrupamos os salários que correspondem a cada faixa:
-
-```python
-# As chaves são faixas de experiência, os valores são listas de salários dessa faixa.
-salary_by_tenure_bucket = defaultdict(list)
-
-for salary, tenure in salaries_and_tenures:
-    bucket = tenure_bucket(tenure)
-    salary_by_tenure_bucket[bucket].append(salary)
-```
-
-## O salário médio de cada faixa
-
-::: {.secao-livro}
-Grus cap. 1 · *Salaries and Experience*
-:::
-
-E, por fim, calculamos o salário médio de cada grupo:
-
-```python
-# As chaves são faixas de experiência, os valores são o salário médio dessa faixa.
-average_salary_by_bucket = {
-  tenure_bucket: sum(salaries) / len(salaries)
-  for tenure_bucket, salaries in salary_by_tenure_bucket.items()
-}
-```
-
-O que é mais interessante:
-
-```python
-{'between two and five': 61500.0,
- 'less than two': 48000.0,
- 'more than five': 79166.66666666667}
-```
-
-## A frase de efeito
-
-::: {.secao-livro}
-Grus cap. 1 · *Salaries and Experience*
-:::
-
-E você tem a sua frase de efeito:
-
-> "Cientistas de dados com mais de cinco anos de experiência ganham 65% mais do que cientistas de dados com pouca ou nenhuma experiência!"
-
-- Mas escolhemos as faixas de um jeito bem **arbitrário**.
-- O que gostaríamos de verdade é dizer algo sobre o efeito, **em média**, de ter um ano a mais de experiência no salário.
-- Além de render uma curiosidade mais marcante, isso nos permite **fazer previsões** sobre salários que não conhecemos. O cap. 14 do livro explora essa ideia.
-
-# Contas pagas
-
-::: {.secao-livro}
-Grus cap. 1 · *Paid Accounts*
-:::
-
-## Quem paga pela conta?
-
-::: {.secao-livro}
-Grus cap. 1 · *Paid Accounts*
-:::
-
-Quando você volta à sua mesa, a **vice-presidente de Receita** está à sua espera. Ela quer entender melhor quais usuários pagam pela conta e quais não pagam. (Ela sabe os nomes deles, mas isso não ajuda muito a tomar alguma ação.)
-
-Você nota que parece haver uma relação entre os anos de experiência e as contas pagas:
-
-- Usuários com **muito pouca** e com **muita** experiência tendem a pagar (*paid*);
-- usuários com experiência **mediana** não pagam (*unpaid*).
-
-| Anos | 0.7 | 1.9 | 2.5 | 4.2 | 6.0 | 6.5 | 7.5 | 8.1 | 8.7 | 10.0 |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Conta | paid | unpaid | paid | unpaid | unpaid | unpaid | unpaid | unpaid | paid | paid |
-
-## Um modelo "no olho"
-
-::: {.secao-livro}
-Grus cap. 1 · *Paid Accounts*
-:::
-
-Se você quisesse criar um modelo (embora estes dados não bastem, de jeito nenhum, para basear um modelo), poderia prever "pago" para usuários com muito pouca ou muita experiência e "não pago" para os de experiência intermediária:
-
-```python
-def predict_paid_or_unpaid(years_experience):
-  if years_experience < 3.0:
-    return "paid"
-  elif years_experience < 8.5:
-    return "unpaid"
-  else:
-    return "paid"
-```
-
-## Pontos de corte no olho
-
-::: {.secao-livro}
-Grus cap. 1 · *Paid Accounts*
-:::
-
-- É claro que escolhemos os pontos de corte **totalmente no olho**.
-- Com mais dados (e mais matemática), daria para construir um modelo que prevê a **probabilidade** de um usuário pagar com base nos anos de experiência. O cap. 16 do livro investiga esse tipo de problema.
-
-# Tópicos de interesse
-
-::: {.secao-livro}
-Grus cap. 1 · *Topics of Interest* e *Onward*
-:::
-
-## Os assuntos mais populares
-
-::: {.secao-livro}
-Grus cap. 1 · *Topics of Interest*
-:::
-
-No fim do seu primeiro dia, a **vice-presidente de Estratégia de Conteúdo** pede dados sobre os tópicos que mais interessam aos usuários, para planejar o calendário do blog. Você já tem os dados brutos do projeto do sugestor de amigos: a lista `interests`.
-
-Uma forma simples (embora não muito empolgante) de achar os interesses mais populares é **contar as palavras**:
-
-1. Passe cada interesse para minúsculas (já que usuários diferentes podem ou não usar maiúsculas).
-2. Divida-o em palavras.
-3. Conte os resultados.
-
-## Em código
-
-::: {.secao-livro}
-Grus cap. 1 · *Topics of Interest*
+Nosso livro 4.5 · *Quem deveria conhecer quem?*
 :::
 
 ```python
-words_and_counts = Counter(word
-                           for user, interest in interests
-                           for word in interest.lower().split())
+def parecidos(pessoa):
+    meus = set(interesses[pessoa])
+    notas = [(len(meus & set(interesses[o])), o)
+             for o in pessoas if o != pessoa]
+    return sorted(notas, reverse=True)[:2]
+
+print(parecidos("Ana"))
 ```
 
-Isso facilita listar as palavras que aparecem mais de uma vez:
+```
+[(2, 'Elisa'), (1, 'João')]
+```
+
+Ana e Elisa nunca viajaram juntas e gostam de estatística e de café.
+
+Vários colegas têm **um** interesse em comum com Ana. **Por que João apareceu em segundo?**
+
+## O acidente do empate
+
+::: {.secao-livro}
+Nosso livro 4.5 · *Quem deveria conhecer quem?*
+:::
+
+No empate, o Python ordenou pelo **nome**, de trás para a frente. Ninguém decidiu isso: foi um acidente do código.
+
+Num sistema real, um acidente desses poderia dar vantagem permanente a quem se chama João.
+
+> Pense sempre no que acontece nos **empates**.
+
+**Como você desempataria?** Escreva a regra em português.
+
+# Do que o grupo mais gosta?
+
+::: {.secao-livro}
+Nosso livro, seção 4.5
+:::
+
+## Três linhas, uma resposta
+
+::: {.secao-livro}
+Nosso livro 4.5 · *Quem deveria conhecer quem?*
+:::
 
 ```python
-for word, count in words_and_counts.most_common():
-    if count > 1:
-        print(word, count)
+todos = Counter(i for p in pessoas for i in interesses[p])
+print(todos.most_common(3))
 ```
 
-## As palavras que se repetem
+```
+[('café', 4), ('programação', 4), ('futebol', 3)]
+```
+
+Serve para escolher o tema de um encontro. E o texto precisa estar **padronizado**: se alguém tivesse escrito “Café”, com maiúscula, o Python contaria outro interesse.
+
+# Quanto custa uma carona?
 
 ::: {.secao-livro}
-Grus cap. 1 · *Topics of Interest*
+Nosso livro, seção 4.5
 :::
 
-:::: {.columns}
-::: {.column width="62%"}
-O código dá os resultados esperados (a menos que você espere que "scikit-learn" seja dividido em duas palavras; nesse caso, não dá o resultado esperado).
-
-O livro mostra formas mais sofisticadas de extrair tópicos de dados no cap. 21.
-:::
-::: {.column width="38%"}
-```
-learning 3
-scala 3
-python 3
-big 3
-data 3
-hbase 2
-regression 2
-cassandra 2
-statistics 2
-probability 2
-hadoop 2
-networks 2
-machine 2
-neural 2
-scikit-learn 2
-r 2
-```
-:::
-::::
-
-## Em frente
+## Quilômetros e reais
 
 ::: {.secao-livro}
-Grus cap. 1 · *Onward*
+Nosso livro 4.5 · *Quanto custa uma carona?*
 :::
 
-> Foi um primeiro dia de sucesso! Exausto, você sai de fininho do prédio antes que alguém peça mais alguma coisa. Tenha uma boa noite de sono, porque amanhã é a orientação dos novos funcionários. (Sim, você trabalhou um dia inteiro *antes* da orientação dos novos funcionários. Reclame com o RH.)
+```python
+viagens = [(12, 8), (18, 10), (25, 12), (27, 15), (35, 16), (48, 22),
+           (52, 20), (60, 27), (75, 30), (90, 38), (110, 45)]
+```
 
-Num só dia, cinco vice-presidentes fizeram perguntas, e todas foram respondidas com **listas, dicionários e contagens**, o que vocês aprenderam nos laboratórios de Python.
+“Quanto se paga, em média, por cada distância?”
+
+**Por que agrupar pela distância exata não ajuda?**
+
+Cada grupo teria uma viagem só. Quando os grupos ficam pequenos demais, a saída é criar **faixas**.
+
+## A média de cada faixa
+
+::: {.secao-livro}
+Nosso livro 4.5 · *Quanto custa uma carona?*
+:::
+
+```python
+def faixa(km):
+    if km <= 30:
+        return "até 30 km"
+    elif km <= 60:
+        return "de 31 a 60 km"
+    return "mais de 60 km"
+
+por_faixa = {}
+for km, valor in viagens:
+    por_faixa.setdefault(faixa(km), []).append(valor)
+
+for f in por_faixa:
+    valores = por_faixa[f]
+    media = sum(valores) / len(valores)
+    print(f"{f}: média de R$ {media:.2f} em {len(valores)} viagens")
+```
+
+`setdefault` faz o mesmo que o `defaultdict`: cria uma lista vazia na primeira vez.
+
+## Uma frase útil
+
+::: {.secao-livro}
+Nosso livro 4.5 · *Quanto custa uma carona?*
+:::
+
+```
+até 30 km: média de R$ 11.25 em 4 viagens
+de 31 a 60 km: média de R$ 21.25 em 4 viagens
+mais de 60 km: média de R$ 37.67 em 3 viagens
+```
+
+“Até 30 km, combine uns R$ 11.”
+
+- Os limites de 30 e 60 **fui eu que escolhi**. Outros limites dariam outras médias.
+- Mostrar **quantas viagens** há em cada faixa é obrigação. Uma média de três viagens é um palpite educado.
+
+## Ou uma reta
+
+::: {.secao-livro}
+Nosso livro 4.5 · *Quanto custa uma carona?*
+:::
+
+```python
+from statistics import linear_regression
+
+km = [v[0] for v in viagens]
+reais = [v[1] for v in viagens]
+reta = linear_regression(km, reais)
+print(f"R$ {reta.intercept:.2f} fixos mais R$ {reta.slope:.2f} por km")
+```
+
+```
+R$ 3.19 fixos mais R$ 0.38 por km
+```
+
+**Duas vizinhas moram a 30 e a 31 km do campus.** Quanto cada uma paga pela faixa? E pela reta?
+
+Para o cartaz do corredor, a faixa. Para o aplicativo, a reta.
+
+# O que os dados não disseram
+
+::: {.secao-livro}
+Nosso livro, seção 4.5
+:::
+
+## Antes de entregar o sistema
+
+::: {.secao-livro}
+Nosso livro 4.5 · *O que os dados não disseram*
+:::
+
+Sugerir companhia de carona tem **consequências**. Alguém pode ter um bom motivo para não querer viajar com certa pessoa.
+
+O sistema precisa de um jeito fácil de dizer “esta sugestão, não”, **sem pedir explicação**.
+
+São dez pessoas. Numa rede com dez milhões, os mesmos pontos valem, e ninguém consegue conferir os casos um a um.
+
+**Para conversar:** que outra informação do caderno você não mostraria a todos?
 
 ## Mão na massa
 
-Abra o notebook da aula no Colab:
+Em dupla (30 min):
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-18/notebook.ipynb)
+1. Quem `sugestoes` indica a Caio? Confiram na figura.
+2. Escrevam `em_comum(a, b)`, com os interesses que duas pessoas dividem.
+3. Mudem `parecidos` para mostrar todos os empatados em primeiro lugar.
+4. Uma viagem nova, de 5 km, custou R$ 25. O que muda na faixa? E na reta?
+
+O exercício 2, lançado hoje, traz **outra rede**, a DataSciencester.
+
+Abra o notebook da aula: [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/aulas/aula-18/notebook.ipynb)
+
+## Resumo
+
+- **Contatos** em comum e **interesses** em comum são duas formas de sugerir pessoas.
+- Empates, limites e critérios são **decisões**. Tome-as de propósito.
+- Quando os grupos ficam pequenos demais, use **faixas**, e diga quantos casos há em cada uma.
+- A faixa é fácil de decorar, e a **reta** trata melhor os casos da fronteira.
+- Uma sugestão automática mexe com **pessoas**.

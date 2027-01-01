@@ -690,3 +690,18 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - O roteiro mostra a capa do nosso livro, `recursos/livros/introducao-a-ciencia-de-dados.jpg`.
 - Aula 2: segue a seção 1.1. Ficam a atividade "Seu rastro de dados", com a tabela do livro, e, de Grus, a definição (para comparar com a nossa) e o caso da Target (para discutir ética). Saem OkCupid, Facebook e as campanhas eleitorais americanas.
 - Semana 1: a seção 1.1 e o "Pratique" entram no lugar das leituras de Grus e de O'Neil e Schutt, que viram leitura opcional, fora das 3h20.
+- Aulas 3 e 4: seguem a seção 2.1, dividida em "O que é exagero" (aula 3) e "O que é novo de verdade" (aula 4). De O'Neil e Schutt ficam a desconfiança das autoras com o *hype*, a passagem de Rachel pelo Google e a pergunta "quem é o nós?". A aula 4 ganha a simulação das músicas em Python.
+- Aula 5: segue a seção 2.2. De O'Neil e Schutt fica a comparação de Mike Driscoll com a engenharia civil. O diagrama de Conway passa a ser o redesenho em português do livro.
+- Semanas 2 e 3: as seções 2.1, 2.2 e 3.1 entram no lugar do cap. 1 de O'Neil e Schutt, que vira leitura opcional. O Pratique da 2.2 substitui o parágrafo sobre o diagrama de Conway.
+- Aulas 6 a 10: seguem as seções 3.1 a 3.5, com os exemplos e as figuras do livro. De O'Neil e Schutt ficam o experimento mental da metadefinição (aula 6), o furacão Sandy no Twitter (7), a RealDirect, reduzida a uma atividade (9), e o estatístico automatizado (10). Saem o experimento mental do caos, as fórmulas do cap. 2, os dados do *New York Times* e as figuras em inglês dos caps. 1 a 3.
+- Semana 5: as seções 3.2 a 3.5 entram no lugar dos caps. 2 e 3 de O'Neil e Schutt. O exercício 1 passa a citar a seção 3.1 e a usar a régua de notas dela.
+- Aulas 11 a 14, 17 e 19: seguem as seções 4.1 a 4.4 e 4.6, com o código do livro. Cada laboratório termina com exercícios novos, no slide "Mão na massa". Saem os exemplos de Grus com nomes em inglês.
+- Aulas 15 e 18: passam a usar a rede de caronas da seção 4.5 e mudam de título. A DataSciencester fica só no exercício 2, como uma segunda rede para o aluno analisar sozinho. O programa oficial não muda. Muda as entradas de 21/12/2026 sobre a DataSciencester nos laboratórios.
+- Notebooks dos laboratórios: gerados a partir dos slides por `scripts/gerar_notebooks_aulas.py`. Para mudar um exemplo, edite os slides e rode o script.
+- Aula 16: segue a seção 4.7. Do cap. 15 de O'Neil e Schutt ficam a tarefa do *New York Times* e as dificuldades de cada formação. Saem as quatro figuras.
+- Aula 20: segue a seção 4.8. Do cap. 16 de O'Neil e Schutt fica o juramento de Derman. O caso do prontuário vira a atividade "O conselho da cidade".
+- Semanas 6 a 10: as seções 4.1 a 4.8 entram no lugar das leituras de Grus e de O'Neil e Schutt, que viram leitura opcional. Fica obrigatório só o começo do cap. 15 de O'Neil e Schutt.
+- Aulas 23 a 30: seguem as seções 5.1 a 5.8, com os exemplos do Sul de Minas e o código do livro. De O'Neil e Schutt ficam a caixa de e-mail da Enron (aula 23), o Hunch (25), *Nuage Vert* e o *food truck* (26), *Million Dollar Blocks* (27), os dois estudos sobre o mesmo remédio (28), a loja de joias (29) e o avião a pedal (30). Saem as demais figuras em inglês. A primeira parte da aula 26 deixa de seguir o cap. 3 de Grus.
+- Aulas 31 e 32: seguem a seção 6.1 e deixam de estar em construção. Salários, cargos, vínculos e IA ficam na aula 31; demanda, leitura de vagas e escolhas, na 32.
+- Semanas 12 a 17: as seções do livro entram no lugar dos capítulos de O'Neil e Schutt e de Grus. Os tempos do exercício 3 e do seminário não mudam.
+- As versões anteriores dos slides, dos notebooks e das figuras continuam no histórico do repositório.

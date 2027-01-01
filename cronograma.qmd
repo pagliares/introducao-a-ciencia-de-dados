@@ -28,18 +28,20 @@ A coluna Unidade liga cada aula ao tópico da ementa, conforme a tabela de unida
 | V. Contextos de aplicação de Ciência de Dados | 23–30 | Contextos de aplicação de Ciência de Dados |
 | VI. Interação com o mercado de trabalho e fechamento | 31–34, 36 | Interação com o mercado de trabalho |
 
-As aulas de laboratório (Python I a VI e DataSciencester I e II) são uma introdução leve à programação, pensada para quem nunca programou. Elas usam o Google Colab e não exigem instalar nada.
+As aulas de laboratório (Python I a VI e Rede de caronas I e II) são uma introdução leve à programação, pensada para quem nunca programou. Elas usam o Google Colab e não exigem instalar nada.
 
 ## Leituras
 
-- **O'Neil e Schutt**: O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Livro-base das unidades 2, 3, 5 e 6.
-- **Grus**: GRUS, Joel. *Data science do zero: noções fundamentais com Python*. Rio de Janeiro: Alta Books. Caps. 1 (Introdução) e 2 (curso intensivo de Python), base dos laboratórios.
+A base das aulas é o [livro da disciplina](livro/index.qmd). Os slides seguem as seções dele, e as leituras de cada semana também. Dois outros livros completam o assunto, quase sempre como leitura opcional:
+
+- **O'Neil e Schutt**: O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Em inglês. Aprofunda os temas das unidades II a VI.
+- **Grus**: GRUS, Joel. *Data science do zero: noções fundamentais com Python*. Rio de Janeiro: Alta Books. Caps. 1 (Introdução) e 2 (curso intensivo de Python), para quem quer mais exercícios e exemplos de programação. A rede social fictícia do cap. 1 é usada no exercício 2.
 
 Os capítulos de O'Neil e Schutt e as seções do cap. 1 de Grus foram conferidos no sumário publicado pelas editoras.
 
 ## Fontes sobre o mercado de trabalho brasileiro
 
-Nenhum dos dois livros trata do mercado brasileiro atual. As aulas 31 e 32 usam estas fontes:
+O Capítulo 6 do livro da disciplina e as aulas 31 e 32 usam estas fontes:
 
 1. BAIN & COMPANY; DATA HACKERS. *State of Data Brazil 2025-2026*. 2026. Pesquisa com cerca de 3.200 profissionais de dados do Brasil. Disponível em: <https://www.bain.com/pt-br/insights/state-of-data-2025/>.
 2. BRASSCOM. *Relatório Perspectivas do Mercado de Trabalho do Macrossetor TIC*. 2026. Disponível em: <https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf>.
