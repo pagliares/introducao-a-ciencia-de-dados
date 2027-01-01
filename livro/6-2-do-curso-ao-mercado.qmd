@@ -1,0 +1,256 @@
+---
+title: "6.2 Do curso ao mercado"
+subtitle: "Capítulo 6 · Interação com o mercado de trabalho"
+---
+
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [32](../aulas/aula-32/index.qmd).
+
+Dois colegas se formam no mesmo dia, com notas parecidas. Um passou oito semestres indo às aulas e fazendo as provas. O outro fez o mesmo e, além disso, ajudou uma cooperativa a arrumar uma planilha, apresentou um trabalho num evento e conversou com umas dez pessoas da área. Na semana seguinte à formatura, o primeiro começa a procurar emprego. O segundo já começou há quatro anos.
+
+Os dois são inventados, e a diferença entre eles não é talento. O mercado de trabalho não fica do outro lado do diploma: dá para chegar perto dele aos poucos, com o curso em andamento.
+
+A seção [6.1](6-1-o-mercado-de-dados-no-brasil.qmd) mostrou como ler o mercado. Esta trata de quatro caminhos até ele: o estágio, os projetos, as comunidades e as conversas. Nenhum exige que você já saiba tudo.
+
+## Estágio ajuda mesmo?
+
+"Quem faz estágio consegue emprego mais fácil." Parece óbvio. Mas você leu a seção [5.6](5-6-causalidade-e-saude.qmd) e já tem uma pergunta pronta: quem faz estágio não é diferente de quem não faz? Talvez seja mais organizado, tenha mais contatos ou more numa cidade com mais empresas. Comparar os dois grupos não separa o efeito do estágio do efeito de tudo isso.
+
+Um grupo de economistas dos Estados Unidos resolveu o problema com um sorteio. Em 2013, eles enviaram cerca de 9.400 **currículos fictícios** a vagas reais de início de carreira em áreas de negócios, como bancos, seguros e vendas. Um sorteio decidia quais currículos traziam um estágio de três meses, feito antes da formatura. Depois, bastou contar os convites para entrevista.
+
+![De cada cem currículos, quantos receberam convite para entrevista. O experimento foi feito em sete cidades dos Estados Unidos, em 2013. Fonte: Nunley e outros (2016).](figuras/curriculos-com-estagio.svg){fig-alt="Dois quadros com cem pontos cada. Entre os currículos sem estágio, 16 pontos estão destacados. Entre os currículos com estágio, 18."}
+
+O estágio aumentou os convites em cerca de **14%**. Parece muito. Olhe agora os pontos: são 16 convites em cada cem sem estágio e 18 com. As duas frases contam o mesmo resultado, a primeira em relação ao que já havia, a segunda em pontos. Peça sempre as duas.
+
+O que levo desse estudo:
+
+- **O estágio ajuda**, e a diferença não veio de quem o escolheu, porque o sorteio cuidou disso.
+- **Ele não garante nada.** Mesmo com estágio, 82 currículos em cada cem ficaram sem convite. Silêncio é o resultado mais comum, e não um veredito sobre você.
+- **O estudo fala de outro lugar.** Outro país, outras profissões, outro ano. O sentido do efeito deve valer aqui. O tamanho, não sei.
+
+E um currículo só mostra que o estágio existiu. O que você aprende nele, e quem conhece, o estudo não mediu.
+
+## O estágio no nosso curso
+
+O projeto pedagógico do Bacharelado em Ciência de Dados da UNIFAL-MG prevê dois tipos:
+
+| | Obrigatório | Não obrigatório |
+|---|---|---|
+| **Para que serve** | É exigido para o diploma: **180 horas** | É opcional, para ganhar experiência |
+| **Bolsa e auxílio-transporte** | A empresa decide se paga | A empresa é obrigada a oferecer a bolsa, ou outra forma de pagamento combinada, e o transporte |
+| **No currículo do curso** | Conta como estágio | Pode contar nas 300 horas de atividades complementares |
+
+: {tbl-colwidths="[26,37,37]"}
+
+Horas de um estágio não obrigatório não viram estágio obrigatório sozinhas. Depende do regulamento do curso e de uma avaliação.
+
+### O que a lei garante
+
+Estágio não é emprego barato. A Lei nº 11.788, de 2008, chama-o de **ato educativo** e impõe limites:
+
+- no ensino superior, até **6 horas por dia e 30 por semana**, e a jornada cai pelo menos à metade no período de provas;
+- até **dois anos** no mesmo lugar, com exceção para estagiários com deficiência;
+- **30 dias de recesso** quando o estágio dura um ano ou mais, e dias proporcionais quando dura menos;
+- seguro contra acidentes pessoais;
+- um **professor orientador** na universidade e um **supervisor** na empresa.
+
+O último item é o que eu mais valorizo. Um estágio sem ninguém que responda às suas perguntas ensina pouco, por melhor que seja a bolsa. Na entrevista, pergunte: *com quem eu vou trabalhar, e quanto tempo essa pessoa terá para mim?*
+
+### Antes do primeiro dia
+
+Na UNIFAL-MG, ninguém começa a estagiar antes de o **Termo de Compromisso de Estágio** (TCE) e o plano de atividades estarem assinados por todos. O caminho é este:
+
+1. Procure a **Comissão de Estágio** do curso. Ela informa as regras, entre elas a partir de que período você pode estagiar.
+2. Combine com um professor a orientação.
+3. Escreva o **plano de atividades** com o supervisor da empresa. Leia-o como leu a vaga da seção 6.1: as tarefas têm a ver com dados?
+4. Registre os documentos no sistema da universidade e espere a conclusão.
+
+A empresa não precisa ter convênio com a universidade. O documento obrigatório é o TCE. As orientações e os modelos estão na [página de estágio da Prograd](https://www.unifal-mg.edu.br/graduacao/cursos/estagio/), e o campus Varginha tem um [setor de estágio](https://www.unifal-mg.edu.br/varginha/setor-de-estagio/).
+
+### Cabe na sua semana?
+
+Cinco disciplinas de 60 horas ocupam 16h40 de aula por semana. Nesta disciplina, pedi outro tanto de estudo em casa. Se todas pedirem o mesmo, são 33h20. Com um estágio de 30 horas, a semana de trabalho passa de **63 horas**. Com um de 20, fica em 53.
+
+Não é impossível, e muita gente do curso noturno já vive assim. Mas algo cede, e costuma ser o estudo ou o sono. Não há pressa no primeiro período. Um estágio que faz você reprovar em Estatística saiu caro.
+
+**E se você já trabalha?** Então já está no mercado, e talvez com dados por perto. A planilha de estoque, a escala de plantão, a agenda da clínica: alguém cuida dela, e talvez mal. Ofereça-se para melhorar uma coisa pequena, com autorização. Você conhece aquele assunto melhor do que qualquer cientista de dados que chegue de fora.
+
+## Um projeto por semestre
+
+A seção 6.1 disse o que um bom projeto tem. Falta dizer quando fazê-lo. Três projetos na última semana do curso ficam parecidos entre si e com os de todo mundo. Um por semestre conta uma história: a de alguém que foi melhorando.
+
+O seu **portfólio** (*portfolio*) é o lugar público em que esses trabalhos ficam. Pode ser uma conta no [GitHub](https://github.com), o site em que programadores guardam e mostram código, e onde este livro também está. No Colab, o menu **Arquivo → Salvar uma cópia no GitHub** envia o notebook para lá.
+
+Quem abre o seu projeto fica nele um ou dois minutos. Ajude essa pessoa:
+
+- **Comece pela resposta.** Uma pergunta, um gráfico e três frases, antes de qualquer código.
+- **Diga de onde vieram os dados** e o que você mudou neles.
+- **Diga o que não deu para saber.** Poucos fazem isso, e é o que mostra maturidade.
+- **Conte quem ajudou**, inclusive a inteligência artificial. Só publique o que você sabe explicar linha por linha, porque a entrevista vai perguntar.
+
+E há o que **não** se publica: dados do estágio ou do emprego, mesmo sem os nomes; dados de pessoas que não sabem disso, como vimos na seção [4.8](4-8-etica-e-responsabilidade.qmd); trabalhos de colegas sem o nome e a licença deles. Um portfólio com a planilha de clientes do antigo chefe conta ao próximo chefe exatamente o que você fará com a dele.
+
+## Dentro da universidade
+
+As primeiras oportunidades ficam a poucos metros da sala de aula, e quem está começando costuma descobri-las tarde.
+
+- **Projetos de extensão.** A universidade trabalha com gente de fora dela. Um dos projetos registrados, *Programação no dia a dia de empresas e pessoas comuns*, entrevista empresários e moradores, encontra tarefas repetitivas e escreve soluções em Python. É o processo da seção [3.4](3-4-o-processo-de-ciencia-de-dados.qmd) com pessoas de verdade.
+- **Empresa júnior.** É uma associação de estudantes que presta serviços com a orientação de professores. O trabalho é voluntário, e o dinheiro dos projetos volta para a própria empresa. No campus Varginha há a **Valor Jr.**, tocada por alunos de Economia, Administração Pública e Ciências Atuariais. Pergunte como alunos do nosso curso podem participar.
+- **Monitoria e pesquisa.** Explicar a matéria a um colega é treino para explicar um resultado a um chefe.
+- **Evento Compartilhe.** É organizado pelo Programa Tutorial Acadêmico. Ex-alunos contam o que fizeram depois do curso. É o lugar mais fácil para a conversa que proponho adiante.
+
+Parte disso também conta horas para o diploma, em extensão ou em atividades complementares. Confira as regras antes de contar com elas.
+
+## Fora dela, no Sul de Minas
+
+A página do setor de estágio traz uma lista de lugares que já receberam alunos do campus: prefeituras da região, como as de Varginha, Três Pontas e Elói Mendes, a Receita Federal, bancos, cooperativas de crédito, indústrias, transportadoras, o Sebrae. A lista não tem data, e nem todos devem ter vaga agora. Mas repare: quase nenhum é uma "empresa de dados", e todos têm dados.
+
+Vale acompanhar também:
+
+- o **Porto Inovação**, parque tecnológico instalado no Porto Seco, em Varginha, que apoiou por carta a criação do nosso curso;
+- o **HackTown**, festival de inovação em Santa Rita do Sapucaí. Em setembro de 2026 foram cinco dias e mais de 700 atividades, com um público estimado em 15 mil pessoas. Até o começo de 2027, não encontrei a data da próxima edição.
+
+### Comunidades e eventos
+
+Uma **comunidade** de tecnologia é um grupo de pessoas que trocam ajuda, vagas e notícias por gosto pelo assunto. Há grupos on-line e encontros presenciais, e iniciante é bem-vindo.
+
+| Onde | O que é |
+|---|---|
+| **Data Hackers** | Comunidade brasileira de dados, com boletim semanal e podcast gratuitos. É a da pesquisa da seção 6.1 |
+| **Python Brasil** | A conferência nacional da linguagem, uma vez por ano, com tutoriais. Em 2026 foi em Florianópolis, em outubro |
+| **Python Sudeste** | A conferência da nossa região do país, também anual |
+| **PyLadies** | Grupos locais, no mundo todo, de mentoria e apoio a mulheres que programam em Python |
+
+: {tbl-colwidths="[24,76]"}
+
+Num evento, não tente ver tudo. Escolha três palestras, faça uma pergunta e fale com duas pessoas. Anote os nomes no mesmo dia. E não espere saber muito para se inscrever. Perguntar também se aprende perguntando.
+
+## A força de quem você mal conhece
+
+Quem ajuda mais a achar trabalho: o melhor amigo ou um conhecido distante?
+
+Pesquisadores testaram isso com a rede profissional LinkedIn. Ao longo de cinco anos, o site variou por sorteio as sugestões de "pessoas que você talvez conheça" de mais de **20 milhões** de usuários. Uns receberam mais sugestões de gente próxima. Outros, de gente distante. Depois se viu quem mudou de emprego.
+
+Ganharam os **laços moderadamente fracos**: pessoas com quem se tem alguns conhecidos em comum, por volta de dez, e pouca conversa. Amigos muito próximos ajudaram menos. Nas áreas mais digitais, a vantagem dos laços fracos foi maior.
+
+Uma explicação está na rede de caronas da seção [4.5](4-5-perguntas-a-uma-rede-de-pessoas.qmd). Os seus amigos conhecem as mesmas pessoas e as mesmas vagas que você. O conhecido distante é uma **ponte** para um grupo em que você não está. O monitor da disciplina, a prima que trabalha no hospital, a pessoa que sentou ao seu lado no evento: são essas as suas pontes.
+
+Isso não é colecionar contatos. Duzentas conexões com quem nunca trocou uma palavra com você valem pouco.
+
+### Uma conversa de vinte minutos
+
+Peça a alguém da área vinte minutos de conversa. Não peça emprego. A mensagem pode ser assim:
+
+> Olá, Marta. Estou no primeiro período de Ciência de Dados na UNIFAL-MG, em Varginha. Vi a sua palestra sobre previsão de demanda no hospital e fiquei pensando em como vocês lidam com os feriados. Você teria vinte minutos, nas próximas duas semanas, para me contar como é o seu trabalho? Pode ser por vídeo, no horário que for melhor para você.
+
+Marta é inventada. Veja o que a mensagem faz: diz quem você é, mostra que você prestou atenção, pede pouco e é fácil de responder. Sem resposta em uma semana, escreva mais uma vez. Depois, deixe para lá.
+
+Na conversa, pergunte o que não está na internet:
+
+1. Como foi a sua última terça-feira de trabalho?
+2. De onde vêm os dados, e o que há de errado com eles?
+3. O que você faz muito e ninguém imagina?
+4. O que você estudaria primeiro, se estivesse no meu lugar?
+5. Com quem mais eu deveria conversar?
+
+A quinta pergunta é a ponte para a próxima conversa. Agradeça no dia seguinte e conte, meses depois, o que você fez com o conselho. Quase ninguém volta para contar.
+
+Lembre-se só de que cada pessoa conta a **própria** história. Quem aceita conversar costuma ser quem deu certo. Cinco conversas não são uma amostra da profissão.
+
+## Um plano para oito semestres
+
+O curso tem oito semestres, e cada um traz ferramentas novas. Este plano é uma sugestão minha, para você riscar e refazer:
+
+| Período | No curso | Para se aproximar do mercado |
+|:-:|---|---|
+| **1º e 2º** | Programação, visualização, estatística | Um projeto pequeno por semestre, um evento, uma conversa |
+| **3º e 4º** | Inteligência artificial, engenharia de dados | Extensão, empresa júnior ou monitoria, e um projeto com dados da região |
+| **5º e 6º** | Aprendizado de máquina, gestão de projetos | Estágio, se couber na semana, e um trabalho apresentado num evento |
+| **7º e 8º** | Laboratório de prática, trabalho de conclusão | Concluir as 180 horas de estágio, escolher os três melhores projetos, candidatar-se |
+
+: {tbl-colwidths="[14,36,50]"}
+
+Não deixe as 180 horas para o fim. A 20 horas por semana, são nove semanas. Quem só procura no último semestre depende de achar vaga depressa, e o diploma espera junto.
+
+## Uma espiada no código
+
+O código desta parte está pronto no [notebook do capítulo 6](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-6.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
+Antes de aceitar um estágio, faça a conta da semana:
+
+```python
+def horas_da_semana(disciplinas, estagio):
+    aula = disciplinas * 4 * 50 / 60    # 4 aulas de 50 minutos
+    estudo = aula                       # o mesmo tempo em casa
+    return aula + estudo + estagio
+
+for estagio in [0, 20, 30]:
+    print(estagio, "->", round(horas_da_semana(5, estagio), 1))
+```
+
+```
+0 -> 33.3
+20 -> 53.3
+30 -> 63.3
+```
+
+E quantas candidaturas até o primeiro convite? Com os 16,1% do experimento para quem não tinha estágio, a chance de **nenhum** convite em duas candidaturas é 0,839 × 0,839. Em `n` candidaturas:
+
+```python
+convite = 0.161
+
+for n in [1, 5, 10, 20]:
+    nenhum = (1 - convite) ** n
+    print(n, "candidaturas:", round(100 * (1 - nenhum)), "% de chance de algum convite")
+```
+
+```
+1 candidaturas: 16 % de chance de algum convite
+5 candidaturas: 58 % de chance de algum convite
+10 candidaturas: 83 % de chance de algum convite
+20 candidaturas: 97 % de chance de algum convite
+```
+
+Uma candidatura é quase um bilhete de loteria. Dez são um plano. Mas a conta supõe que cada resposta não depende das outras, e isso é falso se você mandar o **mesmo currículo ruim** a vinte lugares. Depois de umas dez sem resposta, não aumente o número: mostre o currículo a alguém e mude alguma coisa.
+
+## Pratique
+
+1. Um anúncio diz: "Estágio em dados, 8 horas por dia, sem bolsa, não obrigatório, início amanhã". Liste o que está errado.
+2. Uma notícia diz que um curso "aumenta em 50% a chance de entrevista". Antes, eram 4 convites em cada cem. Quantos passam a ser? Como você daria a notícia?
+3. Uma pesquisa mostra que 70% dos formados que fizeram estágio estão empregados, contra 50% dos que não fizeram. Por que isso não prova que o estágio causou a diferença?
+4. Faça a conta da sua semana com um estágio de 20 horas. Inclua o transporte e o que mais você faz. Cabe?
+5. Mude o código para quem tem estágio, com 18,4% de convites. Quantas candidaturas são precisas para passar de 90% de chance de algum convite?
+6. Escreva a mensagem de pedido de conversa para uma pessoa real que trabalhe com dados na sua região, mesmo que o cargo dela não tenha "dados" no nome.
+
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-6-2).
+
+## Resumo
+
+- A aproximação com o mercado começa durante o curso, em passos pequenos.
+- Num experimento com sorteio, o estágio aumentou os convites para entrevista de 16 para 18 em cada cem. Ajuda, e não garante.
+- O nosso curso exige 180 horas de estágio. Nenhum estágio começa antes do TCE assinado.
+- Um projeto por semestre mostra uma evolução. Dados de outras pessoas e de empresas ficam de fora.
+- Conhecidos distantes são pontes para vagas de que os seus amigos não sabem.
+- Peça vinte minutos de conversa, e não um emprego.
+- Silêncio depois de uma candidatura é o resultado mais comum.
+
+O livro termina aqui, e o curso está começando. Guarde este plano e abra-o de novo no fim do ano. Você vai achar graça de algumas coisas que escreveu, e isso é um bom sinal.
+
+## Fontes
+
+Para os dados e os fatos:
+
+- NUNLEY, John M. *et al.* College major, internship experience, and employment opportunities: estimates from a résumé audit. *Labour Economics*, v. 38, p. 37–46, 2016. [Versão aberta, de 2015](https://cla.auburn.edu/econwp/Archives/2015/2015-09.pdf). (O experimento com os currículos. Em inglês.)
+- RAJKUMAR, Karthik *et al.* A causal test of the strength of weak ties. *Science*, v. 377, n. 6612, p. 1304–1310, 2022. [Resumo](https://pubmed.ncbi.nlm.nih.gov/36107999/) e [notícia do MIT](https://news.mit.edu/2022/weak-ties-linkedin-employment-0915). (O experimento do LinkedIn. Em inglês.)
+- BRASIL. [Lei nº 11.788, de 25 de setembro de 2008](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm). (A lei do estágio: veja os arts. 3º e 9º a 14.)
+- BRASIL. [Lei nº 13.267, de 6 de abril de 2016](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13267.htm). (As empresas juniores.)
+- UNIFAL-MG. [*Projeto pedagógico do curso de Ciência de Dados*](https://academico.unifal-mg.edu.br/sitecurso/arquivositecurso.php?arquivoId=837). Varginha, 2027. (Itens 3.4.1 a 3.4.6: disciplinas, atividades complementares, Evento Compartilhe e estágio.)
+- UNIFAL-MG. [*Estágio*](https://www.unifal-mg.edu.br/graduacao/cursos/estagio/), da Prograd, e [*Parcerias*](https://www.unifal-mg.edu.br/varginha/parcerias/), do campus Varginha. Consulta em jan. 2027. (O passo a passo, as perguntas frequentes e os lugares que já receberam estagiários.)
+- UNIFAL-MG. [*Portfólio de programas e projetos de extensão*](https://www.unifal-mg.edu.br/extensao/wp-content/uploads/sites/96/2025/10/PORTFOLIO-PROGRAMAS-E-PROJETOS.pdf). 2025. (O projeto de programação para a comunidade.)
+- JORNAL UNIFAL-MG. [*Empresa Júnior da UNIFAL-MG participa de curso de capacitação em parceria com o Sebrae*](https://jornal.unifal-mg.edu.br/empresa-junior-da-unifal-mg-participa-de-curso-de-capacitacao-em-parceria-com-o-sebrae/). 26 ago. 2026. (A Valor Jr.)
+- DIÁRIO DO COMÉRCIO. [*HackTown 2026: dez anos depois, festival consolida Santa Rita do Sapucaí como vitrine de inovação em Minas*](https://diariodocomercio.com.br/economia/hacktown-2026-balanco-completo-destaques/). 7 set. 2026; AGÊNCIA MINAS. [*Varginha lança primeiro parque tecnológico 100% privado de Minas*](https://www.agenciaminas.mg.gov.br/noticia/varginha-lanca-primeiro-parque-tecnologico-100-privado-de-minas-e-impulsiona-ambiente-de-inovacao-no-estado). Nov. 2024. (O festival e o parque.)
+
+Este resumo da lei não substitui a leitura dela. As regras da universidade mudam: confira a versão atual.
+
+Para ir além:
+
+- [Data Hackers](https://www.datahackers.news/), [eventos da comunidade Python](https://talks.python.org.br/) e [PyLadies](https://pyladies.com/). (Por onde começar a participar.)

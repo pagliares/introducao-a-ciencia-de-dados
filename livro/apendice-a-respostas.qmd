@@ -520,3 +520,21 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 ::: {.content-visible when-format="html"}
 [Voltar aos exercícios da seção 6.1](6-1-o-mercado-de-dados-no-brasil.qmd#pratique)
 :::
+
+## Seção 6.2 · Do curso ao mercado {#respostas-6-2}
+
+**1.** A jornada passa do limite de 6 horas por dia. No estágio não obrigatório, a bolsa, ou outra forma de pagamento combinada, e o auxílio-transporte são exigidos por lei. E não dá para começar amanhã: antes, todos precisam assinar o TCE e o plano de atividades.
+
+**2.** Seis em cada cem. Por exemplo: "os convites passaram de 4 para 6 em cada cem currículos, um aumento de 50%". Com as duas contas, o leitor vê que 94 continuam sem convite.
+
+**3.** Quem fez estágio pode ser diferente em outras coisas: notas, contatos, tempo livre, renda da família. Qualquer uma delas pode aumentar as duas chances, a de estagiar e a de conseguir emprego. Sem sorteio, a diferença mistura tudo.
+
+**4.** Resposta pessoal. Não se esqueça do transporte, das refeições e de um tempo sem fazer nada.
+
+**5.** Doze. Troque `convite` por `0.184` e a lista por `range(1, 21)`. Com 11 candidaturas, a chance é de 89%, e com 12, de 91%.
+
+**6.** Resposta pessoal. Confira se a mensagem diz quem você é, mostra que você conhece o trabalho da pessoa, pede pouco tempo e não pede emprego.
+
+::: {.content-visible when-format="html"}
+[Voltar aos exercícios da seção 6.2](6-2-do-curso-ao-mercado.qmd#pratique)
+:::

@@ -5,12 +5,12 @@ subtitle: "Seg 21/06/2027 · 21h · Unidade VI · Interação com o mercado de t
 
 ## Conteúdo
 
-Demanda por profissionais de tecnologia no Brasil; profissões em alta; ler uma vaga real e comparar com o próprio perfil; o que mostrar e como escolher.
+Demanda por profissionais de tecnologia no Brasil; profissões em alta; ler uma vaga real e comparar com o próprio perfil; o que mostrar; como se aproximar do mercado durante o curso; como escolher.
 
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="intro-cd-aula-32-slides.pdf"}
-- Livro: [seção 6.1, O mercado de dados no Brasil](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd)
+- Livro: [seção 6.1, O mercado de dados no Brasil](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd), e [seção 6.2, Do curso ao mercado](../../livro/6-2-do-curso-ao-mercado.qmd)
 
 ## Entregas
 
@@ -22,7 +22,7 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler o restante da [seção 6.1](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd) do nosso livro e escrever a pergunta, os dados e uma limitação de um projeto seu | 40 min |
+| Ler o restante da [seção 6.1](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd) e a [seção 6.2](../../livro/6-2-do-curso-ao-mercado.qmd) do nosso livro e escrever a pergunta, os dados e uma limitação de um projeto seu | 40 min |
 | Revisar os slides com o grupo e acertar os detalhes | 1h |
 | Ensaiar a apresentação com o grupo, cronometrando | 1h20 |
 | Preparar respostas para as perguntas mais prováveis | 20 min |

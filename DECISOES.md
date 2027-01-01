@@ -705,3 +705,14 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Aulas 31 e 32: seguem a seção 6.1 e deixam de estar em construção. Salários, cargos, vínculos e IA ficam na aula 31; demanda, leitura de vagas e escolhas, na 32.
 - Semanas 12 a 17: as seções do livro entram no lugar dos capítulos de O'Neil e Schutt e de Grus. Os tempos do exercício 3 e do seminário não mudam.
 - As versões anteriores dos slides, dos notebooks e das figuras continuam no histórico do repositório.
+
+## 2027-01-01 · Seção 6.2 do livro: do curso ao mercado
+
+**Em avaliação.** O capítulo 6 ganha a seção 6.2, sobre como o aluno se aproxima do mercado durante o curso: estágio, projetos, comunidades e eventos, e conversas com profissionais. A seção foi pedida pelo professor, para reforçar a *interação* com o mercado de trabalho, que está na ementa.
+
+- As regras do estágio vêm da Lei nº 11.788/2008, do projeto pedagógico do curso (180 horas obrigatórias) e das orientações da Prograd. O período mínimo para estagiar não aparece nesses documentos, e o texto manda o aluno à Comissão de Estágio.
+- Dois experimentos com sorteio sustentam os conselhos: o dos currículos com estágio (Nunley e outros, 2016) e o dos laços fracos no LinkedIn (Rajkumar e outros, 2022). O primeiro foi feito nos Estados Unidos, e o texto avisa que o tamanho do efeito pode ser outro aqui.
+- O plano para os oito semestres é uma sugestão. A mensagem e os dois colegas do começo são inventados.
+- Aula 32: quatro slides novos. Para caber, a leitura de vagas em duplas passa de 12 para 10 minutos, e o rascunho do projeto vai para casa, onde já estava previsto.
+- Semana 17: a seção 6.2 entra nos 40 minutos de leitura. Os tempos do seminário não mudam.
+- Eventos, contatos e regras da universidade precisam ser revistos a cada oferta da disciplina.

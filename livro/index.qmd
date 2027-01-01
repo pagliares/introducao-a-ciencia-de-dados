@@ -90,6 +90,7 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 | Seção | Aulas | Situação |
 |---|:-:|:-:|
 | [6.1 O mercado de dados no Brasil](6-1-o-mercado-de-dados-no-brasil.qmd) | 31⁠–⁠32 | [Em construção]{.selo .selo-construcao} |
+| [6.2 Do curso ao mercado](6-2-do-curso-ao-mercado.qmd) | 32 | [Em construção]{.selo .selo-construcao} |
 
 : {tbl-colwidths="[62,16,22]"}
 
@@ -129,5 +130,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 01/01/2027 | Seção 1.1: explicação do que são despesas empenhadas e do que é uma pessoa identificável, na LGPD |
 | 01/01/2027 | Um notebook por capítulo, com os códigos do livro, que abre no Colab |
 | 01/01/2027 | As respostas do "Pratique" vão para o Apêndice A |
+| 01/01/2027 | Nova seção 6.2, sobre como se aproximar do mercado durante o curso |
 
 : {tbl-colwidths="[22,78]"}

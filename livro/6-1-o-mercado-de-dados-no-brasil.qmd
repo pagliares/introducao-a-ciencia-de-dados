@@ -4,7 +4,7 @@ subtitle: "Capítulo 6 · Interação com o mercado de trabalho"
 ---
 
 ::: {.abertura-capitulo}
-Este capítulo fala do mercado de dados no Brasil: quanto se paga, que cargos existem, como se trabalha e o que as vagas pedem. Vamos ler esses números com os mesmos cuidados dos capítulos anteriores, inclusive nas previsões sobre falta de profissionais e sobre inteligência artificial. A ideia é que você termine o livro sabendo avaliar uma vaga e escolher o que estudar a seguir.
+Este capítulo fala do mercado de dados no Brasil: quanto se paga, que cargos existem, como se trabalha e o que as vagas pedem. Vamos ler esses números com os mesmos cuidados dos capítulos anteriores, inclusive nas previsões sobre falta de profissionais e sobre inteligência artificial. Depois, veremos como se aproximar do mercado durante o curso, com estágio, projetos, eventos e conversas. A ideia é que você termine o livro sabendo avaliar uma vaga e planejar os próximos semestres.
 :::
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [31](../aulas/aula-31/index.qmd) e [32](../aulas/aula-32/index.qmd).
@@ -123,11 +123,11 @@ O círculo é conhecido: para ter experiência é preciso emprego, e para ter em
 - dados reais, com a sujeira que eles têm e o registro de como você limpou;
 - uma resposta em três frases, com o que você **não** conseguiu saber.
 
-Você tem os dados do café, dos óbitos, das despesas e das divisas usados neste livro. Comece por eles.
+Você tem os dados do café, dos óbitos, das despesas e das divisas usados neste livro. Comece por eles. A seção [6.2](6-2-do-curso-ao-mercado.qmd) mostra como encaixar esses projetos nos semestres do curso.
 
 ## Duas perguntas antes de escolher
 
-O último conselho não é sobre técnica. O emprego que é ótimo para o seu colega pode ser péssimo para você, e uma lista de "melhores profissões" não sabe disso.
+O último conselho desta seção não é sobre técnica. O emprego que é ótimo para o seu colega pode ser péssimo para você, e uma lista de "melhores profissões" não sabe disso.
 
 - **O que você quer aumentar?** Dinheiro, tempo livre, aprendizado, utilidade para os outros, morar perto da família? Quase nunca dá para ter tudo.
 - **O que você não pode ou não quer mudar?** Cidade, horário, pessoas que dependem de você, coisas que se recusa a fazer.
