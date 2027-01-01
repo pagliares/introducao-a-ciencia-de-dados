@@ -26,6 +26,7 @@ const campo = (texto, re, nome) => {
 };
 const site = campo(config, /site-url: "([^"]+)"/, "site-url no _quarto.yml");
 const titulo = campo(ler("livro/index.qmd"), /^title: "([^"]+)"/m, "o título do livro");
+const subtitulo = "Com Python e dados do Sul de Minas"; // só na capa
 
 const menu = config.slice(config.indexOf("- id: livro"), config.indexOf("page-footer:"));
 const abertura = []; // páginas antes do capítulo 1: prefácio e "Como usar este livro"
@@ -147,9 +148,11 @@ const cabecalho = `
 const capa = `
 #page(margin: 2.5cm, header: none, footer: none, background: image("livro-capa.jpg", width: 100%, height: 100%))[
   #set text(fill: white)
-  #set par(justify: false, leading: 0.35em)
+  #set par(justify: false, leading: 0.35em, spacing: 16pt)
   #text(size: 46pt, weight: "bold", hyphenate: false, ${txt(titulo.replace(" à ", " à\n"))})
-  #v(0.25cm)
+  #v(7pt)
+  #text(size: 21pt, hyphenate: false, ${txt(subtitulo)})
+  #v(9pt)
   #line(length: 4cm, stroke: 3pt + rgb("#e0533d"))
   #v(1fr)
   #text(size: 20pt)[Rodrigo Martins Pagliares]
