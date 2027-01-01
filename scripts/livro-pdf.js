@@ -145,7 +145,7 @@ const capa = `
   #show outline.entry.where(level: 1): it => { v(0.7em, weak: true); strong(it) }
   #outline(title: none, depth: 2, indent: 1.2em)
   #v(1.5em)
-  Este livro é escrito ao longo do semestre. As seções marcadas como "Em breve" trazem só os temas previstos. A versão mais recente está em #link(${txt(site + "livro/")}).
+  Este livro é atualizado constantemente. A versão mais recente está em #link(${txt(site + "livro/")}).
 ]
 `;
 

@@ -614,3 +614,24 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - O motivo do livro e o agradecimento vêm das respostas do professor. O prefácio não conta histórias pessoais.
 - O repositório aparece em poucas linhas, porque o leitor é iniciante e não precisa dele para estudar.
 - No PDF, as duas partes vêm logo depois do sumário, seguidas da nota sobre o uso de inteligência artificial, que passa a ter página própria.
+
+## 2026-12-31 · Novo título do capítulo 1 do livro
+
+**Decidido.** O capítulo 1 do livro passa a se chamar *Dos dados às respostas*. Antes era *Introdução*, que não dizia do que o capítulo trata. A seção 1.1 continua como "O que é ciência de dados?".
+
+- A unidade 1 da disciplina (aulas 1 e 2) continua com o nome "Introdução" no cronograma, nos slides e no programa de ensino.
+
+## 2026-12-31 · Título da seção 3.5 do livro
+
+**Em avaliação.** A seção 3.5 passa a se chamar *Algoritmos e modelos*, sem "em linguagem simples". O endereço da página não muda. A aula 10 mantém o título no cronograma e nos slides.
+
+## 2026-12-31 · Livro atualizado constantemente
+
+**Decidido.** Com a primeira versão do livro completa, a nota depois do sumário do PDF passa a dizer "Este livro é atualizado constantemente", no lugar de "é escrito ao longo do semestre", e perde a frase sobre as seções "Em breve".
+
+- O mesmo vale para a página "Sobre o livro" e para a página inicial do site. Nenhuma seção usa mais a marca "Em breve".
+- As marcas "Em construção" e "Publicada" continuam.
+
+## 2026-12-31 · Estilo e didática na nota sobre o uso de IA
+
+**Em avaliação.** A nota "Uso de inteligência artificial" do livro passa a dizer que o estilo da narrativa e a abordagem didática são do professor, definidos ao longo de várias conversas com o Claude. O resto da nota não muda, inclusive a lista do que o Claude fez.

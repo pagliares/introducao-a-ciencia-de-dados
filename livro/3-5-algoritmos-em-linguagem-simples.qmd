@@ -1,5 +1,5 @@
 ---
-title: "3.5 Algoritmos e modelos, em linguagem simples"
+title: "3.5 Algoritmos e modelos"
 subtitle: "Capítulo 3 · Noções de atuação do profissional"
 ---
 

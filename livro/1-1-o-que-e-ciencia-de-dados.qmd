@@ -1,6 +1,6 @@
 ---
 title: "1.1 O que é ciência de dados?"
-subtitle: "Capítulo 1 · Introdução"
+subtitle: "Capítulo 1 · Dos dados às respostas"
 ---
 
 [Publicada]{.selo .selo-publicado} Esta seção acompanha a aula [2](../aulas/aula-02/index.qmd).
