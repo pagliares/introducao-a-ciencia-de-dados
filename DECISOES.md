@@ -614,3 +614,9 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - O motivo do livro e o agradecimento vêm das respostas do professor. O prefácio não conta histórias pessoais.
 - O repositório aparece em poucas linhas, porque o leitor é iniciante e não precisa dele para estudar.
 - No PDF, as duas partes vêm logo depois do sumário, seguidas da nota sobre o uso de inteligência artificial, que passa a ter página própria.
+
+## 2026-12-31 · Novo título do capítulo 1 do livro
+
+**Decidido.** O capítulo 1 do livro passa a se chamar *Dos dados às respostas*. Antes era *Introdução*, que não dizia do que o capítulo trata. A seção 1.1 continua como "O que é ciência de dados?".
+
+- A unidade 1 da disciplina (aulas 1 e 2) continua com o nome "Introdução" no cronograma, nos slides e no programa de ensino.

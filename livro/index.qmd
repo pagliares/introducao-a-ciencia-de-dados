@@ -29,7 +29,7 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 - [Prefácio](prefacio.qmd)
 - [Como usar este livro](como-usar-este-livro.qmd)
 
-### Capítulo 1 · Introdução
+### Capítulo 1 · Dos dados às respostas
 
 | Seção | Aulas | Situação |
 |---|:-:|:-:|
@@ -119,5 +119,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 24/12/2026 | O livro muda de título: de *Ciência de Dados: uma introdução com Python* para *Introdução à Ciência de Dados* |
 | 31/12/2026 | Seção 1.1: explicação, passo a passo, da fórmula da variação percentual |
 | 31/12/2026 | Prefácio e "Como usar este livro" |
+| 31/12/2026 | O capítulo 1 muda de título: de *Introdução* para *Dos dados às respostas* |
 
 : {tbl-colwidths="[22,78]"}
