@@ -122,5 +122,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 31/12/2026 | Nota sobre o uso de inteligência artificial: de quem são o estilo da narrativa e a abordagem didática |
 | 31/12/2026 | Cada capítulo começa com um parágrafo que apresenta o que será visto, e os parágrafos ganham recuo na primeira linha |
 | 31/12/2026 | Os subtítulos das seções ganham número, como em 1.1.1 |
+| 01/01/2027 | Seção 1.1: explicação do que são despesas empenhadas |
 
 : {tbl-colwidths="[22,78]"}

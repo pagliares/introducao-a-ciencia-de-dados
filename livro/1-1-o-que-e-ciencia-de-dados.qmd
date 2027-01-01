@@ -102,9 +102,11 @@ O café foi um caso fácil, com dados já organizados pelo IBGE. Nem sempre é a
 
 ![Despesa empenhada, em reais da época, como consta no SICONFI em dezembro de 2026. Fonte: Tesouro Nacional, DCA Anexo I-E. [Baixar os dados](dados/despesa-varginha.csv).](figuras/despesa-varginha.svg){fig-alt="Gráfico de colunas da despesa declarada por Varginha de 2015 a 2024, em bilhões de reais. Os valores sobem aos poucos de 0,3 a 0,6 entre 2015 e 2021, saltam para 8,3 em 2022 e em 2023 e voltam a 0,9 em 2024."}
 
+O gráfico mostra as **despesas empenhadas**. São despesas públicas para as quais o governo formalizou um compromisso de pagamento, reservando recursos do orçamento para uma determinada finalidade. Isso não significa, necessariamente, que o pagamento já tenha sido realizado. Aqui, portanto, "gastou" quer dizer "se comprometeu a gastar".
+
 A cidade gastou nove vezes mais em 2022 e 2023 do que em 2024? Três pistas dizem que não:
 
-1. Os valores de 2022 e 2023 são idênticos até os centavos. Uma prefeitura faz milhares de pagamentos por ano, e dois anos não terminam com a mesma soma.
+1. Os valores de 2022 e 2023 são idênticos até os centavos. Uma prefeitura assume milhares de compromissos por ano, e dois anos não terminam com a mesma soma.
 2. O total daria cerca de R$ 60 mil por habitante. Em 2024, foram menos de R$ 7 mil.
 3. Entre os 146 municípios da região, nenhum outro dá um salto desse tamanho.
 
