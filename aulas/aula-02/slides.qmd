@@ -27,216 +27,397 @@ Aula 02
 
 :::: {.columns}
 ::: {.column width="74%"}
-- A ascensão dos dados [Grus cap. 1]{.secao-inline}
-- O que é ciência de dados? [Grus cap. 1]{.secao-inline}
-- Exemplos: OkCupid, Facebook, Target e campanhas eleitorais
-- Atividade: dados no dia a dia [O'Neil e Schutt cap. 1]{.secao-inline}
+- Uma pergunta sobre o café do Sul de Minas
+- Por que há tantos dados
+- Da pergunta à resposta
+- O que é, e o que não é, ciência de dados
+- Que perguntas os dados respondem
+- Os dados chegam bagunçados
+- Atividade: seu rastro de dados
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/data-science-do-zero.jpg){.capa-livro fig-alt="Capa do livro Data science do zero: noções fundamentais com Python, segunda edição, de Joel Grus, Alta Books, com a ilustração de uma ave"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-Grus, *Data science do zero*, 2. ed. (Alta Books), cap. 1
+*Introdução à Ciência de Dados*, [seção 1.1](../../livro/1-1-o-que-e-ciencia-de-dados.qmd)
 :::
 :::
 ::::
 
+# O que aconteceu com o café?
+
+::: {.secao-livro}
+Nosso livro, seção 1.1
+:::
+
+## Dois números
+
+::: {.secao-livro}
+Nosso livro 1.1
+:::
+
+Produção de café nos municípios do Sul de Minas:
+
+| Ano | Produção |
+|:-:|---:|
+| 2020 | 940 mil toneladas |
+| 2021 | 567 mil toneladas |
+
+Em um ano, a produção **caiu 40%**, numa região cuja economia depende muito do café.
+
+## Você trabalha numa cooperativa
+
+::: {.secao-livro}
+Nosso livro 1.1
+:::
+
+O diretor de uma cooperativa de Varginha recebe esses dois números e pergunta a você:
+
+> A lavoura está em crise? É hora de cortar investimentos?
+
+**Converse com quem está ao lado (3 min):**
+
+- O que você responderia?
+- O que mais precisaria saber antes de responder?
+
+## Com dois números, quase nada
+
+::: {.secao-livro}
+Nosso livro 1.1
+:::
+
+Falta saber, pelo menos:
+
+- se quedas assim são comuns;
+- o que aconteceu com o clima;
+- de onde vieram os dados.
+
+Ir dos dois números até uma resposta em que o diretor possa confiar é o trabalho da ciência de dados.
+
+# Por que há tantos dados
+
+::: {.secao-livro}
+Nosso livro, seção 1.1
+:::
+
+## Registrar custava caro
+
+::: {.secao-livro}
+Nosso livro 1.1 · *Por que há tantos dados*
+:::
+
+- **Antes:** alguém precisava ir até o lugar, perguntar, anotar e guardar o papel.
+- **Hoje:** muitos registros nascem sozinhos, como **sobra de outra atividade**.
+
+O Pix foi criado para transferir dinheiro, e não para produzir dados. Mesmo assim, cada transferência registra quem pagou, quem recebeu, quanto e quando.
+
+Foram quase **80 bilhões** de transações em 2025, cerca de 2.500 por segundo.
+
+## Três mudanças
+
+::: {.secao-livro}
+Nosso livro 1.1 · *Por que há tantos dados*
+:::
+
+- **Mais gente conectada.** Em 2025, 90,5% dos brasileiros com 10 anos ou mais usaram a internet, segundo o IBGE.
+- **Guardar ficou barato.** Quando apagar dá mais trabalho do que manter, as organizações guardam quase tudo.
+- **Mais dados abertos.** Órgãos públicos, como o IBGE e o Tesouro Nacional, publicam dados que qualquer pessoa pode baixar.
+
 ## {.center}
 
-> “Dados! Dados! Dados!”, gritou ele, impaciente. “Não posso fazer tijolos sem barro.”
->
-> — Arthur Conan Doyle
+> Dado guardado não é resposta.
 
-# A ascensão dos dados
+Um arquivo com 80 bilhões de linhas não diz nada até que alguém faça uma pergunta a ele.
 
-::: {.secao-livro}
-Grus cap. 1
-:::
-
-## Afogados em dados
+# Da pergunta à resposta
 
 ::: {.secao-livro}
-Grus cap. 1
+Nosso livro, seção 1.1
 :::
 
-Vivemos em um mundo que está se afogando em dados.
-
-- Os sites rastreiam cada clique de cada usuário.
-- Seu smartphone está construindo um registro da sua localização e velocidade a cada segundo de cada dia.
-- Os “quantified selfers” usam pedômetros turbinados que estão sempre registrando seus batimentos cardíacos, hábitos de movimento, dieta e padrões de sono.
-- Carros inteligentes coletam hábitos de direção, casas inteligentes coletam hábitos de vida e profissionais de marketing inteligentes coletam hábitos de compra.
-
-## A internet como um enorme grafo de conhecimento
+## Primeiro, melhorar a pergunta
 
 ::: {.secao-livro}
-Grus cap. 1
+Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
 :::
 
-A própria internet representa um enorme grafo de conhecimento que contém (entre outras coisas):
+| | Pergunta |
+|------|------------------------------------------|
+| Vaga | A lavoura está em crise? |
+| Melhor | A queda de 2021 foi maior do que as quedas que já aconteciam antes? |
 
-- uma enorme enciclopédia com referências cruzadas;
-- bancos de dados de domínios específicos sobre filmes, música, resultados esportivos, máquinas de pinball, memes e coquetéis;
-- e estatísticas governamentais demais (algumas delas quase verdadeiras!) de governos demais para você conseguir assimilar.
+A segunda versão indica o que procurar: a produção de **muitos anos**, e não só de dois.
 
-## Respostas enterradas nos dados
+## Depois, buscar os dados
 
 ::: {.secao-livro}
-Grus cap. 1
+Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
 :::
 
-Enterradas nesses dados estão respostas para inúmeras perguntas que ninguém jamais pensou em fazer.
+![](../../livro/figuras/cafe-sul-de-minas.svg){.figura-livro .figura-larga fig-alt="Gráfico de linha da produção de café no Sul de Minas de 2000 a 2024. A linha sobe e desce quase todo ano. O ponto mais alto é 2020, com 940 mil toneladas. Em 2021 cai para 567 mil e, em 2022, para 522 mil."}
 
-Neste livro, aprenderemos a encontrá-las.
+::: {.legenda-figura .legenda-abaixo}
+Produção de café em grão nos 146 municípios do Sul/Sudoeste de Minas. Fonte: IBGE, Produção Agrícola Municipal.
+:::
+
+**O que você vê?** A queda de 2021 é mesmo fora do comum?
+
+## Então, entender o que se vê
+
+::: {.secao-livro}
+Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
+:::
+
+- A linha anda em **ziguezague**. Quedas parecidas já tinham acontecido: 42% em 2003 e 41% em 2007.
+- O computador não sabe por quê. Um produtor de café sabe: o pé que carrega muito num ano produz menos no seguinte. É a **bienalidade**.
+- O ano estranho é **2022**: deveria ser de alta, e a produção caiu mais 8%. A seca e as geadas de julho de 2021 ajudam a entender.
+
+## Por fim, responder
+
+::: {.secao-livro}
+Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
+:::
+
+> A queda de 2021 está dentro do que já aconteceu depois de um ano muito bom, e a seca contribuiu. O que saiu do padrão foi 2022, e a seca e as geadas de 2021 são a explicação mais provável.
+
+- Serve para uma **decisão**.
+- Diz “**mais provável**” onde não há certeza.
+- Qualquer pessoa pode **conferir**: os dados são públicos, e o caminho está descrito.
 
 # O que é ciência de dados?
 
 ::: {.secao-livro}
-Grus cap. 1
+Nosso livro, seção 1.1
 :::
-
-## Uma piada
-
-::: {.secao-livro}
-Grus cap. 1
-:::
-
-Há uma piada que diz que um cientista de dados é alguém que sabe mais estatística do que um cientista da computação e mais ciência da computação do que um estatístico.
-
-(Eu não disse que era uma boa piada.)
-
-## Quem são os cientistas de dados
-
-::: {.secao-livro}
-Grus cap. 1
-:::
-
-- Na verdade, alguns cientistas de dados são, para todos os efeitos práticos, estatísticos, enquanto outros são praticamente indistinguíveis de engenheiros de software.
-- Alguns são especialistas em aprendizado de máquina, enquanto outros não conseguiriam usar o aprendizado de máquina nem para sair do jardim de infância.
-- Alguns são doutores com registros impressionantes de publicações, enquanto outros nunca leram um artigo acadêmico (que vergonha, no entanto).
-
-## Nenhuma definição agrada a todos
-
-::: {.secao-livro}
-Grus cap. 1
-:::
-
-Em suma, praticamente não importa como você defina ciência de dados: você encontrará profissionais para os quais a definição está total e absolutamente errada.
 
 ## Uma definição
 
 ::: {.secao-livro}
-Grus cap. 1
+Nosso livro 1.1 · *Uma definição*
 :::
 
-Ainda assim, não deixaremos que isso nos impeça de tentar.
+> **Ciência de dados** (*data science*) é o trabalho de **responder perguntas** sobre o mundo a partir de dados, combinando **estatística**, **computação** e **conhecimento do assunto**, de um jeito que outras pessoas possam **conferir**.
 
-> Diremos que um cientista de dados é alguém que **extrai *insights* de dados bagunçados**.
-
-O mundo de hoje está cheio de pessoas tentando transformar dados em *insights*.
-
-## OkCupid
+## Três ingredientes
 
 ::: {.secao-livro}
-Grus cap. 1
+Nosso livro 1.1 · *Uma definição*
 :::
 
-:::: {.columns}
-::: {.column width="72%"}
-Por exemplo, o site de namoro **OkCupid** pede aos seus membros que respondam a milhares de perguntas para encontrar os pares mais adequados para eles.
+| Ingrediente | No exemplo do café | Se faltar... |
+|---|---|---|
+| Estatística | Comparar a queda de 2021 com as anteriores | Uma oscilação comum vira notícia de crise |
+| Computação | Somar 146 municípios em 25 anos | Ninguém soma milhares de números à mão |
+| Conhecimento do assunto | Saber o que é bienalidade | O ziguezague fica sem explicação |
 
-Mas ele também analisa esses resultados para descobrir perguntas de aparência inofensiva que você pode fazer a alguém para saber qual a probabilidade de essa pessoa dormir com você no primeiro encontro.
-:::
-::: {.column width="28%" .logo-empresa}
-![](imagens/logo-okcupid.svg){fig-alt="Logo do OkCupid"}
-:::
-::::
+Pouca gente domina os três. Por isso, esse trabalho costuma ser feito em equipe.
 
-## Facebook
+## Não é a única definição
 
 ::: {.secao-livro}
-Grus cap. 1
+Nosso livro 1.1 · *Uma definição*
 :::
 
-:::: {.columns}
-::: {.column width="72%"}
-O **Facebook** pede que você informe sua cidade natal e sua localização atual, aparentemente para facilitar que seus amigos encontrem você e se conectem com você.
+- Joel Grus, em *Data science do zero*, diz que cientista de dados é quem extrai *insights* de dados bagunçados. [Grus cap. 1]{.secao-inline}
+- Quem vem da estatística, da computação ou dos negócios puxa a definição para o seu lado.
+- Essa disputa tem história: já em 1962, o estatístico John Tukey defendia que analisar dados era uma ciência própria.
 
-Mas ele também analisa essas localizações para identificar padrões de migração global e onde vivem as torcidas de diferentes times de futebol.
-:::
-::: {.column width="28%" .logo-empresa}
-![](imagens/logo-facebook.svg){fig-alt="Logo do Facebook"}
-:::
-::::
+**Compare:** o que a definição de Grus tem em comum com a nossa? O que só a nossa exige?
 
-## Target
+## O que não é ciência de dados
 
 ::: {.secao-livro}
-Grus cap. 1
+Nosso livro 1.1 · *O que não é ciência de dados*
 :::
 
-Como uma grande varejista, a **Target** rastreia suas compras e interações, tanto *online* quanto nas lojas físicas.
+- **Não é só programar.** Um programa sem erros pode responder à pergunta errada.
+- **Não é só ter muitos dados.** A análise do café usou 25 números.
+- **Não é só fazer gráficos e painéis.** Falta interpretar, desconfiar e apoiar uma decisão.
+- **Não é sinônimo de inteligência artificial.** Muitos problemas se resolvem sem ela.
+- **Não é neutra.** Alguém escolheu o que medir e quem entrou na conta.
 
-E ela usa os dados para modelar de forma preditiva quais de suas clientes estão grávidas, para melhor oferecer a elas produtos relacionados a bebês.
-
-## Campanhas eleitorais
+# Que perguntas os dados respondem
 
 ::: {.secao-livro}
-Grus cap. 1
+Nosso livro, seção 1.1
 :::
 
-- Em 2012, a campanha de **Obama** empregou dezenas de cientistas de dados que mineraram dados e fizeram experimentos até identificar os eleitores que precisavam de atenção extra, escolher apelos e programas de arrecadação ideais para cada doador e concentrar os esforços de mobilização para o voto onde era mais provável que fossem úteis.
-- E, em 2016, a campanha de **Trump** testou uma variedade impressionante de anúncios *online* e analisou os dados para descobrir o que funcionava e o que não funcionava.
-
-## Ciência de dados para o bem
+## Quatro tipos de pergunta
 
 ::: {.secao-livro}
-Grus cap. 1
+Nosso livro 1.1 · *Que perguntas os dados respondem*
 :::
 
-Agora, antes que você comece a se sentir desiludido demais: alguns cientistas de dados também usam, de vez em quando, suas habilidades para o bem:
+| Tipo | A pergunta é... | Exemplo com o café |
+|---|---|---|
+| Descritiva | O que aconteceu? | Quanto o Sul de Minas colheu em 2024? |
+| Exploratória | Há algum padrão aqui? | A produção alterna anos bons e ruins? |
+| Preditiva | O que deve acontecer? | Quanto será colhido no ano que vem? |
+| Causal | O que muda se eu mexer nisto? | Irrigar a lavoura reduz a perda nos anos de seca? |
 
-- usando dados para tornar o governo mais eficaz,
-- para ajudar os sem-teto
-- e para melhorar a saúde pública.
-
-Mas certamente não vai prejudicar sua carreira se você gostar de descobrir a melhor maneira de fazer as pessoas clicarem em anúncios.
-
-# Dados no dia a dia
+## Cuidado com as causais
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1
+Nosso livro 1.1 · *Que perguntas os dados respondem*
+:::
+
+As fazendas irrigadas produzem mais. Foi a irrigação?
+
+- Pode ser.
+- Mas elas também podem ser de produtores com mais dinheiro, que adubam melhor.
+
+Um erro muito comum é responder a uma pergunta exploratória e anunciar o resultado como se fosse causal.
+
+## Qual é o tipo de cada uma?
+
+Em duplas, classifiquem (4 min):
+
+1. Em que horário a cantina vende mais?
+2. Quantos livros a biblioteca vai emprestar em junho?
+3. Mudar o horário do ônibus reduz os atrasos na aula das 19h?
+4. Quem mora mais longe falta mais?
+
+## Respostas
+
+1. **Descritiva:** resume o que aconteceu.
+2. **Preditiva:** fala do que ainda vai acontecer.
+3. **Causal:** pergunta o efeito de uma mudança.
+4. **Exploratória:** procura um padrão. Se ele existir, ainda não sabemos se a distância é a causa das faltas.
+
+# Os dados chegam bagunçados
+
+::: {.secao-livro}
+Nosso livro, seção 1.1
+:::
+
+## Quanto Varginha gastou?
+
+::: {.secao-livro}
+Nosso livro 1.1 · *Os dados chegam bagunçados*
+:::
+
+![](../../livro/figuras/despesa-varginha.svg){.figura-livro .figura-larga fig-alt="Gráfico de colunas da despesa declarada por Varginha de 2015 a 2024, em bilhões de reais. Os valores sobem aos poucos de 0,3 a 0,6 entre 2015 e 2021, saltam para 8,3 em 2022 e em 2023 e voltam a 0,9 em 2024."}
+
+::: {.legenda-figura .legenda-abaixo}
+Despesa empenhada (compromissos de pagamento assumidos), em reais da época, como consta no SICONFI em dezembro de 2026. Fonte: Tesouro Nacional, DCA Anexo I-E.
+:::
+
+**Você acredita neste gráfico?** O que conferiria?
+
+## Três pistas de que há um erro
+
+::: {.secao-livro}
+Nosso livro 1.1 · *Os dados chegam bagunçados*
+:::
+
+1. Os valores de 2022 e 2023 são **idênticos até os centavos**.
+2. O total daria cerca de **R$ 60 mil por habitante**. Em 2024, foram menos de R$ 7 mil.
+3. Entre os 146 municípios da região, **nenhum outro** dá um salto desse tamanho.
+
+A explicação mais razoável é um erro na declaração.
+
+## Desconfiar é tarefa sua
+
+::: {.secao-livro}
+Nosso livro 1.1 · *Os dados chegam bagunçados*
+:::
+
+Em 2023, esse único valor muda a despesa média dos municípios da região:
+
+| | Despesa média |
+|---|---:|
+| Sem o valor errado | R$ 95 milhões |
+| Com o valor errado | R$ 152 milhões |
+
+O computador calcula a média com o valor errado sem reclamar. Por isso, boa parte do tempo de quem trabalha com dados vai para **conferir, limpar e organizar**.
+
+# Dados no seu dia
+
+::: {.secao-livro}
+Nosso livro, seção 1.1
 :::
 
 ## Seu rastro de dados
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1
+Nosso livro 1.1 · *Dados no seu dia*
 :::
 
-**1. Rastro de dados (5 min, individual)**
+**1. Rastro de dados (5 min, individual).** Liste os dados que você gerou desde que acordou hoje. Ideias: celular, Pix, música, redes sociais, ônibus, Wi-Fi da UNIFAL, Moodle.
 
-Liste os dados que você gerou desde que acordou hoje.
+**2. Quem guarda e para quê (10 min, em duplas).** Escolham três itens e completem a tabela:
 
-Ideias: celular, Pix, Spotify, Instagram, catraca do ônibus, Wi-Fi da UNIFAL.
-
-**2. Quem coleta e para quê (10 min, em duplas)**
-
-Escolham três itens da lista e respondam, para cada um:
-
-| Item | Quem guarda esse dado? | Que pergunta ele responde? | Que decisão alguém toma com ele? |
+| O que você faz | O que fica registrado | Quem guarda | Uma pergunta que isso responde |
 |---|---|---|---|
+| Paga o lanche com Pix | Valor, hora, quem pagou e quem recebeu | Os bancos e o Banco Central | Em que horário a lanchonete vende mais? |
 | | | | |
 
-## Fechamento: *datafication*
+## Registros juntos contam mais
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1
+Nosso livro 1.1 · *Dados no seu dia*
 :::
 
-- O que vocês listaram tem nome: *datafication*, o processo de transformar aspectos da vida (o que fazemos, por onde andamos, o que compramos e com quem falamos) em dados.
-- Redes sociais, sensores e o nosso próprio comportamento viram dados que alguém guarda e analisa.
-- Transformar esses dados em respostas e decisões é, na prática, o que Grus chama de extrair *insights* de dados bagunçados.
+Um registro sozinho parece inofensivo. Juntos, eles dizem onde você mora, a que horas sai de casa e com quem anda.
 
-::: {.callout-tip appearance="simple"}
-**Para pensar até a aula de ética:** quem pode coletar esses dados, e com que consentimento? No Brasil, a resposta passa pela LGPD (Lei Geral de Proteção de Dados, Lei nº 13.709/2018).
+A Lei Geral de Proteção de Dados (**LGPD**) trata como dado pessoal a informação ligada a uma pessoa:
+
+- **identificada:** o dado já diz quem ela é, como o nome completo ou o CPF;
+- **identificável:** dá para descobrir quem ela é combinando informações, como data de nascimento, CEP e profissão.
+
+## O caso da Target
+
+::: {.secao-livro}
+Grus cap. 1
 :::
+
+A **Target**, uma grande rede de lojas dos Estados Unidos, usou o histórico de compras para prever quais clientes estavam grávidas e oferecer a elas produtos para bebês.
+
+**Para conversar:**
+
+- Que tipo de pergunta a empresa fez aos dados?
+- As clientes sabiam que as compras diziam isso sobre elas?
+- O que pode dar errado se a previsão acertar? E se errar?
+
+## {.center}
+
+> Além de “o que dá para descobrir com estes dados?”, pergunte: **“eu deveria?”**
+
+Essa pergunta volta na aula de ética.
+
+# Uma espiada no código
+
+::: {.secao-livro}
+Nosso livro, seção 1.1
+:::
+
+## A queda de 2021 em Python
+
+::: {.secao-livro}
+Nosso livro 1.1 · *Uma espiada no código*
+:::
+
+Você ainda não precisa entender Python. É só para ver a cara do trabalho:
+
+```python
+producao_2020 = 939723   # toneladas
+producao_2021 = 566911
+
+variacao = (producao_2021 - producao_2020) / producao_2020 * 100
+print(round(variacao, 1))
+```
+
+```
+-39.7
+```
+
+Abra o [notebook do capítulo 1](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-1.ipynb) no Colab, clique na célula e aperte **Shift+Enter**.
+
+## Resumo
+
+- Os dados só viram resposta quando alguém faz uma **boa pergunta**.
+- Ciência de dados combina estatística, computação e conhecimento do assunto, de um jeito que se possa **conferir**.
+- Um número sozinho engana: **compare**.
+- Perguntas descritivas, exploratórias, preditivas e causais pedem cuidados diferentes.
+- Dados reais têm **erros**, e encontrá-los faz parte do trabalho.
+- Dados falam de **pessoas**. Poder descobrir algo não significa que se deva.

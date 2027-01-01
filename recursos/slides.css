@@ -9,7 +9,7 @@
 .reveal .footer a:hover { text-decoration: underline; }
 
 /* Indicação discreta da seção do livro correspondente ao slide.
-   Uso, logo abaixo do título:  ::: {.secao-livro}  O'Neil e Schutt cap. 1  :::
+   Uso, logo abaixo do título:  ::: {.secao-livro}  Nosso livro 1.1  :::
    Nos slides de conteúdo fica no canto superior direito; nos slides de abertura
    de seção (título com #), fica logo abaixo do título. */
 .reveal .slides section .secao-livro {
@@ -125,11 +125,6 @@ html.print-pdf .reveal #title-slide { padding-left: 11% !important; padding-righ
 .reveal .slides section.level1 { text-align: left; }
 /* No PDF, recua o título da seção para não encostar no eixo y do fundo, como na capa. */
 html.print-pdf .reveal .slides section.level1 { padding-left: 11% !important; box-sizing: border-box; }
-
-/* Logo de empresa ao lado do texto (ex.: aula 2, OkCupid e Facebook).
-   Logos de Simple Icons (simple-icons.org, CC0), nas cores oficiais das marcas. */
-.reveal .column.logo-empresa { display: inline-flex; vertical-align: top; align-items: center; justify-content: center; min-height: 380px; }
-.reveal .logo-empresa img { width: 170px; height: auto; margin: 0; }
 
 /* Legenda de figura do livro, com a tradução dos rótulos (ex.: aula 3, figuras 1-1 a 1-4). */
 .reveal .legenda-figura p, .reveal .legenda-figura li { font-size: 20px !important; color: #4a5566; line-height: 1.35; margin: 0.25em 0; }
