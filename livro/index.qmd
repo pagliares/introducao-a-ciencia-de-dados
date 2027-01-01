@@ -95,7 +95,7 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 
 ## Uso de inteligência artificial
 
-Usei o Claude (Opus 5.6), da Anthropic, para escrever os rascunhos das seções e dos exercícios, buscar as fontes e os dados, fazer as contas, escrever os códigos e desenhar as figuras.
+Usei o Claude (Opus 5.6), da Anthropic, para escrever os rascunhos das seções e dos exercícios, buscar as fontes e os dados, fazer as contas, escrever os códigos e desenhar as figuras. O estilo da narrativa e a abordagem didática são meus, definidos ao longo de várias conversas com o Claude.
 
 A revisão é minha e ainda não terminou. Ela inclui abrir as fontes e conferir números, datas, leis e citações. Enquanto uma seção estiver "Em construção", leia-a como rascunho. O que eu mudar de importante entra no [registro de mudanças](#registro-de-mudanças).
 
@@ -119,5 +119,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 31/12/2026 | O capítulo 1 muda de título: de *Introdução* para *Dos dados às respostas* |
 | 31/12/2026 | A seção 3.5 muda de título: de *Algoritmos e modelos, em linguagem simples* para *Algoritmos e modelos* |
 | 31/12/2026 | O livro tem uma primeira versão completa: sai a marca "Em breve", e o texto passa a dizer que o livro é atualizado constantemente |
+| 31/12/2026 | Nota sobre o uso de inteligência artificial: de quem são o estilo da narrativa e a abordagem didática |
 
 : {tbl-colwidths="[22,78]"}

@@ -631,3 +631,7 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 - O mesmo vale para a página "Sobre o livro" e para a página inicial do site. Nenhuma seção usa mais a marca "Em breve".
 - As marcas "Em construção" e "Publicada" continuam.
+
+## 2026-12-31 · Estilo e didática na nota sobre o uso de IA
+
+**Em avaliação.** A nota "Uso de inteligência artificial" do livro passa a dizer que o estilo da narrativa e a abordagem didática são do professor, definidos ao longo de várias conversas com o Claude. O resto da nota não muda, inclusive a lista do que o Claude fez.
