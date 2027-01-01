@@ -146,6 +146,8 @@ E resista à tentação de começar pelo algoritmo. Quem acabou de ganhar um mar
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 A biblioteca `statistics`, que já vem com o Python, calcula a reta. Aqui estão só seis municípios (Alfenas, Carmo da Cachoeira, Elói Mendes, Machado, Três Pontas e Varginha):
 
 ```python
@@ -174,19 +176,7 @@ O resultado é `1.32 1399` e `8014`. Com 120 municípios, a inclinação era 1,4
 4. Faça o k-médias à mão com as idades 18, 19, 21, 45 e 50, dois grupos e centros iniciais 18 e 19.
 5. Um banco agrupa os clientes com o k-médias e chama um dos grupos de "maus pagadores". O algoritmo descobriu isso?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) Regressão. b) Classificação. c) Agrupamento.
-
-**2.** 61 + 1,47 × 10.000 = 14.761, cerca de 14,8 mil toneladas.
-
-**3.** Com *k* = 1, gostei. Com *k* = 3, não gostei, por 2 a 1. Com *k* = 5, gostei, por 3 a 2. A escolha de *k* muda a resposta.
-
-**4.** Rodada 1, centros 18 e 19: grupos {18} e {19, 21, 45, 50}. Novos centros: 18 e 33,75. Rodada 2: {18, 19, 21} e {45, 50}. Novos centros: 19,3 e 47,5. Rodada 3: ninguém muda.
-
-**5.** Não. O algoritmo separou clientes parecidos nas medidas que recebeu. O nome foi dado por alguém, e um nome desses pode prejudicar pessoas. É preciso conferir se quem está no grupo de fato deixou de pagar.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-5).
 
 ## Resumo
 

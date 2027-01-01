@@ -125,6 +125,8 @@ Uma pessoa iniciante com 1 em programação e 4 em conhecimento da lavoura não 
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 O último gráfico da figura foi calculado assim: em cada competência, a nota da equipe é a maior entre as três pessoas.
 
 ```python
@@ -153,19 +155,7 @@ A última linha do resultado é `visualização 3`, o ponto fraco da equipe. Tro
 4. Uma vaga de "cientista de dados júnior" pede: Excel avançado, montar relatórios semanais de vendas e apresentar os resultados aos gerentes. Que cargo descreve melhor essas tarefas?
 5. Dê a si mesmo uma nota em comunicação, com um exemplo. Depois peça a um colega que o conhece que faça o mesmo por você. As notas bateram?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) Comunicação, apoiada na estatística. b) Conhecimento do assunto. c) Programação. d) Estatística.
-
-**2.** Por exemplo: "Nos dias mais quentes, o senhor vende mais sorvete. Vale conferir a previsão do tempo antes de fazer o pedido da semana."
-
-**3.** Os dados chegam certos e na hora, e ninguém os transforma em resposta. A equipe tende a construir sistemas que os outros setores não usam, porque falta quem converse com eles.
-
-**4.** Analista de dados. O título diz uma coisa e as tarefas, outra. Isso não faz da vaga uma vaga ruim, mas é bom saber antes.
-
-**5.** Não há resposta única. Quando as notas diferem muito, os exemplos ajudam a descobrir quem está usando outra régua.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-1).
 
 ## Resumo
 

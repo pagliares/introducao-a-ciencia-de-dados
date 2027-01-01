@@ -107,6 +107,8 @@ Escreva o resultado em um parágrafo, como se fosse para alguém de casa. Diga t
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 Espalhar o estudo é fácil de planejar. Este programa marca revisões 1, 3, 7 e 21 dias depois da aula:
 
 ```python
@@ -131,19 +133,7 @@ O resultado é 23/04, 25/04, 29/04 e 13/05. A última data é o dia da Prova 1. 
 4. Escolha um exemplo da seção [4.3](4-3-listas-tuplas-e-dicionarios.qmd), feche a página e escreva o código de memória. Onde travou?
 5. Escreva um projeto pequeno para o próximo mês, com uma pergunta, a origem dos dados e o que ficaria de fora.
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) Nenhum dos dois: é uma forma de releitura. b) Os dois ao mesmo tempo. c) Nenhum dos dois, e de véspera.
-
-**2.** Por exemplo: "Abri o notebook da aula 13 e executei a primeira célula com Shift+Enter. O círculo gira há cinco minutos e não aparece resultado. Já recarreguei a página. Uso o Firefox no Windows. A tela mostra 'Conectando'."
-
-**3.** Concluiria que não há efeito. Faria falta saber quais decisões a equipe tomou e se o resultado mudaria com outras escolhas igualmente razoáveis.
-
-**4.** Não há resposta única. Anote o ponto em que travou e tente de novo amanhã.
-
-**5.** Não há resposta única. Se a pergunta não couber numa frase, ela ainda está grande demais.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-7).
 
 ## Resumo
 

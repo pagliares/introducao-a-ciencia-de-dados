@@ -74,7 +74,7 @@ Dá para reduzir o risco, e cada medida custa um pouco de informação: publicar
 
 A **Lei Geral de Proteção de Dados** (LGPD), de 2018, vale para empresas, governos e para o seu estágio. O essencial, em cinco ideias:
 
-- **Dado pessoal** é qualquer informação ligada a uma pessoa identificada ou que possa ser identificada. A linha da tabela acima pode ser um dado pessoal, mesmo sem nome.
+- **Dado pessoal** é qualquer informação ligada a uma pessoa identificada ou identificável. A linha da tabela acima pode ser um dado pessoal, mesmo sem nome.
 - **Dado sensível** tem proteção maior: saúde, cor ou raça, religião, opinião política, vida sexual, biometria, entre outros.
 - **É preciso um motivo previsto na lei** para usar dados pessoais. O consentimento é um deles, e há outros, como cumprir uma obrigação legal, executar uma política pública ou fazer pesquisa.
 - **A finalidade amarra o uso.** Dado coletado para entregar uma encomenda não pode ser usado para qualquer outra coisa. E só se deve coletar o **necessário**.
@@ -117,6 +117,8 @@ Se alguma resposta incomodar, converse com a equipe. E se mandarem seguir mesmo 
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 Medir o erro por grupo é simples. Aqui, cada par diz o grupo da pessoa e se o modelo acertou. Os dados são inventados:
 
 ```python
@@ -152,19 +154,7 @@ O modelo acerta 90% no total. No grupo B, erra com três em cada dez. Como o gru
 4. No código, troque os 14 acertos e 6 erros do grupo B por 18 e 2. O que muda no total e em cada grupo?
 5. Escreva uma frase que comece com "Como profissional de dados, eu não...". Compare com a de dois colegas.
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) A nota substitui o ensino. Fica de fora o ponto de partida: um professor pode ensinar muito a uma turma que chegou com mais dificuldades. b) O tempo substitui o interesse. Ficam de fora quem dormiu com o celular ligado e quem assistiu com raiva.
-
-**2.** Publicar contagens, e não linhas: por mês, por região maior e por faixa de idade, sem grupos muito pequenos. Antes, perguntar para que a lista será usada, porque talvez um total já baste.
-
-**3.** A finalidade. O telefone foi dado para um uso, e a venda é outro, que os alunos não esperam. Seria preciso um novo motivo previsto na lei e informar as pessoas.
-
-**4.** O total sobe para 0,94 e o grupo B, para 0,9. O A continua em 0,95. O total mudou só quatro pontos, e o grupo B, vinte.
-
-**5.** Não há resposta única. As mais úteis são concretas: "não publico tabela com linhas de pessoas" orienta mais do que "não faço o mal".
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-8).
 
 ## Resumo
 

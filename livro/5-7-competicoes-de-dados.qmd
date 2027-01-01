@@ -77,6 +77,8 @@ Um modelo pode ordenar perfeitamente e mentir nos números. Se eu dividir todas 
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 5](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-5.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 A calibração se confere contando. Um serviço de previsão, inventado, disse a chance de chuva em 12 dias, e eu anotei o que aconteceu:
 
 ```python
@@ -145,21 +147,7 @@ Quanto mais gente chuta, melhor parece o melhor. Lembre disso quando alguém mos
 5. Você tem as notas de 50 alunos em 8 provas cada, e quer prever a nota de um aluno novo. Como separaria treino e teste?
 6. Entre no Kaggle, escolha uma competição para iniciantes e responda, só pela descrição: qual é a pergunta, qual é a nota usada e que coluna você olharia com desconfiança?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** Para que ninguém ganhe decorando o placar. A outra parte mostra quem aprendeu algo que vale fora dali.
-
-**2.** a) Sim. Só tem quarto quem já foi internado. b) Não. A chuva de 2026 é conhecida antes da colheita de 2027. c) Sim. O motivo só existe depois do cancelamento.
-
-**3.** Nenhum com segurança. O teste virou validação, porque foi usado para escolher. Ele precisa de dados novos, ainda não vistos.
-
-**4.** Não é calibrado: o certo seria perto de 200 compras. Pode ser útil para **ordenar**, se quem recebeu 20% compra mais do que quem recebeu 10%.
-
-**5.** Sorteando alunos. Se um aluno tiver provas nas duas partes, o modelo será testado em alguém que já conhece, e a pergunta é sobre alguém novo.
-
-**6.** Resposta pessoal. Boas suspeitas são números de identificação, datas e colunas com valores vazios só em um dos grupos.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-7).
 
 ## Resumo
 

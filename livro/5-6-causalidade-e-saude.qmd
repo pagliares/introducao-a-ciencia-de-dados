@@ -82,6 +82,8 @@ Quando ler no jornal que "comer tal coisa reduz o risco de tal doença", pergunt
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 5](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-5.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 Num programa, posso criar um mundo em que **sei** a verdade. Neste, o remédio diminui o risco de adoecer em um quarto:
 
 ```python
@@ -138,21 +140,7 @@ Quando a moeda decide, a verdade aparece: 5,6 contra 7,3, um quarto a menos. O r
 5. No código, mude o 0.75 para 1, de modo que o remédio não faça nada. O que cada comparação mostra?
 6. Desenhe um estudo para saber se um aplicativo de lembretes diminui as faltas nas consultas de um posto de saúde. Dá para sortear?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) O calor. b) A idade. c) O número de moradores, ou a presença de um hospital por perto.
-
-**2.** O hospital grande recebe os casos mais graves. É preciso comparar cirurgias parecidas em pacientes parecidos.
-
-**3.** Provavelmente a seta aponta para o outro lado: quem tem dificuldade é encaminhado ao reforço. Para saber se ele ajuda, compare alunos que estavam no mesmo nível antes.
-
-**4.** O vizinho talvez sarasse sem tomar. É preciso comparar um grupo que tomou com outro, parecido, que não tomou.
-
-**5.** Quando cada um escolhe, quem toma continua parecendo muito pior. No sorteio, os dois números ficam quase iguais, que é a verdade.
-
-**6.** Dá. Sorteie metade dos pacientes para receber o lembrete durante três meses e compare as faltas. Ninguém é prejudicado, porque o outro grupo recebe o atendimento de sempre. Peça autorização e avise as pessoas.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-6).
 
 ## Resumo
 

@@ -71,6 +71,8 @@ Esse método é o **Naive Bayes**. *Bayes* vem do matemático Thomas Bayes, que 
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 5](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-5.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 ```python
 from collections import Counter
 
@@ -161,21 +163,7 @@ Um filtro também não serve em qualquer lugar. As contagens de uma universidade
 5. Mude `limpar` para que "GANHE" e "ganhe" sejam palavras diferentes. O que se ganha e o que se perde?
 6. Uma empresa anuncia um filtro com "99,9% de acerto". Que duas perguntas você faria antes de comprar?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** Mensagens honestas também usam as palavras proibidas, e quem manda spam aprende a desviar das regras. Além disso, alguém teria de mantê-las para sempre.
-
-**2.** Nos spams: (0 + 1) ÷ 6 = 0,17. Nas boas: (2 + 1) ÷ 8 = 0,375. A força é 0,44: pista de mensagem boa.
-
-**3.** 0,67 × 2,67 × 0,27 = 0,47. Está abaixo de 1, e o filtro diz que é boa.
-
-**4.** a) Não tocar quando há fogo. Um alarme falso incomoda, e o silêncio pode matar. b) Depende do jornal: um erro cala um leitor, e o outro expõe alguém a uma ofensa. O importante é decidir de propósito. c) Os dois custam caro. Para o candidato, ser descartado sem motivo, e ele nem fica sabendo.
-
-**5.** Basta tirar o `.lower()`. Ganha-se a pista de quem grita. Perde-se contagem: "Clique" no começo da frase e "clique" no meio passam a ser palavras diferentes, cada uma com menos exemplos.
-
-**6.** Por exemplo: "das mensagens boas, quantas foram para o lixo?" e "em que mensagens isso foi medido, e elas se parecem com as nossas?".
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-1).
 
 ## Resumo
 

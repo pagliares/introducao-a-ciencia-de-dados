@@ -93,6 +93,10 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 
 : {tbl-colwidths="[62,16,22]"}
 
+### Depois dos capítulos
+
+- [Apêndice A · Respostas do Pratique](apendice-a-respostas.qmd)
+
 ## Uso de inteligência artificial
 
 Usei o Claude (Opus 5.6), da Anthropic, para escrever os rascunhos das seções e dos exercícios, buscar as fontes e os dados, fazer as contas, escrever os códigos e desenhar as figuras. O estilo da narrativa e a abordagem didática são meus, definidos ao longo de várias conversas com o Claude.
@@ -122,5 +126,8 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 31/12/2026 | Nota sobre o uso de inteligência artificial: de quem são o estilo da narrativa e a abordagem didática |
 | 31/12/2026 | Cada capítulo começa com um parágrafo que apresenta o que será visto, e os parágrafos ganham recuo na primeira linha |
 | 31/12/2026 | Os subtítulos das seções ganham número, como em 1.1.1 |
+| 01/01/2027 | Seção 1.1: explicação do que são despesas empenhadas e do que é uma pessoa identificável, na LGPD |
+| 01/01/2027 | Um notebook por capítulo, com os códigos do livro, que abre no Colab |
+| 01/01/2027 | As respostas do "Pratique" vão para o Apêndice A |
 
 : {tbl-colwidths="[22,78]"}

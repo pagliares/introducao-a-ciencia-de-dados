@@ -156,6 +156,8 @@ Onde as pessoas viam os números, os sucessos ficaram maiores e os fracassos, ma
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 2](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-2.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 Você pode montar uma versão simples desse experimento. No meu, há cinco músicas **igualmente boas**. Cada pessoa escolhe uma, e a chance de cada música é proporcional às vezes em que ela já tocou:
 
 ```python
@@ -190,19 +192,7 @@ O resultado é `[308, 25, 315, 61, 296]`. A música B tocou 25 vezes e a C, 315,
 4. No código das músicas, troque a linha `ouvidas = [1, 1, 1, 1, 1]` por `ouvidas = [10, 1, 1, 1, 1]`, como se a música A tivesse comprado um anúncio. Execute em vários mundos. O que acontece?
 5. Escolha uma atividade sua que hoje vira dado e que não virava quando os seus avós tinham a sua idade. O que o registro guarda e o que ele perde?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** a) Variedade. b) Velocidade. c) Volume.
-
-**2.** a) Digitalizar: o PDF é uma cópia da página. b) Datificar: agora dá para perguntar qual assunto derruba mais gente.
-
-**3.** Quem avaliou? Quem comprou e gostou, quem teve um problema e quem desistiu da compra não avaliam com a mesma frequência. A loja também pode ter pedido avaliação só depois das vendas que deram certo. O número 12 mil não responde a isso.
-
-**4.** A música A passa a vencer na maioria dos mundos, embora não seja melhor do que as outras. Uma pequena vantagem no começo é ampliada pelo ciclo.
-
-**5.** Não há resposta única. Por exemplo, conversas: hoje, um aplicativo guarda com quem você falou, quando e por quanto tempo. O tom de voz e o motivo da conversa se perdem.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-2-1).
 
 ## Resumo
 

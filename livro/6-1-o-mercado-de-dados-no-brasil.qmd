@@ -136,6 +136,8 @@ São perguntas de quem constrói um modelo: qual é o alvo e quais são os limit
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 6](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-6.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 Comparar a vaga com o perfil é um laço e uma condição:
 
 ```python
@@ -194,21 +196,7 @@ Antes dos impostos, dá na mesma.
 5. Uma pesquisa com profissionais de dados foi divulgada num grupo de tecnologia. Quem provavelmente ficou de fora?
 6. Planeje um projeto pequeno para mostrar numa entrevista: a pergunta, os dados e uma limitação.
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** Por exemplo: "média de quem, e quantas pessoas?", "com carteira ou PJ, e em que cidades?" e "de que ano, e qual é a mediana?".
-
-**2.** O segundo. O primeiro passou de 200 para 500: 300 pessoas a mais. O segundo passou de cerca de 190 mil para 200 mil: perto de 9.500 a mais.
-
-**3.** Resposta pessoal. Procure ferramentas citadas nos requisitos que nenhuma tarefa usa.
-
-**4.** Resposta pessoal. Uma coisa só, com um prazo, tem mais chance de acontecer do que cinco.
-
-**5.** Quem trabalha com dados sem se ver como "da área", como a pessoa do setor de orçamento de uma prefeitura, quem não frequenta grupos on-line e quem está sem tempo para responder.
-
-**6.** Resposta pessoal. Por exemplo: "em que meses a minha cidade mais contrata?", com os dados do Novo CAGED, e a limitação de que só aparece o trabalho com carteira.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-6-1).
 
 ## Resumo
 

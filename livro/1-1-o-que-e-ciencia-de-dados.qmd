@@ -75,7 +75,7 @@ Cada parte apareceu na história do café:
 
 : {tbl-colwidths="[24,40,36]"}
 
-Tire um ingrediente e o trabalho manca. Sem estatística, uma oscilação comum vira notícia de crise. Sem computação, ninguém soma milhares de números à mão. Sem conhecimento do assunto, o ziguezague fica sem explicação.
+Se faltar um desses ingredientes, o trabalho fica incompleto. Sem estatística, uma oscilação comum vira notícia de crise. Sem computação, ninguém soma milhares de números à mão. Sem conhecimento do assunto, o ziguezague fica sem explicação.
 
 Pouca gente domina os três, e por isso esse trabalho costuma ser feito em equipe. Voltaremos a isso na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd).
 
@@ -102,9 +102,11 @@ O café foi um caso fácil, com dados já organizados pelo IBGE. Nem sempre é a
 
 ![Despesa empenhada, em reais da época, como consta no SICONFI em dezembro de 2026. Fonte: Tesouro Nacional, DCA Anexo I-E. [Baixar os dados](dados/despesa-varginha.csv).](figuras/despesa-varginha.svg){fig-alt="Gráfico de colunas da despesa declarada por Varginha de 2015 a 2024, em bilhões de reais. Os valores sobem aos poucos de 0,3 a 0,6 entre 2015 e 2021, saltam para 8,3 em 2022 e em 2023 e voltam a 0,9 em 2024."}
 
+O gráfico mostra as **despesas empenhadas**. São despesas públicas para as quais o governo formalizou um compromisso de pagamento, reservando recursos do orçamento para uma determinada finalidade. Isso não significa, necessariamente, que o pagamento já tenha sido realizado. Aqui, portanto, "gastou" quer dizer "se comprometeu a gastar".
+
 A cidade gastou nove vezes mais em 2022 e 2023 do que em 2024? Três pistas dizem que não:
 
-1. Os valores de 2022 e 2023 são idênticos até os centavos. Uma prefeitura faz milhares de pagamentos por ano, e dois anos não terminam com a mesma soma.
+1. Os valores de 2022 e 2023 são idênticos até os centavos. Uma prefeitura assume milhares de compromissos por ano, e dois anos não terminam com a mesma soma.
 2. O total daria cerca de R$ 60 mil por habitante. Em 2024, foram menos de R$ 7 mil.
 3. Entre os 146 municípios da região, nenhum outro dá um salto desse tamanho.
 
@@ -135,11 +137,13 @@ Você também produz dados. Pense numa quinta-feira de aula:
 : {tbl-colwidths="[23,27,22,28]"}
 :::
 
-As perguntas da última coluna parecem inofensivas. Mas os mesmos registros, juntos, dizem onde você mora, a que horas sai de casa e com quem anda. No Brasil, a Lei Geral de Proteção de Dados (LGPD) trata como dado pessoal qualquer informação ligada a uma pessoa identificada ou que possa ser identificada, e põe regras para quem usa esses dados. Guarde uma pergunta para o resto do curso: além de "o que dá para descobrir com estes dados?", pergunte "eu deveria?". Ela volta na seção [4.8](4-8-etica-e-responsabilidade.qmd).
+As perguntas da última coluna parecem inofensivas. Mas os mesmos registros, juntos, dizem onde você mora, a que horas sai de casa e com quem anda. No Brasil, a Lei Geral de Proteção de Dados (LGPD) trata como dado pessoal qualquer informação ligada a uma pessoa **identificada ou identificável**, e põe regras para quem usa esses dados. A pessoa é identificada quando o dado já diz quem ela é, como o nome completo ou o CPF. É identificável quando dá para descobrir quem ela é combinando informações, como data de nascimento, CEP e profissão.
+
+Guarde uma pergunta para o resto do curso: além de "o que dá para descobrir com estes dados?", pergunte "eu deveria?". Ela volta na seção [4.8](4-8-etica-e-responsabilidade.qmd).
 
 ## Uma espiada no código
 
-Você ainda não precisa entender Python. Só para ver a cara do trabalho, este é o cálculo da queda de 2021. Copie para uma célula do Colab e execute:
+Você ainda não precisa entender Python. Só para ver a cara do trabalho, este é o cálculo da queda de 2021. Ele está pronto no [notebook do capítulo 1](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-1.ipynb), que abre no Google Colab com uma conta Google. Clique na célula do código e aperte **Shift+Enter** para executar.
 
 ```python
 producao_2020 = 939723   # toneladas
@@ -163,7 +167,7 @@ Dois cuidados evitam os erros mais comuns. Divida sempre pelo valor **inicial**:
 
 ## Pratique
 
-1. A produção de 2022 foi de 521.753 toneladas. Mude o código acima para calcular a variação de 2021 para 2022.
+1. A produção de 2022 foi de 521.753 toneladas. Mude o código acima para calcular a variação de 2021 para 2022. O notebook tem uma célula vazia para isso.
 2. Classifique cada pergunta como descritiva, exploratória, preditiva ou causal:
     a. Quantos alunos da UNIFAL-MG moram em Varginha?
     b. Oferecer monitoria aumenta a aprovação em Cálculo?
@@ -172,17 +176,7 @@ Dois cuidados evitam os erros mais comuns. Divida sempre pelo valor **inicial**:
 3. Uma manchete diz: "Cidade registra o dobro de casos de dengue em um mês". Que informações você pediria antes de concluir que há um surto?
 4. Um aplicativo de corridas quer saber se os moradores de uma cidade estão satisfeitos com o transporte e pergunta isso aos próprios usuários. Quem ficou de fora?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** Basta trocar os valores: `(521753 - 566911) / 566911 * 100`. O resultado é `-8.0`, uma queda de 8%.
-
-**2.** a) Descritiva. b) Causal, porque pergunta o efeito de uma ação. c) Preditiva. d) Exploratória, porque procura um padrão.
-
-**3.** Não há resposta única. Boas perguntas: quantos casos eram antes (de 2 para 4 também é o dobro)? Como foi o mesmo mês nos anos anteriores, já que a dengue aumenta na estação chuvosa? A cidade passou a fazer mais testes? De onde vem o dado?
-
-**4.** Quem não usa o aplicativo: pessoas sem celular ou internet, quem anda de ônibus ou a pé e quem desistiu do aplicativo por estar insatisfeito. A resposta vale para os usuários, e não para a cidade.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-1-1).
 
 ## Resumo
 

@@ -61,6 +61,8 @@ A nota prevista é uma **média ponderada**: cada amigo vota, e o voto de quem �
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 5](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-5.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 ```python
 notas = {
     "Ana":   {"Auto": 5, "Cidade": 2, "Tropa": 1, "Que Horas": 5},
@@ -153,21 +155,7 @@ O que se pode fazer? Quem constrói pode reservar algumas posições para itens 
 5. Escreva uma versão de `semelhanca` que devolva zero quando houver menos de dois filmes em comum.
 6. A biblioteca da universidade quer recomendar livros. Que alvo você daria ao sistema? Cite um risco da sua escolha.
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** Em comum: Auto (5 e 4), Cidade (1 e 2), Que Horas (4 e 5) e Lisbela (5 e 4). As quatro diferenças são 1, e a semelhança é 1 ÷ 2 = 0,5.
-
-**2.** Espera-se um número mais baixo do que a média, porque Elisa, a mais parecida, deu 2. O programa responde com `prever("Célia", "Bacurau")`, que dá 3,2, contra 3,7 da média.
-
-**3.** As receitas mais populares, com variedade: um prato rápido, um vegetariano, um doce. O que elas escolherem começa a encher a tabela.
-
-**4.** a) A pessoa pode ter saído da sala. b) Um título exagerado ganha o clique e decepciona. c) Talvez ela nem tenha visto a sugestão, ou já tivesse o produto.
-
-**5.** Troque a condição por `if len(diferencas) < 2:`.
-
-**6.** Resposta pessoal. "Livros retirados" é fácil de medir e favorece os livros obrigatórios das disciplinas. "Livros lidos até o fim" é melhor, mas a biblioteca não tem como saber, e talvez não deva.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-3).
 
 ## Resumo
 

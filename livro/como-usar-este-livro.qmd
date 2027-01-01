@@ -17,15 +17,15 @@ São seis capítulos, divididos em seções numeradas. O começo de cada seção
 
 ## Como executar os códigos
 
-Use o Google Colab, que é gratuito e roda no navegador. Abra um notebook em <https://colab.research.google.com>, escreva o código numa célula e aperte **Shift+Enter**. A página [Ambiente](../ambiente.qmd) explica também como instalar o Python no seu computador.
+Use o Google Colab, que é gratuito e roda no navegador. Cada capítulo tem um notebook com os códigos prontos: [1](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-1.ipynb), [2](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-2.ipynb), [3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), [4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb), [5](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-5.ipynb) e [6](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-6.ipynb). Abra-o com uma conta Google, clique numa célula e aperte **Shift+Enter**. Para começar um notebook vazio, entre em <https://colab.research.google.com>. A página [Ambiente](../ambiente.qmd) explica também como instalar o Python no seu computador.
 
 - **Execute na ordem.** Dentro de uma seção, um trecho pode usar variáveis e funções criadas nos anteriores. Se aparecer `NameError`, volte e execute o que ficou para trás.
-- **Digite, principalmente no capítulo 4.** Se preferir copiar, copie do site: a cópia a partir do PDF pode perder os recuos, e no Python eles fazem parte do código.
+- **Digite, principalmente no capítulo 4.** Se travar, compare com o notebook do capítulo. Não copie do PDF: a cópia pode perder os recuos, e no Python eles fazem parte do código.
 - **Mude alguma coisa.** Troque um valor, tente prever o resultado e execute de novo.
 
 ## Como aproveitar o "Pratique"
 
-Toda seção tem exercícios, e as respostas vêm logo depois. No site, elas ficam fechadas até você clicar. No PDF, ficam à vista, então cubra a página. Tente resolver antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta é um exemplo, e a sua pode ser diferente e boa.
+Toda seção tem exercícios, e as respostas ficam no [Apêndice A](apendice-a-respostas.qmd), no fim do livro. Tente resolver antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta é um exemplo, e a sua pode ser diferente e boa.
 
 ## Site, PDF e repositório
 

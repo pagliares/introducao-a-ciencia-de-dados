@@ -108,6 +108,8 @@ Há um limite nessa liberdade. Quem procura bastante sempre encontra algum padr�
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 O PIB por habitante, em milhares de reais, de sete municípios. Extrema é o último:
 
 ```python
@@ -131,19 +133,7 @@ Com Extrema, a média é 85 e a mediana, 39. Sem ela, a média cai para 44, e a 
 4. Numa tabela de pacientes, a coluna "idade" tem 14 pessoas com 999 anos. O que deve ter acontecido e o que você faria?
 5. Escolha uma coluna qualquer do arquivo de [municípios](dados/municipios-sul-de-minas.csv). Escreva a sua expectativa, abra o arquivo numa planilha, ponha em ordem e veja os três maiores e os três menores. Algo surpreendeu?
 
-::: {.callout-tip collapse="true"}
-## Respostas
-
-**1.** Não há resposta única. a) Pode ignorar o nome dos clientes; não pode ignorar o dia da semana e os feriados. b) Pode ignorar a cor do ônibus; não pode ignorar o horário, por causa do trânsito.
-
-**2.** A soma é 36.100, e a média, cerca de 6.017. A mediana é 2.300, o meio entre 2.200 e 2.400. A mediana descreve melhor o que um funcionário típico recebe. Ninguém na empresa ganha perto da média.
-
-**3.** "E nos casos que ele não viu?" Acertar tudo no ajuste é sinal de que ele pode ter decorado.
-
-**4.** Provavelmente 999 é um código para "não informado". Confira na documentação do sistema. Se for isso, trate como vazio, sem apagar as pessoas, e registre a decisão. Se entrar na média, o 999 estraga a conta.
-
-**5.** Depende da coluna. Em "cafe_area_ha", por exemplo, os menores são zero, e vale lembrar o que esse zero quer dizer.
-:::
+As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-3).
 
 ## Resumo
 
