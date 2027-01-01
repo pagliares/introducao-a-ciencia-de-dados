@@ -75,7 +75,7 @@ Cada parte apareceu na história do café:
 
 : {tbl-colwidths="[24,40,36]"}
 
-Tire um ingrediente e o trabalho manca. Sem estatística, uma oscilação comum vira notícia de crise. Sem computação, ninguém soma milhares de números à mão. Sem conhecimento do assunto, o ziguezague fica sem explicação.
+Se faltar um desses ingredientes, o trabalho fica incompleto. Sem estatística, uma oscilação comum vira notícia de crise. Sem computação, ninguém soma milhares de números à mão. Sem conhecimento do assunto, o ziguezague fica sem explicação.
 
 Pouca gente domina os três, e por isso esse trabalho costuma ser feito em equipe. Voltaremos a isso na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd).
 
