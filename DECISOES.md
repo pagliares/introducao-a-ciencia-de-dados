@@ -620,3 +620,7 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 **Decidido.** O capítulo 1 do livro passa a se chamar *Dos dados às respostas*. Antes era *Introdução*, que não dizia do que o capítulo trata. A seção 1.1 continua como "O que é ciência de dados?".
 
 - A unidade 1 da disciplina (aulas 1 e 2) continua com o nome "Introdução" no cronograma, nos slides e no programa de ensino.
+
+## 2026-12-31 · Título da seção 3.5 do livro
+
+**Em avaliação.** A seção 3.5 passa a se chamar *Algoritmos e modelos*, sem "em linguagem simples". O endereço da página não muda. A aula 10 mantém o título no cronograma e nos slides.
