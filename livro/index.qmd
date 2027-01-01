@@ -4,7 +4,7 @@ pagetitle: "Livro"
 subtitle: "O livro da disciplina · Prof. Rodrigo Martins Pagliares"
 ---
 
-Parte da bibliografia da disciplina está em inglês. Este livro traz os temas das aulas em português, com as minhas explicações e os meus exemplos. Este livro é atualizado constantemente: uma seção já publicada pode ganhar exemplos e correções depois das aulas, então vale voltar a ela.
+Parte da bibliografia da disciplina está em inglês. Este livro traz os temas das aulas em português, com as minhas explicações e os meus exemplos. Ele é atualizado constantemente: uma seção já publicada pode ganhar exemplos e correções depois das aulas, então vale voltar a ela.
 
 [Baixar o livro em PDF](livro.pdf){.btn .btn-primary .botao-livro download="introducao-a-ciencia-de-dados.pdf"}
 
