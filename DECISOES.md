@@ -673,3 +673,9 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - A foto é do Projeto Café Gato-Mourisco, feita em São Sebastião da Grama (SP) e publicada no [Unsplash](https://unsplash.com/photos/a-tree-with-red-berries-wg_9DiU1mSk), com licença de uso livre. O crédito fica na página do sumário.
 - A data da versão também vai para a página do sumário, para o aluno saber qual PDF tem.
 - O fundo da capa é `recursos/capa/livro-capa.jpg`, gerado por `scripts/gerar_capa_livro.py`.
+
+## 2027-01-01 · Subtítulo na capa do livro
+
+**Decidido.** A capa ganha o subtítulo "Com Python e dados do Sul de Minas", logo abaixo do título. Ele explica a foto do café e diferencia o livro de outros com o mesmo título. Muda a decisão de 24/12/2026, que deixava o livro sem subtítulo.
+
+- O subtítulo aparece só na capa. O nome do livro continua *Introdução à Ciência de Dados* no site, no arquivo e nas citações.
