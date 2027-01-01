@@ -193,3 +193,16 @@ body.quarto-dark .selo-publicado { color: #8ff0d0; background: #0f4538; border-c
 .chamada-livro .btn:hover, .botao-livro:hover { background: #184c87; border-color: #184c87; }
 body.quarto-dark .chamada-livro { background: #13233d; }
 @media (max-width: 767.98px) { .chamada-livro { flex-direction: column; align-items: flex-start; } }
+
+/* ===== Livro: recuo na primeira linha dos parágrafos =====
+   Vale só para o texto corrido das páginas de livro/ (classe definida em
+   livro/_metadata.yml). Listas, tabelas, citações, caixas e legendas ficam de
+   fora, porque a regra só alcança parágrafos soltos na página ou na seção.
+   No PDF, o recuo equivalente está em scripts/livro-pdf.js. */
+.pagina-livro #quarto-document-content > p,
+.pagina-livro #quarto-document-content section > p,
+.pagina-livro .abertura-capitulo > p { text-indent: 2em; }
+/* Sem recuo: a linha com o selo da seção, botões e figuras. */
+.pagina-livro #quarto-document-content > p:has(> .selo:first-child),
+.pagina-livro #quarto-document-content p:has(> .btn),
+.pagina-livro #quarto-document-content p:has(> img:only-child) { text-indent: 0; }

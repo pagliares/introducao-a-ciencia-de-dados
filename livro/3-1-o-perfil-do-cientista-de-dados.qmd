@@ -3,6 +3,10 @@ title: "3.1 O perfil do cientista de dados"
 subtitle: "Capítulo 3 · Noções de atuação do profissional"
 ---
 
+::: {.abertura-capitulo}
+Este capítulo mostra o que faz um cientista de dados e como ele pensa. Primeiro, vemos as competências da profissão e por que elas costumam se dividir numa equipe. Em seguida, vêm o pensamento estatístico, os modelos e a análise exploratória. Por fim, acompanhamos um projeto do começo ao fim e conhecemos três algoritmos, cada um para um tipo de pergunta.
+:::
+
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [6](../aulas/aula-06/index.qmd).
 
 Uma secretaria municipal de saúde tem um problema: muita gente marca consulta e não aparece. O horário fica vazio, e quem está na fila continua esperando. A secretária quer contratar um cientista de dados para resolver.

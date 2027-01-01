@@ -3,6 +3,10 @@ title: "5.1 Filtros de spam"
 subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 ---
 
+::: {.abertura-capitulo}
+Este capítulo leva a ciência de dados para situações em que ela já faz parte da vida das pessoas: a caixa de e-mail, o preço do café, as sugestões de filmes, as fraudes, o jornalismo e a saúde. Cada uma traz uma ideia que serve também para outros problemas, e um cuidado que vem com ela. As duas últimas seções tratam das competições de dados e da engenharia que mantém tudo funcionando.
+:::
+
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [23](../aulas/aula-23/index.qmd).
 
 Em 2025, 45 de cada 100 e-mails que circularam no mundo eram *spam*: mensagens que ninguém pediu, enviadas em massa. A estimativa é da Kaspersky, uma empresa de segurança. Abra a sua caixa de entrada. Provavelmente ela não tem 45% de lixo, porque alguém separou antes de você.
