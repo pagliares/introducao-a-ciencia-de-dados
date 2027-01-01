@@ -27,214 +27,323 @@ Aula 05
 
 :::: {.columns}
 ::: {.column width="74%"}
-- O cenário atual (com um pouco de história)\
-  [cap. 1, *The Current Landscape (with a Little History)*]{.secao-inline}
-- O papel do cientista social\
-  [cap. 1, *The Role of the Social Scientist in Data Science*]{.secao-inline}
-- Empregos em ciência de dados\
-  [cap. 1, *Data Science Jobs*]{.secao-inline}
+- Um cargo novo na lista do Ministério do Trabalho
+- Três linhas: estatística, computação e negócios
+- O encontro: 2008
+- O diagrama de Conway
+- Quem pergunta pelas pessoas
+- Debate: é um campo novo?
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 1
+*Introdução à Ciência de Dados*, [seção 2.2](../../livro/2-2-de-onde-veio-o-cientista-de-dados.qmd)
 :::
 :::
 ::::
 
-# O cenário atual (com um pouco de história)
+# Um cargo novo
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro, seção 2.2
 :::
 
-## O que é ciência de dados?
+## Em 2005, ninguém conhecia
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro 2.2
 :::
 
-- É algo novo, ou é só estatística ou *analytics* com outra marca?
-- É real, ou é puro *hype*? E, se for novo e real, o que isso significa?
-- Uma forma de entender o que está acontecendo é ver as discussões *online*. Isso não diz o que é ciência de dados, mas diz ao menos o que outras pessoas pensam que ela é.
-- No Quora, numa discussão de 2010 sobre “O que é ciência de dados?”, responde Mike Driscoll, CEO da Metamarkets.
+- Em 2005, as empresas não usavam o nome “cientista de dados”, e o Brasil não tinha nenhuma graduação na área.
+- O primeiro curso brasileiro abriu as portas em **2018**.
+- Hoje o cargo tem código oficial na Classificação Brasileira de Ocupações: **2112-20**.
 
-## A resposta de Driscoll
+Esse código fica na família 2112, a dos **profissionais de estatística**.
+
+**Então cientista de dados é um estatístico com nome novo?** Guarde a sua resposta. Vamos voltar a ela no fim da aula.
+
+# Três linhas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro, seção 2.2
 :::
 
-> A ciência de dados, como é praticada, é uma mistura de *hacking* movido a Red Bull e estatística inspirada no expresso.
->
-> Mas a ciência de dados não é apenas *hacking*, porque, quando os *hackers* terminam de depurar seus comandos de uma linha em Bash e seus *scripts* em Pig, poucos deles se importam com métricas de distância não euclidianas.
-
-## A resposta de Driscoll (cont.)
+## A linha da estatística
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro 2.2 · *A linha da estatística*
 :::
 
-> E a ciência de dados não é apenas estatística, porque, quando os estatísticos terminam de teorizar o modelo perfeito, poucos conseguiriam ler um arquivo delimitado por tabulações no R, mesmo que o emprego deles dependesse disso.
->
-> A ciência de dados é a **engenharia civil dos dados**. Seus adeptos possuem um conhecimento prático de ferramentas e materiais, aliado a uma compreensão teórica do que é possível.
+- “Estatística” vem de “Estado”: governos contam gente há muito tempo.
+- **1962:** John Tukey defende que a **análise de dados** é uma ciência própria, mais ampla do que a estatística dos livros.
+- **1997:** Jeff Wu pergunta, no título de uma palestra, “Estatística = ciência de dados?”.
+- **2001:** William Cleveland propõe um plano para reformar os cursos de estatística, com mais computação. A teoria ficaria com 20% do esforço.
 
-## Figura 1-1
+Estatísticos propuseram a expressão bem antes de ela virar moda nas empresas.
+
+## A linha da computação
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro 2.2 · *A linha da computação*
+:::
+
+- **1890:** Herman Hollerith cria uma máquina que lê cartões perfurados para apurar o censo dos Estados Unidos. A empresa dele é uma das que deram origem à IBM.
+- **1974:** Peter Naur já usa a expressão *data science* para o trato dos dados no computador.
+- Da computação vieram os **bancos de dados** e o **aprendizado de máquina** (*machine learning*), em que o programa aprende uma regra a partir de exemplos.
+
+## Duas culturas
+
+::: {.secao-livro}
+Nosso livro 2.2 · *A linha da computação*
+:::
+
+Em 2001, o estatístico Leo Breiman descreveu um desencontro:
+
+| | Quer... | Pergunta típica sobre o café |
+|---|---|---|
+| Cultura da estatística | **Explicar** como os dados surgiram | Por que a safra caiu em 2022? |
+| Cultura da computação | **Acertar** a próxima previsão | Quanto será colhido no ano que vem? |
+
+Ele deu uma bronca nos colegas: estavam perdendo bons problemas por ignorar a segunda.
+
+**E você?** Qual das duas perguntas lhe interessa mais?
+
+## A linha dos negócios
+
+::: {.secao-livro}
+Nosso livro 2.2 · *A linha dos negócios*
+:::
+
+- **1958:** Hans Peter Luhn, da IBM, descreve um “sistema de inteligência de negócios” (*business intelligence*).
+- Até hoje, **BI** é o nome dos relatórios e painéis que mostram o que aconteceu com vendas, estoques e clientes.
+- Faltava gente capaz de ir além do relatório: inventar uma pergunta, juntar dados, testar a resposta e colocá-la dentro do produto.
+
+# O encontro
+
+::: {.secao-livro}
+Nosso livro, seção 2.2
+:::
+
+## Uma ideia que não empolgou
+
+::: {.secao-livro}
+Nosso livro 2.2 · *O encontro*
+:::
+
+Em 2006, o físico **Jonathan Goldman** entrou no LinkedIn, que tinha menos de 8 milhões de contas.
+
+- Ele percebeu que dava para adivinhar quem se conhecia: pessoas da mesma escola ou da mesma empresa.
+- Os engenheiros não se empolgaram. Ele testou a ideia num pequeno anúncio dentro do site.
+- O resultado foi tão bom que virou parte do produto: “pessoas que talvez você conheça”.
+
+**O que Goldman usou de cada linha: estatística, computação e negócios?**
+
+## Que nome dar ao cargo?
+
+::: {.secao-livro}
+Nosso livro 2.2 · *O encontro*
+:::
+
+Em **2008**, DJ Patil, do LinkedIn, e Jeff Hammerbacher, do Facebook, compararam as opções:
+
+| Opção | O problema |
+|---|---|
+| Analista | Parecia pouco para quem também construía coisas |
+| Cientista pesquisador | Lembrava alguém isolado num laboratório, longe do produto |
+| **Cientista de dados** (*data scientist*) | Foi a escolhida |
+
+## “A profissão mais sexy do século XXI”
+
+::: {.secao-livro}
+Nosso livro 2.2 · *O encontro*
+:::
+
+Em outubro de **2012**, a revista *Harvard Business Review* publicou esse título, e aí todo mundo quis ser cientista de dados.
+
+**Aplique o teste da aula 3:** quem conta a história ganha com ela?
+
+Um dos autores do artigo era DJ Patil, que tinha ajudado a escolher o nome do cargo.
+
+## A história em uma tabela
+
+::: {.secao-livro}
+Nosso livro 2.2 · *O encontro*
+:::
+
+| Ano | O que aconteceu | Linha |
+|:--:|------------------------------|-------|
+| 1890 | Censo dos Estados Unidos com cartões perfurados | Computação |
+| 1958 | Luhn descreve um sistema de *business intelligence* | Negócios |
+| 1962 | Tukey defende a análise de dados como ciência | Estatística |
+| 1974 | Naur usa a expressão *data science* | Computação |
+| 1997 | Wu pergunta se as duas áreas são a mesma | Estatística |
+| 2001 | O plano de Cleveland e as duas culturas de Breiman | Estatística |
+| 2008 | Patil e Hammerbacher escolhem o nome do cargo | Negócios |
+| 2010 | Conway publica o seu diagrama | As três |
+| 2018 | Começa a primeira graduação no Brasil | As três |
+
+# Um desenho que ficou famoso
+
+::: {.secao-livro}
+Nosso livro, seção 2.2
+:::
+
+## O diagrama de Conway
+
+::: {.secao-livro}
+Nosso livro 2.2 · *Um desenho que ficou famoso*
 :::
 
 :::: {.columns}
-::: {.column width="50%"}
-![](imagens/fig-1-1-venn-conway.png){.figura-livro fig-alt="Diagrama de Venn de Drew Conway: três círculos, habilidades de hacker, conhecimento de matemática e estatística e conhecimento substantivo, com a ciência de dados na interseção dos três"}
+::: {.column width="58%"}
+![](../../livro/figuras/venn-conway.svg){.figura-livro fig-alt="Três círculos que se cruzam: habilidades de programação, matemática e estatística, e conhecimento do assunto. Programação com matemática dá aprendizado de máquina. Matemática com conhecimento do assunto dá pesquisa tradicional. Programação com conhecimento do assunto dá zona de perigo. No centro, onde os três se cruzam, está a ciência de dados."}
 :::
-::: {.column width="50%"}
-Driscoll cita o diagrama de Venn da ciência de dados de Drew Conway, de 2010.
+::: {.column width="42%"}
+Drew Conway, que estudava ciência política, desenhou os três círculos em 2010.
 
 ::: {.legenda-figura}
-Figura 1-1. Diagrama de Venn da ciência de dados de Drew Conway.
-
-- *Hacking Skills*: habilidades de *hacker*
-- *Math & Statistics Knowledge*: conhecimento de matemática e estatística
-- *Substantive Expertise*: conhecimento substantivo
-- *Machine Learning*: aprendizado de máquina
-- *Traditional Research*: pesquisa tradicional
-- *Danger Zone!*: zona de perigo!
-- *Data Science*: ciência de dados
+Redesenhado e traduzido. No original, o círculo da programação se chama *hacking skills*: quem se vira com o computador, e não quem invade sistemas.
 :::
 :::
 ::::
 
-## As habilidades “sexy”
+## Quando falta um círculo
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro 2.2 · *Um desenho que ficou famoso*
 :::
 
-Driscoll também menciona as habilidades “sexy” dos *data geeks*, do texto de Nathan Yau de 2009, “Rise of the Data Scientist” (“A ascensão do cientista de dados”), que incluem:
+- **Sem conhecimento do assunto:** aprendizado de máquina. O modelo pode acertar bastante, mas ninguém sabe se a pergunta importava.
+- **Sem programação:** pesquisa tradicional. É um trabalho sério, que esbarra quando os dados não cabem na planilha.
+- **Sem estatística:** zona de perigo. A pessoa faz o computador cuspir um resultado e não sabe que ele pode ser fruto do acaso. É perigoso porque parece convincente.
 
-- **Estatística** (a análise tradicional em que você está acostumado a pensar)
-- ***Data munging*** (interpretar, extrair e formatar dados)
-- **Visualização** (gráficos, ferramentas etc.)
+## Em que região está cada um?
 
-## Um saco de truques?
+Em duplas (4 min):
+
+1. Uma enfermeira aprendeu a programar e anuncia que um remédio funciona, depois de olhar cinco pacientes.
+2. Uma engenheira e um estatístico preveem a demanda por ônibus sem falar com ninguém que use ou dirija ônibus.
+3. Uma bióloga planeja bem o seu estudo e analisa 60 plantas com papel e calculadora.
+
+**Respostas:** 1. zona de perigo. 2. aprendizado de máquina. 3. pesquisa tradicional.
+
+## Os limites do desenho
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro 2.2 · *Um desenho que ficou famoso*
 :::
 
-Mas espere: a ciência de dados é só um saco de truques? Ou é a extensão lógica de outros campos, como a estatística e o aprendizado de máquina?
+- Ele não mostra a **comunicação** nem a **ética**.
+- Dá a impressão de que cada pessoa precisa estar no centro. Quase ninguém está.
 
-- Cosma Shalizi e Cathy discutem, em seus blogs, a diferença entre um estatístico e um cientista de dados.
-- Cosma argumenta que qualquer departamento de estatística que se preze faz tudo o que aparece nas descrições de ciência de dados que ele vê.
-- Para ele, a ciência de dados seria só uma nova marca e uma tomada indesejada da estatística.
+O centro costuma ser ocupado por uma **equipe**, o tema da próxima aula.
 
-## “A palavra com ‘E’”
+## Outra imagem: a engenharia civil
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+O'Neil e Schutt cap. 1 · *The Current Landscape*
 :::
 
-Nancy Geller, presidente da ASA, em 2011, no artigo “Don't shun the ‘S’ word” (“Não evitem a palavra com ‘E’”), defende a estatística:
+Em 2010, Mike Driscoll, que dirigia uma empresa de dados, propôs outra comparação:
 
-> Precisamos dizer às pessoas que os Estatísticos são os que dão sentido ao dilúvio de dados na ciência, na engenharia e na medicina; que a estatística fornece métodos de análise de dados em todos os campos, da história da arte à zoologia; que é empolgante ser Estatístico no século XXI por causa dos desafios trazidos pela explosão de dados em todos esses campos.
+> “A ciência de dados é a engenharia civil dos dados.”
 
-## Indústria, não academia
+Para ele, é um conhecimento **prático** de ferramentas e materiais, aliado a uma compreensão **teórica** do que é possível.
+
+**Para conversar:** o que essa imagem mostra que o diagrama de Conway esconde?
+
+# Quem pergunta pelas pessoas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro, seção 2.2
 :::
 
-- Entendemos o argumento (“da história da arte à zoologia” representa a ideia de “de A a Z”), mas ela meio que dá um tiro no pé: esses exemplos não correspondem ao mundo da alta tecnologia, de onde vem boa parte da explosão de dados.
-- Boa parte do desenvolvimento do campo acontece na **indústria**, não na academia.
-- Há pessoas com o cargo de cientista de dados nas empresas, mas não há professores de ciência de dados na academia. (Embora isso talvez esteja mudando.)
-
-## Origem do termo
+## O emprego em Carmo da Cachoeira
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro 2.2 · *Quem pergunta pelas pessoas*
 :::
 
-- DJ Patil contou como ele e Jeff Hammerbacher, então no LinkedIn e no Facebook, cunharam o termo “cientista de dados” em **2008**. Foi aí que “cientista de dados” surgiu como cargo.
-- (A Wikipédia só ganhou um verbete sobre ciência de dados em 2012.)
+![](../../livro/figuras/emprego-carmo.svg){.figura-livro .figura-larga fig-alt="Gráfico com duas linhas, de janeiro a dezembro. As admissões ficam perto de 110 por mês, saltam para 284 em maio e junho e voltam a 120 em julho. Os desligamentos ficam perto de 100 até julho, sobem para 220 em agosto e continuam altos até outubro."}
 
-## Um padrão ganha um nome
+::: {.legenda-figura .legenda-abaixo}
+Admissões e desligamentos com carteira, por mês, na média de cinco anos. Fonte: Ministério do Trabalho e Emprego, Novo CAGED.
+:::
+
+**O que acontece em maio? E em agosto?**
+
+## Cada círculo faz a sua parte
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro 2.2 · *Quem pergunta pelas pessoas*
 :::
 
-- No Google, era preciso trabalhar em equipe em problemas que pediam uma combinação de estatística e ciência da computação, com curiosidade e persistência.
-- Quando esse conjunto de habilidades se espalhou para outras empresas do Vale do Silício, exigiu um novo cargo.
-- Quando virou um padrão, mereceu um nome. E, quando ganhou um nome, todo mundo quis ser um.
-- Piorou quando a *Harvard Business Review* declarou cientista de dados “a profissão mais sexy do século XXI”.
+- A **programação** baixou as planilhas e juntou os 60 meses.
+- A **estatística** mostrou que o desenho se repete nos cinco anos. As demissões de agosto são um padrão, e não uma crise.
+- O **conhecimento do assunto** sugere o motivo: é uma cidade de café. As contratações vêm no começo da colheita, e as demissões, à medida que ela termina.
 
-## O papel do cientista social
+Poderíamos parar aqui. **O que ainda falta perguntar?**
+
+## O que um cientista social pergunta
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Role of the Social Scientist in Data Science*
+Nosso livro 2.2 · *Quem pergunta pelas pessoas*
 :::
 
-- LinkedIn e Facebook são empresas de redes sociais. Muitas vezes, a definição de cientista de dados inclui um híbrido de estatístico, engenheiro de *software* e **cientista social**.
-- Isso fazia sentido em empresas cujo produto era social, e ainda faz quando lidamos com comportamento humano ou de usuários.
-- Mas, pelo diagrama de Venn de Drew Conway, os problemas de ciência de dados atravessam disciplinas: é a isso que o conhecimento substantivo se refere.
+- Quem **não aparece**? A tabela só tem carteira assinada. Quem colhe sem registro não existe para ela.
+- De onde vêm as pessoas contratadas em maio, e para onde vão em setembro?
+- Como se vive o resto do ano com uma renda que dura três ou quatro meses?
+- O que acontece com elas se a colheita for toda feita por máquinas?
 
-## Depende do problema
+A área que junta os dois mundos se chama **ciência social computacional** (*computational social science*).
+
+## Uma manchete
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Role of the Social Scientist in Data Science*
+Nosso livro 2.2 · *Quem pergunta pelas pessoas*
 :::
 
-- Se forem problemas com cara de ciências sociais, como recomendação de amigos, pessoas que você talvez conheça ou segmentação de usuários, então, sem dúvida, chamem o cientista social!
-- Cientistas sociais costumam fazer boas perguntas e ter boas qualidades de investigação. Um cientista social que também domine a parte quantitativa e a programação é um ótimo cientista de dados.
+> “Carmo da Cachoeira perde 130 empregos em agosto.”
 
-## Ciências sociais computacionais
+O número está certo. **A manchete é honesta?**
+
+Conversem em duplas (3 min) e escrevam uma versão melhor.
+
+# Debate: é um campo novo?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Role of the Social Scientist in Data Science*
+Nosso livro, seção 2.2
 :::
 
-- Mas é quase um artefato “histórico” (entre aspas porque 2008 não foi há tanto tempo) limitar a ideia de cientista de dados a alguém que só trabalha com dados de comportamento de usuários *online*.
-- Há outro campo emergente, chamado **ciências sociais computacionais**, que poderia ser visto como um subconjunto da ciência de dados.
-
-## Antes dos cientistas de dados
+## Três respostas comuns
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro 2.2 · *Afinal, é um campo novo?*
 :::
 
-- Podemos voltar ainda mais. Em **2001**, William Cleveland escreveu um artigo de posicionamento chamado “Data Science: An action plan to expand the field of statistics” (“Ciência de dados: um plano de ação para expandir o campo da estatística”).
-- Então a ciência de dados existia antes dos cientistas de dados? Isso é semântica, ou faz sentido?
+1. **“É estatística com nome novo.”** Os métodos vêm de lá.
+2. **“É uma área nova.”** Obter dados bagunçados, programar, pôr o modelo num produto e conversar com quem decide não faziam parte do curso tradicional.
+3. **“É um ofício, e não uma ciência.”** O que define a área seria a prática, como na engenharia.
 
-## Perguntas em aberto
+**Debate (15 min):** cada terço da sala defende uma resposta, com um fato da aula como apoio. Depois, quem quiser muda de lado e explica por quê.
+
+## A minha posição
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape (with a Little History)*
+Nosso livro 2.2 · *Afinal, é um campo novo?*
 :::
 
-- Dá para definir a ciência de dados pelo que os cientistas de dados fazem?
-- Quem define o campo, afinal? Há muito barulho e *hype*: é a mídia que define?
-- Ou devemos confiar nos praticantes, os autoproclamados cientistas de dados? Ou existe alguma autoridade de fato?
+Fico com a segunda, com uma dívida grande para com a primeira.
 
-Vamos deixar essas perguntas em aberto por enquanto, mas voltaremos a elas ao longo do livro.
+- Os ingredientes são antigos.
+- O que é novo é ter as três linhas trabalhando juntas, com a cobrança de que outras pessoas possam **conferir** o resultado.
+- E há empregos, cursos e problemas à espera. A discussão sobre o nome pode continuar enquanto trabalhamos.
 
-## Empregos em ciência de dados
+## Resumo
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape · Data Science Jobs*
-:::
-
-- Columbia acabou de decidir criar um Instituto de Ciências de Dados e Engenharia com a ajuda de Bloomberg.
-- Havia 465 vagas para cientistas de dados só na cidade de Nova York na última vez que verificamos. É muito.
-- Então, **mesmo que a ciência de dados não seja um campo de verdade, ela tem empregos de verdade**.
-
-## Ninguém é especialista em tudo
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *The Current Landscape · Data Science Jobs*
-:::
-
-- A maioria das vagas pede que os cientistas de dados sejam especialistas em ciência da computação, estatística, comunicação e visualização de dados, e que tenham amplo conhecimento do domínio.
-- Ninguém é especialista em tudo. Por isso, faz mais sentido criar **equipes** de pessoas com perfis e especialidades diferentes: juntas, elas podem se especializar em todas essas coisas.
+- A ciência de dados nasceu do encontro de três linhas: **estatística, computação e negócios**.
+- Estatísticos já falavam em “ciência de dados” nos anos 1990. O **cargo** ganhou esse nome em 2008.
+- Programar e conhecer o assunto sem saber estatística é a **zona de perigo**.
+- O centro do diagrama costuma ser uma **equipe**.
+- Pergunte pelas **pessoas** por trás da tabela e por quem ficou fora dela.

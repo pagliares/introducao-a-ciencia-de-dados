@@ -690,3 +690,6 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - O roteiro mostra a capa do nosso livro, `recursos/livros/introducao-a-ciencia-de-dados.jpg`.
 - Aula 2: segue a seção 1.1. Ficam a atividade "Seu rastro de dados", com a tabela do livro, e, de Grus, a definição (para comparar com a nossa) e o caso da Target (para discutir ética). Saem OkCupid, Facebook e as campanhas eleitorais americanas.
 - Semana 1: a seção 1.1 e o "Pratique" entram no lugar das leituras de Grus e de O'Neil e Schutt, que viram leitura opcional, fora das 3h20.
+- Aulas 3 e 4: seguem a seção 2.1, dividida em "O que é exagero" (aula 3) e "O que é novo de verdade" (aula 4). De O'Neil e Schutt ficam a desconfiança das autoras com o *hype*, a passagem de Rachel pelo Google e a pergunta "quem é o nós?". A aula 4 ganha a simulação das músicas em Python.
+- Aula 5: segue a seção 2.2. De O'Neil e Schutt fica a comparação de Mike Driscoll com a engenharia civil. O diagrama de Conway passa a ser o redesenho em português do livro.
+- Semanas 2 e 3: as seções 2.1, 2.2 e 3.1 entram no lugar do cap. 1 de O'Neil e Schutt, que vira leitura opcional. O Pratique da 2.2 substitui o parágrafo sobre o diagrama de Conway.

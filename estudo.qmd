@@ -22,8 +22,8 @@ A semana de estudo começa na segunda, com a primeira aula, e vai até o domingo
 | Semana | Período | Aulas | Foco das 3h20 | Onde está o Estudo da semana |
 |:-:|---|:-:|---|---|
 | 1 | 01/03 a 07/03 | 1–2 | Estudo: o que é ciência de dados (nosso livro, seção 1.1) | [Aula 02](aulas/aula-02/index.qmd#estudo-da-semana) |
-| 2 | 08/03 a 14/03 | 3–4 | Estudo: Big Data, o “hype” e a datificação (O'Neil e Schutt cap. 1) | [Aula 04](aulas/aula-04/index.qmd#estudo-da-semana) |
-| 3 | 15/03 a 21/03 | 5–6 | Estudo: a história da área e o perfil do cientista de dados | [Aula 06](aulas/aula-06/index.qmd#estudo-da-semana) |
+| 2 | 08/03 a 14/03 | 3–4 | Estudo: Big Data, o “hype” e a datificação (nosso livro, seção 2.1) | [Aula 04](aulas/aula-04/index.qmd#estudo-da-semana) |
+| 3 | 15/03 a 21/03 | 5–6 | Estudo: a história da área e o perfil do cientista de dados (nosso livro, seções 2.2 e 3.1) | [Aula 06](aulas/aula-06/index.qmd#estudo-da-semana) |
 | 4 | 22/03 a 28/03 | 7–8 | **Trabalho:** [exercício 1](exercicios/exercicio-01.qmd) (entrega 29/03) | [Aula 08](aulas/aula-08/index.qmd#estudo-da-semana) |
 | 5 | 29/03 a 04/04 | 9–10 | Estudo: análise exploratória e algoritmos (O'Neil e Schutt caps. 2 e 3) | [Aula 10](aulas/aula-10/index.qmd#estudo-da-semana) |
 | 6 | 05/04 a 11/04 | 11–12 | Estudo: primeiros passos em Python, funções e textos | [Aula 12](aulas/aula-12/index.qmd#estudo-da-semana) |

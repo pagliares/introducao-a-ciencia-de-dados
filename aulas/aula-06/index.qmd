@@ -22,10 +22,12 @@ Lançamento do [exercício 1](../../exercicios/exercicio-01.qmd).
 
 | Atividade | Tempo |
 |---|:-:|
-| Terminar a leitura de O'Neil e Schutt cap. 1 (história da área e perfil do cientista de dados) | 1h30 |
-| Pesquisar e escrever um parágrafo sobre o diagrama de Venn de Drew Conway: quais são os três círculos e o que fica na interseção | 50 min |
+| Ler as seções [2.2](../../livro/2-2-de-onde-veio-o-cientista-de-dados.qmd) e [3.1](../../livro/3-1-o-perfil-do-cientista-de-dados.qmd) do nosso livro, anotando as ideias principais | 1h30 |
+| Fazer o [Pratique](../../livro/2-2-de-onde-veio-o-cientista-de-dados.qmd#pratique) da seção 2.2 e só depois conferir no [Apêndice A](../../livro/apendice-a-respostas.qmd#respostas-2-2) | 50 min |
 | Ler o enunciado do [exercício 1](../../exercicios/exercicio-01.qmd) e fazer um primeiro rascunho do seu perfil de competências | 40 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
+
+**Para ir além** (opcional, fora das 3h20): o Pratique da seção 3.1 e, em inglês, o restante do cap. 1 de O'Neil e Schutt (história da área e perfil do cientista de dados).
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

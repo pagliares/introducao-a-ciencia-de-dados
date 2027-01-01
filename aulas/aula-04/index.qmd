@@ -5,7 +5,7 @@ subtitle: "Qui 11/03/2027 · 19h · Unidade II · Evolução da área de Ciênci
 
 ## Conteúdo
 
-Datificação do cotidiano; por que a área cresceu na última década e meia; produtos de dados e o ciclo de retroalimentação entre comportamento e produto.
+Datificação do cotidiano; digitalizar e datificar; por que a área cresceu na última década e meia; produtos de dados e o ciclo de retroalimentação entre comportamento e produto, com uma simulação em Python.
 
 ## Materiais
 
@@ -22,10 +22,12 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler O'Neil e Schutt cap. 1, do início até a seção “Why Now?” (Big Data, o “hype” e a datificação) | 1h30 |
-| Escrever um parágrafo com um exemplo de datificação do seu cotidiano: o que vira dado e quem usa esse dado | 50 min |
-| Encontrar uma notícia recente sobre Big Data ou inteligência artificial e separar o que é novo do que é exagero | 40 min |
+| Ler a [seção 2.1](../../livro/2-1-big-data-e-datificacao.qmd) do nosso livro, anotando as ideias principais | 1h10 |
+| Fazer o [Pratique](../../livro/2-1-big-data-e-datificacao.qmd#pratique) da seção 2.1, com a resposta do exercício 5 em um parágrafo, e só depois conferir no [Apêndice A](../../livro/apendice-a-respostas.qmd#respostas-2-1) | 1h |
+| Encontrar uma notícia recente sobre Big Data ou inteligência artificial e aplicar a ela as quatro perguntas da aula 3 | 50 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
+
+**Para ir além** (opcional, fora das 3h20, em inglês): O'Neil e Schutt cap. 1, do início até a seção “Why Now?”.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).
