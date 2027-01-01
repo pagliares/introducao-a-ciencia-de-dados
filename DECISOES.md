@@ -665,3 +665,11 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 - No site, o apêndice é uma página própria, com link de volta para os exercícios. No PDF, o link leva à página do apêndice.
 - As respostas ficam à vista. A caixa que abria com um clique deixa de existir.
+
+## 2027-01-01 · Nova capa do livro
+
+**Decidido.** A capa do PDF do livro passa a ter a foto de um pé de café carregado, com o título no topo e o nome do autor, sem "Prof.", na parte de baixo, os dois sobre fundo escurecido. Saem da capa o semestre, o curso, o campus e a data da versão.
+
+- A foto é do Projeto Café Gato-Mourisco, feita em São Sebastião da Grama (SP) e publicada no [Unsplash](https://unsplash.com/photos/a-tree-with-red-berries-wg_9DiU1mSk), com licença de uso livre. O crédito fica na página do sumário.
+- A data da versão também vai para a página do sumário, para o aluno saber qual PDF tem.
+- O fundo da capa é `recursos/capa/livro-capa.jpg`, gerado por `scripts/gerar_capa_livro.py`.

@@ -8,7 +8,7 @@ Parte da bibliografia da disciplina está em inglês. Este livro traz os temas d
 
 [Baixar o livro em PDF](livro.pdf){.btn .btn-primary .botao-livro download="introducao-a-ciencia-de-dados.pdf"}
 
-O PDF é gerado de novo a cada mudança no site. A capa traz a data da versão.
+O PDF é gerado de novo a cada mudança no site. A data da versão está na página do sumário.
 
 Comece pelo [Prefácio](prefacio.qmd) e por [Como usar este livro](como-usar-este-livro.qmd), que explica as convenções do texto e como executar os códigos.
 
