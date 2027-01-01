@@ -5,7 +5,7 @@ subtitle: "Qui 25/03/2027 · 19h · Unidade III · Noções de atuação do prof
 
 ## Conteúdo
 
-O que é um modelo; distribuições, média e mediana; ajuste e sobreajuste; análise exploratória de dados como atitude.
+O que é um modelo; distribuições, média e mediana; colunas numéricas e categóricas; ajuste e sobreajuste; análise exploratória de dados como atitude.
 
 ## Materiais
 

@@ -102,6 +102,25 @@ Nenhuma dessas perguntas se responde com mais programação. Algumas pedem outro
 
 Não é por acaso que essa formação apareceu cedo nas empresas de redes sociais, cujo produto é a relação entre pessoas. O experimento das músicas da seção [2.1](2-1-big-data-e-datificacao.qmd) também foi feito por sociólogos. A área que junta os dois mundos se chama **ciência social computacional** (*computational social science*).
 
+## Nomes que se misturam
+
+Cada linha trouxe as suas palavras, e hoje elas aparecem juntas no mesmo anúncio de vaga. Para separá-las, imagine uma cooperativa de café que guarda o registro de cada entrega. O que muda de um nome para outro é, principalmente, a pergunta:
+
+| Nome | O que a cooperativa pediria |
+|---|---|
+| **BI** (*business intelligence*) | Quantas sacas cada filial recebeu neste mês? |
+| **Análise de dados** (*data analysis*) | Por que uma das filiais recebeu menos do que no ano passado? |
+| **Aprendizado de máquina** (*machine learning*) | Quantas sacas devem chegar na semana que vem, a partir do que houve em outras safras? |
+| **IA generativa** (*generative AI*) | Escreva um aviso aos cooperados sobre o novo horário de entrega |
+
+: {tbl-colwidths="[38,62]"}
+
+E a **inteligência artificial** (*artificial intelligence*, ou IA)? É o nome mais amplo e o mais antigo da conversa. Ele aparece em 1955, na proposta de um encontro de verão de pesquisadores, e reúne as tentativas de fazer o computador executar tarefas que associamos à inteligência. Um programa de xadrez com todas as regras escritas à mão já era chamado de IA, mesmo sem aprender nada com dados. O aprendizado de máquina é uma parte da IA: a parte em que a regra vem dos exemplos. A IA generativa, por sua vez, é uma parte do aprendizado de máquina: a que produz texto, imagem ou som novos. Como ela faz isso é assunto da seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd).
+
+A **ciência de dados** não é mais uma caixa dentro dessas. Ela usa qualquer uma quando a pergunta pede, e às vezes nenhuma: uma contagem bem-feita pode bastar.
+
+Dois avisos. O primeiro é que as fronteiras são disputadas. Há quem use *analysis* só para o que já aconteceu e *analytics* para o que ainda vai acontecer, e há quem use as duas palavras como sinônimas. O segundo é que os nomes também vendem. Um relatório antigo pode reaparecer no catálogo como "solução de IA". Nos dois casos, a saída é a mesma: pergunte **que pergunta aquilo responde, e com que dados**.
+
 ## Afinal, é um campo novo?
 
 Três respostas são comuns, e você vai encontrar gente séria defendendo cada uma:
@@ -147,6 +166,11 @@ O resultado é 375, −313 e 97. Quase tudo o que entra em maio e junho sai até
 3. Uma manchete diz: "Carmo da Cachoeira perde 130 empregos em agosto". Os dados desta seção confirmam o número. A manchete é honesta?
 4. Uma prefeitura quer usar os dados de vacinação para descobrir por que alguns pais não vacinam os filhos. Que pergunta um cientista social faria antes de abrir a tabela?
 5. Procure três vagas de cientista de dados na internet e conte quantos dos requisitos pertencem a cada círculo do diagrama. Sobrou algum que não cabe em nenhum?
+6. Uma rede de farmácias fez quatro pedidos. Que nome da tabela da cooperativa combina com cada um?
+    a. Um painel com as vendas de ontem, loja por loja.
+    b. Uma previsão de quantas vacinas da gripe pedir para maio.
+    c. Uma explicação para a queda nas vendas de uma loja.
+    d. Um rascunho de resposta para as reclamações dos clientes.
 
 As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-2-2).
 
@@ -156,6 +180,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-2-2).
 - Estatísticos já falavam em "ciência de dados" nos anos 1990. O cargo de cientista de dados ganhou esse nome em 2008, em empresas de internet.
 - O diagrama de Conway junta programação, estatística e conhecimento do assunto. Programar e conhecer o assunto sem saber estatística é a zona de perigo.
 - O centro do diagrama costuma ser uma equipe, e não uma pessoa.
+- BI, análise, aprendizado de máquina e IA generativa respondem a perguntas diferentes. IA é o nome mais amplo, e nem toda IA aprende com dados.
 - Quem vem das ciências sociais pergunta pelas pessoas por trás da tabela e por quem ficou fora dela.
 
 ## Fontes
@@ -167,6 +192,7 @@ Para os dados e os fatos:
 - BREIMAN, Leo. Statistical modeling: the two cultures. *Statistical Science*, v. 16, n. 3, p. 199–231, 2001. (Explicar ou prever. Em inglês.)
 - ALVARADO, Rafael C. [*Data science from 1963 to 2012*](https://arxiv.org/abs/2311.03292). arXiv:2311.03292, 2023. (De onde vem a expressão, com Naur e Wu. Em inglês.)
 - LUHN, Hans Peter. A business intelligence system. *IBM Journal of Research and Development*, v. 2, n. 4, p. 314–319, 1958. (Em inglês.)
+- MCCARTHY, John *et al.* [*A proposal for the Dartmouth summer research project on artificial intelligence*](https://www-formal.stanford.edu/jmc/slides/dartmouth/dartmouth/node1.html). 1955. (A proposta que deu nome à inteligência artificial. Em inglês.)
 - UNITED STATES CENSUS BUREAU. [*Herman Hollerith and mechanical tabulation*](https://www.census.gov/about/history/stories/monthly/2016/january-2016.html). 2016. (O censo de 1890. Em inglês.)
 - PATIL, DJ. [*Building data science teams*](https://oreilly.com/content/building-data-science-teams). O'Reilly Radar, 2011. (Como o nome do cargo foi escolhido. Em inglês.)
 - DAVENPORT, Thomas H.; PATIL, DJ. Data scientist: the sexiest job of the 21st century. *Harvard Business Review*, v. 90, n. 10, p. 70–76, out. 2012. (O artigo da fama e a história de Goldman. Em inglês.)

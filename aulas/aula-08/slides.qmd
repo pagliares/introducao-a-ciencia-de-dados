@@ -200,6 +200,23 @@ Nosso livro 3.3 · *O jeito como os números se espalham*
 
 Reconhecer a forma ajuda a escolher o modelo.
 
+## Nem todo número é uma quantidade
+
+::: {.secao-livro}
+Nosso livro 3.3 · *Nem todo número é uma quantidade*
+:::
+
+O código do IBGE de Varginha é 3170701, e o de Alfenas, 3101607. **O que quer dizer a média dos dois?**
+
+| Tipo | O que guarda | Exemplos |
+|----|------|---------|
+| **Numérica** | Quantidades e medidas | População, idade, preço |
+| **Categórica** | Nomes e grupos | Município, profissão, CEP, código do IBGE |
+
+**Mão levantada para numérica:** número da camisa, gols marcados, matrícula, tempo na fila, estrelas de uma lanchonete.
+
+As estrelas ficam no meio do caminho: têm **ordem**, mas ninguém garante que os degraus são iguais.
+
 # Ajustar demais
 
 ::: {.secao-livro}
@@ -322,6 +339,7 @@ Em duplas (20 min), com o arquivo [municipios-sul-de-minas.csv](../../livro/dado
 
 - Um **modelo** é uma simplificação feita com um objetivo.
 - Olhe a **distribuição** antes de resumir. Com poucos valores enormes, a **mediana** descreve melhor o caso típico.
+- Antes de tirar a média, pergunte se a coluna é **numérica** ou **categórica**.
 - **Sobreajuste** é decorar os dados. Teste sempre em casos novos.
 - **Análise exploratória** é uma atitude: olhar, estranhar e investigar antes de concluir.
 - Um valor extremo pode ensinar. Investigue antes de apagar.

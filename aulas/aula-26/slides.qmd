@@ -149,6 +149,36 @@ plt.show()
 
 Troque `plt.ylim(0, 800)` por `plt.ylim(500, 740)` e você terá o gráfico que mente. O computador desenha os dois com a mesma boa vontade.
 
+## Qual semana foi melhor?
+
+::: {.secao-livro}
+Nosso livro 5.4 · *Do registro ao indicador*
+:::
+
+O restaurante universitário da aula 9, em duas semanas inventadas:
+
+| Semana | Refeições servidas | Comida que sobrou |
+|:-:|:-:|:-:|
+| 1 | 2.200 | 176 kg |
+| 2 | 1.400 | 140 kg |
+
+**Em duplas (3 min):** em que semana a cozinha desperdiçou menos? Que conta vocês fizeram?
+
+## Do registro ao indicador
+
+::: {.secao-livro}
+Nosso livro 5.4 · *Do registro ao indicador*
+:::
+
+Por refeição, sobraram **80 g** na semana 1 e **100 g** na semana 2. A segunda foi pior.
+
+- **Registro:** cada pesagem. **Medida:** o total da semana. **Métrica:** a sobra por refeição.
+- **Indicador-chave** (*KPI*): a métrica que acompanha um objetivo. Se ela mudar, alguém faz algo diferente?
+
+**Como a cozinha chegaria a sobra zero sem melhorar nada?**
+
+Quando uma medida vira **meta**, ela deixa de ser uma boa medida (lei de Goodhart). Mostre ao lado o indicador que piora quando alguém trapaceia.
+
 # Entre a arte e a informação
 ::: {.secao-livro}
 O'Neil e Schutt, cap. 9

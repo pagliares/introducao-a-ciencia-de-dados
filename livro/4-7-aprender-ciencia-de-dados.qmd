@@ -71,7 +71,7 @@ A diferença estava em quem fazia o esforço. A minha sugestão:
 
 : {tbl-colwidths="[54,46]"}
 
-Tente primeiro, por pelo menos quinze minutos. E confira sempre, porque o assistente erra com a mesma segurança com que acerta. Para perceber o erro, você precisa saber o assunto, e só vai saber se tiver feito o esforço. No trabalho, a IA será sua ferramenta. O que as empresas pagam é a pessoa que sabe se o resultado presta.
+Tente primeiro, por pelo menos quinze minutos. E confira sempre, porque o assistente erra com a mesma segurança com que acerta (a seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd) mostra por quê). Para perceber o erro, você precisa saber o assunto, e só vai saber se tiver feito o esforço. No trabalho, a IA será sua ferramenta. O que as empresas pagam é a pessoa que sabe se o resultado presta.
 
 ## Ninguém aprende sozinho
 

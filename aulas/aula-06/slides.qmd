@@ -213,6 +213,21 @@ Nosso livro 3.1 · *O perfil é da equipe*
 
 As fronteiras mudam de uma empresa para outra. Ao ler uma vaga, olhe as **tarefas** antes do título.
 
+## As ferramentas da equipe
+
+::: {.secao-livro}
+Nosso livro 3.1 · *As ferramentas da equipe*
+:::
+
+| Ferramenta | No caso das consultas | Onde ela para |
+|-----|----------|---------|
+| **Planilha** | Conferir a lista de um posto | Difícil repetir os passos com muitos arquivos |
+| **SQL** | Pedir ao banco de dados só o último ano | Não foi feito para criar modelos |
+| **Python ou R** | Juntar, testar um modelo e repetir todo mês | Exige programar |
+| **Painel de BI** | Mostrar as faltas de cada posto, toda segunda | Mostra o que aconteceu, e não por quê |
+
+**Qual você usaria** para somar os gastos de uma festa? E para juntar 60 arquivos mensais?
+
 # Na universidade e na empresa
 
 ::: {.secao-livro}
@@ -308,4 +323,5 @@ Abra o [notebook do capítulo 3](https://colab.research.google.com/github/paglia
 - O perfil mais comum tem a forma de um **T**.
 - Quem precisa cobrir tudo é a **equipe**, desde que as pessoas consigam conversar.
 - Os títulos dos cargos variam. Olhe as **tarefas**.
+- A tarefa escolhe a **ferramenta**.
 - Uma nota no seu perfil só vale com um **exemplo** ao lado.

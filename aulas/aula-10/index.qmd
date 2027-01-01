@@ -5,7 +5,7 @@ subtitle: "Qui 01/04/2027 · 19h · Unidade III · Noções de atuação do prof
 
 ## Conteúdo
 
-O que é um algoritmo; regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal.
+O que é um algoritmo; regressão linear, k-vizinhos mais próximos e k-médias explicados por exemplos, sem matemática formal; como um modelo de linguagem escreve, e por que ele erra.
 
 ## Materiais
 

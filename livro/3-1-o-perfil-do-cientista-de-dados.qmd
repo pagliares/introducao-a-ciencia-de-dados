@@ -82,6 +82,34 @@ Nas empresas, a equipe costuma ter nomes. Os três mais comuns são:
 
 As fronteiras mudam de uma empresa para outra. Numa pequena, uma pessoa faz os três papéis. Ao ler uma vaga, olhe as tarefas antes do título. A engenharia de dados é o tema da seção [5.8](5-8-engenharia-de-dados.qmd), e os cargos no Brasil voltam no capítulo [6](6-1-o-mercado-de-dados-no-brasil.qmd).
 
+Outros nomes aparecem nas vagas. O **analista de BI** cuida dos relatórios e painéis. O **administrador de banco de dados** mantém os registros guardados, seguros e disponíveis. O **engenheiro de aprendizado de máquina** põe os modelos para funcionar dentro de um produto.
+
+### As ferramentas da equipe
+
+Quatro tipos de ferramenta aparecem em quase toda equipe. Nenhum substitui os outros:
+
+| Ferramenta | No caso das consultas | Onde ela para |
+|---|---|---|
+| **Planilha** | Conferir a lista de um posto e somar as faltas | Com muitos arquivos, é difícil repetir os passos e achar um erro |
+| **SQL** | Pedir ao banco de dados só as consultas do último ano | Busca, junta e soma muito bem, mas não foi feito para criar modelos |
+| **Python ou R** | Juntar as distâncias, testar um modelo e repetir tudo no mês seguinte | Exige programar |
+| **Painel de BI** | Mostrar à secretária, toda segunda-feira, as faltas de cada posto | Mostra o que aconteceu, e não por quê |
+
+: {tbl-colwidths="[19,43,38]"}
+
+**SQL** é a linguagem com que se conversa com a maioria dos bancos de dados. Um pedido se parece com uma frase em inglês:
+
+```sql
+SELECT posto, COUNT(*)
+FROM consultas
+WHERE faltou = 'sim'
+GROUP BY posto;
+```
+
+Quer dizer: "da tabela de consultas, pegue aquelas em que a pessoa faltou e conte quantas há em cada posto". Não precisa decorar. Basta reconhecer, porque você vai encontrar essa sigla em muitas vagas.
+
+Neste livro usamos Python, que serve para quase todas as etapas e é gratuito. Mas a escolha começa pelo problema. Se a pergunta se resolve em cinco minutos numa planilha, use a planilha.
+
 ## Na universidade e na empresa
 
 O mesmo título também muda de sentido conforme o lugar.
@@ -154,6 +182,11 @@ A última linha do resultado é `visualização 3`, o ponto fraco da equipe. Tro
 3. Uma empresa tem três engenheiros de dados excelentes e nenhum analista. Que problema deve aparecer?
 4. Uma vaga de "cientista de dados júnior" pede: Excel avançado, montar relatórios semanais de vendas e apresentar os resultados aos gerentes. Que cargo descreve melhor essas tarefas?
 5. Dê a si mesmo uma nota em comunicação, com um exemplo. Depois peça a um colega que o conhece que faça o mesmo por você. As notas bateram?
+6. Planilha, SQL, Python ou painel de BI? Escolha um para cada tarefa e diga por quê.
+    a. Mostrar à direção de um hospital, todos os dias, quantos leitos estão ocupados.
+    b. Somar os gastos de uma festa com 30 convidados.
+    c. Buscar, num banco com milhões de vendas, só as de dezembro.
+    d. Juntar 60 arquivos mensais e repetir a conta todo mês.
 
 As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-1).
 
@@ -163,6 +196,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-1).
 - Quase ninguém é bom em tudo. O perfil mais comum tem a forma de um T: um pouco de cada coisa e muito de uma.
 - Quem precisa cobrir todas as competências é a equipe. Pessoas diferentes se completam, desde que consigam conversar.
 - Os títulos dos cargos variam. Olhe as tarefas.
+- Planilha, SQL, Python ou R e painéis de BI se completam. A tarefa escolhe a ferramenta.
 - Na universidade e na empresa mudam a pergunta, o prazo e o que se entrega.
 - Uma nota no seu perfil só vale com um exemplo ao lado.
 
