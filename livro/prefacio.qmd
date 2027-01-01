@@ -1,0 +1,20 @@
+---
+title: "Prefácio"
+---
+
+Escrevi este livro para que você tenha, em português e num só lugar, o que a bibliografia da disciplina traz espalhado. São oito títulos, cada um forte numa parte do assunto, e cinco deles estão em inglês. Quem está no primeiro período ainda não sabe por onde começar, e a língua não deveria ser mais uma barreira.
+
+Por isso, o livro reúne e resume os temas das aulas, com as minhas explicações e os meus exemplos. Ele não substitui a bibliografia. Cada seção termina com as fontes, e espero que você chegue a elas mais preparado para aproveitar o que têm de melhor.
+
+Escrevo para quem está começando. Você não precisa saber programar nem ter estudado estatística. O Python é ensinado do zero no capítulo 4. Antes disso, o código aparece só em pequenas amostras, para você ver a cara do trabalho.
+
+Muitos exemplos vêm do Sul de Minas: o café, as contas das prefeituras, o emprego nas cidades da região. Dados de perto são mais fáceis de questionar, porque você conhece os lugares por trás dos números.
+
+Se você guardar só uma coisa deste livro, que seja o hábito de perguntar. De onde veio este dado? Quem ficou de fora? Comparado com o quê? Eu deveria usá-lo? As ferramentas mudam depressa. Essas perguntas continuam valendo.
+
+## Agradecimentos
+
+À minha esposa, Mariana, pela compreensão ao me ver dezenas de horas envolvido na elaboração deste livro.
+
+Rodrigo Martins Pagliares\
+Varginha, dezembro de 2026
