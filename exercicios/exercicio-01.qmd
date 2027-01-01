@@ -9,11 +9,11 @@ Rascunho do enunciado.
 
 ## Objetivo
 
-Na aula 6, vimos que o cientista de dados combina várias competências (O'Neil e Schutt, cap. 1). Neste exercício, você avalia o seu ponto de partida em cada uma delas e faz um plano para o primeiro ano do curso. Na aula 36, você refaz o perfil e compara com este.
+Na aula 6, vimos que o cientista de dados combina várias competências (nosso livro, [seção 3.1](../livro/3-1-o-perfil-do-cientista-de-dados.qmd)). Neste exercício, você avalia o seu ponto de partida em cada uma delas e faz um plano para o primeiro ano do curso. Na aula 36, você refaz o perfil e compara com este.
 
 ## O que fazer
 
-1. Dê uma nota de 0 a 5 para o seu nível atual em cada competência: matemática, estatística, programação, conhecimento de um domínio (área de aplicação), comunicação e visualização. Justifique cada nota com um exemplo da sua experiência.
+1. Dê uma nota de 0 a 5 para o seu nível atual em cada competência: matemática, estatística, programação, conhecimento de um domínio (área de aplicação), comunicação e visualização. Use a régua da [seção 3.1](../livro/3-1-o-perfil-do-cientista-de-dados.qmd#monte-o-seu-perfil) e justifique cada nota com um exemplo da sua experiência.
 2. Monte um gráfico ou uma tabela com o seu perfil. Pode ser à mão, numa planilha ou no Colab.
 3. Escreva um texto de uma página com seus pontos fortes, os pontos a desenvolver e um plano para o primeiro ano do curso.
 

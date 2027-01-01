@@ -5,7 +5,7 @@ subtitle: "Seg 22/03/2027 · 21h · Unidade III · Noções de atuação do prof
 
 ## Conteúdo
 
-Inferência estatística; população e amostra; população e amostra no Big Data; vieses; N = TODOS e dados que não são objetivos.
+Inferência estatística; população e amostra; margem de erro; vieses; N = todos e dados que não são objetivos; n = 1.
 
 ## Materiais
 

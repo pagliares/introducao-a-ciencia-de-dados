@@ -5,7 +5,7 @@ subtitle: "Qui 18/03/2027 · 19h · Unidade III · Noções de atuação do prof
 
 ## Conteúdo
 
-Perfil de competências (estatística, programação, domínio, comunicação); cada aluno monta o seu; equipes de ciência de dados; experimento mental de metadefinição; o cientista de dados na academia e na indústria.
+Perfil de competências (estatística, programação, domínio, comunicação); cada aluno monta o seu; equipes de ciência de dados; experimento mental de metadefinição; o cientista de dados na universidade e na empresa.
 
 ## Materiais
 

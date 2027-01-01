@@ -27,312 +27,285 @@ Aula 06
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Um perfil de ciência de dados\
-  [cap. 1, *A Data Science Profile*]{.secao-inline}
-- Experimento mental: metadefinição\
-  [cap. 1, *Thought Experiment: Meta-Definition*]{.secao-inline}
-- Afinal, o que é um cientista de dados?\
-  [cap. 1, *OK, So What Is a Data Scientist, Really?*]{.secao-inline}
+- Quatro profissões num cargo só
+- Seis competências
+- Ninguém tem tudo: unicórnios e a letra T
+- O perfil é da equipe
+- Na universidade e na empresa
+- Atividade: monte o seu perfil
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), cap. 1
+*Introdução à Ciência de Dados*, [seção 3.1](../../livro/3-1-o-perfil-do-cientista-de-dados.qmd)
 :::
 :::
 ::::
 
-# Um perfil de ciência de dados
+# Quatro profissões num cargo só
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *A Data Science Profile*
+Nosso livro, seção 3.1
 :::
 
-## As fichas da turma
+## As consultas vazias
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *A Data Science Profile*
+Nosso livro 3.1
 :::
 
-Rachel distribuiu fichas e pediu que cada um traçasse o próprio perfil (numa escala relativa, não absoluta) quanto ao nível de habilidade em:
+Uma secretaria municipal de saúde tem um problema: muita gente marca consulta e não aparece. O horário fica vazio, e quem está na fila continua esperando.
 
-:::: {.columns}
-::: {.column width="50%"}
-- Ciência da computação
-- Matemática
-- Estatística
-- Aprendizado de máquina
-:::
-::: {.column width="50%"}
-- Conhecimento do domínio
-- Comunicação e apresentação
-- Visualização de dados
-:::
-::::
+A secretária quer contratar **um cientista de dados** para resolver.
 
-## Figura 1-2
+**Em duplas (4 min):** listem tudo o que essa pessoa teria de fazer, do primeiro dia até saber se deu certo.
+
+## O que essa pessoa teria de fazer
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *A Data Science Profile*
+Nosso livro 3.1
 :::
 
-:::: {.columns}
-::: {.column width="58%"}
-![](imagens/fig-1-2-perfil-rachel.png){.figura-livro fig-alt="Gráfico de barras com o perfil de ciência de dados de Rachel: a barra de estatística é a mais alta, seguida de matemática; conhecimento do domínio é a mais baixa"}
-:::
-::: {.column width="42%"}
-::: {.legenda-figura}
-Figura 1-2. O perfil de ciência de dados de Rachel, que ela criou para ilustrar a tentativa de se visualizar como cientista de dados. Ela queria que alunos e palestrantes convidados “improvisassem” sobre ele: acrescentar categorias ou retirar habilidades, usar outra escala ou outro método de visualização e pensar nas desvantagens da autoavaliação.
+- Tirar os registros de um sistema antigo.
+- Juntá-los com a distância de cada bairro até o posto.
+- Descobrir se as faltas têm padrão ou se são acaso.
+- Entender como o agendamento funciona na prática, conversando com quem atende no balcão.
+- Convencer a equipe a mudar a rotina.
+- Medir, meses depois, se a mudança ajudou.
 
-*Data Scientist Profile*: perfil de cientista de dados · *Data Viz*: visualização de dados · *Machine Learning*: aprendizado de máquina · *Mathematics*: matemática · *Statistics*: estatística · *Computer Science*: ciência da computação · *Communication*: comunicação · *Domain Expertise*: conhecimento do domínio
-:::
-:::
-::::
+São pelo menos **quatro profissões** num cargo só.
 
-## E o seu perfil?
+# Seis competências
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *A Data Science Profile*
+Nosso livro, seção 3.1
 :::
 
-- Colamos as fichas no quadro e vimos como cada um se via.
-- Havia bastante variação, o que é ótimo: muitas pessoas da turma vinham das ciências sociais, por exemplo.
-
-> Onde está o seu perfil de ciência de dados neste momento, e onde você gostaria que ele estivesse daqui a alguns meses, ou anos?
-
-## Definir uma equipe
+## Para que serve cada uma
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *A Data Science Profile*
+Nosso livro 3.1 · *As competências, uma a uma*
 :::
 
-- Uma equipe de ciência de dados funciona melhor quando habilidades (perfis) diferentes estão em pessoas diferentes, porque ninguém é bom em tudo.
-- Isso nos faz pensar se não valeria mais a pena definir uma **“equipe de ciência de dados”** do que definir um cientista de dados.
+| Competência | No caso das consultas | Sem ela |
+|------|-----------|---------|
+| **Matemática** | Entender o que o modelo calcula por dentro | Uma caixa que ninguém sabe consertar |
+| **Estatística** | Dizer se a falta às segundas é padrão ou acaso | Uma semana ruim vira política pública |
+| **Programação** | Extrair, juntar e atualizar os registros | O trabalho para no primeiro arquivo grande |
+| **Conhecimento do assunto** | Saber que o ônibus rural só passa duas vezes | A solução ignora o motivo da falta |
+| **Comunicação** | Ouvir o balcão e convencer a chefia | O relatório fica na gaveta |
+| **Visualização** | Enxergar o padrão e mostrá-lo aos outros | O achado se perde numa tabela de mil linhas |
 
-## Figura 1-3
+## Você já tem uma delas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *A Data Science Profile*
+Nosso livro 3.1 · *As competências, uma a uma*
 :::
 
-:::: {.columns}
-::: {.column width="50%"}
-![](imagens/fig-1-3-perfil-equipe.png){.figura-livro fig-alt="Três perfis individuais de barras, em azul, vermelho e verde, somados em um perfil de equipe com barras empilhadas; título: ninguém consegue ser o cientista de dados perfeito, por isso precisamos de equipes"}
-:::
-::: {.column width="50%"}
-::: {.legenda-figura}
-Figura 1-3. Perfis de equipes de ciência de dados podem ser construídos a partir de perfis de cientistas de dados; deve haver alinhamento entre o perfil da equipe e o perfil dos problemas de dados que ela tenta resolver.
+O **conhecimento do assunto** não vem do curso de ciência de dados. Ele vem da vida, de outro emprego, de um estágio ou de muita conversa.
 
-*No one person can be the perfect data scientist, so we need teams*: ninguém consegue ser o cientista de dados perfeito, por isso precisamos de equipes.
+Se você cresceu numa família que planta café, já trabalhou num comércio ou cuidou de alguém doente, tem um conhecimento que falta a muito programador experiente.
 
-Rótulos das barras como na figura 1-2.
-:::
-:::
-::::
+**Qual é o seu assunto?** Conte a quem está ao lado (2 min).
 
-# Experimento mental: metadefinição
+## Duas maneiras de contar o mesmo resultado
+
+::: {.secao-livro}
+Nosso livro 3.1 · *As competências, uma a uma*
+:::
+
+> **Versão 1.** O modelo obteve acurácia de 0,81 no conjunto de teste, e a variável de maior importância foi o intervalo entre marcação e atendimento.
+
+> **Versão 2.** Quem espera mais de um mês pela consulta falta o dobro de quem espera uma semana. Sugiro mandar uma mensagem de confirmação a quem marcou há mais de 30 dias.
+
+Os números são inventados. **Qual das duas diz o que fazer na segunda-feira de manhã?**
+
+# Ninguém tem tudo
+
+::: {.secao-livro}
+Nosso livro, seção 3.1
+:::
+
+## À procura do unicórnio
+
+::: {.secao-livro}
+Nosso livro 3.1 · *Ninguém tem tudo*
+:::
+
+Por volta de 2012, as vagas pediam tanta coisa que surgiu uma piada: as empresas procuravam **unicórnios**, um animal que todos sabem descrever e ninguém encontrou.
+
+Naquele ano, Harlan Harris, Sean Murphy e Marck Vaisman perguntaram a mais de **250 profissionais** como viam as próprias habilidades. Encontraram quatro grupos, todos com o mesmo título:
+
+- gente voltada aos **negócios**;
+- gente **criativa**, que faz um pouco de tudo;
+- **desenvolvedores**;
+- **pesquisadores**.
+
+## Um perfil em forma de T
+
+::: {.secao-livro}
+Nosso livro 3.1 · *Ninguém tem tudo*
+:::
+
+- O **traço horizontal** é saber um pouco de cada coisa. Ele permite conversar com os colegas.
+- O **traço vertical** é saber muito de uma. É o motivo pelo qual eles procuram você.
+
+> “Cientista de dados” descreve um tipo de **problema**, e não um tipo de **pessoa**.
+
+## Experimento mental
 
 ::: {.secao-livro}
 O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
 :::
 
-## O experimento mental
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
-:::
-
-- Toda aula tinha pelo menos um experimento mental, discutido pelos alunos em grupos, para provocar discussão sobre temas ligados à ciência de dados.
-- Na primeira aula, a pergunta foi:
+Na primeira aula do curso em Columbia, Rachel Schutt perguntou à turma:
 
 > Podemos usar a ciência de dados para definir a ciência de dados?
 
-A turma se dividiu em pequenos grupos para discutir. A seguir, algumas coisas interessantes que surgiram.
+**Em grupos de quatro (8 min):**
 
-## Um modelo de mineração de texto
+- Que dados vocês juntariam? Vagas, currículos, entrevistas, páginas da internet?
+- Quem ficaria de fora?
+- A resposta diria o que a área **é** ou o que as pessoas **dizem** que ela é?
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
-:::
-
-- Poderíamos buscar “data science” no Google e aplicar um modelo de mineração de texto.
-- Mas isso dependeria de sermos **usagistas**, e não **prescritivistas**, em relação à língua.
-- Um usagista deixaria as massas definirem a ciência de dados (em que “as massas” é o que o mecanismo de busca do Google encontrar).
-
-## Usagista ou prescritivista?
+# O perfil é da equipe
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
+Nosso livro, seção 3.1
 :::
 
-- Seria melhor ser prescritivista e recorrer a uma autoridade, como o *Oxford English Dictionary*?
-- Infelizmente, o OED provavelmente ainda não tem um verbete, e não temos tempo para esperar.
-- Vamos concordar que há um espectro, que uma única autoridade não parece certa e que “as massas” também não.
-
-## Um algoritmo de agrupamento?
+## Três candidatos
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
+Nosso livro 3.1 · *O perfil é da equipe*
 :::
 
-- Que tal ver como os praticantes de ciência de dados descrevem o que fazem (talvez numa nuvem de palavras, para começar)?
-- Depois, ver como descrevem o que fazem pessoas que dizem ser outras coisas, como estatísticos, físicos ou economistas.
-- A partir daí, usar um **algoritmo de agrupamento** (cap. 3) ou outro modelo e ver se, recebendo como entrada “o que alguém faz”, ele prevê bem o campo da pessoa.
+![](../../livro/figuras/perfis-equipe.svg){.figura-livro .figura-larga fig-alt="Quatro gráficos de barras com notas de 0 a 5. Ana tem 5 em estatística e 1 em conhecimento do assunto. Bruno tem 5 em programação. Célia tem 5 em conhecimento do assunto e 4 em comunicação. Juntos, chegam a 4 em matemática e em comunicação, 5 em estatística, programação e conhecimento do assunto, e 3 em visualização."}
 
-## Figura 1-4
+::: {.legenda-figura .legenda-abaixo}
+Perfis de três pessoas inventadas e a maior nota da equipe em cada competência. Ana é estatística, Bruno é programador e Célia é enfermeira há vinte anos.
+:::
+
+**Quem você contrataria? O que falta à equipe?**
+
+## O que o gráfico esconde
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *Thought Experiment: Meta-Definition*
+Nosso livro 3.1 · *O perfil é da equipe*
 :::
 
-:::: {.columns}
-::: {.column width="48%"}
-![](imagens/fig-1-4-harris.png){.figura-livro fig-alt="Gráfico de mosaico com quatro perfis de cientista de dados, Data Businessperson, Data Creative, Data Developer e Data Researcher, e o peso de cinco grupos de habilidades em cada um: negócios, aprendizado de máquina e Big Data, matemática e pesquisa operacional, programação e estatística"}
-:::
-::: {.column width="52%"}
-Para comparar: Harlan Harris fez uma pesquisa e usou agrupamento para definir subcampos da ciência de dados.
+- Ele supõe que os três **se entendem**. Se Ana não consegue explicar a Célia o que é uma margem de erro, a nota 5 dela não chega à equipe.
+- Três pessoas iguais à Ana seriam uma equipe **pior**, mesmo que fossem três Anas brilhantes.
+- Diferença de origem também ajuda: quem depende do ônibus rural vai fazer uma pergunta em que os outros nem pensariam.
 
-::: {.legenda-figura}
-Figura 1-4. Agrupamento e visualização de subcampos da ciência de dados de Harlan Harris, de *Analyzing the Analyzers* (O'Reilly), de Harlan Harris, Sean Murphy e Marck Vaisman, com base numa pesquisa com várias centenas de praticantes em meados de 2012.
-
-*Skills and Self-ID Top Factors*: principais fatores de habilidades e autoidentificação · *Data Businessperson*: pessoa de negócios dos dados · *Data Creative*: criativo dos dados · *Data Developer*: desenvolvedor de dados · *Data Researcher*: pesquisador de dados · *Business*: negócios · *Math/OR*: matemática e pesquisa operacional · *Programming*: programação · *Statistics*: estatística
-:::
-:::
-::::
-
-# Afinal, o que é um cientista de dados?
+## Cargos que você vai encontrar
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist, Really?*
+Nosso livro 3.1 · *O perfil é da equipe*
 :::
 
-## Definir pelo uso
+| Cargo | Pergunta que ocupa o dia | O que pesa mais |
+|------|-------|-------|
+| **Analista de dados** (*data analyst*) | O que aconteceu e por quê? | Comunicação, visualização e conhecimento do assunto |
+| **Cientista de dados** (*data scientist*) | O que deve acontecer, e o que muda se agirmos? | Estatística e modelagem |
+| **Engenheiro de dados** (*data engineer*) | Os dados chegam certos, completos e na hora? | Programação |
+
+As fronteiras mudam de uma empresa para outra. Ao ler uma vaga, olhe as **tarefas** antes do título.
+
+# Na universidade e na empresa
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist, Really?*
+Nosso livro, seção 3.1
 :::
 
-- Talvez a abordagem mais concreta seja definir a ciência de dados pelo seu uso, por exemplo, pelo que os cientistas de dados são pagos para fazer.
-- Com essa motivação, vamos descrever o que os cientistas de dados fazem.
-- E vamos trapacear um pouco, falando primeiro dos cientistas de dados na academia.
-
-## Na academia
+## O mesmo título, outro trabalho
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Academia*
+Nosso livro 3.1 · *Na universidade e na empresa*
 :::
 
-- Hoje, ninguém na academia se chama de cientista de dados, a não ser como título secundário: para fazer parte de um “instituto de ciência de dados” ou concorrer a financiamento de pesquisa em ciência de dados.
-- Em vez disso, uma pergunta relacionada: quem, na academia, planeja se tornar cientista de dados?
+| | Na universidade | Na empresa ou no governo |
+|------|--------|--------|
+| Quem escolhe a pergunta | O pesquisador, com seus pares e quem financia | O problema da organização |
+| Prazo típico | Meses ou anos | Dias ou semanas |
+| O que se entrega | Um artigo que outros possam conferir | Uma decisão, um relatório ou um produto |
+| “Bom o bastante” quer dizer | Resistir à crítica de especialistas | Ser melhor do que o que se faz hoje |
 
-## A turma de Columbia
+**Qual dos dois combina mais com você hoje?**
+
+## Quem lidera
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Academia*
+Nosso livro 3.1 · *Na universidade e na empresa*
 :::
 
-Havia 60 alunos na turma. Rachel supôs que seriam principalmente estatísticos, matemáticos aplicados e cientistas da computação. Mas vieram também:
+Quem lidera uma equipe de dados precisa:
 
-- sociólogos, jornalistas e cientistas políticos;
-- alunos de informática biomédica;
-- alunos de órgãos do governo de Nova York e de organizações sem fins lucrativos de assistência social;
-- arquitetura, engenharia ambiental, matemática pura, marketing;
-- e alunos que já trabalhavam como cientistas de dados.
+- escolher em que problemas **não** mexer;
+- defender a qualidade dos dados quando a pressa aperta;
+- contratar;
+- explicar à direção o que a equipe pode e o que não pode prometer.
 
-## Problemas de valor social
+Nenhuma dessas tarefas exige escrever código. Todas exigem saber o que o código faz.
+
+# Monte o seu perfil
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Academia*
+Nosso livro, seção 3.1
 :::
 
-- Todos estavam interessados em descobrir formas de resolver problemas importantes, muitas vezes de valor social, com dados.
-- Para o termo “ciência de dados” pegar na academia no nível dos docentes, e como título principal, a área de pesquisa precisa ser definida de modo mais formal.
-- Já existe um rico conjunto de problemas que poderia render muitas teses de doutorado.
-
-## O cientista de dados acadêmico
+## Uma régua para as notas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Academia*
+Nosso livro 3.1 · *Monte o seu perfil*
 :::
 
-Uma tentativa de como isso poderia ser:
+| Nota | Você consegue... |
+|:--:|------------------------------|
+| 0 | Dizer que ainda não teve contato |
+| 1 | Reconhecer os termos básicos |
+| 2 | Fazer um exercício com ajuda ou consultando um exemplo |
+| 3 | Resolver sozinho um problema parecido com os que já viu |
+| 4 | Resolver um problema novo e explicar o caminho |
+| 5 | Ensinar e corrigir o trabalho dos outros |
 
-> Um cientista de dados acadêmico é um cientista, formado em qualquer área, das ciências sociais à biologia, que trabalha com grandes quantidades de dados e precisa enfrentar problemas computacionais impostos pela estrutura, pelo tamanho, pela bagunça, pela complexidade e pela natureza dos dados, enquanto resolve ao mesmo tempo um problema do mundo real.
-
-## Unir forças
+## Atividade: o seu perfil numa folha
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Academia*
+Nosso livro 3.1 · *Monte o seu perfil*
 :::
 
-- O argumento para essa formulação: entre as disciplinas acadêmicas, os problemas computacionais e de dados profundos têm muito em comum.
-- Se pesquisadores de vários departamentos unirem forças, podem resolver vários problemas do mundo real, de domínios diferentes.
+**1. Individual (10 min).** Numa folha, desenhe seis barras, uma por competência, com notas de 0 a 5. Escreva um **exemplo** ao lado de cada nota. Se não vier nenhum exemplo, a nota é menor.
 
-## Na indústria
+**2. Em trios (10 min).** Juntem as três folhas. Em cada competência, fiquem com a maior nota. Qual é o ponto fraco da equipe? Quem vocês procurariam para completá-la?
+
+Não se assuste com zeros. Um calouro com quase tudo entre 0 e 2 está no lugar certo. Guarde a folha: ela é o rascunho do exercício 1.
+
+## A nota da equipe em Python
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
+Nosso livro 3.1 · *Uma espiada no código*
 :::
 
-- Como são os cientistas de dados na indústria? Depende do nível de senioridade e de estarmos falando especificamente da indústria de internet/*online*.
-- O papel de cientista de dados não precisa ser exclusivo do mundo da tecnologia, mas foi lá que o termo surgiu.
-- Então, para esta conversa, vamos dizer o que ele significa lá.
+```python
+competencias = ["matemática", "estatística", "programação",
+                "assunto", "comunicação", "visualização"]
+ana   = [4, 5, 2, 1, 3, 3]
+bruno = [3, 2, 5, 1, 2, 2]
+celia = [1, 2, 1, 5, 4, 2]
 
-## A cientista de dados-chefe
+for i in range(6):
+    melhor = max(ana[i], bruno[i], celia[i])
+    print(competencias[i], melhor)
+```
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
-:::
+Abra o [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), troque as notas pelas do seu trio e execute com **Shift+Enter**.
 
-Uma cientista de dados-chefe deveria definir a **estratégia de dados** da empresa, o que envolve várias coisas:
+## Resumo
 
-- montar tudo, da engenharia e infraestrutura para coletar dados e registros (*logs*) às questões de privacidade;
-- decidir quais dados ficarão visíveis para os usuários, como serão usados para tomar decisões e como voltarão para o produto.
-
-## A cientista de dados-chefe (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
-:::
-
-- Ela deveria gerenciar uma equipe de engenheiros, cientistas e analistas.
-- Deveria se comunicar com a liderança da empresa, incluindo o CEO, o CTO e a liderança de produto.
-- Também cuidaria de patentear soluções inovadoras e de definir metas de pesquisa.
-
-## De modo mais geral
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
-:::
-
-- Uma cientista de dados é alguém que sabe **extrair significado de dados e interpretá-los**, o que exige ferramentas e métodos da estatística e do aprendizado de máquina, além de ser humano.
-- Ela passa muito tempo coletando, limpando e preparando (*munging*) dados, porque **os dados nunca estão limpos**.
-- Isso exige persistência, estatística e engenharia de *software*, habilidades também necessárias para entender vieses nos dados e depurar a saída de registros do código.
-
-## Análise exploratória
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
-:::
-
-- Com os dados em forma, uma parte crucial é a **análise exploratória de dados**, que combina visualização e senso de dados.
-- Ela encontra padrões e constrói modelos e algoritmos: alguns para entender o uso e a saúde geral do produto, outros como protótipos que, no fim, são incorporados ao produto.
-- Ela pode desenhar experimentos e é parte crítica da tomada de decisão orientada por dados.
-
-## Comunicar
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
-:::
-
-- Ela se comunica com membros da equipe, engenheiros e liderança em linguagem clara e com visualizações de dados.
-- Assim, mesmo que os colegas não estejam imersos nos dados, eles entendem as implicações.
-
-## {.center}
-
-> Esse é o panorama geral, e este livro é sobre ajudar você a entender a grande maioria dele. Já chega de falar sobre ciência de dados; vamos fazer um pouco!
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 1 · *OK, So What Is a Data Scientist? · In Industry*
-:::
+- O trabalho com dados combina **seis competências**, e quase ninguém é bom em todas.
+- O perfil mais comum tem a forma de um **T**.
+- Quem precisa cobrir tudo é a **equipe**, desde que as pessoas consigam conversar.
+- Os títulos dos cargos variam. Olhe as **tarefas**.
+- Uma nota no seu perfil só vale com um **exemplo** ao lado.
