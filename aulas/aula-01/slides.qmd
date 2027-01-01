@@ -290,7 +290,7 @@ O notebook da aula 11 aberto no Colab: células de texto, células de código e 
 
 ## Para a próxima aula
 
-- Leia as seções “A Ascensão dos Dados” e “O Que É Data Science?” do cap. 1 de Grus.
+- Comece a ler a [seção 1.1](../../livro/1-1-o-que-e-ciencia-de-dados.qmd) do nosso livro, no site da disciplina.
 - Confirme que consegue abrir o Colab e rodar uma célula.
 - Comece a reparar nos dados que você gera no seu dia a dia: vamos usá-los na aula 2.
 

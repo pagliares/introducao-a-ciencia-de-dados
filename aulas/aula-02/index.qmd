@@ -5,7 +5,7 @@ subtitle: "Qui 04/03/2027 · 19h · Unidade I · Introdução"
 
 ## Conteúdo
 
-A ascensão dos dados; primeiras definições de ciência de dados; dados no dia a dia dos alunos.
+Por que há tantos dados; da pergunta à resposta, com o café do Sul de Minas; uma definição de ciência de dados; tipos de pergunta; dados com erro; dados no dia a dia dos alunos.
 
 ## Materiais
 
@@ -23,10 +23,12 @@ Nesta aula não há nada para me entregar.
 | Atividade | Tempo |
 |---|:-:|
 | Criar a conta Google, abrir o Colab e rodar a primeira célula seguindo a página [Ambiente](../../ambiente.qmd) | 30 min |
-| Ler as seções “A Ascensão dos Dados” e “O Que É Data Science?” do cap. 1 de Grus, anotando as ideias principais | 1h30 |
-| Ler a seção sobre *datafication* do cap. 1 de O'Neil e Schutt, ligando-a à atividade “Seu rastro de dados” feita em sala | 20 min |
+| Ler a [seção 1.1](../../livro/1-1-o-que-e-ciencia-de-dados.qmd) do nosso livro, anotando as ideias principais | 1h10 |
+| Fazer o [Pratique](../../livro/1-1-o-que-e-ciencia-de-dados.qmd#pratique) da seção 1.1 e só depois conferir as respostas no [Apêndice A](../../livro/apendice-a-respostas.qmd#respostas-1-1) | 40 min |
 | Listar dez situações do seu dia a dia que geram dados (celular, banco, transporte, compras) e, para cada uma, quem guarda esses dados | 40 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
+
+**Para ir além** (opcional, fora das 3h20): o começo do cap. 1 de Grus, até “O Que É Data Science?”, apresenta a área com exemplos de empresas. Em inglês, a seção sobre *datafication* do cap. 1 de O'Neil e Schutt aprofunda a atividade “Seu rastro de dados”.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

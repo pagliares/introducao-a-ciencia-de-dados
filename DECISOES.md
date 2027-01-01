@@ -679,3 +679,14 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 **Decidido.** A capa ganha o subtítulo "Com Python e dados do Sul de Minas", logo abaixo do título. Ele explica a foto do café e diferencia o livro de outros com o mesmo título. Muda a decisão de 24/12/2026, que deixava o livro sem subtítulo.
 
 - O subtítulo aparece só na capa. O nome do livro continua *Introdução à Ciência de Dados* no site, no arquivo e nas citações.
+
+## 2027-01-01 · Slides e leituras alinhados ao livro da disciplina
+
+**Decidido.** Os slides e o Estudo da semana das aulas que têm seção no livro passam a ter o nosso livro como base. Grus e O'Neil e Schutt viram leitura complementar. O trabalho começa pela aula 2 e segue com as demais, conforme o sumário do livro. Cada aula continua como está até ser refeita.
+
+- Motivo: o aluno via uma definição, exemplos e leituras nos slides e outros no livro.
+- Muda, aula a aula, as entradas de 20 a 22/12/2026 que punham os slides na ordem dos capítulos de Grus e de O'Neil e Schutt, com tradução direta, e as de 23/12/2026 que mantinham o Estudo da semana e deixavam esses trechos só nos slides.
+- O canto de cada slide traz a seção do nosso livro (por exemplo, "Nosso livro 1.1 · *Uma definição*"). Trechos de outros livros continuam com a sua fonte no canto. Slides criados só para a aula não trazem indicação.
+- O roteiro mostra a capa do nosso livro, `recursos/livros/introducao-a-ciencia-de-dados.jpg`.
+- Aula 2: segue a seção 1.1. Ficam a atividade "Seu rastro de dados", com a tabela do livro, e, de Grus, a definição (para comparar com a nossa) e o caso da Target (para discutir ética). Saem OkCupid, Facebook e as campanhas eleitorais americanas.
+- Semana 1: a seção 1.1 e o "Pratique" entram no lugar das leituras de Grus e de O'Neil e Schutt, que viram leitura opcional, fora das 3h20.
