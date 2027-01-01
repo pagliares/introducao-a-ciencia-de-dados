@@ -117,6 +117,8 @@ Se alguma resposta incomodar, converse com a equipe. E se mandarem seguir mesmo 
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 Medir o erro por grupo é simples. Aqui, cada par diz o grupo da pessoa e se o modelo acertou. Os dados são inventados:
 
 ```python

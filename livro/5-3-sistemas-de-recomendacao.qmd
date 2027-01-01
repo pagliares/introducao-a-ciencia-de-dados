@@ -61,6 +61,8 @@ A nota prevista é uma **média ponderada**: cada amigo vota, e o voto de quem �
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 5](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-5.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 ```python
 notas = {
     "Ana":   {"Auto": 5, "Cidade": 2, "Tropa": 1, "Que Horas": 5},

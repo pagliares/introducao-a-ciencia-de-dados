@@ -5,6 +5,8 @@ subtitle: "Capítulo 4 · Aspectos da formação profissional"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [15](../aulas/aula-15/index.qmd) e [18](../aulas/aula-18/index.qmd).
 
+Os códigos desta seção estão no [notebook do capítulo 4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb). Digite primeiro e use o notebook para conferir.
+
 Dez estudantes de um campus inventado organizam caronas. Quem já viajou com quem está anotado num caderno. Eles pedem a você um pequeno sistema que responda:
 
 - Quem é importante para a rede funcionar?

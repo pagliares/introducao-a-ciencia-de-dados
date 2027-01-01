@@ -650,3 +650,11 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 - Em avaliação: "Pratique", "Respostas", "Resumo" e "Fontes" ficam sem número, porque se repetem em toda seção.
 - O filtro `recursos/livro-numeracao.lua` põe os números na geração do site e do PDF. Incluir ou mover um subtítulo não exige renumerar os outros, e os endereços não mudam.
+
+## 2027-01-01 · Notebooks do livro
+
+**Decidido.** Cada capítulo do livro, do 1 ao 6, tem um notebook no repositório, em `livro/notebooks/`, com os códigos das seções. O livro traz, junto dos códigos, o link para abri-lo no Colab e a instrução para executar.
+
+- Os notebooks são gerados por `scripts/gerar_notebooks_livro.py`, a partir das seções, para o código não ficar diferente nos dois lugares.
+- Os códigos do "Pratique" e das respostas ficam só no livro. O notebook tem, em cada seção, uma célula vazia para os exercícios.
+- No capítulo 4, a orientação continua a ser digitar: o notebook serve para conferir ou destravar.

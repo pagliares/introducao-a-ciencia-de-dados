@@ -93,6 +93,8 @@ Por isso, os sistemas reais combinam três coisas: um modelo que reconhece golpe
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 5](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-5.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 Primeiro, a caça aos saltos, com cinco municípios de verdade. As despesas estão em milhões de reais:
 
 ```python

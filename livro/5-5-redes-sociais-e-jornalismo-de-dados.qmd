@@ -80,6 +80,8 @@ Antes de raspar, responda:
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 5](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-5.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 Uma visita à porta de serviço do IBGE. Precisa de internet:
 
 ```python

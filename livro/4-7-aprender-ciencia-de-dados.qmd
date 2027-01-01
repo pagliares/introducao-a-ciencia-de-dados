@@ -107,6 +107,8 @@ Escreva o resultado em um parágrafo, como se fosse para alguém de casa. Diga t
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 Espalhar o estudo é fácil de planejar. Este programa marca revisões 1, 3, 7 e 21 dias depois da aula:
 
 ```python

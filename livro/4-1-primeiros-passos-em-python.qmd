@@ -23,6 +23,8 @@ O **Python** é uma linguagem de programação: um conjunto de regras para dar i
 
 Para não instalar nada, usaremos o **Google Colab**, que roda no navegador. Entre em <https://colab.research.google.com>, faça login com uma conta Google e crie um notebook. O passo a passo está na página [Ambiente](../ambiente.qmd).
 
+Os códigos deste capítulo também estão prontos no [notebook do capítulo 4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb). Digite cada exemplo no seu e use o pronto para conferir ou quando travar.
+
 Um **notebook** é um documento feito de **células** (*cells*). Há dois tipos:
 
 - **célula de código**, que o computador executa;

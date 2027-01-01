@@ -108,6 +108,8 @@ Há um limite nessa liberdade. Quem procura bastante sempre encontra algum padr�
 
 ## Uma espiada no código
 
+O código desta parte está pronto no [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
+
 O PIB por habitante, em milhares de reais, de sete municípios. Extrema é o último:
 
 ```python

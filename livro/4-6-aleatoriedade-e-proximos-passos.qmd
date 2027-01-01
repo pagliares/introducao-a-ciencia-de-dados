@@ -5,6 +5,8 @@ subtitle: "Capítulo 4 · Aspectos da formação profissional"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [19](../aulas/aula-19/index.qmd).
 
+Os códigos desta seção estão no [notebook do capítulo 4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb). Digite primeiro e use o notebook para conferir.
+
 Numa turma de 40 alunos, qual é a chance de que pelo menos dois façam aniversário no mesmo dia?
 
 O ano tem 365 dias, e 40 é bem menos do que isso. Muita gente responde "uns 10%". Dá para calcular a resposta exata com probabilidade, e você fará isso em outra disciplina. Hoje vamos por outro caminho: inventar dez mil turmas no computador e contar em quantas há coincidência.

@@ -5,6 +5,8 @@ subtitle: "Capítulo 4 · Aspectos da formação profissional"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [13](../aulas/aula-13/index.qmd) e [14](../aulas/aula-14/index.qmd).
 
+Os códigos desta seção estão no [notebook do capítulo 4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb). Digite primeiro e use o notebook para conferir.
+
 Até aqui, cada variável guardou um valor. Agora imagine as vendas de uma feira com 300 barracas. Criar `venda1`, `venda2`, `venda3` até `venda300` não tem cabimento, e nenhum laço consegue percorrer nomes assim.
 
 Precisamos de caixas em que caibam muitos valores. O Python tem quatro que você usará sempre, e a escolha depende da pergunta que pretende fazer:

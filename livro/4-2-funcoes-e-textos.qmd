@@ -5,6 +5,8 @@ subtitle: "Capítulo 4 · Aspectos da formação profissional"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [12](../aulas/aula-12/index.qmd).
 
+Os códigos desta seção estão no [notebook do capítulo 4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb). Digite primeiro e use o notebook para conferir.
+
 Uma loja anotou as vendas do dia assim:
 
 ```

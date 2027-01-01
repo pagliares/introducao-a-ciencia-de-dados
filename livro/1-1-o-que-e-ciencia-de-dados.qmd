@@ -143,7 +143,7 @@ Guarde uma pergunta para o resto do curso: além de "o que dá para descobrir co
 
 ## Uma espiada no código
 
-Você ainda não precisa entender Python. Só para ver a cara do trabalho, este é o cálculo da queda de 2021. Copie para uma célula do Colab e execute:
+Você ainda não precisa entender Python. Só para ver a cara do trabalho, este é o cálculo da queda de 2021. Ele está pronto no [notebook do capítulo 1](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-1.ipynb), que abre no Google Colab com uma conta Google. Clique na célula do código e aperte **Shift+Enter** para executar.
 
 ```python
 producao_2020 = 939723   # toneladas
@@ -167,7 +167,7 @@ Dois cuidados evitam os erros mais comuns. Divida sempre pelo valor **inicial**:
 
 ## Pratique
 
-1. A produção de 2022 foi de 521.753 toneladas. Mude o código acima para calcular a variação de 2021 para 2022.
+1. A produção de 2022 foi de 521.753 toneladas. Mude o código acima para calcular a variação de 2021 para 2022. O notebook tem uma célula vazia para isso.
 2. Classifique cada pergunta como descritiva, exploratória, preditiva ou causal:
     a. Quantos alunos da UNIFAL-MG moram em Varginha?
     b. Oferecer monitoria aumenta a aprovação em Cálculo?
