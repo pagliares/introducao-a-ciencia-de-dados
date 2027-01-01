@@ -179,11 +179,16 @@ const capa = `
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "livro-pdf-"));
 try {
   fs.cpSync(path.join(raiz, "livro"), tmp, { recursive: true, filter: (f) => !f.endsWith(".qmd") });
+  // O filtro que numera os subtítulos (1.1.1) é o mesmo do site. O _metadata.yml é só do site.
+  fs.rmSync(path.join(tmp, "_metadata.yml"), { force: true });
+  fs.copyFileSync(path.join(raiz, "recursos/livro-numeracao.lua"), path.join(tmp, "livro-numeracao.lua"));
   fs.writeFileSync(path.join(tmp, "cabecalho.typ"), cabecalho);
   fs.writeFileSync(path.join(tmp, "capa.typ"), capa);
   fs.writeFileSync(path.join(tmp, "livro.qmd"), `---
 lang: pt-BR
 engine: markdown
+filters:
+  - livro-numeracao.lua
 format:
   typst:
     papersize: a4
