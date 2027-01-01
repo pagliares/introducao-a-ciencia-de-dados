@@ -32,13 +32,14 @@ Aula 32
 - Como ler uma vaga
 - O seu perfil e a vaga
 - O que mostrar sem ter experiência
+- Do curso ao mercado
 - Duas perguntas antes de escolher
 :::
 ::: {.column width="26%"}
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 6.1](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd)
+*Introdução à Ciência de Dados*, seções [6.1](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd) e [6.2](../../livro/6-2-do-curso-ao-mercado.qmd)
 :::
 :::
 ::::
@@ -166,7 +167,7 @@ No livro delas, de 2014, O'Neil e Schutt já suspeitavam que quem pedia Hadoop n
 
 ## Agora, uma vaga de verdade
 
-**Em duplas (12 min),** com as vagas que vocês trouxeram:
+**Em duplas (10 min),** com as vagas que vocês trouxeram:
 
 | | A vaga que escolhemos |
 |---|------|
@@ -246,7 +247,75 @@ Para ter experiência é preciso emprego, e para ter emprego, experiência. A sa
 - **dados reais**, com a sujeira que eles têm e o registro de como você limpou;
 - uma **resposta em três frases**, com o que você **não** conseguiu saber.
 
-**Escreva agora (4 min):** a pergunta, os dados e uma limitação do seu projeto.
+**Em casa:** a pergunta, os dados e uma limitação do seu projeto.
+
+# Do curso ao mercado
+
+::: {.secao-livro}
+Nosso livro, seção 6.2
+:::
+
+## Estágio ajuda mesmo?
+
+::: {.secao-livro}
+Nosso livro 6.2 · *Estágio ajuda mesmo?*
+:::
+
+Nos Estados Unidos, em 2013: 9.400 **currículos fictícios** enviados a vagas reais. Um **sorteio** decidia quais traziam um estágio (Nunley e outros, 2016).
+
+::: {style="text-align: center;"}
+![](../../livro/figuras/curriculos-com-estagio.svg){fig-alt="Dois quadros com cem pontos cada. Entre os currículos sem estágio, 16 pontos estão destacados. Entre os currículos com estágio, 18." height="270"}
+:::
+
+**“Aumenta 14%” e “de 16 para 18 em cada cem”** são o mesmo resultado. Ajuda, e não garante.
+
+## O estágio no nosso curso
+
+::: {.secao-livro}
+Nosso livro 6.2 · *O estágio no nosso curso*
+:::
+
+| | Obrigatório | Não obrigatório |
+|---|---|---|
+| **Para que serve** | Exigido para o diploma: **180 horas** | Opcional, para ganhar experiência |
+| **Bolsa e transporte** | A empresa decide | A empresa é **obrigada** a oferecer |
+
+- A lei limita a **6 horas por dia e 30 por semana**, com menos horas nas provas.
+- Você tem um **professor orientador** e um **supervisor** na empresa.
+- Ninguém começa antes de o **Termo de Compromisso de Estágio** estar assinado. Procure a Comissão de Estágio do curso.
+
+**Cabe na sua semana?** Cinco disciplinas, com o estudo em casa, somam 33 horas. Com 30 de estágio, são **63**.
+
+## Por onde começar
+
+::: {.secao-livro}
+Nosso livro 6.2 · *Dentro da universidade; Fora dela, no Sul de Minas*
+:::
+
+| Na universidade | Na região | Nas comunidades |
+|---|---|---|
+| Projetos de extensão | Prefeituras, cooperativas, indústrias, hospitais | Data Hackers |
+| Empresa júnior | Porto Inovação, em Varginha | Python Brasil e Python Sudeste |
+| Monitoria e pesquisa | HackTown, em Santa Rita do Sapucaí | PyLadies |
+| Evento Compartilhe, com ex-alunos | | |
+
+Um **projeto por semestre** mostra uma evolução. Três na última semana do curso, não.
+
+**O que não se publica:** dados do estágio ou do emprego, mesmo sem os nomes.
+
+## Quem você mal conhece
+
+::: {.secao-livro}
+Nosso livro 6.2 · *A força de quem você mal conhece*
+:::
+
+Num experimento com mais de 20 milhões de usuários do LinkedIn, quem mais ajudou a mudar de emprego foram os **conhecidos distantes**. Eles são as **pontes** da rede de caronas (aula 15).
+
+> Estou no primeiro período de Ciência de Dados na UNIFAL-MG. Vi a sua palestra sobre [...] e fiquei pensando em [...]. Você teria **vinte minutos**, nas próximas duas semanas, para me contar como é o seu trabalho?
+
+Peça uma **conversa**, e não um emprego.
+
+**Em duplas (6 min):** escrevam a mensagem para uma pessoa real da região. Uma dupla lê a sua.
 
 # Duas perguntas antes de escolher
 
@@ -291,6 +360,7 @@ Com outros pesos, a vaga A poderia ganhar. **Quais são os seus?**
 - “Em alta” é **velocidade**, e não quantidade.
 - Leia primeiro as **tarefas** da vaga e só depois os requisitos.
 - Projetos pequenos e **honestos** mostram mais do que uma lista de cursos.
+- A aproximação com o mercado começa **durante** o curso.
 - Escolha o seu **alvo** antes de escolher o emprego.
 
-Nas aulas 33 e 34, é a vez de vocês: um contexto de aplicação e o mercado para ele no Brasil.
+Nas aulas 33 e 34, é a vez de vocês: os **seminários**.

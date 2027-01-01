@@ -1,10 +1,16 @@
-"""Gera a figura do capítulo 6 do livro (duas fontes de salário para o mesmo cargo).
+"""Gera as figuras do capítulo 6 do livro.
+
+Seção 6.1: duas-fontes-de-salario.svg, duas fontes de salário para o mesmo cargo.
+Seção 6.2: curriculos-com-estagio.svg, convites para entrevista em cada cem currículos.
 
 Uso: python3 scripts/gerar_figuras_livro_cap6.py
 Os valores estão nas fontes da seção 6.1 (Portal Salário, com dados do Novo
-CAGED, consultado em dezembro de 2026; Guia Salarial 2026 da Robert Half).
+CAGED, consultado em dezembro de 2026; Guia Salarial 2026 da Robert Half) e da seção
+6.2 (Nunley e outros, 2016, tabela 2: 16,1% e 18,4% de convites).
 """
-from gerar_figuras_livro import AZUL, LARANJA, TEXTO, eixos, salvar
+import matplotlib.pyplot as plt
+
+from gerar_figuras_livro import APOIO, AZUL, GRADE, LARANJA, TEXTO, eixos, salvar
 
 FONTES = [("Contratados e demitidos\ncom carteira (CAGED)", (5386, 9323, 13830), AZUL),
           ("Guia de uma empresa\nde recrutamento", (14700, 19100, 24600), LARANJA)]
@@ -25,5 +31,18 @@ def salarios():
     salvar(fig, "duas-fontes-de-salario")
 
 
+def curriculos():
+    fig, quadros = plt.subplots(1, 2, figsize=(8.4, 4.4))
+    for ax, nome, convites, cor in zip(quadros, ("Sem estágio", "Com estágio"), (16, 18), (AZUL, LARANJA)):
+        for i in range(100):
+            ax.plot(i % 10, -(i // 10), "o", markersize=12, color=cor if i < convites else GRADE)
+        ax.set_title(f"{nome}: {convites} convites", loc="left", fontsize=13.5, fontweight="bold", color=cor)
+        ax.text(0, -0.04, "em cada cem currículos", transform=ax.transAxes, color=APOIO, fontsize=11)
+        ax.set(xlim=(-0.6, 9.6), ylim=(-9.6, 0.6), xticks=(), yticks=(), aspect="equal")
+        ax.spines["bottom"].set_visible(False)
+    salvar(fig, "curriculos-com-estagio")
+
+
 if __name__ == "__main__":
     salarios()
+    curriculos()
