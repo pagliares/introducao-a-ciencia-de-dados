@@ -624,3 +624,10 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 ## 2026-12-31 · Título da seção 3.5 do livro
 
 **Em avaliação.** A seção 3.5 passa a se chamar *Algoritmos e modelos*, sem "em linguagem simples". O endereço da página não muda. A aula 10 mantém o título no cronograma e nos slides.
+
+## 2026-12-31 · Livro atualizado constantemente
+
+**Decidido.** Com a primeira versão do livro completa, a nota depois do sumário do PDF passa a dizer "Este livro é atualizado constantemente", no lugar de "é escrito ao longo do semestre", e perde a frase sobre as seções "Em breve".
+
+- O mesmo vale para a página "Sobre o livro" e para a página inicial do site. Nenhuma seção usa mais a marca "Em breve".
+- As marcas "Em construção" e "Publicada" continuam.

@@ -4,7 +4,7 @@ pagetitle: "Livro"
 subtitle: "O livro da disciplina · Prof. Rodrigo Martins Pagliares"
 ---
 
-Parte da bibliografia da disciplina está em inglês. Este livro traz os temas das aulas em português, com as minhas explicações e os meus exemplos. Escrevo o livro ao longo do semestre e publico cada seção aqui assim que fica pronta. Uma seção já publicada pode ganhar exemplos e correções depois das aulas, então vale voltar a ela.
+Parte da bibliografia da disciplina está em inglês. Este livro traz os temas das aulas em português, com as minhas explicações e os meus exemplos. Este livro é atualizado constantemente: uma seção já publicada pode ganhar exemplos e correções depois das aulas, então vale voltar a ela.
 
 [Baixar o livro em PDF](livro.pdf){.btn .btn-primary .botao-livro download="introducao-a-ciencia-de-dados.pdf"}
 
@@ -14,11 +14,8 @@ Comece pelo [Prefácio](prefacio.qmd) e por [Como usar este livro](como-usar-est
 
 A situação de cada seção aparece no sumário:
 
-- [Em breve]{.selo .selo-breve} ainda não comecei a escrever; a página mostra só os temas previstos.
 - [Em construção]{.selo .selo-construcao} já dá para ler, mas é um rascunho que ainda estou revisando.
 - [Publicada]{.selo .selo-publicado} completa, pronta para estudar.
-
-Enquanto uma seção não sai, use os slides da aula e as leituras do **Estudo da semana**.
 
 Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **Criar uma issue**, ao lado de cada página.
 
@@ -121,5 +118,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 31/12/2026 | Prefácio e "Como usar este livro" |
 | 31/12/2026 | O capítulo 1 muda de título: de *Introdução* para *Dos dados às respostas* |
 | 31/12/2026 | A seção 3.5 muda de título: de *Algoritmos e modelos, em linguagem simples* para *Algoritmos e modelos* |
+| 31/12/2026 | O livro tem uma primeira versão completa: sai a marca "Em breve", e o texto passa a dizer que o livro é atualizado constantemente |
 
 : {tbl-colwidths="[22,78]"}
