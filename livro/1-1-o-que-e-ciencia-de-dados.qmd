@@ -147,6 +147,16 @@ print(round(variacao, 1))
 
 O resultado é `-39.7`, a queda de 40% do começo da seção. O sinal de menos indica queda, e o Python usa ponto no lugar da vírgula decimal.
 
+### Como ler a fórmula
+
+A linha que começa com `variacao` calcula uma **variação percentual**. Ela responde a esta pergunta: quanto a produção mudou, em comparação com o que era antes? A conta tem três passos:
+
+1. **A diferença.** `producao_2021 - producao_2020` dá -372.812. Em 2021 foram colhidas 372.812 toneladas a menos do que em 2020.
+2. **A comparação com o ponto de partida.** Dividimos a diferença pela produção de 2020, o ano inicial, e chegamos a cerca de -0,397. Sozinha, a diferença não diz se a queda foi grande: perder 372 mil toneladas pesa muito para quem colhia 940 mil e pesaria bem menos para quem colhesse 10 milhões.
+3. **A porcentagem.** Multiplicar por 100 transforma -0,397 em -39,7%. O `round(variacao, 1)` arredonda o resultado para uma casa decimal.
+
+Dois cuidados evitam os erros mais comuns. Divida sempre pelo valor **inicial**: dividir pela produção de 2021 daria -65,8%, uma queda que não aconteceu. E mantenha os parênteses: o Python, como a matemática, divide e multiplica antes de subtrair, e sem eles a conta seria outra.
+
 ## Pratique
 
 1. A produção de 2022 foi de 521.753 toneladas. Mude o código acima para calcular a variação de 2021 para 2022.

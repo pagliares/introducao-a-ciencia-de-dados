@@ -112,5 +112,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 23/12/2026 | Rascunho do capítulo 6: o mercado de dados no Brasil. O livro tem agora um primeiro rascunho completo |
 | 23/12/2026 | Nota sobre o uso de inteligência artificial na escrita do livro |
 | 24/12/2026 | O livro muda de título: de *Ciência de Dados: uma introdução com Python* para *Introdução à Ciência de Dados* |
+| 31/12/2026 | Seção 1.1: explicação, passo a passo, da fórmula da variação percentual |
 
 : {tbl-colwidths="[22,78]"}
