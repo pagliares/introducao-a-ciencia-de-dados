@@ -284,9 +284,9 @@ O botão **Novo notebook** fica no alto, à esquerda. Os notebooks de exemplo, c
 
 ## Um notebook no Colab
 
-![](imagens/colab-notebook.png){height="420" fig-alt="Notebook de Python aberto no Google Colab, com os menus Arquivo, Editar, Ver e Inserir, os botões Código e Texto e células de código como 2 + 3 e 10 / 4."}
+![](imagens/colab-notebook.png){height="420" fig-alt="Notebook da aula 11 aberto no Google Colab, com os menus Arquivo, Editar, Ver e Inserir, os botões Código e Texto, as instruções da aula e uma célula de código com print(&quot;Olá, Varginha!&quot;)."}
 
-Um notebook de Python aberto no Colab: células de texto, células de código e o menu **Arquivo**.
+O notebook da aula 11 aberto no Colab: células de texto, células de código e o menu **Arquivo**.
 
 ## Para a próxima aula
 
