@@ -5,7 +5,7 @@ subtitle: "Seg 12/04/2027 · 21h · Unidade IV · Aspectos da formação profiss
 
 ## Conteúdo
 
-Criar, acessar e fatiar listas; tuplas.
+Escolher a caixa certa; criar, acessar, fatiar e copiar listas; tuplas.
 
 ## Materiais
 

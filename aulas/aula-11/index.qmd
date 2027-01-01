@@ -5,7 +5,7 @@ subtitle: "Seg 05/04/2027 · 21h · Unidade IV · Aspectos da formação profiss
 
 ## Conteúdo
 
-Notebooks no Colab; Python como calculadora; o Zen do Python; indentação.
+Uma conta que se repete; notebooks no Colab; Python como calculadora; variáveis e tipos; indentação; mensagens de erro; o Zen do Python.
 
 ## Materiais
 

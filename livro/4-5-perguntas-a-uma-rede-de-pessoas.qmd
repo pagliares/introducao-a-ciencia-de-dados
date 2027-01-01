@@ -13,7 +13,7 @@ Dez estudantes de um campus inventado organizam caronas. Quem já viajou com que
 - Quem deveria conhecer quem?
 - Quanto deve custar uma carona?
 
-Nas aulas, fazemos perguntas parecidas à DataSciencester, a rede social imaginada por Joel Grus no livro *Data science do zero*. Aqui a rede é outra, e o código é novo. Não há nenhum comando que você não tenha visto nas seções 4.1 a 4.4. O que muda é o tamanho do problema: agora as peças trabalham juntas.
+No exercício 2 da disciplina, fazemos perguntas parecidas à DataSciencester, a rede social imaginada por Joel Grus no livro *Data science do zero*. Aqui a rede é outra, e o código é novo. Não há nenhum comando que você não tenha visto nas seções 4.1 a 4.4. O que muda é o tamanho do problema: agora as peças trabalham juntas.
 
 ## Uma rede vira dados
 
@@ -263,7 +263,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-5).
 
 As pessoas, os interesses e as viagens são inventados. As perguntas seguem a ideia do primeiro capítulo de Grus:
 
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 1. (A DataSciencester, a rede social das aulas 15 e 18.)
+- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 1. (A DataSciencester, a rede social do exercício 2.)
 
 Para ir além:
 

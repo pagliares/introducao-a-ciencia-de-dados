@@ -5,7 +5,7 @@ subtitle: "Qui 08/04/2027 · 19h · Unidade IV · Aspectos da formação profiss
 
 ## Conteúdo
 
-Módulos, funções, *strings* e exceções.
+Funções; `return` e `print`; módulos; textos (*strings*); exceções.
 
 ## Materiais
 
@@ -23,11 +23,13 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Refazer o notebook do laboratório Python I numa cópia em branco, sem olhar o original | 50 min |
-| Refazer o notebook do laboratório Python II e conferir no final | 40 min |
-| Ler em Grus cap. 2 as partes vistas nos laboratórios Python I e II | 40 min |
-| Prática: escrever três funções simples (por exemplo, converter temperatura, calcular média, formatar um nome) | 50 min |
+| Ler a [seção 4.1](../../livro/4-1-primeiros-passos-em-python.qmd) do nosso livro e resolver três questões do "Pratique" | 40 min |
+| Ler a [seção 4.2](../../livro/4-2-funcoes-e-textos.qmd) e resolver três questões do "Pratique" | 50 min |
+| Refazer o notebook do laboratório Python I numa cópia em branco, sem olhar o original | 45 min |
+| Refazer o notebook do laboratório Python II e conferir no final | 45 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
+
+**Para ir além** (opcional, fora das 3h20): Grus cap. 2, as partes sobre os primeiros passos, funções e *strings*.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

@@ -5,7 +5,7 @@ subtitle: "Qui 15/04/2027 · 19h · Unidade IV · Aspectos da formação profiss
 
 ## Conteúdo
 
-Dicionários, `defaultdict`, `Counter` e conjuntos.
+Dicionários; contar e agrupar com `Counter` e `defaultdict`; conjuntos.
 
 ## Materiais
 
@@ -23,11 +23,14 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Refazer o notebook do laboratório Python III (listas e tuplas) | 40 min |
-| Refazer o notebook do laboratório Python IV (dicionários e contagens) | 40 min |
-| Ler em Grus cap. 2 as partes sobre listas, tuplas, dicionários e `Counter` | 40 min |
-| Prática: contar as palavras de um parágrafo com `Counter` e mostrar as cinco mais frequentes | 1h |
+| Ler a [seção 4.3](../../livro/4-3-listas-tuplas-e-dicionarios.qmd) do nosso livro | 50 min |
+| Resolver três questões do "Pratique" da seção 4.3 | 30 min |
+| Refazer o notebook do laboratório Python III (listas e tuplas) | 35 min |
+| Refazer o notebook do laboratório Python IV (dicionários e contagens) | 35 min |
+| Prática: contar as palavras de um parágrafo com `Counter` e mostrar as cinco mais frequentes | 30 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
+
+**Para ir além** (opcional, fora das 3h20): Grus cap. 2, as partes sobre listas, tuplas, dicionários e `Counter`.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

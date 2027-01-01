@@ -27,276 +27,330 @@ Aula 20
 
 :::: {.columns}
 ::: {.column width="74%"}
-- A próxima geração de cientistas de dados\
-  [cap. 16, *What Are Next-Gen Data Scientists?*]{.secao-inline}
-  - Subir nos ombros de quem? [cap. 15, *Your Mileage May Vary*]{.secao-inline}
-  - Resolver problemas [*Being Problem Solvers*]{.secao-inline}
-  - Cultivar bons hábitos [*Cultivating Soft Skills*]{.secao-inline}
-  - Fazer perguntas [*Being Question Askers*]{.secao-inline}
-- Agir com ética [cap. 16, *Being an Ethical Data Scientist*]{.secao-inline}
-- Privacidade: proteger ou compartilhar? [cap. 14]{.secao-inline}
-- Dados e arrogância [cap. 16, *Data & Hubris*]{.secao-inline}
+- Uma nota de risco
+- Onde as escolhas se escondem
+- Quando o erro tem endereço
+- Quando o modelo cria a prova
+- Privacidade não é segredo
+- O que diz a lei brasileira
+- Um dilema sem resposta pronta
+- Sete perguntas antes de entregar
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 14, 15 e 16
+*Introdução à Ciência de Dados*, [seção 4.8](../../livro/4-8-etica-e-responsabilidade.qmd)
 :::
 :::
 ::::
 
-# A próxima geração de cientistas de dados
+# Uma nota de risco
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *What Are Next-Gen Data Scientists?*
+Nosso livro, seção 4.8
 :::
 
-## {.center}
+## Quem recebe o acompanhamento?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *What Are Next-Gen Data Scientists?*
+Nosso livro 4.8
 :::
 
-> As melhores mentes da minha geração estão pensando em como fazer as pessoas clicarem em anúncios… Isso é péssimo.
->
-> — Jeff Hammerbacher
+Hospitais dos Estados Unidos usavam um programa que dava uma **nota de risco** a cada paciente. Os de nota mais alta recebiam um acompanhamento especial. A cor da pele não entrava na conta.
 
-::: {.legenda-figura}
-Hammerbacher é um dos dois nomes por trás do cargo “cientista de dados”, que vimos na aula 5.
-:::
+Em 2019, quatro pesquisadores compararam pacientes com a **mesma nota**: os negros estavam bem mais doentes do que os brancos.
 
-## Mais do que um bom salário
+**O que pode ter acontecido?** Ninguém quis prejudicar ninguém, e a conta estava certa.
+
+## Custo não é doença
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *What Are Next-Gen Data Scientists?*
+Nosso livro 4.8
 :::
 
-Dominar a técnica e conseguir um emprego confortável numa cidade agradável é bom. As autoras pedem mais de quem está se formando:
+Os criadores precisavam de um número para “precisar de cuidado” e escolheram **quanto o paciente custou** no ano.
 
-- **resolver problemas** e **fazer perguntas**;
-- pensar a fundo sobre o projeto e o processo adequados;
-- usar os dados com **responsabilidade** e deixar o mundo melhor, não pior.
+- Parece razoável: quem está mais doente gasta mais.
+- Naquele país, porém, os negros têm **menos acesso** a médicos e hospitais. Por isso, gastam menos com a mesma doença.
+- Se a nota medisse de fato a doença, a parcela de negros entre os escolhidos subiria de **17,7%** para **46,5%**.
 
-## Subir nos ombros de quem?
+Os problemas éticos costumam aparecer assim: uma decisão técnica que ninguém discutiu.
+
+# Onde as escolhas se escondem
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 15 · *Your Mileage May Vary*
+Nosso livro, seção 4.8
 :::
 
-- Apoiar-se nos ombros de gigantes é ótimo. Mas, antes de subir nas costas de alguém, convém verificar se a pessoa aguenta o peso.
-- Os alunos de Rachel notam que boa parte do mundo dos negócios quer usar ciência de dados para **vender anúncios**.
-- Você pode ter acesso ao melhor conjunto de dados do mundo. Se quem paga só quer saber como vender mais sapatos com ele, **vale a pena?**
-
-## Para conversar em sala
-
-- Em que problema você **gostaria** de usar dados? Quem se beneficiaria?
-- Há algum trabalho com dados que você recusaria? Por quê?
-- Vender sapatos é, por si só, um mau uso? O que faria a sua resposta mudar?
-
-# Resolver problemas
+## Você já fez algumas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being Problem Solvers*
+Nosso livro 4.8 · *Onde as escolhas se escondem*
 :::
 
-## A base técnica
+| Escolha técnica | A pergunta por trás | Aula |
+|-----|--------|:-:|
+| O que a coluna mede | Custo representa doença? | 7 |
+| Quem está nos dados | Quem não usa o aplicativo tem voz? | 3 |
+| O que o modelo tenta acertar | Repetir as contratações do passado é o que queremos? | 7 |
+| Por qual critério ordenar | Quem é atendido primeiro? | 17 |
+| Quanta folga somar | Qual dos dois erros prejudica mais, e a quem? | 9 |
+
+## Substitutos
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being Problem Solvers*
+Nosso livro 4.8 · *Onde as escolhas se escondem*
 :::
 
-- A próxima geração precisa de várias habilidades técnicas: programação, estatística, aprendizado de máquina, visualização, comunicação e matemática.
-- Escrever código com solidez inclui bons **hábitos de trabalho**:
-  - programar em dupla;
-  - pedir que outra pessoa revise o seu código;
-  - depurar, isto é, achar e corrigir erros;
-  - controlar versões, para saber o que mudou e quando.
+Quando não dá para medir o que interessa, usamos um **substituto** (*proxy*). Eles são inevitáveis. O perigo é esquecer que são substitutos.
 
-## A arte da ciência de dados
+**Em duplas (4 min):** o que cada um deixa de fora?
+
+1. Notas no lugar de **aprendizado**
+2. Curtidas no lugar de **interesse**
+3. Prisões no lugar de **crimes**
+4. Tempo de vídeo na tela no lugar de **atenção**
+
+# Quando o erro tem endereço
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being Problem Solvers*
+Nosso livro, seção 4.8
 :::
 
-- Antes do modelo vêm muitas escolhas: que variáveis usar, como transformá-las, como avaliar o resultado.
-- Um exemplo de variável criada por quem analisa: “esta pessoa fez a ação **cinco vezes**”, sim ou não.
-- Contar e agrupar parece trivial, e por isso costuma ser deixado de lado. Mas é uma parte **crítica** do trabalho.
-- Brian Dalessandro, um dos convidados do curso, chama isso de “a arte da ciência de dados”.
-
-Vocês já fizeram isso na aula 18: agruparam os salários em **faixas de experiência**.
-
-## Rodar o código não é a parte difícil
+## Cento e cinquenta e uma prisões
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being Problem Solvers*
+Nosso livro 4.8 · *Quando o erro tem endereço*
 :::
 
-- Muita gente pula direto dos dados para um algoritmo sofisticado. Entre um e outro há um espaço enorme de coisas importantes.
-- É fácil rodar um código que prevê ou classifica e declarar vitória quando ele termina.
-- **O difícil é fazer bem feito:** garantir que os resultados estejam corretos e possam ser interpretados.
+Em 2019, polícias de alguns estados brasileiros começaram a usar câmeras com **reconhecimento facial**.
 
-## O que faria a próxima geração? (1)
+- A Rede de Observatórios da Segurança contou **151 prisões** entre março e outubro daquele ano.
+- Entre as pessoas cuja cor era informada, **90,5%** eram negras.
+
+**Esse número prova que as câmeras erram mais com pessoas negras?**
+
+## O que dá para concluir
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being Problem Solvers*
+Nosso livro 4.8 · *Quando o erro tem endereço*
 :::
 
-- **Não tenta impressionar** com algoritmos e modelos complicados que não funcionam.
-- Gasta muito mais tempo **arrumando os dados** do que se costuma admitir: talvez até 90% do tempo.
-- **Não transforma em religião** ferramentas, métodos ou departamentos. É versátil e interdisciplinar.
+Não prova. Ele pode refletir também **onde** as câmeras foram postas e **quem** já estava na lista de procurados.
 
-# Cultivar bons hábitos
+- O levantamento usou notícias e publicações das polícias, porque não havia dados oficiais. Em muitos casos faltava informação.
+- Seja qual for a combinação, o resultado recaiu sobre **um grupo**. O pedido de dados oficiais, que permitiriam explicar por quê, ficou sem resposta.
+
+## Meça o erro em cada grupo
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Cultivating Soft Skills*
+Nosso livro 4.8 · *Uma espiada no código*
 :::
 
-## Todo mundo começa mal
+```python
+from collections import defaultdict
+
+casos = ([("A", True)] * 76 + [("A", False)] * 4
+         + [("B", True)] * 14 + [("B", False)] * 6)
+
+por_grupo = defaultdict(list)
+for grupo, acertou in casos:
+    por_grupo[grupo].append(acertou)
+
+print("Total:", sum(acertou for _, acertou in casos) / len(casos))
+for grupo, lista in por_grupo.items():
+    print(grupo, sum(lista) / len(lista), "em", len(lista), "pessoas")
+```
+
+Os dados são inventados. Você já viu esse movimento na aula 14: separar, calcular e juntar.
+
+**O modelo acerta 90% no total. O que falta perguntar?**
+
+## Noventa por cento, para quem?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Cultivating Soft Skills*
+Nosso livro 4.8 · *Uma espiada no código*
 :::
 
-- Muita gente sabe programar o k-vizinhos mais próximos (aula 10), e muita gente faz isso mal. Aliás, quase todo mundo começa fazendo mal.
-- O que importa não é onde você começa, e sim **para onde vai a partir daí**.
-- Por isso valem os bons hábitos e a disposição para continuar aprendendo.
+```
+Total: 0.9
+A 0.95 em 80 pessoas
+B 0.7 em 20 pessoas
+```
 
-## Hábitos da mente
+No grupo B, o modelo erra com **três em cada dez**. Como o grupo é menor, o problema quase some na média.
+
+Se você só publicar o primeiro número, ninguém ficará sabendo. Talvez nem você.
+
+# Quando o modelo cria a prova
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Cultivating Soft Skills*
+Nosso livro, seção 4.8
 :::
 
-Hábitos que ajudam a resolver problemas:
-
-- **persistir**;
-- **pensar sobre o próprio pensamento**;
-- pensar com **flexibilidade**;
-- buscar a **precisão**;
-- **ouvir com empatia**.
-
-::: {.legenda-figura}
-As autoras tiraram a lista de *Learning and Leading with Habits of Mind*, organizado por Arthur L. Costa e Bena Kallick (ASCD).
-:::
-
-## E quando você não sabe a resposta?
+## O bairro arriscado
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Cultivating Soft Skills*
+Nosso livro 4.8 · *Quando o modelo cria a prova*
 :::
 
-- O ensino tradicional se concentra nas **respostas**.
-- As autoras propõem olhar mais para outra coisa: como os estudantes agem **quando não sabem a resposta**.
-- São essas qualidades que nos ajudam a encontrá-la.
+1. Um banco nega crédito a moradores de um bairro, porque ali houve muitos atrasos.
+2. Sem crédito, as lojas não abrem, e os empregos vão embora.
+3. Mais gente atrasa as contas.
+4. No ano seguinte, os dados **confirmam** que o bairro é arriscado.
 
-## Por que é difícil dizer “não sei”?
+**Onde o círculo poderia ser interrompido?**
+
+## Três marcas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Cultivating Soft Skills*
+Nosso livro 4.8 · *Quando o modelo cria a prova*
 :::
 
-- Parte da explicação, segundo o livro, é um viés inconsciente, o **efeito Dunning-Kruger**: quem é ruim em algo não percebe e confia demais em si; quem é muito bom subestima o próprio domínio.
-- O antídoto são **choques de realidade**: conferir se você consegue **programar aquilo de que fala** e conversar sobre os métodos com outras pessoas da área.
+A matemática **Cathy O'Neil**, uma das autoras de *Doing Data Science*, chamou os piores casos de **algoritmos de destruição em massa**. Eles são:
 
-::: {.legenda-figura}
-Nota minha: estudos posteriores ao livro discutem quanto desse efeito é psicológico e quanto vem da forma de medir. O conselho vale nos dois casos.
-:::
+- **opacos**: quem é avaliado não sabe como;
+- usados em **grande escala**;
+- causadores de **dano**, muitas vezes realimentado por eles mesmos.
 
-## Experimento mental: ensinar hábitos
+As três marcas servem de teste para qualquer sistema, inclusive os seus.
+
+# Privacidade não é segredo
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Thought Experiment Revisited: Teaching Data Science*
+Nosso livro, seção 4.8
 :::
 
-> Como você projetaria uma disciplina de ciência de dados em torno de **hábitos da mente**, e não de habilidades técnicas?
-
-- Como você mediria esses hábitos?
-- Como daria nota?
-- O que os alunos poderiam escrever no currículo?
-
-# Fazer perguntas
+## Onde a informação pode circular
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being Question Askers*
+Nosso livro 4.8 · *Privacidade não é segredo*
 :::
 
-## O modelo não é seu filho
+Você conta um problema de saúde ao médico e não o conta ao chefe.
+
+- Não é bem um segredo, já que o médico sabe.
+- O que importa é a informação circular **onde você espera que circule**.
+- Quando a farmácia vende o seu histórico a uma seguradora, a informação **saiu do lugar**.
+
+**Para conversar:** que aplicativo seu sabe algo que você não contaria a um colega?
+
+## Tirar o nome basta?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being Question Askers*
+Nosso livro 4.8 · *Tirar o nome não basta*
 :::
 
-- Depois de meses de trabalho num modelo, é humano tratá-lo como um filho: querer que ele seja incrível, minimizar as más notícias e culpar os outros por elas.
-- Para merecer o nome “cientista”, é preciso o contrário: **testar hipóteses** e receber bem os desafios e as teorias alternativas.
-- Procure os furos nas **suas próprias** ideias, em vez de defender o modelo com retórica ou política.
-- Alguém acha que faz melhor? Deixe tentar, e combinem **antes** como o resultado será avaliado.
+| Cidade | Sexo | Nascimento | Diagnóstico |
+|---|:-:|:-:|---|
+| Varginha | F | 1998 | Asma |
+| Varginha | F | 1998 | Diabetes |
+| Varginha | M | 1975 | Hipertensão |
+| Cidade pequena | M | 1941 | Depressão |
 
-## Perguntas para fazer a si mesmo
+Estas pessoas são inventadas. **Em que linha alguém poderia ser reconhecido? O que você faria com a tabela antes de publicá-la?**
+
+## Não basta
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being Question Askers*
+Nosso livro 4.8 · *Tirar o nome não basta*
 :::
 
-- Precisa ser assim?
-- Como posso medir isto?
-- Qual é o algoritmo adequado, e por quê?
-- Como vou avaliar o resultado?
-- Eu tenho mesmo as habilidades para isto? Se não, como aprendo? Com quem posso trabalhar? A quem posso perguntar?
-- E talvez a mais importante: **que impacto isto terá no mundo real?**
+Quantos homens nascidos em 1941 moram numa cidade de 1.500 habitantes? Talvez uns cinco.
 
-## Perguntas para fazer aos outros
+Nos Estados Unidos, sexo, data de nascimento completa e código postal identificavam **87%** da população, segundo uma pesquisadora, ou **63%**, segundo outro. De um jeito ou de outro, é a maioria.
+
+Para reduzir o risco: publicar a **faixa de idade**, juntar cidades pequenas numa **região**, publicar **contagens** ou esconder grupos com menos de cinco pessoas. Cada medida custa um pouco de informação.
+
+# O que diz a lei brasileira
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being Question Askers*
+Nosso livro, seção 4.8
 :::
 
-- De onde vieram estes dados? Como serão usados?
-- Por que estes são os dados certos? Que dados estamos **ignorando**?
-- Quem vai fazer o quê? Como vamos trabalhar juntos?
-
-Parta do princípio de que você é inteligente, e não suponha que a outra pessoa sabe mais ou menos que você. O objetivo não é provar nada: é descobrir a verdade. **Tenha a curiosidade de uma criança**, sem medo de parecer bobo.
-
-## O que faria a próxima geração? (2)
+## A LGPD em cinco ideias
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being Question Askers*
+Nosso livro 4.8 · *O que diz a lei brasileira*
 :::
 
-- Continua **cética** quanto aos próprios modelos: como podem falhar, como são usados e como podem ser mal usados.
-- Entende as **consequências** dos modelos que constrói.
-- Pensa nos ciclos de retroalimentação e em como as pessoas podem tentar **burlar** o modelo.
+A **Lei Geral de Proteção de Dados** (2018) vale para empresas, governos e para o seu estágio.
 
-# Agir com ética
+- **Dado pessoal:** qualquer informação ligada a uma pessoa identificada ou identificável.
+- **Dado sensível:** saúde, cor ou raça, religião, opinião política, biometria e outros. Tem proteção maior.
+- **Motivo:** é preciso um, previsto na lei. O consentimento é um deles, e há outros.
+- **Finalidade:** o dado serve ao que foi dito, e só se coleta o necessário.
+- **Direitos:** saber, corrigir e pedir a revisão de uma decisão tomada só por computador.
+
+## Pode ou não pode?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+Nosso livro 4.8 · *O que diz a lei brasileira*
 :::
 
-## Não somos só nerds no canto da sala
+**Em duplas (5 min):** que ideia da LGPD está em jogo?
+
+1. Uma academia coletou telefones para avisar de aulas canceladas. Agora quer vender a lista a uma loja de suplementos.
+2. Um formulário de evento pede religião e cor da pele, sem dizer para quê.
+3. Um banco nega um empréstimo por computador e responde que “o sistema não aprovou”.
+
+::: {.callout-note appearance="simple"}
+**Respostas:** 1. finalidade; 2. dado sensível e só o necessário; 3. direito de pedir a revisão.
+:::
+
+A lei é o **piso**. Muita coisa permitida continua sendo uma má ideia.
+
+# Um dilema sem resposta pronta
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+Nosso livro, seção 4.8
 :::
 
-- Quem trabalha com dados enfrenta questões éticas cada vez mais importantes.
-- Além das ferramentas, trazemos a nossa **humanidade** para interpretar os dados e tomar decisões éticas a partir deles.
-- Recomendações, *rankings* e sugestões de amigos são feitos com o comportamento dos usuários e, ao mesmo tempo, influenciam esse comportamento. O livro prevê o mesmo na educação, nas finanças, no varejo e na saúde.
-- Esses ciclos podem dar errado. O exemplo de alerta das autoras é a **crise financeira** de 2008.
-
-## Prever o futuro ou causá-lo
+## Ligar os dois sistemas?
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+Nosso livro 4.8 · *Um dilema sem resposta pronta*
 :::
 
-- Na aula 9 vimos que os modelos também **causam** o futuro.
-- Aqui as autoras tiram a consequência ética: isso é o que podemos **esperar**, no melhor dos casos, e o que devemos **temer**, no pior.
-- Um modelo que nega crédito a um bairro ajuda a mantê-lo pobre. No ano seguinte, os dados parecem confirmar que o modelo tinha razão.
+Uma cidade tem um pronto-socorro e um serviço de saúde mental. Os sistemas não conversam. Às vezes chega à emergência alguém em crise, e a equipe não sabe que remédios a pessoa toma.
 
-::: {.legenda-figura}
-O exemplo do bairro é meu, não do livro.
+- **Ligar** pode salvar vidas. Pode também deixar que um funcionário curioso descubra quem faz tratamento, e afastar quem precisa de ajuda.
+- **Não ligar** também é uma escolha, com vítimas que ninguém contabiliza.
+
+O livro de O'Neil e Schutt (cap. 14) conta um caso real parecido.
+
+## O conselho da cidade
+
+**Grupos de quatro (10 min).** Cada pessoa assume um papel:
+
+- paciente do serviço de saúde mental;
+- médica do pronto-socorro;
+- responsável pelos sistemas;
+- prefeito.
+
+Escrevam uma regra de três linhas: **quem** pode ver, **o quê**, **em que situação** e com que **registro** de cada consulta.
+
+Depois, dois grupos leem a sua regra, e a turma procura o furo.
+
+# O vício da certeza
+
+::: {.secao-livro}
+Nosso livro, seção 4.8
 :::
+
+## A dúvida organizada
+
+::: {.secao-livro}
+Nosso livro 4.8 · *O vício da certeza*
+:::
+
+A ferramenta nova funciona tão bem num problema que parece servir para todos. Foi o que houve com o Google Flu, na aula 3.
+
+- **Procure onde o seu modelo falha**, antes que outra pessoa encontre.
+- **Diga “não sei”.** “Não sei, e para saber eu precisaria de tais dados” é uma resposta profissional.
+- **Ouça quem conhece o assunto**, a começar por quem será atingido.
+- **Deixe um caminho de volta**, com uma pessoa, para quem quiser contestar.
 
 ## Um juramento para quem faz modelos
 
@@ -304,206 +358,58 @@ O exemplo do bairro é meu, não do livro.
 O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
 :::
 
-O juramento de Hipócrates, dos médicos, adaptado aos modelos financeiros por Emanuel Derman:
+O juramento dos médicos, adaptado aos modelos financeiros por Emanuel Derman e Paul Wilmott (2009):
 
 - Vou lembrar que **não fiz o mundo**, e que ele não satisfaz as minhas equações.
-- Usarei modelos com ousadia, mas sem me impressionar demais com a matemática.
 - Não trocarei a realidade pela elegância sem explicar por quê.
+- Não darei a quem usa o meu modelo um **falso conforto** sobre a precisão dele.
+- Entendo que o meu trabalho pode ter **efeitos enormes**, muitos além da minha compreensão.
 
-::: {.legenda-figura}
-O juramento faz parte do *Financial Modelers' Manifesto* (2009), de Emanuel Derman e Paul Wilmott.
-:::
+**Qual destas promessas é a mais difícil de cumprir?**
 
-## Um juramento para quem faz modelos (cont.)
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
-:::
-
-- Não darei a quem usa o meu modelo um **falso conforto** sobre a precisão dele. Deixarei claros os seus pressupostos e omissões.
-- Entendo que o meu trabalho pode ter **efeitos enormes** na sociedade e na economia, muitos além da minha compreensão.
-
-Qual destas promessas é a mais difícil de cumprir?
-
-## Um bom começo, mas não basta
+# Sete perguntas antes de entregar
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+Nosso livro, seção 4.8
 :::
 
-- O juramento não leva em conta a **política** dentro das empresas.
-- Mesmo que você seja cético e honesto sobre o seu modelo, ele pode ser **mal usado apesar dos seus avisos**.
-
-**Há formas de fazer o bem.** As autoras sugerem ser voluntário em projetos longos (mais do que um fim de semana de *hackathon*) na DataKind, que leva ciência de dados a causas sociais.
-
-**E de ser transparente:** abrir a pesquisa, para que outras pessoas possam repeti-la.
-
-## O que faria a próxima geração? (3)
+## Leve estas perguntas com você
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Being an Ethical Data Scientist*
+Nosso livro 4.8 · *Sete perguntas antes de entregar*
 :::
 
-- **Não deixa o dinheiro cegá-la** a ponto de seus modelos servirem a fins antiéticos.
-- Procura oportunidades de resolver problemas de **valor social**.
-- Tenta considerar as **consequências** dos seus modelos.
+1. O que o modelo tenta prever é mesmo **o que importa**, ou um substituto?
+2. **Quem** não está nos dados?
+3. O erro é **parecido** entre os grupos?
+4. As pessoas **sabem** que os dados delas são usados assim?
+5. O que acontece quando o modelo **erra**, e com quem?
+6. Alguém pode **contestar** o resultado?
+7. Eu aceitaria ser **avaliado** por este sistema?
 
-## Para conversar em sala
+**Experimente:** as sugestões de carona da aula 18 passam nas sete?
 
-- Você avisou que o modelo não serve para certo uso, e a chefia vai usá-lo assim mesmo. O que você faz?
-- Que cláusula você **acrescentaria** ao juramento?
-- Que dilema ético com dados você já viu no seu dia a dia?
-
-# Privacidade: proteger ou compartilhar?
+## “Como profissional de dados, eu não...”
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 14 · *Thought Experiment* (David Crawshaw)
+Nosso livro 4.8 · *Sete perguntas antes de entregar*
 :::
 
-## Experimento mental: o prontuário
+E se mandarem seguir mesmo assim?
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 14 · *Thought Experiment* (David Crawshaw)
-:::
+- **Registre** por escrito o que apontou.
+- **Procure** quem na organização responde por isso.
+- Lembre-se de que **recusar** é uma possibilidade.
 
-Quem deveria poder ver o seu **histórico médico**? O livro conta o caso de uma cidade pequena:
+É fácil escrever isso num livro e difícil vivê-lo no primeiro emprego, com contas a pagar. Por isso vale pensar **agora**.
 
-- o pronto-socorro e a clínica de saúde mental **não trocavam** informações;
-- por algumas estimativas, **um ou dois pacientes morriam por semana** por causa disso.
+**Escreva uma frase (3 min)** que comece com “Como profissional de dados, eu não...” e compare com a de dois colegas.
 
-| Se os dados forem… | Ganho | Risco |
-|---|---|---|
-| **Fáceis** de cruzar | Vidas salvas | Segredos expostos |
-| **Difíceis** de cruzar | Sigilo | Mortes que dava para evitar |
+## Resumo
 
-O que você faria nessa cidade?
-
-## A privacidade tem dois lados
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 14 · *Thought Experiment* (David Crawshaw)
-:::
-
-- Ela pode **salvar**: há lugares em que a religião de alguém, ou a falta dela, é punida com a morte.
-- Muitas vezes o problema é **humano**, e não técnico: alguém com acesso autorizado abusa dele.
-- Com mais dados, talvez a cura do câncer viesse antes. Mas não dá para **negar a cura** a quem não quis compartilhar os seus.
-
-Em geral, dizem as autoras, as pessoas não se importam que alguém **tenha** os seus dados. Elas se importam que eles sejam usados **contra elas**. Você concorda?
-
-## Tirar o nome basta?
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 14 · *Thought Experiment* (David Crawshaw)
-:::
-
-Um estudo analisou o celular de **1,5 milhão** de pessoas, **sem os nomes**. Só hora e lugar aproximado.
-
-- Quatro registros bastavam para distinguir **95%** delas.
-- Pense nos seus: em casa às 7h, no trabalho às 14h, na UNIFAL às 19h, no treino no sábado. Quantas pessoas têm os **mesmos quatro**?
-
-Tirar o nome, portanto, **não basta** para tornar alguém anônimo.
-
-::: {.legenda-figura}
-Estudo: [de Montjoye e outros, *Scientific Reports*, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3607247). Os quatro registros do exemplo são meus.
-:::
-
-## E no Brasil?
-
-A LGPD, citada na aula 2, responde a parte dessas perguntas:
-
-- Dados de saúde são **sensíveis** e têm regras mais duras.
-- Mesmo assim, profissionais e serviços de saúde podem usá-los para **cuidar da pessoa**, sem pedir autorização a cada vez.
-- Um dado só conta como **anônimo** se não der para descobrir de quem ele é com um esforço razoável.
-
-Volte à cidade pequena: com essa lei, o pronto-socorro poderia consultar a clínica?
-
-::: {.legenda-figura}
-Este slide é meu, e não do livro. Fonte: [LGPD (Lei nº 13.709/2018)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), arts. 5º, 11 e 12.
-:::
-
-# Dados e arrogância
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Data & Hubris*
-:::
-
-## Quem escreve agora é um historiador
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Data & Hubris*
-:::
-
-- Matthew Jones, professor de História em Columbia e especialista em história da ciência, assistiu ao curso e escreveu esta parte.
-- O tema dele é a ***hubris***: a arrogância de quem confia demais em si.
-- O ponto de partida é a eleição presidencial de 2012 nos Estados Unidos: as previsões com dados acertaram, muitos comentaristas políticos erraram, e parecia que os dados tinham **aposentado os especialistas**.
-
-## Uma história boa demais
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Data & Hubris*
-:::
-
-- A divisão entre conhecimento “velho” e “novo” é atraente, mas engana. Bons cientistas de dados sabem do perigo de **jogar fora o conhecimento do domínio** e quem o tem.
-- Outra história do gênero: um algoritmo teria descoberto que homens que compram **fraldas** costumam levar **cerveja**.
-- Jones avisa que essa história famosa é, em parte, lenda.
-- Histórias de origem assim servem para dar **legitimidade** a um grupo de especialistas sobre outro.
-
-## Uma arrogância antiga
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Data & Hubris*
-:::
-
-Séculos antes do Big Data, a probabilidade e a estatística já desafiavam os especialistas. O matemático Augustin-Louis Cauchy (1789–1857) pedia limites:
-
-> Cultivemos com ardor as ciências matemáticas, sem querer estendê-las além do seu domínio; e não imaginemos que se possa atacar a história com fórmulas, nem dar sanção à moral por meio de teorias de álgebra ou de cálculo integral.
-
-## O antídoto: contar com o erro
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Data & Hubris*
-:::
-
-- A equipe de dados da campanha de Barack Obama atribuiu boa parte do sucesso a **levar a sério o perigo da arrogância**.
-- Ela montou o sistema para se proteger do excesso de confiança, da escolha dos algoritmos às cópias de reserva dos servidores e da rede.
-- Harper Reed, da equipe, contou que apostava muito que tudo funcionaria. Havia tempo, recursos e a melhor equipe com quem ele já tinha trabalhado. E, **ainda assim, podia ter dado errado**.
-
-## O que não cabe no algoritmo
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Data & Hubris*
-:::
-
-- A ciência de dados se apoia em algoritmos, mas **não se reduz a eles**.
-- Usá-los bem depende de **conhecimento tácito**: um saber prático, difícil ou impossível de transformar em regras.
-- O sobreajuste (aula 8) é o melhor exemplo: evitá-lo exige usar o algoritmo com reflexão.
-
-> Algoritmos são ferramentas que nos capacitam e exigem que reflitamos **mais**, não menos.
-
-## Aprender a improvisar
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Data & Hubris*
-:::
-
-- Como formar quem sabe improvisar com algoritmos? Valorizando o trabalho de **lidar com dados bagunçados**, incompletos e, muitas vezes, inconclusivos.
-- Para Jones, o melhor modelo não é um treinamento profissional estreito, e sim as **artes liberais** no sentido original: a formação de pessoas livres para refletir sobre as suas ferramentas e para **usá-las ou não**.
-
-## {.center}
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Data & Hubris*
-:::
-
-> Nenhum cientista de dados precisa confundir a possibilidade de usar uma tecnologia com a necessidade de usá-la.
->
-> — Matthew Jones
-
-## O que se espera de quem trabalha com dados
-
-- **Resolver problemas**, e não exibir algoritmos.
-- **Cultivar bons hábitos**, entre eles dizer “não sei”.
-- **Fazer perguntas**, a começar pelas incômodas sobre o próprio trabalho.
-- **Responder pelas consequências** do que constrói.
-- **Proteger as pessoas** que estão nos dados.
-- **Desconfiar da própria certeza**: o modelo não é o mundo.
+- A maior parte dos problemas éticos nasce de **escolhas técnicas** que ninguém discutiu.
+- Um **substituto** não é a coisa que interessa. Custo não é doença.
+- Meça o erro em **cada grupo**, e não só no total.
+- **Tirar o nome** não torna uma tabela anônima.
+- A **LGPD** exige motivo, finalidade e o mínimo necessário, e dá direitos às pessoas.
+- Desconfie da própria certeza e deixe um caminho para **contestar**.

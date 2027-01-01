@@ -695,3 +695,9 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Semanas 2 e 3: as seções 2.1, 2.2 e 3.1 entram no lugar do cap. 1 de O'Neil e Schutt, que vira leitura opcional. O Pratique da 2.2 substitui o parágrafo sobre o diagrama de Conway.
 - Aulas 6 a 10: seguem as seções 3.1 a 3.5, com os exemplos e as figuras do livro. De O'Neil e Schutt ficam o experimento mental da metadefinição (aula 6), o furacão Sandy no Twitter (7), a RealDirect, reduzida a uma atividade (9), e o estatístico automatizado (10). Saem o experimento mental do caos, as fórmulas do cap. 2, os dados do *New York Times* e as figuras em inglês dos caps. 1 a 3.
 - Semana 5: as seções 3.2 a 3.5 entram no lugar dos caps. 2 e 3 de O'Neil e Schutt. O exercício 1 passa a citar a seção 3.1 e a usar a régua de notas dela.
+- Aulas 11 a 14, 17 e 19: seguem as seções 4.1 a 4.4 e 4.6, com o código do livro. Cada laboratório termina com exercícios novos, no slide "Mão na massa". Saem os exemplos de Grus com nomes em inglês.
+- Aulas 15 e 18: passam a usar a rede de caronas da seção 4.5 e mudam de título. A DataSciencester fica só no exercício 2, como uma segunda rede para o aluno analisar sozinho. O programa oficial não muda. Muda as entradas de 21/12/2026 sobre a DataSciencester nos laboratórios.
+- Notebooks dos laboratórios: gerados a partir dos slides por `scripts/gerar_notebooks_aulas.py`. Para mudar um exemplo, edite os slides e rode o script.
+- Aula 16: segue a seção 4.7. Do cap. 15 de O'Neil e Schutt ficam a tarefa do *New York Times* e as dificuldades de cada formação. Saem as quatro figuras.
+- Aula 20: segue a seção 4.8. Do cap. 16 de O'Neil e Schutt fica o juramento de Derman. O caso do prontuário vira a atividade "O conselho da cidade".
+- Semanas 6 a 10: as seções 4.1 a 4.8 entram no lugar das leituras de Grus e de O'Neil e Schutt, que viram leitura opcional. Fica obrigatório só o começo do cap. 15 de O'Neil e Schutt.

@@ -28,7 +28,7 @@ A coluna Unidade liga cada aula ao tópico da ementa, conforme a tabela de unida
 | V. Contextos de aplicação de Ciência de Dados | 23–30 | Contextos de aplicação de Ciência de Dados |
 | VI. Interação com o mercado de trabalho e fechamento | 31–34, 36 | Interação com o mercado de trabalho |
 
-As aulas de laboratório (Python I a VI e DataSciencester I e II) são uma introdução leve à programação, pensada para quem nunca programou. Elas usam o Google Colab e não exigem instalar nada.
+As aulas de laboratório (Python I a VI e Rede de caronas I e II) são uma introdução leve à programação, pensada para quem nunca programou. Elas usam o Google Colab e não exigem instalar nada.
 
 ## Leituras
 

@@ -1,11 +1,11 @@
 ---
-title: "Aula 18 · DataSciencester II: salários e interesses"
+title: "Aula 18 · Rede de caronas II: sugestões e preços"
 subtitle: "Qui 29/04/2027 · 19h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo
 
-Recomendar amigos; salários e experiência; contas pagas; tópicos de interesse.
+Sugerir pessoas por contatos e por interesses; preço e distância, em faixas e numa reta; critérios de desempate.
 
 ## Materiais
 
@@ -23,13 +23,14 @@ Lançamento do [exercício 2](../../exercicios/exercicio-02.qmd).
 
 | Atividade | Tempo |
 |---|:-:|
+| Ler a [seção 4.4](../../livro/4-4-decisoes-e-repeticoes.qmd) do nosso livro e resolver três questões do "Pratique" | 1h |
+| Ler o restante da [seção 4.5](../../livro/4-5-perguntas-a-uma-rede-de-pessoas.qmd) | 20 min |
 | Refazer o notebook do laboratório Python V (decisões e repetições) | 40 min |
-| Refazer o notebook do laboratório DataSciencester II | 40 min |
-| Ler em Grus cap. 2 a parte sobre decisões e repetições (`if`, `for`, `while`) | 20 min |
-| Ler em Grus cap. 1 as seções de “Cientistas de Dados Que Você Talvez Conheça” a “Tópicos de Interesse” | 40 min |
-| Prática: escrever um laço que percorre uma lista de notas e diz quem foi aprovado | 20 min |
+| Refazer o notebook do laboratório Rede de caronas II | 40 min |
 | Ler o enunciado do [exercício 2](../../exercicios/exercicio-02.qmd) e abrir o notebook no Colab | 20 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
+
+**Para ir além** (opcional, fora das 3h20): Grus cap. 1, a história da DataSciencester, a empresa do exercício 2; e cap. 2, a parte sobre decisões e repetições.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

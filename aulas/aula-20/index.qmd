@@ -5,7 +5,7 @@ subtitle: "Qui 06/05/2027 · 19h · Unidade IV · Aspectos da formação profiss
 
 ## Conteúdo
 
-Arrogância, responsabilidade, privacidade e ética; o que se espera de quem trabalha com dados.
+Escolhas técnicas com consequências; erro por grupo; privacidade; LGPD; arrogância e responsabilidade de quem trabalha com dados.
 
 ## Materiais
 
@@ -22,12 +22,12 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Resolver as perguntas sobre usuários e amizades | 1h10 |
-| Resolver as perguntas sobre salários e interesses | 1h10 |
+| Resolver as perguntas 1 a 3 do [exercício 2](../../exercicios/exercicio-02.qmd) (usuários e amizades) | 1h10 |
+| Resolver as perguntas 4 e 5 (salários e interesses) | 1h10 |
 | Escrever as respostas em texto, revisar e entregar | 20 min |
-| Ler O'Neil e Schutt cap. 16 e anotar um dilema ético que você reconhece no seu dia a dia | 40 min |
+| Ler a [seção 4.6](../../livro/4-6-aleatoriedade-e-proximos-passos.qmd) e a [seção 4.8](../../livro/4-8-etica-e-responsabilidade.qmd) do nosso livro | 40 min |
 | **Total** | **3h20** |
 
-**Para ir além (opcional):** Grus cap. 2, a parte usada no laboratório da aula 19.
+**Para ir além** (opcional, fora das 3h20): O'Neil e Schutt cap. 16, com o juramento completo; Grus cap. 2, a parte sobre aleatoriedade e `zip`.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

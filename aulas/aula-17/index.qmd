@@ -5,7 +5,7 @@ subtitle: "Seg 26/04/2027 · 21h · Unidade IV · Aspectos da formação profiss
 
 ## Conteúdo
 
-Controle de fluxo, valores verdadeiros e falsos, ordenação, compreensões de lista.
+Decidir e repetir; valores verdadeiros e falsos; ordenação; compreensões de lista; tratar dados errados.
 
 ## Materiais
 

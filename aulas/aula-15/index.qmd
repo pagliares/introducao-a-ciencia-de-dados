@@ -1,11 +1,11 @@
 ---
-title: "Aula 15 · DataSciencester I: quem são os conectores?"
+title: "Aula 15 · Rede de caronas I: quem é importante?"
 subtitle: "Seg 19/04/2027 · 21h · Unidade IV · Aspectos da formação profissional"
 ---
 
 ## Conteúdo
 
-Uma empresa fictícia e suas perguntas; usuários e amizades em listas e dicionários; contar conexões.
+Uma rede de pessoas em listas e dicionários; contar contatos; a pessoa que é ponte; o que os dados não dizem.
 
 ## Materiais
 
