@@ -680,6 +680,18 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 - O subtítulo aparece só na capa. O nome do livro continua *Introdução à Ciência de Dados* no site, no arquivo e nas citações.
 
+## 2027-01-01 · Vocabulário da área, ferramentas, modelos de linguagem e indicadores
+
+**Em avaliação.** O livro e os slides ganham seis trechos curtos sobre temas que faltavam e que o aluno encontra em vagas e notícias. Textos, exemplos e dados são próprios.
+
+- Seção 2.2 (aula 5): BI, análise de dados, aprendizado de máquina, IA e IA generativa, separados pela pergunta que cada um responde. A distinção entre *analysis* (passado) e *analytics* (futuro) aparece como disputada, e não como regra.
+- Seção 3.1 (aula 6): planilha, SQL, Python ou R e painéis de BI. O SQL é só para reconhecer, sem aula sobre ele.
+- Seção 3.3 (aula 8): colunas numéricas e categóricas.
+- Seção 3.5 (aula 10): como um modelo de linguagem escreve, com um modelo de quatro frases em Python, e por que ele erra. O aprendizado por reforço é só citado.
+- Seção 4.8 (aula 20): pseudonimização.
+- Seção 5.4 (aula 26): registro, medida, métrica e indicador, com a lei de Goodhart.
+- O "Pratique" das seções 2.2, 3.1, 3.3, 3.5 e 5.4 ganha exercícios, com respostas no Apêndice A. Os três exercícios que valem nota, o programa de ensino oficial e os tempos do Estudo da semana não mudam.
+
 ## 2027-01-01 · Slides e leituras alinhados ao livro da disciplina
 
 **Decidido.** Os slides e o Estudo da semana das aulas que têm seção no livro passam a ter o nosso livro como base. Grus e O'Neil e Schutt viram leitura complementar. O trabalho começa pela aula 2 e segue com as demais, conforme o sumário do livro. Cada aula continua como está até ser refeita.

@@ -31,6 +31,7 @@ Aula 10
 - Quanto? A regressão linear
 - Qual? Os vizinhos mais próximos
 - Que grupos existem? O k-médias
+- E os programas que escrevem?
 - Construir ou duvidar
 :::
 ::: {.column width="26%"}
@@ -351,6 +352,55 @@ Nosso livro 3.5 · *Que grupos existem? O k-médias*
 - O k-médias **sempre** entrega a quantidade de grupos que você pediu, exista ela ou não.
 - A escolha das medidas decide quase tudo.
 
+# E os programas que escrevem?
+
+::: {.secao-livro}
+Nosso livro, seção 3.5
+:::
+
+## Qual é a próxima palavra?
+
+::: {.secao-livro}
+Nosso livro 3.5 · *E os programas que escrevem?*
+:::
+
+Cada um escreve, sem mostrar, a palavra que completa: **“O café está...”**. Contamos as respostas no quadro.
+
+- Um **modelo de linguagem** (*language model*) responde a essa pergunta muitas vezes seguidas. É a base do ChatGPT, do Gemini e do Claude.
+- Ele aprende lendo muito texto. Esconde a palavra seguinte e confere: o **gabarito já está no texto**.
+- Os atuais usam redes neurais enormes e pesam quais palavras anteriores importam. Depois, treinam com avaliações de pessoas.
+
+## Um modelo com quatro frases
+
+::: {.secao-livro}
+Nosso livro 3.5 · *Um modelo de linguagem com quatro frases*
+:::
+
+> o café está quente. o café está caro. a xícara está quente. o leite está frio.
+
+Este modelo olha **só a última palavra** e escolhe a continuação mais frequente.
+
+| Depois de “está” | quente | caro | frio |
+|---|:-:|:-:|:-:|
+| Vezes | 2 | 1 | 1 |
+
+**Como ele continua “o leite...”?**
+
+## Provável não é verdadeiro
+
+::: {.secao-livro}
+Nosso livro 3.5 · *Um modelo de linguagem com quatro frases*
+:::
+
+> o leite está **quente**.
+
+A frase é bem escrita, e o texto dizia **frio**. O modelo escolheu o mais provável. Ele não confere fatos.
+
+- Os modelos de verdade olham muito mais do que a última palavra e erram muito menos. Ainda assim, às vezes inventam com segurança. É a **alucinação** (*hallucination*).
+- Use para o que você consegue **conferir**. Número, lei e citação se confirmam na fonte.
+
+Mude as frases no [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb).
+
 # Construir ou duvidar
 
 ::: {.secao-livro}
@@ -390,4 +440,5 @@ Imagine um programa que recebe qualquer tabela, escolhe o algoritmo sozinho e en
 - A **regressão linear** prevê um número com a reta que erra menos.
 - O **k-NN** classifica pelo voto dos mais parecidos.
 - O **k-médias** propõe grupos sem gabarito. Dar sentido a eles é tarefa sua.
+- Um **modelo de linguagem** prevê a próxima palavra. Provável não é o mesmo que verdadeiro.
 - Primeiro a **pergunta**, depois a **ferramenta**.

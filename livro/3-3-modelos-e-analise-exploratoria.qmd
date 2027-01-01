@@ -49,6 +49,23 @@ Certos formatos aparecem tanto que ganharam nome. O mais famoso é a **distribui
 
 Reconhecer a forma ajuda a escolher o modelo. Muitos métodos supõem que os dados têm um centro e se espalham de modo parecido em volta dele. Usá-los sem olhar em dados como os da população dá resultados que ninguém reconhece na rua.
 
+### Nem todo número é uma quantidade
+
+O histograma e a média só fazem sentido quando o número mede ou conta alguma coisa. Muitas colunas têm algarismos e não são assim. O IBGE dá um código a cada município: Varginha é 3170701 e Alfenas é 3101607. A média dos dois existe, e não quer dizer nada.
+
+Por isso, antes de calcular, separe as colunas em dois tipos:
+
+| Tipo | O que guarda | Exemplos | O que se faz com ela |
+|---|---|---|---|
+| **Numérica** | Quantidades e medidas | População, idade, preço, área | Somar, tirar a média, fazer o histograma |
+| **Categórica** | Nomes e grupos | Município, profissão, código do IBGE, CEP, telefone | Contar quantos há em cada grupo |
+
+: {tbl-colwidths="[17,22,33,28]"}
+
+Há um caso no meio do caminho: as categorias com **ordem**, como "ruim, regular, bom". Sabemos que bom é melhor do que regular, mas não quanto. Quem troca as palavras por 1, 2 e 3 e tira a média está supondo que os degraus têm a mesma altura.
+
+O teste é uma pergunta só: **a média desta coluna quer dizer alguma coisa?** Se não quer, trate a coluna como nome, mesmo que só tenha algarismos. Há também um motivo prático. Um CEP da cidade de São Paulo começa com zero, e um programa que o lê como quantidade transforma 01310-100 em 1310100. O zero some, e o endereço deixa de existir.
+
 ## Ajustar demais
 
 Se o modelo deve chegar perto dos dados, o melhor modelo é o que acerta todos? Parece lógico, e é um dos enganos mais comuns da área.
@@ -132,6 +149,7 @@ Com Extrema, a média é 85 e a mediana, 39. Sem ela, a média cai para 44, e a 
 3. Um colega mostra um modelo que acertou 100% dos casos usados no ajuste. O que você pergunta?
 4. Numa tabela de pacientes, a coluna "idade" tem 14 pessoas com 999 anos. O que deve ter acontecido e o que você faria?
 5. Escolha uma coluna qualquer do arquivo de [municípios](dados/municipios-sul-de-minas.csv). Escreva a sua expectativa, abra o arquivo numa planilha, ponha em ordem e veja os três maiores e os três menores. Algo surpreendeu?
+6. Numérica ou categórica? a) O número da camisa de uma jogadora. b) Os gols que ela fez. c) O número de matrícula de um aluno. d) O tempo de espera na fila. e) A nota de 1 a 5 estrelas de uma lanchonete.
 
 As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-3).
 
@@ -139,6 +157,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-3).
 
 - Um modelo é uma simplificação feita com um objetivo. Ele é útil quando guarda o que importa para esse objetivo.
 - Olhe a distribuição antes de resumir. Quando há poucos valores enormes, a mediana descreve melhor o caso típico.
+- Coluna numérica mede ou conta. Coluna categórica dá nome, mesmo quando o nome é feito de algarismos.
 - Sobreajuste é decorar os dados em vez de aprender o padrão. Teste sempre em casos novos.
 - Análise exploratória é uma atitude: olhar, estranhar e investigar antes de concluir.
 - Um valor extremo pode ser erro, um caso verdadeiro ou uma medida mal entendida. Investigue antes de apagar.
@@ -149,6 +168,7 @@ Para os dados e os fatos:
 
 - IBGE. *Censo Demográfico 2022*, *Produto Interno Bruto dos Municípios 2022* e *Produção Agrícola Municipal 2024*. Tabelas [4709](https://sidra.ibge.gov.br/tabela/4709), [5938](https://sidra.ibge.gov.br/tabela/5938) e [1613](https://sidra.ibge.gov.br/tabela/1613). (População, PIB e café dos 146 municípios.)
 - BRASIL. Ministério da Saúde. *Sistema de Informações sobre Mortalidade (SIM)*, 2020. [OpenDataSUS](https://opendatasus.saude.gov.br/). (A idade ao morrer.)
+- IBGE. [*Códigos dos municípios*](https://www.ibge.gov.br/explica/codigos-dos-municipios.php). (O número que identifica cada município.)
 - ESTADO DE MINAS. [*Paga produtores rurais para deixar a mata crescer e ajuda a abastecer São Paulo*](https://www.em.com.br/emfoco/2026/08/04/paga-produtores-rurais-para-deixar-a-mata-crescer-e-ajuda-a-abastecer-sao-paulo-a-cidade-mineira-com-um-dos-maiores-pibs-por-habitante-do-pais/). 4 ago. 2026. (A indústria e os centros de distribuição de Extrema, segundo a prefeitura.)
 - BOX, George E. P. Science and statistics. *Journal of the American Statistical Association*, v. 71, n. 356, p. 791–799, 1976. (Onde Box discute por que todo modelo é errado. Em inglês.)
 - TUKEY, John W. *Exploratory data analysis*. Reading: Addison-Wesley, 1977. (O livro que deu nome à análise exploratória. Em inglês.)

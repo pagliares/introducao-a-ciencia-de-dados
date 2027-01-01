@@ -32,6 +32,7 @@ Aula 05
 - O encontro: 2008
 - O diagrama de Conway
 - Quem pergunta pelas pessoas
+- Nomes que se misturam: BI, IA e aprendizado de máquina
 - Debate: é um campo novo?
 :::
 ::: {.column width="26%"}
@@ -309,6 +310,43 @@ Nosso livro 2.2 · *Quem pergunta pelas pessoas*
 O número está certo. **A manchete é honesta?**
 
 Conversem em duplas (3 min) e escrevam uma versão melhor.
+
+# Nomes que se misturam
+
+::: {.secao-livro}
+Nosso livro, seção 2.2
+:::
+
+## Que pergunta cada um responde?
+
+::: {.secao-livro}
+Nosso livro 2.2 · *Nomes que se misturam*
+:::
+
+Uma cooperativa de café guarda o registro de cada entrega:
+
+| Nome | O que ela pediria |
+|-------|------------|
+| **BI** | Quantas sacas cada filial recebeu neste mês? |
+| **Análise de dados** | Por que uma das filiais recebeu menos do que no ano passado? |
+| **Aprendizado de máquina** | Quantas sacas devem chegar na semana que vem? |
+| **IA generativa** | Escreva um aviso sobre o novo horário de entrega |
+
+A **ciência de dados** usa qualquer uma quando a pergunta pede. Às vezes, basta contar.
+
+## E a inteligência artificial?
+
+::: {.secao-livro}
+Nosso livro 2.2 · *Nomes que se misturam*
+:::
+
+- **IA** é o nome mais amplo, de 1955: fazer o computador executar tarefas que associamos à inteligência.
+- O **aprendizado de máquina** é a parte da IA em que a regra vem dos exemplos.
+- A **IA generativa** é a parte do aprendizado de máquina que produz texto, imagem ou som novos.
+
+Um programa de xadrez com as regras escritas à mão é IA e não aprende com dados.
+
+**Em duplas (3 min):** lembrem um produto anunciado como “com IA”. Que pergunta ele responde, e com que dados?
 
 # Debate: é um campo novo?
 

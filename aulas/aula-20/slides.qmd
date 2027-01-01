@@ -263,6 +263,8 @@ Nos Estados Unidos, sexo, data de nascimento completa e código postal identific
 
 Para reduzir o risco: publicar a **faixa de idade**, juntar cidades pequenas numa **região**, publicar **contagens** ou esconder grupos com menos de cinco pessoas. Cada medida custa um pouco de informação.
 
+**Pseudonimização:** trocar o nome por um código. Quem tem a lista desfaz a troca.
+
 # O que diz a lei brasileira
 
 ::: {.secao-livro}

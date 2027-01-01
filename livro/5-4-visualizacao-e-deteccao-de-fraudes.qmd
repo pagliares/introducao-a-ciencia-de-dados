@@ -36,6 +36,23 @@ A colheita de café do Sul de Minas foi de 522 mil toneladas em 2022, 669 mil em
 
 Regra: **barras começam no zero**. Linhas podem começar em outro valor, porque nelas o olho segue a inclinação, desde que o eixo esteja bem marcado. O programa de gráficos nem sempre faz a escolha certa sozinho.
 
+### Do registro ao indicador
+
+Muitos gráficos de trabalho vivem num **painel** (*dashboard*), uma tela que alguém olha toda semana para decidir. Antes do gráfico, é preciso escolher o número. Volte ao restaurante universitário da seção [3.4](3-4-o-processo-de-ciencia-de-dados.qmd), com duas semanas inventadas:
+
+| Semana | Refeições servidas | Comida que sobrou | Sobra por refeição |
+|:-:|:-:|:-:|:-:|
+| 1 | 2.200 | 176 kg | 80 g |
+| 2 | 1.400 | 140 kg | 100 g |
+
+: {tbl-colwidths="[16,28,28,28]"}
+
+São três degraus. O **registro** é cada pesagem, no fim do dia. A **medida** junta os registros: 176 kg na semana. A última coluna compara a medida com o tamanho da semana e é uma **métrica** (*metric*). Quem olhasse só os quilos diria que a semana 2 foi melhor. Por refeição, ela foi pior.
+
+Uma tabela pequena já permite calcular dezenas de métricas. As poucas que acompanham um objetivo ganham o nome de **indicadores-chave de desempenho** (*key performance indicators*, ou **KPI**). Para escolher, pergunte: **se este número mudar, alguém vai fazer alguma coisa diferente?** Se ninguém vai, ele só ocupa espaço na tela.
+
+E cuidado quando o indicador vira meta. Se a cozinha for cobrada só pela sobra, há um jeito fácil de chegar a zero: fazer comida de menos. O painel fica bonito, e os últimos da fila ficam sem almoço. A antropóloga Marilyn Strathern resumiu o problema, conhecido como **lei de Goodhart**: quando uma medida vira meta, ela deixa de ser uma boa medida. Uma defesa é mostrar, ao lado, o indicador que piora quando alguém trapaceia. Aqui, os dias em que a comida acabou antes da hora.
+
 ## Olhar para achar o estranho
 
 Na seção [1.1](1-1-o-que-e-ciencia-de-dados.qmd), achamos um erro na despesa declarada por Varginha porque olhamos para Varginha. E se eu tivesse 146 municípios e dez anos? Não dá para examinar 1.457 valores um a um. Preciso de um jeito de os estranhos levantarem a mão.
@@ -158,6 +175,7 @@ São seis linhas depois da importação. Troque `plt.ylim(0, 800)` por `plt.ylim
 4. No exercício 3, qual seria a porcentagem de acertos de um programa que nunca avisa nada?
 5. Num hospital, a agulha no palheiro é uma doença rara. Você escolheria um limite alto ou baixo no primeiro exame da doença? Por quê?
 6. Por que comparar cada município com ele mesmo, e não com os outros? Dê um exemplo da mesma ideia no seu extrato bancário.
+7. Uma biblioteca emprestou 900 livros em março, com 300 alunos ativos, e 1.000 em abril, com 400. Calcule os empréstimos por aluno. Qual mês foi melhor? O que poderia dar errado se a meta fosse "emprestar mais"?
 
 As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-4).
 
@@ -165,6 +183,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-4).
 
 - Um gráfico serve para explorar ou para comunicar. A pergunta escolhe a forma.
 - Barras começam no zero.
+- Um bom indicador acompanha um objetivo e leva alguém a agir. Quando vira meta, pode deixar de medir o que interessa.
 - Para achar anomalias, compare cada caso com o seu próprio passado e com o que aconteceu a todos.
 - Quando o caso é raro, a porcentagem de acertos engana. Use revocação e precisão.
 - O limite do alarme é uma escolha sobre quem vai pagar pelos erros.
@@ -178,7 +197,9 @@ Para os dados e os fatos:
 - TESOURO NACIONAL. *SICONFI: Declaração de Contas Anuais*, Anexo I-E. Disponível em: <https://apidatalake.tesouro.gov.br/docs/siconfi/>. (Despesa empenhada dos 146 municípios, de 2015 a 2024, em reais da época.)
 - IBGE. *Produção Agrícola Municipal*. Tabela 1613. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. (A colheita de 2022 a 2024.)
 
-As 10 mil transferências e os três limites são inventados.
+- STRATHERN, Marilyn. ["Improving ratings": audit in the British university system](https://www.cambridge.org/core/journals/european-review/article/improving-ratings-audit-inthe-british-university-system/FC2EE640C0C44E3DB87C29FB666E9AAB). *European Review*, v. 5, n. 3, p. 305–321, 1997. (A frase sobre medidas e metas. Em inglês.)
+
+As 10 mil transferências, os três limites e as duas semanas do restaurante são inventados.
 
 Para ir além:
 

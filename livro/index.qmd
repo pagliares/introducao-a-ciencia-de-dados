@@ -127,6 +127,7 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 31/12/2026 | Cada capítulo começa com um parágrafo que apresenta o que será visto, e os parágrafos ganham recuo na primeira linha |
 | 31/12/2026 | Os subtítulos das seções ganham número, como em 1.1.1 |
 | 01/01/2027 | Seção 1.1: explicação do que são despesas empenhadas e do que é uma pessoa identificável, na LGPD |
+| 01/01/2027 | Trechos novos: os nomes da área (2.2), as ferramentas da equipe (3.1), colunas numéricas e categóricas (3.3), modelos de linguagem (3.5), pseudonimização (4.8) e indicadores (5.4) |
 | 01/01/2027 | Um notebook por capítulo, com os códigos do livro, que abre no Colab |
 | 01/01/2027 | As respostas do "Pratique" vão para o Apêndice A |
 

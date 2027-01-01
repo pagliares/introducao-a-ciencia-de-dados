@@ -70,6 +70,8 @@ Nos Estados Unidos, a pesquisadora Latanya Sweeney calculou, com o censo de 1990
 
 Dá para reduzir o risco, e cada medida custa um pouco de informação: publicar a faixa de idade em vez do ano, juntar cidades pequenas numa região, publicar contagens em vez de linhas ou esconder grupos com menos de cinco pessoas.
 
+Outra medida comum é trocar o nome por um código, como "paciente 0417", e guardar a lista que liga os códigos às pessoas em outro lugar, com acesso restrito. Chama-se **pseudonimização** (*pseudonymization*). Ela permite acompanhar o mesmo paciente ao longo do tempo sem saber quem é. Só que a tabela não fica anônima: quem tem a lista desfaz a troca, e as outras colunas continuam lá, com a cidade e o ano de nascimento.
+
 ## O que diz a lei brasileira
 
 A **Lei Geral de Proteção de Dados** (LGPD), de 2018, vale para empresas, governos e para o seu estágio. O essencial, em cinco ideias:

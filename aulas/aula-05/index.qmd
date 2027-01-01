@@ -5,7 +5,7 @@ subtitle: "Seg 15/03/2027 · 21h · Unidade II · Evolução da área de Ciênci
 
 ## Conteúdo
 
-Panorama histórico: estatística, computação e negócios; origem do termo *data scientist*; diagrama de Venn de Drew Conway; o papel do cientista social; empregos em ciência de dados.
+Panorama histórico: estatística, computação e negócios; origem do termo *data scientist*; diagrama de Venn de Drew Conway; o papel do cientista social; BI, análise de dados, aprendizado de máquina e IA: o que cada nome quer dizer; empregos em ciência de dados.
 
 ## Materiais
 
