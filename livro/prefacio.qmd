@@ -16,5 +16,7 @@ Se você guardar só uma coisa deste livro, que seja o hábito de perguntar. De 
 
 À minha esposa, Mariana, pela compreensão ao me ver dezenas de horas envolvido na elaboração deste livro.
 
+::: {.assinatura}
 Rodrigo Martins Pagliares\
 Varginha, dezembro de 2026
+:::

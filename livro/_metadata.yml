@@ -1,0 +1,5 @@
+# Vale para todas as páginas do livro: a classe liga o recuo de primeira linha
+# definido em recursos/site.css.
+format:
+  html:
+    body-classes: pagina-livro

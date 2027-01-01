@@ -635,3 +635,11 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 ## 2026-12-31 · Estilo e didática na nota sobre o uso de IA
 
 **Em avaliação.** A nota "Uso de inteligência artificial" do livro passa a dizer que o estilo da narrativa e a abordagem didática são do professor, definidos ao longo de várias conversas com o Claude. O resto da nota não muda, inclusive a lista do que o Claude fez.
+
+## 2026-12-31 · Abertura dos capítulos e recuo dos parágrafos no livro
+
+**Decidido.** Cada capítulo do livro começa com um parágrafo curto, que apresenta o que será visto. Os parágrafos têm recuo na primeira linha, no PDF e nas páginas do livro no site. Os textos das seis aberturas ainda passam pela revisão do professor.
+
+- O parágrafo fica no início da primeira seção do capítulo, num bloco `.abertura-capitulo`. No PDF, ele aparece logo depois do título do capítulo. Se faltar, `scripts/livro-pdf.js` interrompe a geração e diz em qual arquivo.
+- O recuo vale também para o primeiro parágrafo depois de um título. Listas, tabelas, citações, caixas, legendas, código e a linha com a situação da seção não têm recuo.
+- As outras páginas do site não mudam.

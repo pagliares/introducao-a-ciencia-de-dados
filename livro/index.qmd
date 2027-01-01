@@ -120,5 +120,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 31/12/2026 | A seção 3.5 muda de título: de *Algoritmos e modelos, em linguagem simples* para *Algoritmos e modelos* |
 | 31/12/2026 | O livro tem uma primeira versão completa: sai a marca "Em breve", e o texto passa a dizer que o livro é atualizado constantemente |
 | 31/12/2026 | Nota sobre o uso de inteligência artificial: de quem são o estilo da narrativa e a abordagem didática |
+| 31/12/2026 | Cada capítulo começa com um parágrafo que apresenta o que será visto, e os parágrafos ganham recuo na primeira linha |
 
 : {tbl-colwidths="[22,78]"}

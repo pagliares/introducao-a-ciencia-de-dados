@@ -3,6 +3,10 @@ title: "2.1 Big Data, “hype” e datificação"
 subtitle: "Capítulo 2 · Evolução da área de Ciência de Dados"
 ---
 
+::: {.abertura-capitulo}
+Este capítulo conta como a ciência de dados se tornou uma área e uma profissão. Começamos pela mudança que fez quase tudo deixar registro e separamos, no que se fala de Big Data, a novidade do exagero. Depois, voltamos no tempo para ver como a estatística, a computação e os negócios se encontraram no cargo de cientista de dados.
+:::
+
 [Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [3](../aulas/aula-03/index.qmd) e [4](../aulas/aula-04/index.qmd).
 
 Até uns vinte anos atrás, uma loja de Varginha anotava a venda num talão de papel. Uma via ia para o cliente e a outra ficava numa caixa, no fundo da loja. Para saber quantos pacotes de café a cidade comprou em março, alguém teria de abrir as caixas de todas as lojas. Ninguém fazia isso.

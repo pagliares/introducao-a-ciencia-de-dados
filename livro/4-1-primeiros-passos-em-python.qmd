@@ -3,6 +3,10 @@ title: "4.1 Primeiros passos em Python"
 subtitle: "Capítulo 4 · Aspectos da formação profissional"
 ---
 
+::: {.abertura-capitulo}
+Este capítulo trata da sua formação. A maior parte dele ensina Python do zero, das primeiras contas a um pequeno sistema que responde perguntas sobre uma rede de pessoas, e termina com simulações. As duas últimas seções cuidam do que a programação sozinha não ensina: como continuar aprendendo numa área que muda depressa e como usar dados com ética e responsabilidade.
+:::
+
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [11](../aulas/aula-11/index.qmd).
 
 Uma produtora de Três Pontas colheu 312 sacas de café. Cada saca tem 60 quilos. Ela quer saber quantas toneladas isso dá, quanto recebe se vender tudo a R$ 1.850 a saca e quanto sobra depois de pagar R$ 420 mil de custos.

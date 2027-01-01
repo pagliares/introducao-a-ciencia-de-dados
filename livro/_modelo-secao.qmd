@@ -3,6 +3,10 @@ title: "N.M Título da seção"
 subtitle: "Capítulo N · Nome do capítulo"
 ---
 
+::: {.abertura-capitulo}
+Só na primeira seção de cada capítulo: um parágrafo curto, que diz o que o leitor vai ver no capítulo inteiro. No PDF, ele vem logo depois do título do capítulo. Apague este bloco nas outras seções.
+:::
+
 [Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [X](../aulas/aula-0X/index.qmd) e [Y](../aulas/aula-0Y/index.qmd).
 
 Um parágrafo com o problema que motiva a seção, de preferência com dados brasileiros.

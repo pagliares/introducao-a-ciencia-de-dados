@@ -79,6 +79,8 @@ function prepara(texto) {
       return "\n```{=typst}\n]\n```\n";
     }
     if (divs.includes(true) && /^#+ /.test(linha)) return linha.replace(/^#+ (.*)$/, "**$1**\n");
+    // A linha com a situação da seção vai num bloco próprio, sem recuo.
+    if (/^\[[^\]]+\]\{\.selo /.test(linha)) linha = `::: {.situacao}\n${linha}\n:::`;
     return linha
       .replace(/^(#{2,5}) /, "#$1 ")
       .replace(/\[([^\]]+)\]\{\.selo \.selo-(\w+)\}/g, selo)
@@ -94,6 +96,14 @@ function pagina(arquivo) {
   return { titulo: campo(partes[1], /^title: "([^"]+)"/m, `o título de ${arquivo}`), texto: prepara(partes[2]) };
 }
 
+// O parágrafo de abertura do capítulo fica no início da sua primeira seção, num
+// bloco .abertura-capitulo. No PDF, ele vem antes do título dessa seção.
+function separaAbertura(texto, arquivo) {
+  const m = texto.match(/^::: \{\.abertura-capitulo\}\n([\s\S]*?)\n:::\n/m);
+  if (!m) throw new Error(`Falta o parágrafo de abertura do capítulo em livro/${arquivo}`);
+  return { abertura: m[1], resto: texto.replace(m[0], "") };
+}
+
 let corpo = "";
 for (const arquivo of abertura) {
   const { titulo, texto } = pagina(arquivo);
@@ -105,10 +115,15 @@ const nota = campo(ler("livro/index.qmd"), /^(## Uso de inteligência artificial
 corpo += `\n${prepara(nota).replace(/^### /m, "# ")}\n`;
 for (const cap of capitulos) {
   corpo += `\n# ${cap.titulo}\n`;
-  for (const arquivo of cap.secoes) {
-    const { titulo, texto } = pagina(arquivo);
+  cap.secoes.forEach((arquivo, i) => {
+    let { titulo, texto } = pagina(arquivo);
+    if (i === 0) {
+      const { abertura, resto } = separaAbertura(texto, arquivo);
+      corpo += `\n${abertura}\n`;
+      texto = resto;
+    }
     corpo += `\n## ${titulo}\n${texto}\n`;
-  }
+  });
 }
 
 // ---------- Capa, sumário e estilo (Typst) ----------
@@ -147,6 +162,18 @@ const capa = `
   #v(1.5em)
   Este livro é atualizado constantemente. A versão mais recente está em #link(${txt(site + "livro/")}).
 ]
+// Recuo na primeira linha dos parágrafos, inclusive o primeiro depois de um título.
+// Fica depois da capa e do sumário, que não têm recuo, e não vale para listas,
+// tabelas, figuras, citações e blocos (caixas e assinatura).
+#set par(first-line-indent: (amount: 1.25em, all: true))
+#let sem-recuo(it) = { set par(first-line-indent: 0pt); it }
+#show heading: sem-recuo
+#show list: sem-recuo
+#show enum: sem-recuo
+#show table: sem-recuo
+#show figure: sem-recuo
+#show quote: sem-recuo
+#show block: sem-recuo
 `;
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "livro-pdf-"));
