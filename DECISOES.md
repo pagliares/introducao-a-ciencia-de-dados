@@ -701,3 +701,7 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Aula 16: segue a seção 4.7. Do cap. 15 de O'Neil e Schutt ficam a tarefa do *New York Times* e as dificuldades de cada formação. Saem as quatro figuras.
 - Aula 20: segue a seção 4.8. Do cap. 16 de O'Neil e Schutt fica o juramento de Derman. O caso do prontuário vira a atividade "O conselho da cidade".
 - Semanas 6 a 10: as seções 4.1 a 4.8 entram no lugar das leituras de Grus e de O'Neil e Schutt, que viram leitura opcional. Fica obrigatório só o começo do cap. 15 de O'Neil e Schutt.
+- Aulas 23 a 30: seguem as seções 5.1 a 5.8, com os exemplos do Sul de Minas e o código do livro. De O'Neil e Schutt ficam a caixa de e-mail da Enron (aula 23), o Hunch (25), *Nuage Vert* e o *food truck* (26), *Million Dollar Blocks* (27), os dois estudos sobre o mesmo remédio (28), a loja de joias (29) e o avião a pedal (30). Saem as demais figuras em inglês. A primeira parte da aula 26 deixa de seguir o cap. 3 de Grus.
+- Aulas 31 e 32: seguem a seção 6.1 e deixam de estar em construção. Salários, cargos, vínculos e IA ficam na aula 31; demanda, leitura de vagas e escolhas, na 32.
+- Semanas 12 a 17: as seções do livro entram no lugar dos capítulos de O'Neil e Schutt e de Grus. Os tempos do exercício 3 e do seminário não mudam.
+- As versões anteriores dos slides, dos notebooks e das figuras continuam no histórico do repositório.

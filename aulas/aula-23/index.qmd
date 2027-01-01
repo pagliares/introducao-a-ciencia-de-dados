@@ -5,7 +5,7 @@ subtitle: "Seg 17/05/2027 · 21h · Unidade V · Contextos de aplicação de Ci�
 
 ## Conteúdo
 
-Como um classificador decide o que é spam; dados de texto; limpeza de dados.
+Como um classificador decide o que é spam; texto vira contagem; limpeza de dados; os dois tipos de erro.
 
 ## Materiais
 

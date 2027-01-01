@@ -27,125 +27,187 @@ Aula 27
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Redes de relacionamento como dados
-  - Dos números gerais a cada pessoa\
-    [cap. 9, *Gabriel Tarde* · *Project Cascade*]{.secao-inline}
-- O jornalismo que investiga com dados
-  - Notícias que viram dados, dados que viram notícia\
-    [cap. 9, *Moveable Type* · *A Sample of Data Visualization Projects*]{.secao-inline}
-  - Como conseguir os dados: APIs e raspagem da *web*\
-    [cap. 4, *Scraping the Web: APIs and Other Tools*]{.secao-inline}
+- Três milhões de recibos
+- Quando o dado é a ligação
+- Como as coisas se espalham
+- Jornalismo que investiga com dados
+- Um nome não é um culpado
+- Como conseguir os dados
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 4 e 9
+*Introdução à Ciência de Dados*, [seção 5.5](../../livro/5-5-redes-sociais-e-jornalismo-de-dados.qmd)
 :::
 :::
 ::::
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
-
-## Redes de relacionamento como dados
-
-*Em construção.*
-
-## Uma previsão de 1903
+# Três milhões de recibos
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 9 · *Gabriel Tarde*
+Nosso livro, seção 5.5
 :::
 
-O sociólogo francês **Gabriel Tarde** imaginou o futuro da estatística:
-
-> […] pode chegar um tempo em que, a cada acontecimento social, um número saia na mesma hora, automaticamente, por assim dizer, para ocupar o seu lugar nos registros estatísticos, comunicados sem parar ao público e difundidos em imagens pela imprensa diária.
-
-Para as autoras, é o **Facebook** previsto um século antes. O que ele acertou? E o que não previu?
-
-## Da média a cada pessoa
+## A Operação Serenata de Amor
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 9 · *Gabriel Tarde* · *Mark's Thought Experiment*
+Nosso livro 5.5
 :::
 
-- Antes, só dava para trabalhar com **resumos**: médias e amostras.
-- Tarde queria o contrário: acompanhar **cada indivíduo**. As redes sociais tornaram isso possível.
-- O risco é ver as árvores e perder a **floresta**: o que as pessoas fazem juntas.
+Em janeiro de 2017, um grupo de voluntários enviou à Câmara dos Deputados **629 denúncias**, envolvendo 216 deputados.
 
-> Mude os instrumentos e você mudará toda a teoria social que os acompanha. (Bruno Latour)
+- Eles não tinham informante nem documento secreto.
+- Tinham os **recibos de reembolso** que a própria Câmara publica e um programa que lia todos, a **Rosie**.
 
-Você **gostaria de viver** num lugar que acompanhasse a opinião de cada um?
+Ninguém lê três milhões de recibos. Um programa lê. Ele aponta os estranhos, e **pessoas conferem**.
 
-## Uma notícia se espalha
+**Que dados públicos da sua cidade você gostaria que uma Rosie lesse?**
+
+# Quando o dado é a ligação
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 9 · *Project Cascade: Lives on a Screen*
+Nosso livro, seção 5.5
 :::
 
-:::: {.columns}
-::: {.column width="56%"}
-![](imagens/fig-9-8-cascade.png){.figura-livro fig-alt="Visualização em fundo escuro: pontos amarelos e rosa, ligados por linhas, saem de um centro com círculos e se espalham conforme a notícia é compartilhada"}
-
-::: {.legenda-figura}
-Figura 9-8. *Project Cascade*, de Jer Thorp e Mark Hansen, feito para o *New York Times*
-:::
-:::
-::: {.column width="44%"}
-O projeto acompanha uma notícia do jornal no Twitter (hoje X):
-
-1. alguém **lê** a notícia;
-2. **publica** o *link*;
-3. outra pessoa **clica**;
-4. lê e publica **de novo**.
-
-As ligações formam a **rede**.
-:::
-::::
-
-## Quem trouxe quem?
+## Uma rede de verdade
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 9 · *Project Cascade: Lives on a Screen*
+Nosso livro 5.5 · *Quando o dado é a ligação*
 :::
 
-Você clica num *link* que **17 pessoas** publicaram. Qual delas trouxe você?
+![](../../livro/figuras/rede-de-divisas.svg){.figura-livro .figura-larga fig-alt="Rede com o formato aproximado do Sul de Minas. Os círculos maiores, em laranja, são Alfenas, Carmo do Rio Claro e Três Corações, no centro. Os municípios das bordas têm círculos pequenos."}
 
-- Os dados não dizem. A equipe **estimou**, comparando os **horários** das publicações e dos cliques.
-- Outra decisão: se alguém que você segue publicou **antes** de você, a sua publicação conta como repasse da dele.
-
-E se você viu a notícia na TV e publicou por conta própria? Para o sistema, foi influência. Uma rede desenhada na tela também traz **escolhas** de quem a desenhou.
-
-::: {.legenda-figura}
-O exemplo da TV é meu.
+::: {.legenda-figura .legenda-abaixo}
+146 municípios e 381 divisas. O tamanho mostra quantos caminhos curtos passam por ali. Fonte: IBGE, malha municipal.
 :::
 
-## O jornalismo que investiga com dados
-
-*Em construção.*
-
-## O jornal inteiro como dado
+## Três perguntas à rede
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 9 · *New York Times Lobby: Moveable Type*
+Nosso livro 5.5 · *Quando o dado é a ligação*
 :::
 
-:::: {.columns}
-::: {.column width="54%"}
-![](imagens/fig-9-6-moveable-type.png){.figura-livro fig-alt="Uma pessoa passa em frente a uma parede alaranjada com dezenas de pequenas telas alinhadas em fileiras"}
+- **Quem tem mais vizinhos?** Alfenas e Carmo do Rio Claro, com dez cada. É o **grau** (*degree*), da aula 15.
+- **Quem está no meio do caminho?** Alfenas aparece em cerca de um quarto dos caminhos mais curtos. É a **intermediação** (*betweenness*). Foi o caso de Elisa, na rede de caronas.
+- **Em quantos passos uma notícia chega?** Atravessando uma divisa por dia, de Alfenas chega a todos em 10 dias. De Extrema, em 14. De Elói Mendes ou Cordislândia, em **8**.
 
-::: {.legenda-figura}
-Figura 9-6. *Moveable Type*, de Ben Rubin e Mark Hansen, na entrada do prédio do *New York Times*
-:::
-:::
-::: {.column width="46%"}
-- São **560 telas** com textos do jornal, dos *blogs* e das buscas.
-- Numa cena, o que torna cada notícia **diferente das outras**.
-- Em outra, só os **números**, como “18 gorilas”.
-:::
-::::
+## E Varginha?
 
-Hansen é estatístico e professor de **jornalismo**. Que cena você criaria com as notícias de hoje?
+::: {.secao-livro}
+Nosso livro 5.5 · *A rede responde à pergunta que você desenhou*
+:::
+
+Varginha tem só 5 divisas e fica em **trigésimo** lugar em intermediação. Qualquer morador sabe que ela é um dos principais centros da região.
+
+**A rede está errada?**
+
+- Não. Ela responde sobre **divisas**. Ninguém vai ao médico na cidade ao lado só porque ela é vizinha.
+- Com **viagens de ônibus** ou **consultas médicas**, Varginha cresceria muito.
+
+Antes de calcular o mais importante, pergunte **o que a linha significa**.
+
+## A rede da sua família
+
+::: {.secao-livro}
+Nosso livro 5.5 · *A rede responde à pergunta que você desenhou*
+:::
+
+**Individual (5 min), no papel:** desenhe a rede da sua família ou dos seus amigos no aplicativo de mensagens.
+
+1. O que significa cada linha?
+2. Quem tem o maior grau?
+3. Quem liga dois grupos que não se falam?
+
+**Cuidado com as redes sociais:** “seguir” não é ser amigo, e “compartilhar” pode ser concordar ou ridicularizar. A rede só mostra quem está nela.
+
+# Como as coisas se espalham
+
+::: {.secao-livro}
+Nosso livro, seção 5.5
+:::
+
+## Uma notícia, dia a dia {.codigo-compacto}
+
+::: {.secao-livro}
+Nosso livro 5.5 · *Uma espiada no código*
+:::
+
+```python
+divisas = {
+    "Varginha": ["Elói Mendes", "Três Pontas", "Três Corações"],
+    "Elói Mendes": ["Varginha", "Paraguaçu", "Três Pontas"],
+    "Três Pontas": ["Varginha", "Elói Mendes", "Paraguaçu"],
+    "Três Corações": ["Varginha"],
+    "Paraguaçu": ["Elói Mendes", "Três Pontas", "Alfenas"],
+    "Alfenas": ["Paraguaçu"],
+}
+
+def dias_ate(origem):
+    dia = {origem: 0}
+    fila = [origem]
+    for cidade in fila:
+        for vizinha in divisas[cidade]:
+            if vizinha not in dia:
+                dia[vizinha] = dia[cidade] + 1
+                fila.append(vizinha)
+    return dia
+
+print(dias_ate("Três Corações"))
+```
+
+**Calcule à mão antes de ver:** em que dia Alfenas fica sabendo?
+
+## A mesma função, com um acréscimo
+
+::: {.secao-livro}
+Nosso livro 5.5 · *Uma espiada no código*
+:::
+
+```
+{'Três Corações': 0, 'Varginha': 1, 'Elói Mendes': 2, 'Três Pontas': 2, 'Paraguaçu': 3, 'Alfenas': 4}
+```
+
+É a função que avisava os colegas, na aula 15. Agora ela anota o **dia** em que cada um soube.
+
+- Uma notícia com cem mil visualizações pode ter vindo de **uma página enorme** ou de **uma corrente** de mão em mão. O total é igual, e as histórias são opostas.
+- Cem contas criadas na mesma semana, que publicam a mesma frase no mesmo minuto, não são cem pessoas.
+
+**Que dados você pediria** para saber se 50 mil compartilhamentos vieram de pessoas?
+
+# Jornalismo que investiga com dados
+
+::: {.secao-livro}
+Nosso livro, seção 5.5
+:::
+
+## A tabela como fonte
+
+::: {.secao-livro}
+Nosso livro 5.5 · *Jornalismo que investiga com dados*
+:::
+
+O **jornalismo de dados** usa tabelas como o repórter tradicional usa entrevistas: como fonte. E toda fonte precisa ser interrogada.
+
+- Quem fez a tabela?
+- Para quê?
+- O que ficou de fora?
+
+Em 2019, a Repórter Brasil, a Agência Pública e a Public Eye publicaram um mapa dos **agrotóxicos na água** de cada município.
+
+Os dados existiam no Ministério da Saúde. A equipe pediu as planilhas e fez uma pergunta que qualquer pessoa faz: **o que tem na água da minha cidade?**
+
+## O que a equipe fez além de contar
+
+::: {.secao-livro}
+Nosso livro 5.5 · *Jornalismo que investiga com dados*
+:::
+
+1. **Explicou de onde vinha o dado.** As medições são das próprias empresas, e não de um fiscal independente.
+2. **Mostrou o buraco.** Muitos fornecedores não fazem os testes ou não enviam os resultados.
+3. **Evitou o susto fácil.** Encontrar uma substância não é o mesmo que passar do limite permitido.
+
+**No mapa, um município aparece “sem dados”.** Deem duas explicações possíveis. O que perguntariam à empresa?
 
 ## Vire o mapa do avesso
 
@@ -168,92 +230,89 @@ Figura 9-5. *Million Dollar Blocks* (“quarteirões de um milhão de dólares�
 :::
 ::::
 
-**Poder** pôr algo num mapa não quer dizer que se **deva**, nem que haja uma história nova. Às vezes é preciso cavar e **virar a pergunta**.
+Os dados são parecidos. A **pergunta** é outra.
 
-## Uma voz baixa e educada
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 9 · *Public Theater Shakespeare Machine*
-:::
-
-O conselho de Mark Hansen é ser um **bom investigador**:
-
-> Uma voz baixa e educada que pede os dados geralmente consegue.
-
-- Antes de qualquer programa, **pergunte** a quem tem os dados.
-- No Brasil, a **Lei de Acesso à Informação** permite que qualquer pessoa peça informações a órgãos públicos.
-
-O que você perguntaria à prefeitura da sua cidade?
-
-::: {.legenda-figura}
-A observação sobre a lei brasileira (Lei nº 12.527, de 2011) é minha.
-:::
-
-## Nem sempre alguém entrega os dados
+# Um nome não é um culpado
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 4 · *Scraping the Web: APIs and Other Tools*
+Nosso livro, seção 5.5
 :::
 
-- Nos exercícios, os dados chegam prontos. No trabalho, muitas vezes é você quem precisa **descobrir como consegui-los** para responder a uma pergunta ou resolver um problema.
-- Vale para o cientista de dados e para o jornalista que investiga.
-- Dois caminhos comuns na *web*:
-  1. a **API**, quando o *site* oferece os dados;
-  2. a **raspagem** (*web scraping*), quando os dados só estão na página.
-
-## API: a porta de serviço do *site*
+## Treze refeições no mesmo dia
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 4 · *Scraping the Web: APIs and Other Tools*
+Nosso livro 5.5 · *Um nome não é um culpado*
 :::
 
-- Uma **API** é algo que o *site* oferece para que programas baixem os dados dele com facilidade, num formato padronizado.
-- Em geral, você se cadastra e recebe uma **chave**, parecida com uma senha. O exemplo do livro é o jornal *The New York Times*.
-- O “padrão” muda de *site* para *site*. Um formato frequente é o **JSON**.
-- Leia os **termos de uso** antes. Algumas APIs limitam **quais** dados você vê e **quantas vezes** pode pedir sem pagar.
+A Rosie marcou cerca de oito mil reembolsos suspeitos. Num deles havia **treze refeições** de um deputado no mesmo dia, e ele devolveu o dinheiro.
 
-::: {.legenda-figura}
-As APIs servem para muito mais do que isso, mas para nós, por enquanto, este é o uso principal.
-:::
+Um reembolso estranho também pode ser um erro de digitação ou um lançamento atrasado. **O programa não sabe distinguir.**
 
-## Uma API brasileira: o IBGE {.codigo-compacto}
+- Publicar cedo demais o nome de uma pessoa pode destruir uma **reputação**.
+- O jornalismo tem um costume que a nossa área deveria copiar: **ouvir o outro lado antes de publicar**.
 
-A API de localidades do IBGE é pública e não pede chave. O endereço abaixo pergunta pelo município de código 3170701:
-
-```
-https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3170701
-```
-
-Um trecho da resposta, em JSON:
-
-```
-{"id": 3170701,
- "nome": "Varginha",
- "microrregiao": {"id": 31050,
-                  "nome": "Varginha", …}, …}
-```
-
-Com que estrutura do Python isso se parece?
-
-## Sem API: raspar a página
+# Como conseguir os dados
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 4 · *Scraping the Web: APIs and Other Tools*
+Nosso livro, seção 5.5
 :::
 
-- Toda página da *web* é um texto em **HTML**. A opção “Inspecionar” do navegador mostra esse texto e serve de **mapa**: você acha onde está o dado que quer.
-- Depois, um programa baixa a página e recolhe só aquele pedaço. Em Python, uma ferramenta citada no livro é a **Beautiful Soup** (“robusta, mas meio lenta”).
-- Se o *site* muda o visual, o mapa muda e o programa quebra.
+## Quatro portas
 
-::: {.legenda-figura}
-O livro usa o Firebug, uma extensão do Firefox que foi descontinuada em 2017. Hoje a função vem no próprio navegador. A observação sobre a mudança de visual é minha.
+::: {.secao-livro}
+Nosso livro 5.5 · *Como conseguir os dados*
 :::
+
+Tente nesta ordem:
+
+1. **O arquivo pronto.** IBGE, Dados Abertos do governo federal, Tesouro Nacional.
+2. **A API.** Uma porta de serviço do site, feita para programas.
+3. **O pedido.** A **Lei de Acesso à Informação** (2011) obriga os órgãos públicos a responder em até 20 dias, com mais 10 de prorrogação. Qualquer pessoa pode pedir, sem explicar o motivo.
+4. **A raspagem** (*web scraping*). Um programa abre a página e copia o que interessa.
+
+**Por que a raspagem fica por último?**
+
+## A porta de serviço do IBGE
+
+::: {.secao-livro}
+Nosso livro 5.5 · *Uma espiada no código*
+:::
+
+```python
+import json
+from urllib.request import urlopen
+
+endereco = ("https://servicodados.ibge.gov.br/api/v3/agregados/4709"
+            "/periodos/2022/variaveis/93?localidades=N6[3170701]")
+
+resposta = json.load(urlopen(endereco))
+serie = resposta[0]["resultados"][0]["series"][0]
+print(serie["localidade"]["nome"], serie["serie"]["2022"])
+```
+
+```
+Varginha (MG) 136467
+```
+
+O endereço é uma pergunta: a tabela 4709, o ano 2022, a variável 93 (população) e o município 3170701. **Troque o último número por 3101607.** Que cidade é?
 
 ## Posso baixar. Devo?
 
-- **O *site* permite?** O livro manda conferir os termos de uso antes de usar uma API. Na raspagem, o cuidado é o mesmo.
-- **Há pessoas nesses dados?** No Brasil, a Lei Geral de Proteção de Dados (LGPD) vale também para dados pessoais públicos: é preciso considerar por que eles foram publicados.
-- **Estou sobrecarregando o *site*?** Peça pouco e devagar.
-- **Já existe pronto?** Procure antes nos portais de dados abertos.
+::: {.secao-livro}
+Nosso livro 5.5 · *Posso baixar. Devo?*
+:::
 
-Um jornalista quer raspar perfis de uma rede social para uma reportagem. O que ele deve perguntar antes?
+- **O site permite?** Leia os termos de uso e o arquivo `robots.txt`.
+- **Vou atrapalhar?** Mil pedidos por segundo derrubam o site de uma prefeitura pequena. Faça um por vez, com pausa.
+- **Há pessoas nos dados?** Estar visível não é o mesmo que estar livre. A LGPD, da aula 20, continua valendo.
+
+**Em grupos (6 min):** escolham uma pergunta sobre a cidade de vocês que um jornal poderia responder com dados públicos. Por qual das quatro portas entrariam? Quem ouviriam antes de publicar?
+
+## Resumo
+
+- Numa rede, o dado é a **ligação**. **Grau** conta vizinhos, e **intermediação** mede quem está no caminho.
+- Uma rede só responde sobre o tipo de ligação que ela desenha.
+- O jornalismo de dados trata a tabela como **fonte**: quem fez, para quê, o que falta.
+- “Sem dados” não é “sem problema”.
+- Um nome não é um culpado: **ouça o outro lado**.
+- Arquivo pronto, API, pedido pela lei e, por último, raspagem.

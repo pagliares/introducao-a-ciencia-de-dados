@@ -25,31 +25,279 @@ Aula 31
 
 ## Roteiro da aula
 
-- Cargos (analista, cientista, engenheiro de dados), níveis, salários, modelos de trabalho e uso de IA
-- Como uma cientista de dados-chefe divide o tempo\
-  [O'Neil e Schutt cap. 13, *The Life of a Chief Data Scientist*]{.secao-inline}
+:::: {.columns}
+::: {.column width="74%"}
+- O caso dos dois salários
+- Cargos e níveis
+- Onde e como se trabalha
+- Carteira ou contrato?
+- E a inteligência artificial?
+:::
+::: {.column width="26%"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
+::: {.credito-capa}
+*Introdução à Ciência de Dados*, [seção 6.1](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd)
+:::
+:::
+::::
 
-## Cargos (analista, cientista, engenheiro de dados), níveis, salários, modelos de trabalho e uso de IA
+# O caso dos dois salários
 
-*Em construção.*
+::: {.secao-livro}
+Nosso livro, seção 6.1
+:::
+
+## Quanto ganha um cientista de dados?
+
+::: {.secao-livro}
+Nosso livro 6.1
+:::
+
+**Escreva o seu palpite:** quanto ganha, por mês, um cientista de dados no Brasil?
+
+Procurei em duas fontes sérias no fim de 2026.
+
+- Numa, o valor do meio é **R$ 9,3 mil**.
+- Na outra, **R$ 19,1 mil**. O dobro.
+
+As duas falam do mesmo cargo, no mesmo país e quase no mesmo ano.
+
+A pergunta certa não é “qual está mentindo?”. **Qual é?**
+
+## As duas faixas nem se encostam
+
+::: {.secao-livro}
+Nosso livro 6.1 · *O caso dos dois salários*
+:::
+
+![](../../livro/figuras/duas-fontes-de-salario.svg){.figura-livro .figura-larga fig-alt="Duas faixas horizontais em mil reais. Pelo CAGED, 5,4, 9,3 e 13,8. Pelo guia da empresa de recrutamento, 14,7, 19,1 e 24,6. A menor marca do guia é maior que a maior marca do CAGED."}
+
+::: {.legenda-figura .legenda-abaixo}
+Fontes: Portal Salário, com dados do Novo CAGED; Robert Half, Guia Salarial 2026.
+:::
+
+## Quem está em cada tabela?
+
+::: {.secao-livro}
+Nosso livro 6.1 · *O caso dos dois salários*
+:::
+
+| | CAGED | Guia da empresa de recrutamento |
+|---|-----|-----|
+| **O que é** | Registro do governo de contratações e demissões com carteira | Guia de quem ajuda empresas a contratar |
+| **Quem entra** | Empresas e cidades pequenas, muita gente em começo de carreira | Clientes maiores, cargos mais disputados |
+| **Quem fica fora** | PJ e quem está há anos no mesmo lugar | Quem não passa por esse tipo de contratação |
+| **As três marcas** | Dividem as pessoas em quartos | Níveis de experiência |
+
+**Qual das duas descreve melhor o seu primeiro emprego?**
+
+## Uma tabela comparada com ela mesma
+
+::: {.secao-livro}
+Nosso livro 6.1 · *O caso dos dois salários*
+:::
+
+No registro oficial, “analista de dados” e “cientista de dados” têm **o mesmo código** de ocupação. As duas páginas do portal mostram exatamente os mesmos números.
+
+> “Analista e cientista ganham igual!”
+
+**O que está errado nessa conclusão?**
+
+Desconfie de qualquer salário anunciado sem dizer **de quem, onde e quando**.
+
+# Cargos e níveis
+
+::: {.secao-livro}
+Nosso livro, seção 6.1
+:::
+
+## Três cargos
+
+::: {.secao-livro}
+Nosso livro 6.1 · *Cargos e níveis*
+:::
+
+Da aula 6:
+
+- **Analista de dados:** responde a perguntas com os dados que existem.
+- **Cientista de dados:** constrói modelos e estima o que não se sabe.
+- **Engenheiro(a) de dados:** faz os dados chegarem, inteiros e no horário.
+
+**De quem é a tarefa?** (2 min, em duplas)
+
+1. Avisar quando a tabela de vendas não for atualizada
+2. Mostrar à diretoria por que as vendas caíram em maio
+3. Prever quantos sacos de ração pedir no mês que vem
+
+## Quatro níveis
+
+::: {.secao-livro}
+Nosso livro 6.1 · *Cargos e níveis*
+:::
+
+O nome do cargo diz a tarefa. O **nível** diz quanto apoio a pessoa precisa:
+
+| Nível | O que se espera |
+|---|---------|
+| **Estágio** | Aprender, com alguém ao lado |
+| **Júnior** | Resolver tarefas definidas por outra pessoa e saber pedir ajuda |
+| **Pleno** | Resolver um problema inteiro sem supervisão diária |
+| **Sênior** | Decidir **qual** problema resolver e ajudar os outros a crescer |
+
+Não há lei que defina esses níveis. O que muda é o tamanho da **incerteza** que a pessoa consegue enfrentar.
 
 ## O tempo de uma cientista-chefe
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 13 · *The Life of a Chief Data Scientist*
+Nosso livro 6.1 · *Cargos e níveis*
 :::
 
-Claudia Perlich, da aula 29, era cientista-chefe de uma empresa. O tempo dela:
+Claudia Perlich, entrevistada no livro de O'Neil e Schutt (cap. 13), dividia o tempo assim:
 
-| Papel | Tempo | O que faz |
-|---|:-:|------|
-| **Colaboradora** | 40% | Trabalha diretamente com os dados |
-| **Embaixadora** | 40% | Escreve e dá palestras |
-| **Líder** | 20% | Conduz a equipe de dados |
+| | Tempo |
+|---|:-:|
+| Trabalhar com os dados | 40% |
+| Escrever e falar para outras pessoas | **40%** |
+| Conduzir a equipe | 20% |
 
-- Mesmo no topo, ela **continua mexendo nos dados**. É a parte de que mais gosta.
-- E passa o mesmo tempo **se comunicando**.
+- Subir não significa largar os dados.
+- Repare no tamanho da segunda parte.
 
-Olhe a sua ficha da aula 6: para qual dos três papéis o seu perfil aponta hoje?
+Olhe a sua ficha da aula 6: para qual das três partes o seu perfil aponta hoje?
+
+# Onde e como se trabalha
+
+::: {.secao-livro}
+Nosso livro, seção 6.1
+:::
+
+## Remoto, presencial ou híbrido
+
+::: {.secao-livro}
+Nosso livro 6.1 · *Onde e como se trabalha*
+:::
+
+| Modelo de trabalho | 2024 | 2025 |
+|---|:-:|:-:|
+| Totalmente remoto | 45,7% | **39,6%** |
+| Totalmente presencial | 16,3% | 20,7% |
+| Híbrido com dias fixos | 17,4% | 20,1% |
+
+Pesquisa *State of Data Brazil*, da comunidade Data Hackers e da consultoria Bain: 3.200 profissionais de dados, entre outubro e dezembro de 2025. O restante trabalha em outras formas de híbrido.
+
+**O que mudou de um ano para o outro?** E 72% dizem que procurariam outro emprego se a presença fosse obrigatória todos os dias. Dizer é mais fácil do que fazer.
+
+## Quem respondeu?
+
+::: {.secao-livro}
+Nosso livro 6.1 · *Onde e como se trabalha*
+:::
+
+Gente ligada a uma comunidade on-line de dados. **Quem provavelmente ficou de fora?** (3 min, em duplas)
+
+É a mesma pergunta do aplicativo da aula 3.
+
+**Para quem mora no Sul de Minas:**
+
+- o remoto permite trabalhar para São Paulo sem sair de Varginha;
+- mas, na mesma vaga, você concorre com o **país inteiro**;
+- e, no começo, faz falta alguém na mesa ao lado para as perguntas pequenas.
+
+# Carteira ou contrato?
+
+::: {.secao-livro}
+Nosso livro, seção 6.1
+:::
+
+## De cada dez, sete
+
+::: {.secao-livro}
+Nosso livro 6.1 · *Carteira ou contrato?*
+:::
+
+![](imagens/novos-profissionais-tic.svg){.figura-livro .figura-larga style="max-height: 230px;" fig-alt="Gráfico de barras com o aumento de profissionais por tipo de vínculo: MEI ou PJ, 88,5 mil; CLT, 23,7 mil; informal, 13,3 mil"}
+
+::: {.legenda-figura .legenda-abaixo}
+Profissionais a mais no setor de tecnologia, de setembro de 2024 a dezembro de 2025. Fonte: Brasscom, 2026.
+:::
+
+- **CLT:** carteira assinada, com férias, 13º e FGTS.
+- **MEI ou PJ:** presta serviço como se fosse uma empresa.
+
+## R$ 5 mil ou R$ 6 mil?
+
+::: {.secao-livro}
+Nosso livro 6.1 · *Carteira ou contrato?*
+:::
+
+Duas propostas: **R$ 5 mil com carteira** ou **R$ 6 mil como PJ**. Qual é melhor? Votem.
+
+```python
+def ano_com_carteira(salario):
+    doze = 12 * salario
+    decimo_terceiro = salario
+    ferias = salario / 3                # o terço a mais
+    total = doze + decimo_terceiro + ferias
+    return total * 1.08                 # mais 8% de FGTS
+
+print(round(ano_com_carteira(5000)))
+print(12 * 6000)
+```
+
+```
+72000
+72000
+```
+
+Empate, **antes** dos impostos, das férias sem receber e do seguro-desemprego que o PJ não tem. Compare o **ano inteiro**.
+
+# E a inteligência artificial?
+
+::: {.secao-livro}
+Nosso livro, seção 6.1
+:::
+
+## Noventa e oito por cento
+
+::: {.secao-livro}
+Nosso livro 6.1 · *E a inteligência artificial?*
+:::
+
+Na *State of Data*, **98%** dos profissionais disseram usar IA para produzir mais. Só **42%** usam uma ferramenta paga pela empresa.
+
+**E o resto? Que dados estão sendo colados ali?**
+
+Uma planilha de clientes numa ferramenta gratuita pode ser um **vazamento**. Lembre-se da LGPD, da aula 20.
+
+## O que ela não faz
+
+::: {.secao-livro}
+Nosso livro 6.1 · *E a inteligência artificial?*
+:::
+
+A IA escreve um gráfico em segundos. O que ela não faz é **saber**:
+
+- que a despesa de Varginha está errada (aula 2);
+- que os vizinhos da Ana não são os da Célia (aula 25);
+- que a “data de devolução” só existe depois do abandono (aula 29).
+
+Ela pode até sugerir uma dessas dúvidas, se alguém souber **perguntar**.
+
+Na minha opinião, o trabalho muda de lugar: menos digitação, mais pergunta e mais conferência. Para quem começa, o risco é chegar à entrevista sem saber conferir o que a IA escreveu.
+
+## Três perguntas a um anúncio
+
+> “Analista de dados ganha em média **R$ 12 mil**!”
+
+**Grupos de três (5 min):** escrevam três perguntas antes de acreditar. Depois, troquem com outro grupo e tentem responder às dele, procurando no celular.
+
+**Para a aula 32:** traga **três vagas reais** de dados. Anote de cada uma as tarefas, os requisitos e o que não está escrito.
+
+## Resumo
+
+- Um salário só faz sentido com a resposta a “**de quem, onde e quando**”.
+- O cargo diz a tarefa. O **nível** mede quanta incerteza a pessoa enfrenta sozinha.
+- Toda pesquisa sobre o mercado foi respondida por **alguém**. Pergunte por quem.
+- Compare propostas pelo **ano inteiro** e pelo vínculo.
+- A IA digita. Saber se o resultado presta continua sendo **com você**.

@@ -196,6 +196,6 @@ Os cálculos estão em `scripts/gerar_figuras_livro_cap3.py`, no [repositório d
 
 Para ir além:
 
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 3. (Os mesmos três algoritmos, com mais detalhes. É a leitura da aula 10. Em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 3. (Os mesmos três algoritmos, com mais detalhes. Leitura complementar da aula 10. Em inglês.)
 - GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Caps. 12, 14 e 20. (Vizinhos, regressão e agrupamento programados do zero, em Python.)
 - BREIMAN, Leo. Statistical modeling: the two cultures. *Statistical Science*, v. 16, n. 3, p. 199–231, 2001. (Acertar ou explicar. Em inglês.)

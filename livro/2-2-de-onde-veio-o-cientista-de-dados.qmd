@@ -178,5 +178,5 @@ Para os dados e os fatos:
 
 Para ir além:
 
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 1. (A discussão sobre o nome, o diagrama e o papel do cientista social. É a leitura da aula 5. Em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 1. (A discussão sobre o nome, o diagrama e o papel do cientista social. Leitura complementar da aula 5. Em inglês.)
 - SALGANIK, Matthew J. [*Bit by bit: social research in the digital age*](https://www.bitbybitbook.com/). Princeton: Princeton University Press, 2018. (Pesquisa social com dados digitais, escrito por um dos autores do experimento das músicas. Em inglês, com leitura gratuita no site.)

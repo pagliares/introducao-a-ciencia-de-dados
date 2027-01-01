@@ -5,7 +5,7 @@ subtitle: "Seg 21/06/2027 · 21h · Unidade VI · Interação com o mercado de t
 
 ## Conteúdo
 
-Demanda por profissionais de TIC no Brasil; profissões em alta; ler uma vaga real e comparar com o próprio perfil de competências.
+Demanda por profissionais de tecnologia no Brasil; profissões em alta; ler uma vaga real e comparar com o próprio perfil; o que mostrar e como escolher.
 
 ## Materiais
 
@@ -22,10 +22,12 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler o relatório da Brasscom (2026) e a lista Empregos em Alta 2026 do LinkedIn, anotando duas profissões de dados | 40 min |
+| Ler o restante da [seção 6.1](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd) do nosso livro e escrever a pergunta, os dados e uma limitação de um projeto seu | 40 min |
 | Revisar os slides com o grupo e acertar os detalhes | 1h |
 | Ensaiar a apresentação com o grupo, cronometrando | 1h20 |
 | Preparar respostas para as perguntas mais prováveis | 20 min |
 | **Total** | **3h20** |
+
+**Para ir além** (opcional, fora das 3h20): o [relatório da Brasscom](https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf) e a [lista do LinkedIn](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/), para anotar duas profissões que trabalham com dados; O'Neil e Schutt cap. 16, os conselhos de carreira.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

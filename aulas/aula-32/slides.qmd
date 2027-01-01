@@ -27,372 +27,251 @@ Aula 32
 
 :::: {.columns}
 ::: {.column width="74%"}
-- Demanda por profissionais de TIC no Brasil
-- Profissões em alta
-- Ler uma vaga real e comparar com o próprio perfil de competências
-  - O que fazer com cada requisito\
-    [cap. 14, *Do You Need to Know MapReduce…?*]{.secao-inline}
-- Conselhos de carreira\
-  [cap. 16, *Career Advice*]{.secao-inline}
-- O que fazer desde já\
-  [cap. 9, *Data Visualization at Square*]{.secao-inline}
+- Vai faltar ou sobrar gente?
+- “Em alta” não quer dizer “muitas vagas”
+- Como ler uma vaga
+- O seu perfil e a vaga
+- O que mostrar sem ter experiência
+- Duas perguntas antes de escolher
 :::
 ::: {.column width="26%"}
-![](../../recursos/livros/doing-data-science.jpg){.capa-livro fig-alt="Capa do livro Doing Data Science, de Cathy O'Neil e Rachel Schutt"}
+![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-O'Neil e Schutt, *Doing Data Science* (O'Reilly, 2014), caps. 9, 14 e 16
+*Introdução à Ciência de Dados*, [seção 6.1](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd)
 :::
 :::
 ::::
 
-<!-- Slides em construção: desenvolva o conteúdo abaixo. -->
-
-# Demanda por profissionais de TIC no Brasil
+# Vai faltar ou sobrar gente?
 
 ::: {.secao-livro}
-Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+Nosso livro, seção 6.1
 :::
 
-## Quem fez o relatório
+## “Sobram vagas em tecnologia”
 
 ::: {.secao-livro}
-Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+Nosso livro 6.1 · *Vai faltar ou sobrar gente?*
 :::
 
-- A **Brasscom** é a associação das empresas de tecnologia da informação e comunicação (**TIC**).
-- O relatório junta dados públicos de emprego e de ensino (Caged, RAIS, IBGE, Inep) com pesquisas feitas com empresas e com jovens.
-- Ele traz também a opinião da associação, por exemplo sobre os impostos da folha de pagamento.
+Você já ouviu essa frase. O que dizem os números da Brasscom, a associação das empresas do ramo?
 
-Quem publica um dado também tem **interesses**. Isso não invalida o relatório, mas pede leitura atenta: o que é dado, o que é projeção e o que é opinião?
+| | Número |
+|---|:-:|
+| Empregos com carteira no setor, projeção para o fim de 2026 | **2,16 milhões** |
+| Parte desses empregos **fora** das empresas de tecnologia | 1 em cada 4 |
+| Formados em cursos superiores da área em 2022 | 69.750 |
+| Formados em 2024 | **110.960** |
+| Empregos com carteira a mais em 2026, previsão | **33 mil** |
 
-::: {.legenda-figura}
-Fonte dos números desta parte: [relatório da Brasscom, 2026](https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf). As perguntas e os comentários são meus.
-:::
+Entre os formados, as mulheres são só **19%**.
 
-## Onde estão os empregos com carteira
+## Sobram 78 mil formados?
 
 ::: {.secao-livro}
-Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+Nosso livro 6.1 · *Vai faltar ou sobrar gente?*
 :::
 
-Projeção de empregos CLT em dezembro de 2026:
+111 mil menos 33 mil são 78 mil. **Dá para anunciar que sobram 78 mil formados?** Votem.
 
-| Setor | O que reúne | Empregos CLT | Parcela |
-|---|------|:-:|:-:|
-| **TIC** | Empresas de *software*, serviços, nuvem e *hardware* | 1.262 mil | 58% |
-| **TI *in house*** | Profissionais de tecnologia em empresas de outros ramos | 561 mil | 26% |
-| **Telecom** | Voz, celular e dados | 336 mil | 16% |
-| **Total** | | **2.159 mil** | **100%** |
+**Não.** O saldo é contratações **menos** desligamentos. Ficam de fora:
 
-Cerca de **um em cada quatro** desses empregos está fora das empresas de tecnologia: pense num banco, num hospital ou numa cooperativa de café.
+- quem ocupa o lugar de quem saiu;
+- quem já trabalhava enquanto estudava;
+- quem virou PJ.
 
-::: {.legenda-figura}
-Calculei as parcelas a partir dos números do relatório. Os exemplos de empresas são meus.
-:::
+Os números também não autorizam o contrário: não provam que “sobram vagas”.
 
-## O crescimento está fora da CLT
+## O que dá para dizer
 
 ::: {.secao-livro}
-Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+Nosso livro 6.1 · *Vai faltar ou sobrar gente?*
 :::
 
-De setembro de 2024 a dezembro de 2025, o setor ganhou **125,4 mil** pessoas:
+- O setor **cresce**.
+- A quantidade de formados cresce **mais rápido** do que há alguns anos.
+- A disputa pela **primeira** vaga está maior. No mesmo relatório, 54% dos jovens dizem que o mais difícil é conseguir a entrevista.
 
-![](imagens/novos-profissionais-tic.svg){.figura-livro .figura-larga style="max-height: 190px;" fig-alt="Gráfico de barras com o aumento de profissionais por tipo de vínculo: MEI ou PJ, 88,5 mil; CLT, 23,7 mil; informal, 13,3 mil"}
+**Quem publica?** A Brasscom representa empresas e tem interesse em que se formem muitos profissionais. Isso não invalida o dado. Separe o que é **contagem**, o que é **projeção** e o que é **opinião**.
 
-- **CLT:** carteira assinada, com férias, 13º e FGTS. **MEI / PJ:** presta serviço como empresa.
-- De cada dez profissionais a mais, **sete** são MEI ou PJ. Ao comparar propostas, olhe o vínculo, e não só o valor.
-
-## Mais gente formada a cada ano
+# “Em alta” não quer dizer “muitas vagas”
 
 ::: {.secao-livro}
-Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+Nosso livro, seção 6.1
 :::
 
-:::: {.columns}
-::: {.column width="46%"}
-| Ano | Formados em cursos superiores de TIC |
-|:-:|:-:|
-| 2022 | 69.750 |
-| 2023 | 89.696 |
-| 2024 | 110.960 |
-:::
-::: {.column width="54%"}
-- Em dois anos, o número de formados cresceu **59%**.
-- As mulheres são só **19,2%** dos formados de 2024.
-- Para 2026, a projeção é de **33 mil** empregos CLT **a mais**.
-:::
-::::
-
-Dá para dizer que sobram 78 mil formados? **Não.** Os 33 mil são o **saldo**: contratações menos desligamentos. Quem ocupa o lugar de quem saiu, vira MEI ou já trabalhava na área não aparece nessa conta.
-
-::: {.legenda-figura}
-78 mil é a diferença, arredondada, entre 110.960 e 33 mil. A comparação é minha, para discutir em sala.
-:::
-
-## A porta de entrada
+## Velocidade não é tamanho
 
 ::: {.secao-livro}
-Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
+Nosso livro 6.1 · *“Em alta” não quer dizer “muitas vagas”*
 :::
 
-| O que o relatório mostra | Quem respondeu |
-|------|---|
-| **82%** esperam ter mais profissionais de TI nos próximos dois anos | Empresas |
-| **46%** estimam que a maior parte das novas vagas será de nível de entrada | Empresas |
-| **54%** dizem que o mais difícil é conseguir a entrevista | Jovens |
-
-- **Nível de entrada:** estágio, trainee e júnior. Depois vêm pleno e sênior.
-- As empresas se dividem: o relatório também diz que mais da metade das novas vagas será de nível **pleno ou acima**.
-
-O que você poderia ter para mostrar, já no fim do 1º ano, para **chegar à entrevista**?
-
-::: {.legenda-figura}
-Não encontrei no relatório quantas empresas e quantos jovens responderam. A explicação dos níveis é minha.
-:::
-
-## O que as empresas mais procuram
-
-::: {.secao-livro}
-Brasscom · *Perspectivas do Mercado de Trabalho* (2026)
-:::
-
-As competências técnicas que aparecem como prioridade:
-
-| | Competência | O que é | Um primeiro passo |
-|:-:|---|-----|-----|
-| 1º | **Computação em nuvem** | Usar computadores de outra empresa pela internet | Você já usa: o Colab roda na nuvem |
-| 2º | **Cibersegurança** | Proteger sistemas e dados | Senhas fortes e verificação em duas etapas |
-| 3º | **Inteligência artificial** | Sistemas que aprendem com dados | Os modelos das aulas 10 e 23 |
-| 4º | **Inglês** | Ler documentação e conversar com equipes | Ler um texto curto da área por semana |
-
-Os dados não aparecem com nome próprio, mas estão **por trás** da IA e dependem da nuvem.
-
-::: {.legenda-figura}
-A ordem é do relatório. As explicações e os primeiros passos são meus.
-:::
-
-# Profissões em alta
-
-::: {.secao-livro}
-LinkedIn · *Empregos em Alta 2026*
-:::
-
-## Como a lista é feita
-
-::: {.secao-livro}
-LinkedIn · *Empregos em Alta 2026*
-:::
-
-- O LinkedIn analisou milhões de vagas ocupadas por seus usuários, de janeiro de 2023 a julho de 2025, e calculou a **taxa de crescimento** de cada cargo.
-- Entram os 25 cargos com crescimento constante e com anúncios suficientes no último ano.
-- Ficam de fora estágios, trabalho voluntário e temporário, e cargos concentrados em poucas empresas.
-
-A lista só enxerga **quem está no LinkedIn**. Que profissões ficam pouco representadas ali?
-
-::: {.legenda-figura}
-Fonte: [resumo da lista na Forbes Brasil, jan. 2026](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/). A pergunta é minha.
-:::
-
-## Crescer rápido não é ser grande
-
-::: {.secao-livro}
-LinkedIn · *Empregos em Alta 2026*
-:::
-
-Um exemplo inventado, com dois cargos:
-
-| Cargo | Antes | Depois | Pessoas a mais | Crescimento |
+| Cargo | Antes | Depois | Crescimento | Pessoas a mais |
 |---|:-:|:-:|:-:|:-:|
-| A | 100 | 300 | 200 | **200%** |
-| B | 10.000 | 12.000 | **2.000** | 20% |
+| A | 100 | 300 | **200%** | 200 |
+| B | 10.000 | 12.000 | 20% | **2.000** |
 
-- Numa lista por taxa de crescimento, o cargo **A** fica na frente.
-- Mas o cargo **B** abriu dez vezes mais lugares.
+**Qual aparece primeiro numa lista de “empregos em alta”? E em qual é mais fácil entrar?**
 
-“Em alta” responde **o que cresce mais rápido**, e não **onde há mais vagas**.
+Na lista *Empregos em Alta 2026*, do LinkedIn, engenheiro de inteligência artificial está em **1º** lugar, e assistente de dados, em **11º**. A lista mede **velocidade**.
 
-::: {.legenda-figura}
-O exemplo e os números são meus.
-:::
+Os cargos A e B são inventados.
 
-## Duas profissões de dados entre as 25
+## Dados sem “dados” no nome
 
 ::: {.secao-livro}
-LinkedIn · *Empregos em Alta 2026*
+Nosso livro 6.1 · *“Em alta” não quer dizer “muitas vagas”*
 :::
 
-| | Engenheiro(a) de IA | Assistente de dados |
-|---|-----|-----|
-| **Posição** | 1º | 11º |
-| **O que faz** | Projeta e constrói sistemas de IA que analisam dados e fazem previsões | Coleta, organiza, limpa e atualiza bases de dados para análises e relatórios |
-| **Experiência anterior** | 3,6 anos, em média | Não informada no resumo |
-| **De onde vem** | Engenharia de *software*, ciência de dados, engenharia de dados | Não informado no resumo |
+Na mesma lista estão **analista de energia** e **analista de orçamento**. Passam o dia com tabelas, e pedem alguém que entenda do assunto.
 
-- A primeira raramente é o **primeiro emprego**. A segunda se parece mais com uma porta de entrada.
-- Limpar e organizar dados aparece desde as primeiras aulas. É trabalho de verdade, e está em alta.
+Numa região de cooperativas, indústrias e hospitais, essas vagas podem estar **mais perto** do que as outras.
 
-::: {.legenda-figura}
-Fontes: [Forbes Brasil](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/) e [Correio](https://www.correio24horas.com.br/economia/empregos/linkedin-revela-os-25-empregos-em-alta-para-este-ano-confira-0126), jan. 2026. Os dois comentários são meus.
-:::
+**Em duplas (4 min):** pensem em três lugares da região onde alguém trabalha com dados sem ter “dados” no nome do cargo.
 
-## Engenheiro(a) de IA, mais de perto
+# Como ler uma vaga
 
 ::: {.secao-livro}
-LinkedIn · *Empregos em Alta 2026*
+Nosso livro, seção 6.1
 :::
 
-:::: {.columns}
-::: {.column width="50%"}
-**O que a lista mostra**
-
-- Mais vagas: São Paulo, Florianópolis e Recife
-- **64%** das vagas remotas e 14% híbridas
-- Só **11%** de mulheres entre os contratados em 2025
-:::
-::: {.column width="50%"}
-**As siglas que aparecem nas vagas**
-
-- **LLM:** modelo de linguagem, como o do ChatGPT
-- **RAG:** o LLM consulta textos antes de responder
-- **LangChain:** ferramenta para criar programas com LLMs
-:::
-::::
-
-A base de tudo isso: programação, estatística e dados bem cuidados.
-
-::: {.legenda-figura}
-Fonte: [Forbes Brasil, jan. 2026](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/). A explicação das siglas é minha.
-:::
-
-## Dados em cargos que não têm “dados” no nome
+## Uma vaga inventada
 
 ::: {.secao-livro}
-LinkedIn · *Empregos em Alta 2026*
+Nosso livro 6.1 · *Como ler uma vaga*
 :::
 
-| Posição | Cargo | O que faz com dados |
-|:-:|---|------|
-| 22º | **Analista de energia** | Analisa consumo e contratos e procura onde economizar |
-| 25º | **Analista de orçamento** | Acompanha gastos, analisa desvios e orienta o uso dos recursos |
-
-- Ao procurar vagas, não busque só por “cientista de dados”. Leia **o que a pessoa vai fazer**.
-- Conhecer uma área, como energia, saúde, finanças ou agro, vale tanto quanto conhecer a ferramenta.
-
-::: {.legenda-figura}
-Fonte: [Correio, jan. 2026](https://www.correio24horas.com.br/economia/empregos/linkedin-revela-os-25-empregos-em-alta-para-este-ano-confira-0126). A escolha dos dois cargos e os conselhos são meus.
-:::
-
-## As duas fontes, lado a lado
-
-| | Brasscom | LinkedIn |
-|---|-----|-----|
-| **Mede** | Quantidade de profissionais e de formados | Velocidade de crescimento de cada cargo |
-| **Olha para** | O setor de tecnologia | Todas as áreas |
-| **Vem de** | Dados públicos e pesquisas | Perfis e vagas da própria rede |
-| **Não mostra** | Números para as profissões de dados | O tamanho de cada cargo |
-
-Em duplas: um colega diz “vou fazer Ciência de Dados porque **sobram vagas**”. O que estas fontes confirmam? O que elas **não** permitem afirmar?
-
-::: {.legenda-figura}
-A comparação e a atividade são minhas.
-:::
-
-## Para o estudo da semana
-
-Leia o [relatório da Brasscom](https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf) e a [lista do LinkedIn](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/) e escolha **duas profissões** que trabalham com dados. Para cada uma, anote:
-
-| O que anotar | Profissão 1 | Profissão 2 |
-|------|:-:|:-:|
-| O que a pessoa faz no dia a dia | | |
-| Três competências pedidas | | |
-| Onde trabalha: setor e cidade | | |
-| Dá para começar por ela? | | |
-| O que já tenho no meu perfil da aula 6 | | |
-| O que preciso aprender primeiro | | |
-
-No relatório, dê atenção às partes de emprego, formação e vagas de entrada. A parte de impostos pode ficar para depois.
-
-## Ler uma vaga real e comparar com o próprio perfil de competências
-
-*Em construção.*
-
-## “É preciso saber Hadoop”
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 14 · *Do You Need to Know MapReduce to Be a Data Scientist?*
-:::
-
-Na época do livro, muitas vagas exigiam o Hadoop, da aula 30. As autoras suspeitam que quem escrevia o anúncio **nem sempre sabia** para que ele serve.
-
-- Elas mesmas só o usaram **indiretamente**, por meio de ferramentas mais simples. Foi o bastante para trabalhar.
-- O conselho: saiba **o que é** e para que serve. Talvez você nunca precise usar.
-
-Que nome ocupa hoje o lugar do Hadoop nas vagas que você leu?
-
-::: {.legenda-figura}
-A pergunta é minha.
-:::
-
-## Três perguntas para cada requisito
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 14 · *Do You Need to Know MapReduce to Be a Data Scientist?*
-:::
-
-| Ao ler um requisito, pergunte | Por quê |
-|---|---|
-| Para que serve? | Você talvez já saiba fazer isso com **outra** ferramenta |
-| É a ferramenta ou a **ideia** que importa? | Ferramentas mudam; a ideia continua útil |
-| É obrigatório ou desejável? | Poucos candidatos têm **tudo** |
-
-Pegue uma das três vagas que você escolheu e faça as três perguntas a **cada** requisito. Quantos você já atende?
-
-::: {.legenda-figura}
-A tabela e a atividade são minhas, a partir do conselho das autoras.
-:::
-
-# Conselhos de carreira
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Career Advice*
-:::
-
-## Duas perguntas antes da vaga
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Career Advice*
-:::
-
-- Muita gente pergunta às autoras se deve se tornar cientista de dados. Elas costumam responder com outras duas perguntas:
-
-> O que você está **otimizando**?
+> **Analista de Dados Júnior.** Cooperativa agrícola, Sul de Minas, híbrido.
 >
-> A que **restrições** você está sujeito?
+> **Você vai:** montar relatórios semanais de recebimento de café, conferir os dados enviados pelas filiais e apresentar os resultados à diretoria.
+>
+> **Requisitos:** SQL, planilhas, Power BI, Python.
+>
+> **Diferenciais:** Spark, inglês, conhecimento do agronegócio, dois anos de experiência.
 
-- É o vocabulário de quem monta um problema de otimização: escolher a melhor opção possível, dentro dos limites que existem.
+**Você se candidataria?** O que chama a sua atenção? O que parece estranho?
 
-## 1. O que você está otimizando?
+## Três passadas
 
 ::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Career Advice*
+Nosso livro 6.1 · *Como ler uma vaga*
 :::
 
-Para responder, é preciso saber o que você **valoriza**:
+1. **As tarefas.** Relatório, conferência e apresentação. É um trabalho de conversa e cuidado. Imagine-se fazendo isso numa terça-feira. Agrada?
+2. **Os requisitos.** Cada um aparece nas tarefas? Python não aparece. Spark, para uma cooperativa com algumas filiais, quase certamente é enfeite.
+3. **O que não está escrito.** Salário, vínculo, quem ensina, por que a vaga abriu. São as **suas** perguntas para a entrevista.
 
-- **Dinheiro:** todo mundo precisa de um mínimo, e há quem queira bem mais. Isso descarta projetos ótimos que ninguém quer pagar, a menos que haja um edital de financiamento.
-- **Tempo** com família e amigos: descarta a *startup* em que se trabalha doze horas por dia.
-- **Fazer o bem**, **realização pessoal** e **realização intelectual**: são três coisas diferentes, e cada uma merece o próprio peso.
-- **Reconhecimento:** você quer ser famoso, respeitado?
+No livro delas, de 2014, O'Neil e Schutt já suspeitavam que quem pedia Hadoop nos anúncios nem sempre sabia para que servia.
+
+## Agora, uma vaga de verdade
+
+**Em duplas (12 min),** com as vagas que vocês trouxeram:
+
+| | A vaga que escolhemos |
+|---|------|
+| **Tarefas** de uma semana comum | |
+| **Requisito** que aparece nas tarefas | |
+| **Requisito** que parece enfeite | |
+| **O que não está escrito** | |
+| Uma **pergunta** para a entrevista | |
+
+Três duplas apresentam em um minuto cada.
+
+# O seu perfil e a vaga
+
+::: {.secao-livro}
+Nosso livro, seção 6.1
+:::
+
+## O que estudar primeiro?
+
+::: {.secao-livro}
+Nosso livro 6.1 · *Uma espiada no código*
+:::
+
+```python
+vaga = {"SQL": 3, "planilhas": 3, "Power BI": 2, "Python": 2,
+        "comunicação": 3, "agronegócio": 2}
+
+eu = {"planilhas": 3, "Python": 2, "comunicação": 3, "agronegócio": 4}
+
+atendidos = 0
+estudar = []
+for item in vaga:
+    tenho = eu.get(item, 0)
+    if tenho >= vaga[item]:
+        atendidos = atendidos + 1
+    else:
+        estudar.append((vaga[item] - tenho, item))
+
+print("atendo", atendidos, "de", len(vaga))
+print("estudar primeiro:", sorted(estudar, reverse=True))
+```
+
+As notas que a vaga “pede” são estimativas minhas, na régua de 0 a 5 da aula 6.
+
+## Ninguém cumpre tudo
+
+::: {.secao-livro}
+Nosso livro 6.1 · *Uma espiada no código*
+:::
+
+```
+atendo 4 de 6
+estudar primeiro: [(3, 'SQL'), (2, 'Power BI')]
+```
+
+- Uma lista de requisitos descreve a **pessoa dos sonhos**, e quem contrata raramente a encontra.
+- Se você cumpre bem as tarefas principais e mostra como aprende o resto, **candidate-se**.
+- O que aparecer em “estudar primeiro” em **três vagas** diferentes é um bom plano para o próximo semestre.
+
+**Com a sua ficha do exercício 1:** o que falta para a vaga que você leu? Escolha **uma** coisa para este ano.
+
+# O que mostrar sem ter experiência
+
+::: {.secao-livro}
+Nosso livro, seção 6.1
+:::
+
+## Mostrar trabalho
+
+::: {.secao-livro}
+Nosso livro 6.1 · *O que mostrar sem ter experiência*
+:::
+
+Para ter experiência é preciso emprego, e para ter emprego, experiência. A saída é **mostrar trabalho**. Dois ou três projetos pequenos, seus, publicados, valem mais do que uma lista de cursos. Um bom projeto tem:
+
+- uma **pergunta** que interessa a alguém, de preferência da sua cidade;
+- **dados reais**, com a sujeira que eles têm e o registro de como você limpou;
+- uma **resposta em três frases**, com o que você **não** conseguiu saber.
+
+**Escreva agora (4 min):** a pergunta, os dados e uma limitação do seu projeto.
+
+# Duas perguntas antes de escolher
+
+::: {.secao-livro}
+Nosso livro, seção 6.1
+:::
+
+## O alvo e os limites
+
+::: {.secao-livro}
+Nosso livro 6.1 · *Duas perguntas antes de escolher*
+:::
+
+O emprego que é ótimo para o seu colega pode ser péssimo para você.
+
+- **O que você quer aumentar?** Dinheiro, tempo livre, aprendizado, utilidade para os outros, morar perto da família? Quase nunca dá para ter tudo.
+- **O que você não pode ou não quer mudar?** Cidade, horário, pessoas que dependem de você, coisas que se recusa a fazer.
+
+São perguntas de quem constrói um modelo: qual é o **alvo** e quais são os **limites**?
 
 ## Cada um com os seus pesos
 
 ::: {.secao-livro}
 O'Neil e Schutt cap. 16 · *Career Advice*
 :::
-
-O seu ponto ideal deve ser uma **soma ponderada** de tudo isso. Um exemplo com notas de 0 a 10:
 
 | O que valorizo | Peso | Vaga A | Vaga B |
 |---|:-:|:-:|:-:|
@@ -403,51 +282,15 @@ O seu ponto ideal deve ser uma **soma ponderada** de tudo isso. Um exemplo com n
 
 Com outros pesos, a vaga A poderia ganhar. **Quais são os seus?**
 
-::: {.legenda-figura}
-A ideia dos pesos é do livro; a tabela e os números são meus.
-:::
+- A ideia dos pesos é das autoras. A tabela e os números são meus.
+- Nenhuma escolha é permanente: as pessoas mudam de emprego o tempo todo.
 
-## 2. A que restrições você está sujeito?
+## Resumo
 
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Career Advice*
-:::
+- Os números atuais não provam que sobram **vagas** nem que sobram **pessoas**.
+- “Em alta” é **velocidade**, e não quantidade.
+- Leia primeiro as **tarefas** da vaga e só depois os requisitos.
+- Projetos pequenos e **honestos** mostram mais do que uma lista de cursos.
+- Escolha o seu **alvo** antes de escolher o emprego.
 
-- **Fatores fora do seu controle**, como precisar morar perto da família.
-- **Dinheiro e tempo**, incluindo férias e licença-maternidade ou paternidade.
-- **O que você tem a oferecer:** a sua formação, os seus pontos fortes e fracos e o que você pode ou não mudar em si.
-
-Não se deixe encurralar por essas restrições: pense em como **mostrar** o que você tem de bom.
-
-## Não existe “o melhor emprego”
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 16 · *Career Advice*
-:::
-
-- Várias soluções atendem ao que você valoriza dentro das suas restrições. Importa mais o **encaixe pessoal** do que o “melhor emprego” do mercado.
-- Nenhuma escolha é **permanente**: as pessoas mudam de emprego o tempo todo.
-- Mas a vida é curta: ande na direção do que importa para você e **não fique parado**.
-- O seu jeito de pensar é diferente do de quem está em volta? Abrace e explore isso. **Você pode ter descoberto alguma coisa.**
-
-## Cinco coisas para fazer desde já
-
-::: {.secao-livro}
-O'Neil e Schutt cap. 9 · *Data Visualization at Square*
-:::
-
-Os conselhos de Ian Wong, da equipe de risco da Square (aula 26), a quem está começando:
-
-| Conselho | Por onde começar no 1º período |
-|----|------|
-| **Brinque com dados reais** | Um conjunto de dados abertos sobre algo de que você gosta |
-| **Construa a base na faculdade** | Matemática, estatística e computação: as disciplinas dos próximos períodos |
-| **Faça um estágio** | Leia as vagas desde já e veja o que elas pedem |
-| **Seja letrado**, e não só em estatística | Leia de tudo e escreva bem |
-| **Continue curioso** | Anote as perguntas que os dados fazem você ter |
-
-Ele lembra que ficar **razoável** em algo é rápido, e que ir do bom ao **ótimo** leva muito tempo. Tenha paciência com você.
-
-::: {.legenda-figura}
-Os conselhos são do livro; a segunda coluna é minha.
-:::
+Nas aulas 33 e 34, é a vez de vocês: um contexto de aplicação e o mercado para ele no Brasil.

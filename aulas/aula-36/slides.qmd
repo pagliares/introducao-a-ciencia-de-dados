@@ -72,10 +72,10 @@ E nós? Destes dois objetivos, em qual você avançou mais neste semestre?
 O'Neil e Schutt cap. 16 · *What Is Data Science (Again)?*
 :::
 
-- A pergunta da nossa aula 2 é também o tema central do livro, e volta no último capítulo.
+- A pergunta da nossa aula 2 é também o tema central do livro de O'Neil e Schutt, e volta no último capítulo.
 - Uma resposta simples: ciência de dados é **o que os cientistas de dados fazem**.
 - Antes do curso, Rachel fez uma lista de tudo o que eles fazem. Não queria mostrá-la a ninguém, porque era enorme e desorganizada.
-- Dessa lista nasceram os perfis de competências da aula 6. E, no fim, as pessoas gostaram de vê-la.
+- Dessa lista nasceram os perfis de competências, como o da aula 6. E, no fim, as pessoas gostaram de vê-la.
 
 ## A lista de Rachel
 
@@ -118,7 +118,7 @@ O'Neil e Schutt cap. 9 · *What Is Data Science, Redux?*
 
 > A melhor coisa de ser estatístico é poder brincar no quintal de todo mundo. (John Tukey)
 
-- Mark Hansen, da aula 27, **desconfia** da frase. Ela separa “nós” de “todo o resto” e soa arrogante.
+- Mark Hansen, estatístico e professor de jornalismo, **desconfia** da frase. Ela separa “nós” de “todo o resto” e soa arrogante.
 - Muita técnica **nasceu** no quintal dos outros: mapas digitais vieram da geografia; mineração de textos, das humanidades.
 - A proposta dele: primeiro **veja como eles brincam**. Depois, ajude com as suas ferramentas.
 
