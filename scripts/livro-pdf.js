@@ -30,12 +30,13 @@ const corMenu = campo(config, /background: "(#[0-9a-fA-F]{6})"/, "a cor do menu"
 const titulo = campo(ler("livro/index.qmd"), /^title: "([^"]+)"/m, "o título do livro");
 
 const menu = config.slice(config.indexOf("- id: livro"), config.indexOf("page-footer:"));
+const abertura = []; // páginas antes do capítulo 1: prefácio e "Como usar este livro"
 const capitulos = [];
 for (const linha of menu.split("\n")) {
   const cap = linha.match(/- section: "([^"]+)"/);
   const sec = linha.match(/- livro\/(\S+\.qmd)/);
   if (cap) capitulos.push({ titulo: cap[1], secoes: [] });
-  else if (sec) capitulos[capitulos.length - 1].secoes.push(sec[1]);
+  else if (sec) (capitulos.length ? capitulos[capitulos.length - 1].secoes : abertura).push(sec[1]);
 }
 if (!capitulos.length) throw new Error("O sidebar do livro não tem capítulos.");
 
@@ -86,15 +87,27 @@ function prepara(texto) {
   }).join("\n");
 }
 
-// A nota sobre o uso de IA fica em livro/index.qmd e abre também o PDF.
+// Separa o título e o texto de um arquivo de livro/.
+function pagina(arquivo) {
+  const partes = ler(path.join("livro", arquivo)).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  if (!partes) throw new Error(`Cabeçalho ausente em livro/${arquivo}`);
+  return { titulo: campo(partes[1], /^title: "([^"]+)"/m, `o título de ${arquivo}`), texto: prepara(partes[2]) };
+}
+
+let corpo = "";
+for (const arquivo of abertura) {
+  const { titulo, texto } = pagina(arquivo);
+  corpo += `\n# ${titulo}\n${texto}\n`;
+}
+
+// A nota sobre o uso de IA fica em livro/index.qmd e vem, no PDF, antes do capítulo 1.
 const nota = campo(ler("livro/index.qmd"), /^(## Uso de inteligência artificial\n[\s\S]*?)(?=^## )/m, "a nota sobre o uso de IA");
-let corpo = `\n${prepara(nota).replace(/^### /m, "## ")}\n`;
+corpo += `\n${prepara(nota).replace(/^### /m, "# ")}\n`;
 for (const cap of capitulos) {
   corpo += `\n# ${cap.titulo}\n`;
   for (const arquivo of cap.secoes) {
-    const partes = ler(path.join("livro", arquivo)).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
-    if (!partes) throw new Error(`Cabeçalho ausente em livro/${arquivo}`);
-    corpo += `\n## ${campo(partes[1], /^title: "([^"]+)"/m, `o título de ${arquivo}`)}\n${prepara(partes[2])}\n`;
+    const { titulo, texto } = pagina(arquivo);
+    corpo += `\n## ${titulo}\n${texto}\n`;
   }
 }
 

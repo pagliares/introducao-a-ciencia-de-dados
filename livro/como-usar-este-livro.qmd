@@ -1,0 +1,39 @@
+---
+title: "Como usar este livro"
+---
+
+## O caminho
+
+São seis capítulos, divididos em seções numeradas. O começo de cada seção diz qual aula ela acompanha. Se você estuda por conta própria, siga a ordem dos números. No capítulo 4, isso é indispensável, porque cada seção de Python usa o que veio antes.
+
+## Convenções
+
+- **Negrito** marca um termo importante, em geral onde ele é explicado, ou uma ideia que merece atenção.
+- *Itálico* entre parênteses traz o nome que o mercado usa em inglês: aprendizado de máquina (*machine learning*).
+- `Letra de máquina` indica código, nomes de arquivo e resultados do programa.
+- Nos textos, os decimais têm vírgula (3,5). No código, têm ponto (`3.5`), porque o Python exige.
+- Dados inventados são identificados como inventados. Os dados reais têm a fonte indicada.
+- O resultado de um código vem logo abaixo dele ou na frase seguinte.
+
+## Como executar os códigos
+
+Use o Google Colab, que é gratuito e roda no navegador. Abra um notebook em <https://colab.research.google.com>, escreva o código numa célula e aperte **Shift+Enter**. A página [Ambiente](../ambiente.qmd) explica também como instalar o Python no seu computador.
+
+- **Execute na ordem.** Dentro de uma seção, um trecho pode usar variáveis e funções criadas nos anteriores. Se aparecer `NameError`, volte e execute o que ficou para trás.
+- **Digite, principalmente no capítulo 4.** Se preferir copiar, copie do site: a cópia a partir do PDF pode perder os recuos, e no Python eles fazem parte do código.
+- **Mude alguma coisa.** Troque um valor, tente prever o resultado e execute de novo.
+
+## Como aproveitar o "Pratique"
+
+Toda seção tem exercícios, e as respostas vêm logo depois. No site, elas ficam fechadas até você clicar. No PDF, ficam à vista, então cubra a página. Tente resolver antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta é um exemplo, e a sua pode ser diferente e boa.
+
+## Site, PDF e repositório
+
+- **Site:** <https://pagliares.github.io/introducao-a-ciencia-de-dados/livro/> tem sempre a versão mais recente do livro e o PDF para baixar.
+- **Repositório no GitHub:** <https://github.com/pagliares/introducao-a-ciencia-de-dados> guarda os arquivos do livro, os dados e os códigos das figuras. Você não precisa dele para estudar.
+
+Nas seções, [Em construção]{.selo .selo-construcao} indica um rascunho que ainda estou revisando, e [Publicada]{.selo .selo-publicado}, um texto pronto para estudar.
+
+## Encontrou um erro?
+
+Me avise na aula. Se você tem conta no GitHub, pode também usar o link **Criar uma issue**, que aparece nas páginas do site, ou [escrever direto no repositório](https://github.com/pagliares/introducao-a-ciencia-de-dados/issues/new). Diga o número da seção e o trecho. Explicação confusa também conta como erro.

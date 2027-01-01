@@ -605,3 +605,12 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 - O endereço do livro e o do PDF (`livro/livro.pdf`) não mudam. Muda só o nome com que o arquivo é salvo.
 - Na capa do PDF, a linha "Livro da disciplina" não repete mais o nome.
+
+## 2026-12-31 · Prefácio e "Como usar este livro"
+
+**Em avaliação.** O livro ganha duas partes antes do capítulo 1. O **Prefácio** é pessoal: por que o livro existe, para quem é, o que o aluno pode levar dele e o agradecimento. **Como usar este livro** é prático: convenções, execução dos códigos, "Pratique", site, repositório e aviso de erros.
+
+- Separadas, a parte prática não quebra o tom pessoal e pode ser atualizada sem mexer no prefácio.
+- O motivo do livro e o agradecimento vêm das respostas do professor. O prefácio não conta histórias pessoais.
+- O repositório aparece em poucas linhas, porque o leitor é iniciante e não precisa dele para estudar.
+- No PDF, as duas partes vêm logo depois do sumário, seguidas da nota sobre o uso de inteligência artificial, que passa a ter página própria.

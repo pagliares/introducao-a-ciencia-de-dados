@@ -62,6 +62,8 @@ website:
       contents:
         - text: "Sobre o livro"
           href: livro/index.qmd
+        - livro/prefacio.qmd
+        - livro/como-usar-este-livro.qmd
         - section: "Capítulo 1 · Introdução"
           contents:
             - livro/1-1-o-que-e-ciencia-de-dados.qmd

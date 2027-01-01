@@ -10,7 +10,7 @@ Parte da bibliografia da disciplina está em inglês. Este livro traz os temas d
 
 O PDF é gerado de novo a cada mudança no site. A capa traz a data da versão.
 
-Os termos que o mercado usa em inglês aparecem ao lado da tradução, e cada seção termina com as fontes, para quem quiser ler o original.
+Comece pelo [Prefácio](prefacio.qmd) e por [Como usar este livro](como-usar-este-livro.qmd), que explica as convenções do texto e como executar os códigos.
 
 A situação de cada seção aparece no sumário:
 
@@ -23,6 +23,11 @@ Enquanto uma seção não sai, use os slides da aula e as leituras do **Estudo d
 Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **Criar uma issue**, ao lado de cada página.
 
 ## Sumário
+
+### Antes de começar
+
+- [Prefácio](prefacio.qmd)
+- [Como usar este livro](como-usar-este-livro.qmd)
 
 ### Capítulo 1 · Introdução
 
@@ -113,5 +118,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 23/12/2026 | Nota sobre o uso de inteligência artificial na escrita do livro |
 | 24/12/2026 | O livro muda de título: de *Ciência de Dados: uma introdução com Python* para *Introdução à Ciência de Dados* |
 | 31/12/2026 | Seção 1.1: explicação, passo a passo, da fórmula da variação percentual |
+| 31/12/2026 | Prefácio e "Como usar este livro" |
 
 : {tbl-colwidths="[22,78]"}
