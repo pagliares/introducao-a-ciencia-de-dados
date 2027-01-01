@@ -72,7 +72,7 @@ Para criar uma seção nova, inclua o arquivo também no `sidebar` do `_quarto.y
 
 ### Livro em PDF
 
-Na publicação, o GitHub Actions gera `livro/livro.pdf` com `scripts/livro-pdf.js`, que junta o prefácio, "Como usar este livro" e as seções na ordem do `sidebar` do `_quarto.yml` e usa o Typst que vem com o Quarto. Não é preciso instalar mais nada. A capa traz a data do último commit em `livro/`. Para gerar localmente: `node scripts/livro-pdf.js livro.pdf`. Gráficos interativos não funcionam no PDF: inclua também uma imagem.
+Na publicação, o GitHub Actions gera `livro/livro.pdf` com `scripts/livro-pdf.js`, que junta o prefácio, "Como usar este livro" e as seções na ordem do `sidebar` do `_quarto.yml` e usa o Typst que vem com o Quarto. Não é preciso instalar mais nada. A data do último commit em `livro/` aparece na página do sumário. A foto da capa é `recursos/capa/livro-capa.jpg`, gerada por `scripts/gerar_capa_livro.py`. Para gerar localmente: `node scripts/livro-pdf.js livro.pdf`. Gráficos interativos não funcionam no PDF: inclua também uma imagem.
 
 ### Estudo da semana
 

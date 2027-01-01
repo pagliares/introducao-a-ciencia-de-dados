@@ -25,8 +25,6 @@ const campo = (texto, re, nome) => {
   return m[1];
 };
 const site = campo(config, /site-url: "([^"]+)"/, "site-url no _quarto.yml");
-const semestre = campo(config, /description: ".*?(\d{4}\/\d{2})"/, "o semestre");
-const corMenu = campo(config, /background: "(#[0-9a-fA-F]{6})"/, "a cor do menu");
 const titulo = campo(ler("livro/index.qmd"), /^title: "([^"]+)"/m, "o título do livro");
 
 const menu = config.slice(config.indexOf("- id: livro"), config.indexOf("page-footer:"));
@@ -147,21 +145,14 @@ const cabecalho = `
 #show heading.where(level: 3): it => block(above: 1.5em, below: 0.9em, sticky: true, it.body)
 `;
 const capa = `
-#page(margin: 2.5cm, fill: rgb("${corMenu}"), header: none, footer: none)[
+#page(margin: 2.5cm, header: none, footer: none, background: image("livro-capa.jpg", width: 100%, height: 100%))[
   #set text(fill: white)
-  #set par(justify: false)
-  #v(5cm)
-  #text(size: 32pt, weight: "bold", hyphenate: false, ${txt(titulo)})
-  #v(0.6cm)
-  #line(length: 4cm, stroke: 3pt + rgb("#4fd1c5"))
-  #v(0.6cm)
-  #text(size: 16pt)[Prof. Rodrigo Martins Pagliares]
+  #set par(justify: false, leading: 0.35em)
+  #text(size: 46pt, weight: "bold", hyphenate: false, ${txt(titulo.replace(" à ", " à\n"))})
+  #v(0.25cm)
+  #line(length: 4cm, stroke: 3pt + rgb("#e0533d"))
   #v(1fr)
-  #text(size: 11pt)[
-    Livro da disciplina · #${txt(semestre)} \\
-    Bacharelado em Ciência de Dados · ICSA/UNIFAL-MG, campus Varginha \\
-    Versão de ${data}
-  ]
+  #text(size: 20pt)[Rodrigo Martins Pagliares]
 ]
 #page(header: none, footer: none)[
   #text(size: 1.7em, weight: "bold")[Sumário]
@@ -169,7 +160,9 @@ const capa = `
   #show outline.entry.where(level: 1): it => { v(0.7em, weak: true); strong(it) }
   #outline(title: none, depth: 2, indent: 1.2em)
   #v(1.5em)
-  Este livro é atualizado constantemente. A versão mais recente está em #link(${txt(site + "livro/")}).
+  Este livro é atualizado constantemente. Esta versão é de ${data}. A mais recente está em #link(${txt(site + "livro/")}).
+
+  Foto da capa: #link("https://unsplash.com/photos/a-tree-with-red-berries-wg_9DiU1mSk")[Projeto Café Gato-Mourisco], no Unsplash.
 ]
 // Recuo na primeira linha dos parágrafos, inclusive o primeiro depois de um título.
 // Fica depois da capa e do sumário, que não têm recuo, e não vale para listas,
@@ -191,6 +184,7 @@ try {
   // O filtro que numera os subtítulos (1.1.1) é o mesmo do site. O _metadata.yml é só do site.
   fs.rmSync(path.join(tmp, "_metadata.yml"), { force: true });
   fs.copyFileSync(path.join(raiz, "recursos/livro-numeracao.lua"), path.join(tmp, "livro-numeracao.lua"));
+  fs.copyFileSync(path.join(raiz, "recursos/capa/livro-capa.jpg"), path.join(tmp, "livro-capa.jpg"));
   fs.writeFileSync(path.join(tmp, "cabecalho.typ"), cabecalho);
   fs.writeFileSync(path.join(tmp, "capa.typ"), capa);
   fs.writeFileSync(path.join(tmp, "livro.qmd"), `---
