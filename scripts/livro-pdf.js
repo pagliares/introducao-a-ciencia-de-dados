@@ -84,6 +84,8 @@ function prepara(texto) {
     if (/^\[[^\]]+\]\{\.selo /.test(linha)) linha = `::: {.situacao}\n${linha}\n:::`;
     return linha
       .replace(/^(#{2,5}) /, "#$1 ")
+      // No PDF, tudo é um documento só, e o identificador se repetiria em cada seção.
+      .replace(/^(#+ .*) \{#exercicios\}$/, "$1")
       // Links para uma resposta do apêndice levam à página do próprio PDF.
       .replace(/\]\(apendice-[\w-]+\.qmd(#[\w-]+)\)/g, "]($1)")
       .replace(/\[([^\]]+)\]\{\.selo \.selo-(\w+)\}/g, selo)
