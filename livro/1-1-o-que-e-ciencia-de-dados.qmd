@@ -59,9 +59,9 @@ Uma resposta honesta para o diretor seria:
 
 Repare em três coisas. A resposta serve para uma decisão. Ela diz "mais provável" onde não há certeza. E qualquer pessoa pode conferir, porque os dados são públicos e o caminho está descrito.
 
-## Uma definição
+## Uma definição de ciência de dados
 
-Agora a definição que vou usar neste livro:
+Agora, a definição de ciência de dados que vou usar neste livro:
 
 > **Ciência de dados** (*data science*) é o trabalho de responder perguntas sobre o mundo a partir de dados, combinando estatística, computação e conhecimento do assunto, de um jeito que outras pessoas possam conferir.
 

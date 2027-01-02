@@ -190,10 +190,10 @@ Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
 Nosso livro, seção 1.1
 :::
 
-## Uma definição
+## Uma definição de ciência de dados
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma definição*
+Nosso livro 1.1 · *Uma definição de ciência de dados*
 :::
 
 > **Ciência de dados** (*data science*) é o trabalho de **responder perguntas** sobre o mundo a partir de dados, combinando **estatística**, **computação** e **conhecimento do assunto**, de um jeito que outras pessoas possam **conferir**.
@@ -201,7 +201,7 @@ Nosso livro 1.1 · *Uma definição*
 ## Três ingredientes
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma definição*
+Nosso livro 1.1 · *Uma definição de ciência de dados*
 :::
 
 | Ingrediente | No exemplo do café | Se faltar... |
@@ -215,7 +215,7 @@ Pouca gente domina os três. Por isso, esse trabalho costuma ser feito em equipe
 ## Não é a única definição
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma definição*
+Nosso livro 1.1 · *Uma definição de ciência de dados*
 :::
 
 - Joel Grus, em *Data science do zero*, diz que cientista de dados é quem extrai *insights* de dados bagunçados. [Grus cap. 1]{.secao-inline}
