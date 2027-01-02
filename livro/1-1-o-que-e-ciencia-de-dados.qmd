@@ -75,9 +75,7 @@ Cada parte apareceu na história do café:
 
 : {tbl-colwidths="[24,40,36]"}
 
-Se faltar um desses ingredientes, o trabalho fica incompleto. Sem estatística, uma oscilação comum vira notícia de crise. Sem computação, ninguém soma milhares de números à mão. Sem conhecimento do assunto, o ziguezague fica sem explicação.
-
-Pouca gente domina os três, e por isso esse trabalho costuma ser feito em equipe. Voltaremos a isso na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd).
+Se faltar um desses ingredientes, o trabalho fica incompleto. Sem estatística, uma oscilação comum vira notícia de crise. Sem computação, ninguém soma milhares de números à mão. Sem conhecimento do assunto, o ziguezague fica sem explicação. Pouca gente domina os três, e por isso esse trabalho costuma ser feito em equipe. Voltaremos a isso na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd).
 
 A minha definição não é a única. Quem vem da estatística, da computação ou dos negócios puxa a definição para o seu lado, e essa disputa tem história. Já em 1962, o estatístico John Tukey defendia que analisar dados era uma ciência própria, mais ampla do que a estatística matemática. Contarei essa história na seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd).
 
