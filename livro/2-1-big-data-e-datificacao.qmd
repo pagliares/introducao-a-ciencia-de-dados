@@ -179,7 +179,7 @@ O resultado é `[308, 25, 315, 61, 296]`. A música B tocou 25 vezes e a C, 315,
 
 É um modelo de brinquedo, e as pessoas de verdade não escolhem só pela popularidade. Ele serve para uma lição: num produto com retroalimentação, os dados registram também o efeito do próprio produto.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Classifique cada situação como volume, velocidade ou variedade:
     a. Um hospital quer juntar prontuários em papel, imagens de raio X e planilhas.

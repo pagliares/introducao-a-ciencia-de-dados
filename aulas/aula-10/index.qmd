@@ -24,10 +24,10 @@ Nesta aula não há nada para me entregar.
 |---|:-:|
 | Ler as seções [3.2](../../livro/3-2-pensamento-estatistico.qmd) e [3.3](../../livro/3-3-modelos-e-analise-exploratoria.qmd) do nosso livro, base das aulas 7 e 8 | 1h10 |
 | Ler as seções [3.4](../../livro/3-4-o-processo-de-ciencia-de-dados.qmd) e [3.5](../../livro/3-5-algoritmos-em-linguagem-simples.qmd), base das aulas 9 e 10 | 1h10 |
-| Fazer o [Pratique](../../livro/3-5-algoritmos-em-linguagem-simples.qmd#pratique) da seção 3.5 e só depois conferir no [Apêndice A](../../livro/apendice-a-respostas.qmd#respostas-3-5) | 40 min |
+| Fazer os [exercícios](../../livro/3-5-algoritmos-em-linguagem-simples.qmd#exercicios) da seção 3.5 do livro e só depois conferir no [Apêndice A](../../livro/apendice-a-respostas.qmd#respostas-3-5) | 40 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |
 
-**Para ir além** (opcional, fora das 3h20): o Pratique das seções 3.2 a 3.4 e, em inglês, os caps. 2 e 3 de O'Neil e Schutt, só as explicações e exemplos.
+**Para ir além** (opcional, fora das 3h20): os exercícios das seções 3.2 a 3.4 do livro e, em inglês, os caps. 2 e 3 de O'Neil e Schutt, só as explicações e exemplos.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

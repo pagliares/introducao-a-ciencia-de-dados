@@ -91,7 +91,7 @@ Nosso livro, seção 4.1
 Nosso livro 4.1 · *Onde escrever: o Google Colab*
 :::
 
-O **Python** é uma linguagem de programação: um conjunto de regras para dar instruções ao computador. Usaremos o **Google Colab**, que roda no navegador.
+**Python** é uma linguagem de programação: um conjunto de regras para dar instruções ao computador. Usaremos o **Google Colab**, que roda no navegador.
 
 Um **notebook** é feito de **células** (*cells*):
 
@@ -154,8 +154,8 @@ As 312 sacas pesam **18,72 toneladas**.
 Nosso livro 4.1 · *Python como calculadora*
 :::
 
-- O Python usa **ponto** para separar os decimais. `3,5` não é três e meio.
-- O que vem depois de `#` é um **comentário**. O Python ignora, e as pessoas agradecem.
+- Em Python, um **ponto** separa os decimais. `3,5` não é três e meio.
+- O que vem depois de `#` é um **comentário**. Ele não é executado, e as pessoas agradecem.
 - A ordem das operações é a da matemática. Na dúvida, use parênteses.
 
 **Responda antes de executar:** quanto dá cada linha?
@@ -215,7 +215,7 @@ print(receita)
 577200
 ```
 
-Ela foi calculada antes, e o Python não volta para refazer a conta. Para ter o valor novo, execute de novo a linha que calcula a receita.
+Ela foi calculada antes, e Python não volta para refazer a conta. Para ter o valor novo, execute de novo a linha que calcula a receita.
 
 ## Bons nomes
 
@@ -336,7 +336,7 @@ print(sacas + preco)    # queria dizer sacas * preco
 2162
 ```
 
-O Python respondeu sem reclamar. Por isso, antes de executar, **adivinhe a ordem de grandeza**: trezentas sacas a quase dois mil reais têm de dar perto de 600 mil.
+A resposta veio sem nenhuma reclamação. Por isso, antes de executar, **adivinhe a ordem de grandeza**: trezentas sacas a quase dois mil reais têm de dar perto de 600 mil.
 
 # O jeito Python de fazer
 
@@ -344,7 +344,7 @@ O Python respondeu sem reclamar. Por isso, antes de executar, **adivinhe a ordem
 Nosso livro, seção 4.1
 :::
 
-## O Zen do Python
+## *The Zen of Python*
 
 ::: {.secao-livro}
 Nosso livro 4.1 · *O jeito Python de fazer*

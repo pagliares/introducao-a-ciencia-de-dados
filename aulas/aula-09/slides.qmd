@@ -331,7 +331,7 @@ Um projeto pequeno que chega à etapa 7 ensina mais do que um enorme que morre n
 ## Atividade: um projeto em sete frases
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *Pratique*
+Nosso livro 3.4 · *Exercícios*
 :::
 
 Individual (12 min). Escolha uma pergunta do seu dia a dia e escreva **uma frase para cada etapa**:

@@ -166,7 +166,7 @@ print(parecidos("Ana"))
 
 O resultado é `[(2, 'Elisa'), (1, 'João')]`. Ana e Elisa nunca viajaram juntas e gostam de estatística e de café. O `&` entre dois conjuntos dá o que eles têm em comum, como na seção [4.3](4-3-listas-tuplas-e-dicionarios.qmd).
 
-O segundo lugar esconde um problema. Vários colegas têm **um** interesse em comum com Ana. João apareceu porque, no empate, o Python ordenou pelo nome, de trás para a frente. Ninguém decidiu isso: foi um acidente do código. Num sistema real, um acidente desses poderia dar vantagem permanente a quem se chama João. Pense sempre no que acontece nos empates.
+O segundo lugar esconde um problema. Vários colegas têm **um** interesse em comum com Ana. João apareceu porque, no empate, a função `sorted` ordenou pelo nome, de trás para a frente. Ninguém decidiu isso: foi um acidente do código. Num sistema real, um acidente desses poderia dar vantagem permanente a quem se chama João. Pense sempre no que acontece nos empates.
 
 Essa ideia de recomendar pelo que é parecido volta, mais completa, na seção [5.3](5-3-sistemas-de-recomendacao.qmd).
 
@@ -181,7 +181,7 @@ print(todos.most_common(3))
 [('café', 4), ('programação', 4), ('futebol', 3)]
 ```
 
-São três linhas para uma resposta que serve para escolher o tema de um encontro. E o texto precisa estar padronizado: se alguém tivesse escrito "Café", com maiúscula, o Python contaria outro interesse.
+São três linhas para uma resposta que serve para escolher o tema de um encontro. E o texto precisa estar padronizado: se alguém tivesse escrito "Café", com maiúscula, o programa contaria outro interesse.
 
 ## Quanto custa uma carona?
 
@@ -248,7 +248,7 @@ Antes de entregar o sistema, releia o que foi feito com o olhar da seção [2.2]
 
 São dez pessoas. Numa rede com dez milhões, os mesmos pontos valem, e ninguém consegue conferir os casos um a um.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Quem é a pessoa com menos contatos? Escreva o código com `min` e `key`.
 2. Sem executar, diga quem `sugestoes("Bia")` devolve. Depois confira.

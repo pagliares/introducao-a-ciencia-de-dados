@@ -158,7 +158,7 @@ B 0.7 em 20 pessoas
 
 O modelo acerta 90% no total. No grupo B, erra com três em cada dez. Como o grupo é menor, o problema quase some na média. Se você só publicar o primeiro número, ninguém ficará sabendo, talvez nem você.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Que substituto está sendo usado, e o que ele deixa de fora?
     a. Uma escola mede a qualidade dos professores pela nota média dos alunos.

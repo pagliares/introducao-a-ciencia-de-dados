@@ -104,7 +104,7 @@ print(serie["localidade"]["nome"], serie["serie"]["2022"])
 
 O resultado é `Varginha (MG) 136467`, a população do Censo 2022.
 
-O endereço é uma pergunta escrita em código: a tabela 4709, o ano 2022, a variável 93 (população) e o município de número 3170701. Troque o último número, e a resposta muda. O que chega é um texto no formato **JSON**, que o Python transforma nas listas e dicionários da seção [4.3](4-3-listas-tuplas-e-dicionarios.qmd). A linha comprida só vai abrindo as caixas, uma dentro da outra.
+O endereço é uma pergunta escrita em código: a tabela 4709, o ano 2022, a variável 93 (população) e o município de número 3170701. Troque o último número, e a resposta muda. O que chega é um texto no formato **JSON**, que Python transforma nas listas e dicionários da seção [4.3](4-3-listas-tuplas-e-dicionarios.qmd). A linha comprida só vai abrindo as caixas, uma dentro da outra.
 
 Agora a pergunta da notícia, com um pedaço pequeno da rede:
 
@@ -137,7 +137,7 @@ print(dias_ate("Três Corações"))
 
 É a função da seção 4.5, que avisava os colegas, com um acréscimo: ela anota o dia em que cada um soube.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Na @figura-rede-de-divisas, por que os municípios das bordas têm círculos pequenos? Isso quer dizer que eles são pouco importantes?
 2. Desenhe a rede da sua família no aplicativo de mensagens. O que significa cada linha? Quem liga dois grupos que não se falam?

@@ -134,7 +134,7 @@ Quando cada um escolhe, quem toma o remédio adoece quase **três vezes mais**. 
 
 Quando a moeda decide, a verdade aparece: 5,6 contra 7,3, um quarto a menos. O remédio é o mesmo, e o mundo também. Só mudou **quem decidiu**.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Diga qual pode ser o fator de confusão:
     a. nos dias em que se vende mais sorvete, há mais afogamentos;

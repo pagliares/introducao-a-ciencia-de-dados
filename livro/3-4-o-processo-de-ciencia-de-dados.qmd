@@ -169,7 +169,7 @@ print("Erro médio:", sum(erros) / 5)
 
 O resultado é `[36, 3, 20, 2, 1]`, com erro médio de 12,4. A função `abs` tira o sinal de menos. Sem ela, um erro de 20 para cima e outro de 20 para baixo se cancelariam, e o modelo pareceria perfeito.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Em que etapa está cada tarefa?
     a. Descobrir que "Varginha" e "VARGINHA-MG" são a mesma cidade.

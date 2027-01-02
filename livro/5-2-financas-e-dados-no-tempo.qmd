@@ -135,7 +135,7 @@ vazada:   1.3
 
 A função `erro_medio` recebe **outra função** como argumento. Assim a conta do erro é escrita uma vez e serve para qualquer regra. O vazamento é um `i + 1`. Dois caracteres e um sinal separam uma análise honesta de uma fantasia.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Quais destas tabelas são séries temporais?
     a. A população dos 146 municípios em 2022.

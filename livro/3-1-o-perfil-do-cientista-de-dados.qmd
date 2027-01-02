@@ -132,7 +132,7 @@ GROUP BY posto;
 
 Quer dizer: "da tabela de consultas, pegue aquelas em que a pessoa faltou e conte quantas há em cada posto". Não precisa decorar. Basta reconhecer, porque você vai encontrar essa sigla em muitas vagas.
 
-Neste livro usamos Python, que serve para quase todas as etapas e é gratuito. Mas a escolha começa pelo problema. Se a pergunta se resolve em cinco minutos numa planilha, use a planilha.
+Neste livro usamos a linguagem de programação Python, que serve para quase todas as etapas e é gratuito. Mas a escolha começa pelo problema. Se a pergunta se resolve em cinco minutos numa planilha, use a planilha.
 
 ## Na universidade e na empresa
 
@@ -207,7 +207,7 @@ for i in range(6):
 
 A última linha do resultado é `visualização 3`, o ponto fraco da equipe. Troque as notas de uma das pessoas pelas suas e veja o que muda.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Ligue cada tarefa à competência que ela mais exige:
     a. Explicar ao prefeito por que a previsão tem uma margem de erro.

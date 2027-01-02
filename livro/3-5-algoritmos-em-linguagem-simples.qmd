@@ -216,7 +216,7 @@ E resista à tentação de começar pelo algoritmo. Quem acabou de ganhar um mar
 
 O código desta parte está pronto no [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
 
-A biblioteca `statistics`, que já vem com o Python, calcula a reta. Aqui estão só seis municípios (Alfenas, Carmo da Cachoeira, Elói Mendes, Machado, Três Pontas e Varginha):
+A biblioteca `statistics`, que já vem com Python, calcula a reta. Aqui estão só seis municípios (Alfenas, Carmo da Cachoeira, Elói Mendes, Machado, Três Pontas e Varginha):
 
 ```python
 from statistics import linear_regression
@@ -263,7 +263,7 @@ o leite está quente .
 
 Acrescente ao texto mais duas frases com "está frio ." e execute de novo. O leite esfria, e o café também.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Regressão, classificação ou agrupamento?
     a. Prever o preço de um apartamento.

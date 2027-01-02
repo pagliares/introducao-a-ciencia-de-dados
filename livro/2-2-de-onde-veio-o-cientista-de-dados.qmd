@@ -176,9 +176,9 @@ print("Agosto a outubro:", depois)
 print("Ano inteiro:", sum(saldo))
 ```
 
-O resultado é 375, −313 e 97. Quase tudo o que entra em maio e junho sai até outubro, e sobra um pequeno crescimento no ano. O Python começa a contar do zero, e por isso maio, o quinto mês, é `saldo[4]`. Voltaremos a isso no capítulo 4.
+O resultado é 375, −313 e 97. Quase tudo o que entra em maio e junho sai até outubro, e sobra um pequeno crescimento no ano. Em Python, a contagem começa do zero, e por isso maio, o quinto mês, é `saldo[4]`. Voltaremos a isso no capítulo 4.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Ligue cada pessoa à linha de onde ela veio: estatística, computação ou negócios.
     a. Jeff Wu

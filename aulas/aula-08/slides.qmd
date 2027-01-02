@@ -116,7 +116,7 @@ Nosso livro 3.3 · *O que é um modelo*
 ## O que o modelo pode ignorar?
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Pratique*
+Nosso livro 3.3 · *Exercícios*
 :::
 
 Em duplas (5 min), listem um detalhe que o modelo **pode** ignorar e um que **não pode**:
@@ -325,7 +325,7 @@ Quem procura bastante sempre encontra algum padrão, mesmo em números sorteados
 ## Atividade: explore os municípios
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Pratique*
+Nosso livro 3.3 · *Exercícios*
 :::
 
 Em duplas (20 min), com o arquivo [municipios-sul-de-minas.csv](../../livro/dados/municipios-sul-de-minas.csv) aberto numa planilha:

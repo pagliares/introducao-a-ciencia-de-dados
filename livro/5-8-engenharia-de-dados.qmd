@@ -161,7 +161,7 @@ for maquinas in [1, 10, 100, 1000, 10000]:
 10000 máquinas: 100.0 %
 ```
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Qual destas tarefas se divide entre muitas pessoas que não conversam?
     a. Corrigir 600 provas de múltipla escolha.

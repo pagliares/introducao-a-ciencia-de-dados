@@ -178,7 +178,7 @@ Vários colegas têm **um** interesse em comum com Ana. **Por que João apareceu
 Nosso livro 4.5 · *Quem deveria conhecer quem?*
 :::
 
-No empate, o Python ordenou pelo **nome**, de trás para a frente. Ninguém decidiu isso: foi um acidente do código.
+No empate, a função `sorted` ordenou pelo **nome**, de trás para a frente. Ninguém decidiu isso: foi um acidente do código.
 
 Num sistema real, um acidente desses poderia dar vantagem permanente a quem se chama João.
 
@@ -207,7 +207,7 @@ print(todos.most_common(3))
 [('café', 4), ('programação', 4), ('futebol', 3)]
 ```
 
-Serve para escolher o tema de um encontro. E o texto precisa estar **padronizado**: se alguém tivesse escrito “Café”, com maiúscula, o Python contaria outro interesse.
+Serve para escolher o tema de um encontro. E o texto precisa estar **padronizado**: se alguém tivesse escrito “Café”, com maiúscula, o programa contaria outro interesse.
 
 # Quanto custa uma carona?
 

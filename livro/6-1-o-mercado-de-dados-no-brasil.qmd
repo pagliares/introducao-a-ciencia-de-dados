@@ -130,7 +130,7 @@ Esta vaga é inventada, mas você verá muitas como ela:
 Leia em três passadas:
 
 1. **As tarefas.** Relatório, conferência e apresentação. É um trabalho de conversa e cuidado, e não de modelos sofisticados. Imagine-se fazendo isso numa terça-feira. Agrada?
-2. **Os requisitos.** Para cada um, pergunte: aparece nas tarefas? Python não aparece. Spark, para uma cooperativa com algumas filiais, quase certamente é enfeite. O'Neil e Schutt (2014, cap. 14) desconfiavam do mesmo nas vagas que exigiam Hadoop: quem escrevia o anúncio nem sempre sabia para que ele servia.
+2. **Os requisitos.** Para cada um, pergunte: aparece nas tarefas? A linguagem de programação Python não aparece. Spark, para uma cooperativa com algumas filiais, quase certamente é enfeite. O'Neil e Schutt (2014, cap. 14) desconfiavam do mesmo nas vagas que exigiam Hadoop: quem escrevia o anúncio nem sempre sabia para que ele servia.
 3. **O que não está escrito.** Salário, vínculo, quem ensina, por que a vaga abriu. São as suas perguntas para a entrevista, porque a entrevista vai nos dois sentidos.
 
 Depois compare com o seu perfil, usando a régua de 0 a 5 da seção 3.1. Não espere cumprir tudo. Uma lista de requisitos descreve a pessoa dos sonhos, e quem contrata raramente a encontra. Se você cumpre bem as tarefas principais e consegue mostrar como aprende o resto, candidate-se.
@@ -207,7 +207,7 @@ print(12 * 6000)
 
 Antes dos impostos, dá na mesma.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Um site diz: "analista de dados ganha em média R$ 12 mil". Escreva três perguntas antes de acreditar.
 2. Um cargo cresceu 150% e tem 500 pessoas. Outro cresceu 5% e tem 200 mil. Qual contratou mais gente?

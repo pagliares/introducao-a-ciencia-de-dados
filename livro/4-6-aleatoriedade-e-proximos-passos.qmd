@@ -187,7 +187,7 @@ O computador aceita qualquer bagunça que funcione. Pessoas não. Três hábitos
 2. **Uma célula, uma ideia.** E uma célula de texto antes, em português, dizendo a pergunta que ela responde.
 3. **Programe em dupla.** O conselho é de O'Neil e Schutt (2014, cap. 9). Uma pessoa digita e a outra lê em voz alta o que está sendo feito. Depois troquem. Quem lê acha o erro antes.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Sorteie a ordem de apresentação de cinco grupos, de A a E, com a semente 7.
 2. Simule 10 mil lançamentos de dois dados e estime a chance de a soma dar 7.

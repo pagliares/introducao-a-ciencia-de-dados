@@ -34,7 +34,7 @@ Título curto, sem ponto final
 Fonte: elaboração do autor, com dados do IBGE (2024).
 :::
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Exercício curto.
 

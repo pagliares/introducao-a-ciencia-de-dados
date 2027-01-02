@@ -764,3 +764,20 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - `scripts/conferir_legendas_livro.py` confere título, fonte, menção e o que ficou sem número.
 - Ficam de fora os códigos, as fórmulas e as tabelas da página inicial do livro, que são o sumário e o registro de mudanças.
 - Capítulo 1 e seção 2.1: entram depois da revisão que o professor está fazendo neles.
+
+## 2027-01-02 · O nome da linguagem Python
+
+**Decidido.** O professor estranhou "o Python", porque Python é uma linguagem. No livro, nos notebooks e nos slides, não se usa "o Python" nem "a Python".
+
+- "A linguagem de programação Python", na primeira menção de cada capítulo.
+- "A linguagem Python", quando a frase pede artigo.
+- "Python", sem artigo, nos demais casos: "em Python", "código Python". Se a troca direta pesar, a frase é reescrita.
+- Títulos de obras não mudam, como *Guia do Python para data science*. O texto do `import this` é citado pelo nome original, *The Zen of Python*.
+
+## 2027-01-02 · "Pratique" vira "Exercícios"
+
+**Decidido.** A pedido do professor, a parte "Pratique" de cada seção passa a se chamar "Exercícios". As entradas antigas deste registro conservam o nome da época.
+
+- Onde os três exercícios que valem nota também aparecem, o texto diz de quais se trata: "os exercícios da seção 2.1 do livro".
+- O endereço dessa parte é fixo, `#exercicios`.
+- O Apêndice A se chama "Respostas dos exercícios".

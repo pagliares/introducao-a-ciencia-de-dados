@@ -169,7 +169,7 @@ O golpista não fica parado. O'Neil e Schutt (2014, cap. 4) fazem esse alerta so
 
 Um filtro também não serve em qualquer lugar. As contagens de uma universidade dizem que "bolsa" é palavra de mensagem boa. Numa loja de acessórios, pode ser propaganda. Quem reaproveita um modelo deve perguntar: os exemplos com que ele aprendeu se parecem com os meus?
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Cite duas razões para não fazer um filtro só com regras escritas à mão.
 2. Calcule à mão a força da palavra *hoje*, com a suavização. Ela é pista de quê?

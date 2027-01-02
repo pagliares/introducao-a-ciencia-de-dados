@@ -305,7 +305,7 @@ for previsto in grupos:
     print(f"disse {previsto}%, choveu em {real:.0f}% de {len(lista)} dias")
 ```
 
-O Python trata `True` como 1 e `False` como 0, por isso a soma funciona.
+Python trata `True` como 1 e `False` como 0, por isso a soma funciona.
 
 ## Dá para acusar o terceiro?
 

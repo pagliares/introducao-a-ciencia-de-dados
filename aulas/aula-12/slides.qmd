@@ -63,7 +63,7 @@ Nosso livro 4.2
 ```
 
 - Para uma pessoa, são três valores em reais.
-- Para o Python, são três **textos**. Somá-los daria uma colagem.
+- Para a linguagem Python, são três **textos**. Somá-los daria uma colagem.
 
 Boa parte dos dados brasileiros chega assim. Ao fim da aula, você vai ter uma ferramenta que transforma qualquer texto desses em número.
 
@@ -203,7 +203,7 @@ print(aplica(lambda x: x + 1, 21))
 22
 ```
 
-No Python, uma função é um valor como os outros. O `lambda` cria uma função curta, sem nome, para usar uma vez. Ele será útil na aula 17, para pôr listas em ordem.
+Em Python, uma função é um valor como os outros. O `lambda` cria uma função curta, sem nome, para usar uma vez. Ele será útil na aula 17, para pôr listas em ordem.
 
 # Módulos
 
@@ -376,7 +376,7 @@ print(le_reais_ou_none("a combinar"))
 None
 ```
 
-O Python tenta o que está em `try`. Se der um `ValueError`, executa o que está em `except`.
+Primeiro, Python tenta o que está em `try`. Se der um `ValueError`, executa o que está em `except`.
 
 ## “Não sei” não é zero
 

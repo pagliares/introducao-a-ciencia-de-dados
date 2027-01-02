@@ -236,7 +236,7 @@ for n in [1, 5, 10, 20]:
 
 Uma candidatura é quase um bilhete de loteria. Dez são um plano. Mas a conta supõe que cada resposta não depende das outras, e isso é falso se você mandar o **mesmo currículo ruim** a vinte lugares. Depois de umas dez sem resposta, não aumente o número: mostre o currículo a alguém e mude alguma coisa.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Um anúncio diz: "Estágio em dados, 8 horas por dia, sem bolsa, não obrigatório, início amanhã". Liste o que está errado.
 2. Uma notícia diz que um curso "aumenta em 50% a chance de entrevista". Antes, eram 4 convites em cada cem. Quantos passam a ser? Como você daria a notícia?

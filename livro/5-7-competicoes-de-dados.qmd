@@ -116,7 +116,7 @@ disse 50%, choveu em 50% de 4 dias
 disse 10%, choveu em 33% de 3 dias
 ```
 
-A soma funciona porque o Python trata `True` como 1 e `False` como 0. Os dois primeiros grupos parecem ótimos. O terceiro parece ruim, mas são três dias. Um único dia de chuva vira 33%. Com tão pouco, não dá para acusar nem elogiar. Eu pediria um ano de previsões.
+A soma funciona porque Python trata `True` como 1 e `False` como 0. Os dois primeiros grupos parecem ótimos. O terceiro parece ruim, mas são três dias. Um único dia de chuva vira 33%. Com tão pouco, não dá para acusar nem elogiar. Eu pediria um ano de previsões.
 
 E o campeão que chuta cabe em poucas linhas:
 
@@ -147,7 +147,7 @@ for quantos in [1, 10, 100, 1000]:
 
 Quanto mais gente chuta, melhor parece o melhor. Lembre disso quando alguém mostrar o fundo de investimento campeão do ano.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Por que o placar público usa só uma parte da tabela sem respostas?
 2. Diga se há vazamento em cada previsão:

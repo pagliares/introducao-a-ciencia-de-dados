@@ -155,7 +155,7 @@ Vale um cuidado: o tamanho desse efeito é discutido. Também escolhemos amigos,
 
 O que se pode fazer? Quem constrói pode reservar algumas posições para itens fora do padrão, e isso ainda ajuda o sistema a aprender. Quem usa pode buscar por conta própria, em vez de só aceitar.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Calcule à mão a semelhança entre Célia e Elisa.
 2. Preveja a nota de Célia para *Bacurau*. Antes da conta, diga se espera um número alto ou baixo.

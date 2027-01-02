@@ -4,7 +4,7 @@ Uso: python3 scripts/gerar_notebooks_livro.py
 
 Cada livro/notebooks/capitulo-N.ipynb traz, na ordem, os blocos ```python das
 seções do capítulo, com os subtítulos e a frase que apresenta cada código.
-Ficam de fora os códigos do "Pratique" e das respostas. Execute de novo sempre
+Ficam de fora os códigos dos exercícios e das respostas. Execute de novo sempre
 que mudar um código no livro.
 """
 
@@ -17,7 +17,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SITE = "https://pagliares.github.io/introducao-a-ciencia-de-dados/livro/"
 COLAB = ("https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados"
          "/blob/main/livro/notebooks/capitulo-{}.ipynb")
-SEM_NUMERO = {"Pratique", "Respostas", "Resumo", "Fontes"}  # como em recursos/livro-numeracao.lua
+SEM_NUMERO = {"Exercícios", "Pratique", "Resumo", "Fontes"}  # como em recursos/livro-numeracao.lua
 SO_LEITURA = ("vendas.groupby",)  # exemplo da seção 4.6 que não é para executar
 
 
@@ -56,7 +56,7 @@ def celulas_da_secao(arquivo):
                 titulos = []
             apresentacao, i = "", fim
         elif linha.startswith("## "):
-            nome = linha[3:]
+            nome = re.sub(r" \{#[^}]*\}$", "", linha[3:])
             if nome in SEM_NUMERO:
                 break  # os exercícios e as respostas ficam só no livro
             n += 1
@@ -71,9 +71,9 @@ def celulas_da_secao(arquivo):
         return []
     pagina = SITE + arquivo.with_suffix(".html").name
     inicio = texto(f"## {titulo}\n\nA explicação está na [seção {secao} do livro]({pagina}).")
-    pratique = [texto("### Pratique\n\nUse a célula abaixo para os exercícios que pedem código."),
-                codigo("# Escreva aqui o seu código")]
-    return [inicio, *celulas, *pratique]
+    exercicios = [texto("### Exercícios\n\nUse a célula abaixo para os exercícios que pedem código."),
+                  codigo("# Escreva aqui o seu código")]
+    return [inicio, *celulas, *exercicios]
 
 
 def main():

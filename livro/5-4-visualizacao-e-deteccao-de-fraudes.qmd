@@ -194,7 +194,7 @@ plt.show()
 
 São seis linhas depois da importação. Troque `plt.ylim(0, 800)` por `plt.ylim(500, 740)` e você terá o gráfico que mente. O computador desenha os dois com a mesma boa vontade.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Que gráfico você usaria para mostrar:
     a. o preço da gasolina nos últimos 12 meses;

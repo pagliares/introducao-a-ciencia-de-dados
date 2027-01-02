@@ -170,7 +170,7 @@ print("Sem Extrema:", round(mean(pib[:6])), median(pib[:6]))
 
 Com Extrema, a média é 85 e a mediana, 39. Sem ela, a média cai para 44, e a mediana continua em 39. Quando a média e a mediana ficam muito longe uma da outra, vá olhar os dados.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Que detalhes um modelo pode ignorar, e quais não pode, se o objetivo for:
     a. Prever quantos pães uma padaria vende por dia?
