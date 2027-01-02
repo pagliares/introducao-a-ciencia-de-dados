@@ -22,7 +22,7 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler a [seção 5.6](../../livro/5-6-causalidade-e-saude.qmd) e a [seção 5.7](../../livro/5-7-competicoes-de-dados.qmd) do nosso livro | 1h |
+| Ler a [seção 5.6](../../livro/5-6-causalidade-e-saude.qmd) e a [seção 5.7](../../livro/5-7-competicoes-de-dados.qmd) de Pagliares (2027) | 1h |
 | Montar os slides da sua parte | 1h30 |
 | Juntar os slides do grupo e revisar a sequência | 30 min |
 | Listar o que falta para a apresentação | 20 min |

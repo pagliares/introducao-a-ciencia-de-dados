@@ -802,3 +802,14 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 ## 2027-01-02 · Nota depois do sumário do PDF
 
 **Decidido.** O professor notou que o parágrafo "Este livro reúne..." repetia o começo do prefácio, na página seguinte. Ele sai. Depois do sumário ficam só a data da versão, o endereço da mais recente e o crédito da foto da capa. Esta entrada substitui o que foi dito sobre a nota na revisão do capítulo 1.
+
+## 2027-01-02 · O livro é citado pelo nome do autor: Pagliares (2027)
+
+**Decidido.** A pedido do professor, os slides e as páginas do site citam o livro da disciplina pelo nome dele, como qualquer outra obra, e não mais como "nosso livro". Muda o que foi dito em 01/01/2027 sobre o canto dos slides.
+
+- No canto de cada slide e na abertura de cada parte: "Pagliares (2027, seção 1.1)", com o título do trecho quando houver, como em "Pagliares (2027, seção 1.1) · *Uma definição de ciência de dados*".
+- No meio da frase: "Segundo Pagliares (2027, seção 1.1)". Entre parênteses: (Pagliares, 2027, seção 1.1).
+- A referência completa fica no pé do roteiro de cada aula, na aula 1 e na página Referências. O texto está num lugar só, `recursos/_referencia-livro.qmd`.
+- "Livro da disciplina" continua onde apresenta o livro ou conversa com o aluno. "Nosso livro" não se usa.
+- Dentro do próprio livro nada muda: o texto é do professor, em primeira pessoa. A nota sobre o uso de inteligência artificial também continua.
+- O livro não tem editora, e, por decisão do professor, a referência não traz nenhuma por enquanto: "Varginha, 2027". O ano é o desta edição: muda quando sair outra.

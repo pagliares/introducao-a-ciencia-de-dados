@@ -37,21 +37,25 @@ Aula 03
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 2.1](../../livro/2-1-big-data-e-datificacao.qmd)
+Pagliares (2027, [seção 2.1](../../livro/2-1-big-data-e-datificacao.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Da caixa de talões à nota eletrônica
 
 ::: {.secao-livro}
-Nosso livro, seção 2.1
+Pagliares (2027, seção 2.1)
 :::
 
 ## Quantos pacotes de café a cidade comprou?
 
 ::: {.secao-livro}
-Nosso livro 2.1
+Pagliares (2027, seção 2.1)
 :::
 
 Até uns vinte anos atrás, uma loja de Varginha anotava a venda num talão de papel. Uma via ia para o cliente e a outra ficava numa caixa, no fundo da loja.
@@ -63,7 +67,7 @@ Alguém teria de abrir as caixas de todas as lojas. Ninguém fazia isso.
 ## A mesma venda, outro registro
 
 ::: {.secao-livro}
-Nosso livro 2.1
+Pagliares (2027, seção 2.1)
 :::
 
 - A primeira nota fiscal eletrônica do Brasil foi emitida em setembro de **2006**.
@@ -81,13 +85,13 @@ A venda de café é a mesma. Agora ela deixa um registro que um computador conse
 # Quão grande é “grande”?
 
 ::: {.secao-livro}
-Nosso livro, seção 2.1
+Pagliares (2027, seção 2.1)
 :::
 
 ## Três dificuldades com V
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Quão grande é "grande"?*
+Pagliares (2027, seção 2.1) · *Quão grande é "grande"?*
 :::
 
 ***Big Data*** quer dizer “dados grandes”. Em 2001, o analista Doug Laney descreveu três dificuldades:
@@ -101,7 +105,7 @@ Nosso livro 2.1 · *Quão grande é "grande"?*
 ## Vamos fazer a conta
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Quão grande é "grande"?*
+Pagliares (2027, seção 2.1) · *Quão grande é "grande"?*
 :::
 
 | | Tabela do café (aula 2) | Pix em 2025 |
@@ -115,7 +119,7 @@ Nosso livro 2.1 · *Quão grande é "grande"?*
 ## Uma definição prática
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Quão grande é "grande"?*
+Pagliares (2027, seção 2.1) · *Quão grande é "grande"?*
 :::
 
 > Os dados são **grandes** quando a quantidade, a velocidade ou a variedade obrigam você a mudar o jeito de trabalhar.
@@ -136,13 +140,13 @@ Classifiquem em duplas (3 min):
 # O que é exagero
 
 ::: {.secao-livro}
-Nosso livro, seção 2.1
+Pagliares (2027, seção 2.1)
 :::
 
 ## O que é *hype*
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é exagero*
+Pagliares (2027, seção 2.1) · *O que é exagero*
 :::
 
 > ***Hype*** é a empolgação que a propaganda alimenta e que os fatos ainda não sustentam.
@@ -158,7 +162,7 @@ Já aconteceu com o Big Data e acontece hoje com a inteligência artificial. Tr�
 ## “Não é preciso teoria”: a gripe do Google
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é exagero*
+Pagliares (2027, seção 2.1) · *O que é exagero*
 :::
 
 - Em 2008, o Google passou a estimar os casos de gripe nos Estados Unidos pelas buscas das pessoas. Testou **50 milhões** de termos.
@@ -170,7 +174,7 @@ Nosso livro 2.1 · *O que é exagero*
 ## O que deu errado
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é exagero*
+Pagliares (2027, seção 2.1) · *O que é exagero*
 :::
 
 - Com 50 milhões de termos e pouco mais de mil observações de gripe, muitos termos combinam com a doença **por acaso**. Buscas sobre basquete escolar também acontecem no inverno.
@@ -181,7 +185,7 @@ Os dados não eram inúteis: ajudavam quando eram **somados** aos dados tradicio
 ## “Muitos dados, resposta certa”: faça a sua aposta
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é exagero*
+Pagliares (2027, seção 2.1) · *O que é exagero*
 :::
 
 Uma cidade inventada tem 100 mil adultos, e **64%** deles estão satisfeitos com o transporte. Duas pesquisas tentam descobrir esse número:
@@ -196,7 +200,7 @@ Uma cidade inventada tem 100 mil adultos, e **64%** deles estão satisfeitos com
 ## Quem chegou mais perto?
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é exagero*
+Pagliares (2027, seção 2.1) · *O que é exagero*
 :::
 
 ![](../../livro/figuras/amostra-grande.svg){.figura-livro .figura-larga fig-alt="Gráfico de pontos. As 200 pesquisas pequenas se espalham entre 58% e 71%, em torno do valor verdadeiro, 64%. A pesquisa do aplicativo, com 60 mil pessoas, dá 80%, longe do valor verdadeiro."}
@@ -208,7 +212,7 @@ Simulação numa cidade inventada. Cada ponto azul é uma pesquisa com 500 morad
 ## Viés de seleção
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é exagero*
+Pagliares (2027, seção 2.1) · *O que é exagero*
 :::
 
 - Entre os usuários do aplicativo, a satisfação é de 80%. Entre quem depende do ônibus, é de 40%.
@@ -221,7 +225,7 @@ Quantidade não corrige viés. Antes de contar as linhas, pergunte **quem está 
 ## Já aconteceu de verdade
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é exagero*
+Pagliares (2027, seção 2.1) · *O que é exagero*
 :::
 
 Em 1936, a revista americana *Literary Digest* perguntou em quem os eleitores votariam para presidente.
@@ -233,7 +237,7 @@ Em 1936, a revista americana *Literary Digest* perguntou em quem os eleitores vo
 ## “Isso nunca existiu antes”
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é exagero*
+Pagliares (2027, seção 2.1) · *O que é exagero*
 :::
 
 - O Brasil fez o primeiro censo em **1872**, e o IBGE existe desde os anos 1930.
@@ -276,13 +280,13 @@ O que é esse “algo” é o tema da próxima aula.
 # Um teste para notícias
 
 ::: {.secao-livro}
-Nosso livro, seção 2.1
+Pagliares (2027, seção 2.1)
 :::
 
 ## Quatro perguntas
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é exagero*
+Pagliares (2027, seção 2.1) · *O que é exagero*
 :::
 
 Quando ler que uma tecnologia “vai mudar tudo”, pergunte:

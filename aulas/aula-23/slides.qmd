@@ -39,21 +39,25 @@ Aula 23
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 5.1](../../livro/5-1-filtros-de-spam.qmd)
+Pagliares (2027, [seção 5.1](../../livro/5-1-filtros-de-spam.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Quarenta e cinco em cada cem
 
 ::: {.secao-livro}
-Nosso livro, seção 5.1
+Pagliares (2027, seção 5.1)
 :::
 
 ## Quem separou antes de você?
 
 ::: {.secao-livro}
-Nosso livro 5.1
+Pagliares (2027, seção 5.1)
 :::
 
 - Em 2025, **45 de cada 100** e-mails que circularam no mundo eram ***spam***: mensagens que ninguém pediu, enviadas em massa. A estimativa é da Kaspersky, uma empresa de segurança.
@@ -65,13 +69,13 @@ Hoje vamos construir um classificador inteiro, pequeno o bastante para você con
 # Por que não escrever regras?
 
 ::: {.secao-livro}
-Nosso livro, seção 5.1
+Pagliares (2027, seção 5.1)
 :::
 
 ## Escreva três regras
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *Por que não escrever regras?*
+Pagliares (2027, seção 5.1) · *Por que não escrever regras?*
 :::
 
 **Em duplas (4 min):** como você ensinaria um programa a reconhecer spam? Escrevam três regras, do tipo “se tiver..., é spam”.
@@ -84,7 +88,7 @@ Depois, troquem com outra dupla:
 ## Regras escritas à mão
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *Por que não escrever regras?*
+Pagliares (2027, seção 5.1) · *Por que não escrever regras?*
 :::
 
 “Se tiver a palavra *prêmio*, é spam.” Funciona por um dia.
@@ -99,13 +103,13 @@ Em vez de dizer **o que** é suspeito, mostramos mensagens já separadas e deixa
 # O texto vira contagem
 
 ::: {.secao-livro}
-Nosso livro, seção 5.1
+Pagliares (2027, seção 5.1)
 :::
 
 ## Dez mensagens com resposta
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *O texto vira contagem*
+Pagliares (2027, seção 5.1) · *O texto vira contagem*
 :::
 
 | Spam (4) | Boas (6) |
@@ -122,7 +126,7 @@ As mensagens são inventadas. **Num filtro de verdade, quem dá as respostas?** 
 ## Antes de contar, limpar
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *O texto vira contagem*
+Pagliares (2027, seção 5.1) · *O texto vira contagem*
 :::
 
 Para o computador, `Clique`, `clique` e `clique!` são três textos diferentes.
@@ -138,13 +142,13 @@ Toda limpeza é uma escolha, e algumas jogam informação fora.
 # De uma palavra a uma decisão
 
 ::: {.secao-livro}
-Nosso livro, seção 5.1
+Pagliares (2027, seção 5.1)
 :::
 
 ## A força de uma palavra
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *De uma palavra a uma decisão*
+Pagliares (2027, seção 5.1) · *De uma palavra a uma decisão*
 :::
 
 | Palavra | Em 4 spams | Em 6 boas | Puxa para |
@@ -162,7 +166,7 @@ A força é uma divisão: a **parte dos spams** que têm a palavra, dividida pel
 ## A palavra que nunca apareceu
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *A palavra que nunca apareceu*
+Pagliares (2027, seção 5.1) · *A palavra que nunca apareceu*
 :::
 
 Com *aula*, a divisão dá 0 ÷ 0,67 = **zero**. Como vamos multiplicar as forças, um único zero apaga todas as outras.
@@ -177,7 +181,7 @@ Isso se chama **suavização** (*smoothing*).
 ## As forças, com a suavização
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *A palavra que nunca apareceu*
+Pagliares (2027, seção 5.1) · *A palavra que nunca apareceu*
 :::
 
 | Palavra | Nos spams | Nas boas | Força |
@@ -192,7 +196,7 @@ Nosso livro 5.1 · *A palavra que nunca apareceu*
 ## Juntar as pistas
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *Juntar as pistas*
+Pagliares (2027, seção 5.1) · *Juntar as pistas*
 :::
 
 1. **Ponto de partida:** 4 spams para 6 boas. A razão inicial é 4 ÷ 6 = 0,67.
@@ -210,7 +214,7 @@ Para a mensagem “clique aula”: 0,67 × 2,67 × 0,27 = **0,47**. Não é spam
 ## Naive Bayes
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *Juntar as pistas*
+Pagliares (2027, seção 5.1) · *Juntar as pistas*
 :::
 
 - ***Bayes***: o matemático Thomas Bayes estudou, no século 18, como atualizar uma crença quando chega uma pista nova.
@@ -241,13 +245,13 @@ Os e-mails da empresa Enron se tornaram públicos. Na caixa de um funcionário:
 # O filtro em Python
 
 ::: {.secao-livro}
-Nosso livro, seção 5.1
+Pagliares (2027, seção 5.1)
 :::
 
 ## Limpar e contar {.codigo-compacto}
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *Uma espiada no código*
+Pagliares (2027, seção 5.1) · *Uma espiada no código*
 :::
 
 ```python
@@ -279,7 +283,7 @@ em_boas = contar(boas)
 ## Decidir {.codigo-compacto}
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *Uma espiada no código*
+Pagliares (2027, seção 5.1) · *Uma espiada no código*
 :::
 
 ```python
@@ -306,7 +310,7 @@ Uma razão de 3 significa “três para um”, ou 3 em 4: 0,75.
 ## As respostas do filtro
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *Uma espiada no código*
+Pagliares (2027, seção 5.1) · *Uma espiada no código*
 :::
 
 ```
@@ -324,13 +328,13 @@ Desconfie das casas decimais. Use o número para **ordenar** as mensagens, e nã
 # Os dois erros
 
 ::: {.secao-livro}
-Nosso livro, seção 5.1
+Pagliares (2027, seção 5.1)
 :::
 
 ## A matriz de confusão
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *Os dois erros*
+Pagliares (2027, seção 5.1) · *Os dois erros*
 :::
 
 | | O filtro disse “spam” | O filtro disse “boa” |
@@ -346,7 +350,7 @@ Por isso exijo mais certeza antes de condenar: só vai para o lixo o que passar 
 ## Qual erro é pior?
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *Os dois erros*
+Pagliares (2027, seção 5.1) · *Os dois erros*
 :::
 
 **Em duplas (4 min):** escolham e defendam.
@@ -362,13 +366,13 @@ E cuidado com “quantos por cento ele acerta?”. Se 45% dos e-mails são spam,
 # O filtro envelhece
 
 ::: {.secao-livro}
-Nosso livro, seção 5.1
+Pagliares (2027, seção 5.1)
 :::
 
 ## O mundo muda
 
 ::: {.secao-livro}
-Nosso livro 5.1 · *O filtro envelhece*
+Pagliares (2027, seção 5.1) · *O filtro envelhece*
 :::
 
 - O golpista não fica parado: muda as palavras, imita o banco, escreve dentro de uma imagem.

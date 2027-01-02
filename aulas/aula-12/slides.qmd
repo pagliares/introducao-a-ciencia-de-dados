@@ -39,21 +39,25 @@ Aula 12
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 4.2](../../livro/4-2-funcoes-e-textos.qmd)
+Pagliares (2027, [seção 4.2](../../livro/4-2-funcoes-e-textos.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Três valores que não são números
 
 ::: {.secao-livro}
-Nosso livro, seção 4.2
+Pagliares (2027, seção 4.2)
 :::
 
 ## As vendas de uma loja
 
 ::: {.secao-livro}
-Nosso livro 4.2
+Pagliares (2027, seção 4.2)
 :::
 
 ```
@@ -72,13 +76,13 @@ Boa parte dos dados brasileiros chega assim. Ao fim da aula, você vai ter uma f
 # Funções
 
 ::: {.secao-livro}
-Nosso livro, seção 4.2
+Pagliares (2027, seção 4.2)
 :::
 
 ## Ferramentas com nome
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Funções: ferramentas com nome*
+Pagliares (2027, seção 4.2) · *Funções: ferramentas com nome*
 :::
 
 Você já usou algumas: `print`, `int`, `round`. Agora vai criar as suas:
@@ -101,7 +105,7 @@ print(lucro(95, 1850, 160000))
 ## As partes de uma função
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Funções: ferramentas com nome*
+Pagliares (2027, seção 4.2) · *Funções: ferramentas com nome*
 :::
 
 - `def` anuncia que vem uma função, e `lucro` é o nome.
@@ -114,7 +118,7 @@ Definir a função não calcula nada. Ela só trabalha quando é **chamada**, co
 ## `return` não é `print`
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Funções: ferramentas com nome*
+Pagliares (2027, seção 4.2) · *Funções: ferramentas com nome*
 :::
 
 ```python
@@ -135,7 +139,7 @@ print("b vale", b)
 ## A foto do pão e o pão na mão
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Funções: ferramentas com nome*
+Pagliares (2027, seção 4.2) · *Funções: ferramentas com nome*
 :::
 
 ```
@@ -152,7 +156,7 @@ b vale 10
 ## Valores padrão
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Funções: ferramentas com nome*
+Pagliares (2027, seção 4.2) · *Funções: ferramentas com nome*
 :::
 
 ```python
@@ -175,7 +179,7 @@ O valor **padrão** (*default*) é usado quando você não diz nada. Escrever o 
 ## Por que se dar ao trabalho?
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Funções: ferramentas com nome*
+Pagliares (2027, seção 4.2) · *Funções: ferramentas com nome*
 :::
 
 - **Conserto num lugar só.** Se a regra do frete mudar, você muda uma linha, e não vinte.
@@ -187,7 +191,7 @@ Uma função deve fazer **uma** coisa. Se o nome precisar de um “e”, como em
 ## Funções que recebem funções
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Funções: ferramentas com nome*
+Pagliares (2027, seção 4.2) · *Funções: ferramentas com nome*
 :::
 
 ```python
@@ -208,13 +212,13 @@ Em Python, uma função é um valor como os outros. O `lambda` cria uma função
 # Módulos
 
 ::: {.secao-livro}
-Nosso livro, seção 4.2
+Pagliares (2027, seção 4.2)
 :::
 
 ## Ferramentas dos outros
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Módulos: ferramentas dos outros*
+Pagliares (2027, seção 4.2) · *Módulos: ferramentas dos outros*
 :::
 
 ```python
@@ -239,13 +243,13 @@ Evite `from math import *`: um dos nomes trazidos pode apagar um que você criou
 # Textos
 
 ::: {.secao-livro}
-Nosso livro, seção 4.2
+Pagliares (2027, seção 4.2)
 :::
 
 ## Os métodos de um texto
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Textos*
+Pagliares (2027, seção 4.2) · *Textos*
 :::
 
 Um texto, em programação, se chama ***string***. Ele vem com ferramentas próprias, os **métodos** (*methods*):
@@ -265,7 +269,7 @@ print(len(cidade))                     # quantos caracteres
 ## Cortar e colar
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Textos*
+Pagliares (2027, seção 4.2) · *Textos*
 :::
 
 ```python
@@ -287,7 +291,7 @@ Varginha | 136467 | 395.40
 ## Montar frases com *f-strings*
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Textos*
+Pagliares (2027, seção 4.2) · *Textos*
 :::
 
 Ponha um `f` antes das aspas e os valores entre chaves:
@@ -311,13 +315,13 @@ O `:.1f` pede uma casa decimal. O valor não muda, só a forma de mostrar.
 # Juntar tudo: ler dinheiro
 
 ::: {.secao-livro}
-Nosso livro, seção 4.2
+Pagliares (2027, seção 4.2)
 :::
 
 ## O plano, em português
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Juntar tudo: ler dinheiro*
+Pagliares (2027, seção 4.2) · *Juntar tudo: ler dinheiro*
 :::
 
 De `"R$ 1.234,56"` até `1234.56`:
@@ -333,7 +337,7 @@ De `"R$ 1.234,56"` até `1234.56`:
 ## O código
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Juntar tudo: ler dinheiro*
+Pagliares (2027, seção 4.2) · *Juntar tudo: ler dinheiro*
 :::
 
 ```python
@@ -355,7 +359,7 @@ Trocando a vírgula antes, o ponto que acabamos de criar também seria apagado, 
 ## Quando o texto não é um número
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Juntar tudo: ler dinheiro*
+Pagliares (2027, seção 4.2) · *Juntar tudo: ler dinheiro*
 :::
 
 E se alguém tiver escrito “a combinar”? O `float` não sabe o que fazer, e o programa para com um `ValueError`.
@@ -381,7 +385,7 @@ Primeiro, Python tenta o que está em `try`. Se der um `ValueError`, executa o q
 ## “Não sei” não é zero
 
 ::: {.secao-livro}
-Nosso livro 4.2 · *Juntar tudo: ler dinheiro*
+Pagliares (2027, seção 4.2) · *Juntar tudo: ler dinheiro*
 :::
 
 A escolha do que devolver é sua, e ela tem consequências:

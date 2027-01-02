@@ -39,21 +39,25 @@ Aula 28
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 5.6](../../livro/5-6-causalidade-e-saude.qmd)
+Pagliares (2027, [seção 5.6](../../livro/5-6-causalidade-e-saude.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Caxambu e Extrema
 
 ::: {.secao-livro}
-Nosso livro, seção 5.6
+Pagliares (2027, seção 5.6)
 :::
 
 ## Menos da metade
 
 ::: {.secao-livro}
-Nosso livro 5.6
+Pagliares (2027, seção 5.6)
 :::
 
 Em 2020, morreram **9,4** de cada mil moradores de Caxambu. Em Extrema, **4,6**.
@@ -67,13 +71,13 @@ Os dois números estão certos, e a conclusão é absurda. Falta uma pergunta: *
 # O fator escondido
 
 ::: {.secao-livro}
-Nosso livro, seção 5.6
+Pagliares (2027, seção 5.6)
 :::
 
 ## A idade
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *O fator escondido*
+Pagliares (2027, seção 5.6) · *O fator escondido*
 :::
 
 De cada 100 moradores, têm 60 anos ou mais: **24** em Caxambu e **13** em Extrema. A cidade industrial atrai gente jovem.
@@ -89,7 +93,7 @@ A idade está ligada às duas coisas que comparei: o **lugar** em que se mora e 
 ## Comparar iguais com iguais
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *O fator escondido*
+Pagliares (2027, seção 5.6) · *O fator escondido*
 :::
 
 E se as duas cidades tivessem a mesma proporção de idosos, a da região inteira?
@@ -104,13 +108,13 @@ Sobrou uma diferença. Ela pode vir de renda, de hábitos, da pandemia ou do aca
 # Quando a conclusão vira do avesso
 
 ::: {.secao-livro}
-Nosso livro, seção 5.6
+Pagliares (2027, seção 5.6)
 :::
 
 ## Três Corações e Ouro Fino
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *Quando a conclusão vira do avesso*
+Pagliares (2027, seção 5.6) · *Quando a conclusão vira do avesso*
 :::
 
 ![](../../livro/figuras/simpson-idades.svg){.figura-livro .figura-larga fig-alt="Três gráficos de barras. Todas as idades: Três Corações 7,1 e Ouro Fino 7,8. Menos de 60 anos: Três Corações 2,7 e Ouro Fino 2,3. 60 anos ou mais: Três Corações 28,2 e Ouro Fino 27,5."}
@@ -124,7 +128,7 @@ Nosso livro 5.6 · *Quando a conclusão vira do avesso*
 ## O paradoxo de Simpson
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *Quando a conclusão vira do avesso*
+Pagliares (2027, seção 5.6) · *Quando a conclusão vira do avesso*
 :::
 
 Três Corações tem a taxa mais alta em **cada um** dos grupos e a mais baixa no **conjunto**. Não há erro de conta.
@@ -137,13 +141,13 @@ Três Corações tem a taxa mais alta em **cada um** dos grupos e a mais baixa n
 # Uma pergunta causal
 
 ::: {.secao-livro}
-Nosso livro, seção 5.6
+Pagliares (2027, seção 5.6)
 :::
 
 ## Se eu mudar isto
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *Uma pergunta que aponta para uma mudança*
+Pagliares (2027, seção 5.6) · *Uma pergunta que aponta para uma mudança*
 :::
 
 - “Quem toma café vive mais?” é uma pergunta sobre **associação**.
@@ -156,7 +160,7 @@ A dificuldade é que só temos um mundo. Quando tomo o remédio e melhoro, nunca
 ## Quatro explicações
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *Uma pergunta que aponta para uma mudança*
+Pagliares (2027, seção 5.6) · *Uma pergunta que aponta para uma mudança*
 :::
 
 Diante de uma relação entre A e B:
@@ -173,13 +177,13 @@ Quem escolhe a primeira precisa mostrar por que descartou as outras três.
 # O sorteio resolve
 
 ::: {.secao-livro}
-Nosso livro, seção 5.6
+Pagliares (2027, seção 5.6)
 :::
 
 ## A moeda não sabe de nada
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *O sorteio resolve*
+Pagliares (2027, seção 5.6) · *O sorteio resolve*
 :::
 
 Quero dois grupos iguais em tudo, menos no remédio. **Como, se nem conheço todos os fatores?**
@@ -194,7 +198,7 @@ Quero dois grupos iguais em tudo, menos no remédio. **Como, se nem conheço tod
 ## Duas lições de 2020
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *Duas lições de 2020*
+Pagliares (2027, seção 5.6) · *Duas lições de 2020*
 :::
 
 No Reino Unido, o estudo **RECOVERY** sorteou tratamentos entre internados com covid-19. Mortes em 28 dias:
@@ -212,7 +216,7 @@ No Reino Unido, o estudo **RECOVERY** sorteou tratamentos entre internados com c
 ## Sorteios na internet
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *Sorteios na internet*
+Pagliares (2027, seção 5.6) · *Sorteios na internet*
 :::
 
 Metade dos visitantes vê o botão verde, e metade, o laranja. É o **teste A/B**.
@@ -228,13 +232,13 @@ Fácil de montar, e fácil de estragar:
 # Quando não dá para sortear
 
 ::: {.secao-livro}
-Nosso livro, seção 5.6
+Pagliares (2027, seção 5.6)
 :::
 
 ## O estudo observacional
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *Quando não dá para sortear*
+Pagliares (2027, seção 5.6) · *Quando não dá para sortear*
 :::
 
 Não posso sortear metade da turma para fumar por vinte anos. Resta **observar** o que as pessoas já fizeram.
@@ -268,13 +272,13 @@ O livro inverte a ordem das publicações. Datas e resultados conferidos em [Med
 # Um mundo em que sei a verdade
 
 ::: {.secao-livro}
-Nosso livro, seção 5.6
+Pagliares (2027, seção 5.6)
 :::
 
 ## O remédio ajuda {.codigo-compacto}
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *Uma espiada no código*
+Pagliares (2027, seção 5.6) · *Uma espiada no código*
 :::
 
 Neste programa, o remédio diminui o risco em **um quarto**:
@@ -305,7 +309,7 @@ def comparar(quem_toma):
 ## Só mudou quem decidiu
 
 ::: {.secao-livro}
-Nosso livro 5.6 · *Uma espiada no código*
+Pagliares (2027, seção 5.6) · *Uma espiada no código*
 :::
 
 ```python

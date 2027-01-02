@@ -38,21 +38,25 @@ Aula 08
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 3.3](../../livro/3-3-modelos-e-analise-exploratoria.qmd)
+Pagliares (2027, [seção 3.3](../../livro/3-3-modelos-e-analise-exploratoria.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # O caso de Extrema
 
 ::: {.secao-livro}
-Nosso livro, seção 3.3
+Pagliares (2027, seção 3.3)
 :::
 
 ## R$ 327 mil por habitante
 
 ::: {.secao-livro}
-Nosso livro 3.3
+Pagliares (2027, seção 3.3)
 :::
 
 PIB por habitante em 2022:
@@ -67,7 +71,7 @@ PIB por habitante em 2022:
 ## A divisão não diz quem ficou com o dinheiro
 
 ::: {.secao-livro}
-Nosso livro 3.3
+Pagliares (2027, seção 3.3)
 :::
 
 - O PIB mede o valor do que é **produzido** no município.
@@ -81,13 +85,13 @@ Eu só descobri que havia algo a explicar porque **olhei** os 146 valores antes 
 # O que é um modelo
 
 ::: {.secao-livro}
-Nosso livro, seção 3.3
+Pagliares (2027, seção 3.3)
 :::
 
 ## O mapa do ônibus
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *O que é um modelo*
+Pagliares (2027, seção 3.3) · *O que é um modelo*
 :::
 
 As ruas não são retas como no desenho, as distâncias estão erradas e faltam as árvores. Mesmo assim você chega ao destino.
@@ -102,7 +106,7 @@ Como dizia o estatístico George Box, todos os modelos são errados, mas alguns 
 ## Um modelo em forma de conta
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *O que é um modelo*
+Pagliares (2027, seção 3.3) · *O que é um modelo*
 :::
 
 > produção de café ≈ 1,5 tonelada × hectares colhidos
@@ -116,7 +120,7 @@ Nosso livro 3.3 · *O que é um modelo*
 ## O que o modelo pode ignorar?
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Exercícios*
+Pagliares (2027, seção 3.3) · *Exercícios*
 :::
 
 Em duplas (5 min), listem um detalhe que o modelo **pode** ignorar e um que **não pode**:
@@ -129,13 +133,13 @@ Em duplas (5 min), listem um detalhe que o modelo **pode** ignorar e um que **n�
 # O jeito como os números se espalham
 
 ::: {.secao-livro}
-Nosso livro, seção 3.3
+Pagliares (2027, seção 3.3)
 :::
 
 ## Duas formas opostas
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *O jeito como os números se espalham*
+Pagliares (2027, seção 3.3) · *O jeito como os números se espalham*
 :::
 
 ![](../../livro/figuras/duas-distribuicoes.svg){.figura-livro .figura-larga fig-alt="À esquerda, histograma da idade ao morrer: uma coluna alta em menos de 5 anos, valores baixos até os 20 e subida até o pico entre 80 e 85 anos. À direita, histograma da população dos municípios: a maioria tem menos de 15 mil habitantes e poucos passam de 60 mil. A média é 17,8 mil e a mediana, 10,4 mil."}
@@ -149,7 +153,7 @@ Um **histograma** divide os valores em faixas e conta quantos caem em cada uma. 
 ## O que a média não mostra
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *O jeito como os números se espalham*
+Pagliares (2027, seção 3.3) · *O jeito como os números se espalham*
 :::
 
 - **À esquerda**, a coluna isolada são as crianças que morreram antes dos cinco anos. Uma média de 68,7 anos jamais a mostraria.
@@ -162,7 +166,7 @@ Um valor gigante muda a média e quase não mexe na mediana.
 ## Com e sem Extrema
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Uma espiada no código*
+Pagliares (2027, seção 3.3) · *Uma espiada no código*
 :::
 
 PIB por habitante, em milhares de reais, de sete municípios. Extrema é o último:
@@ -186,7 +190,7 @@ Quando as duas ficam muito longe uma da outra, **vá olhar os dados**.
 ## Formas que têm nome
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *O jeito como os números se espalham*
+Pagliares (2027, seção 3.3) · *O jeito como os números se espalham*
 :::
 
 - **Normal**, em forma de sino: a maioria perto do centro e cada vez menos gente longe dele. A altura de homens adultos se parece com isso.
@@ -203,7 +207,7 @@ Reconhecer a forma ajuda a escolher o modelo.
 ## Nem todo número é uma quantidade
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Nem todo número é uma quantidade*
+Pagliares (2027, seção 3.3) · *Nem todo número é uma quantidade*
 :::
 
 O código do IBGE de Varginha é 3170701, e o de Alfenas, 3101607. **O que quer dizer a média dos dois?**
@@ -220,13 +224,13 @@ As estrelas ficam no meio do caminho: têm **ordem**, mas ninguém garante que o
 # Ajustar demais
 
 ::: {.secao-livro}
-Nosso livro, seção 3.3
+Pagliares (2027, seção 3.3)
 :::
 
 ## Qual modelo é melhor?
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Ajustar demais*
+Pagliares (2027, seção 3.3) · *Ajustar demais*
 :::
 
 ![](../../livro/figuras/sobreajuste-cafe.svg){.figura-livro .figura-larga fig-alt="Dois gráficos de produção por área colhida. No primeiro, uma reta passa perto dos oito pontos azuis e dos pontos cinza. No segundo, uma curva passa por todos os oito pontos azuis, mas desce entre 7 e 9 mil hectares e sobe a mais de 23 mil toneladas perto de 11 mil hectares, longe dos pontos cinza."}
@@ -238,7 +242,7 @@ Os dois modelos foram ajustados aos oito municípios em azul. Os pontos em cinza
 ## O teste de verdade
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Ajustar demais*
+Pagliares (2027, seção 3.3) · *Ajustar demais*
 :::
 
 | Modelo | Erro médio nos 8 usados | Erro médio nos outros 97 |
@@ -255,7 +259,7 @@ A curva decorou os oito casos. Ela chega a dizer que plantar mais **reduz** a pr
 ## Duas regras para o curso inteiro
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Ajustar demais*
+Pagliares (2027, seção 3.3) · *Ajustar demais*
 :::
 
 1. **Avalie o modelo em dados que ele não viu.**
@@ -266,13 +270,13 @@ Nosso livro 3.3 · *Ajustar demais*
 # Olhar antes de concluir
 
 ::: {.secao-livro}
-Nosso livro, seção 3.3
+Pagliares (2027, seção 3.3)
 :::
 
 ## Análise exploratória
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Análise exploratória: olhar antes de concluir*
+Pagliares (2027, seção 3.3) · *Análise exploratória: olhar antes de concluir*
 :::
 
 > **Análise exploratória de dados** (*exploratory data analysis*, ou EDA) é a conversa inicial com os dados, com gráficos, contagens e perguntas.
@@ -283,7 +287,7 @@ Nosso livro 3.3 · *Análise exploratória: olhar antes de concluir*
 ## Um roteiro para começar
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Análise exploratória: olhar antes de concluir*
+Pagliares (2027, seção 3.3) · *Análise exploratória: olhar antes de concluir*
 :::
 
 | Passo | Pergunta | Nos 146 municípios |
@@ -298,7 +302,7 @@ Nosso livro 3.3 · *Análise exploratória: olhar antes de concluir*
 ## Um valor extremo é uma de três coisas
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Análise exploratória: olhar antes de concluir*
+Pagliares (2027, seção 3.3) · *Análise exploratória: olhar antes de concluir*
 :::
 
 - Um **erro**, como a despesa de Varginha (aula 2).
@@ -312,7 +316,7 @@ Apagar sem investigar joga fora justamente a parte que tinha algo a ensinar.
 ## Escreva as suas suposições
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Análise exploratória: olhar antes de concluir*
+Pagliares (2027, seção 3.3) · *Análise exploratória: olhar antes de concluir*
 :::
 
 Antes de cada gráfico, escreva o que espera ver: “Espero que municípios mais ricos plantem menos café”.
@@ -325,7 +329,7 @@ Quem procura bastante sempre encontra algum padrão, mesmo em números sorteados
 ## Atividade: explore os municípios
 
 ::: {.secao-livro}
-Nosso livro 3.3 · *Exercícios*
+Pagliares (2027, seção 3.3) · *Exercícios*
 :::
 
 Em duplas (20 min), com o arquivo [municipios-sul-de-minas.csv](../../livro/dados/municipios-sul-de-minas.csv) aberto numa planilha:

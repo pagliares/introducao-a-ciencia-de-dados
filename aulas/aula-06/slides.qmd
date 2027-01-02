@@ -38,21 +38,25 @@ Aula 06
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 3.1](../../livro/3-1-o-perfil-do-cientista-de-dados.qmd)
+Pagliares (2027, [seção 3.1](../../livro/3-1-o-perfil-do-cientista-de-dados.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Quatro profissões num cargo só
 
 ::: {.secao-livro}
-Nosso livro, seção 3.1
+Pagliares (2027, seção 3.1)
 :::
 
 ## As consultas vazias
 
 ::: {.secao-livro}
-Nosso livro 3.1
+Pagliares (2027, seção 3.1)
 :::
 
 Uma secretaria municipal de saúde tem um problema: muita gente marca consulta e não aparece. O horário fica vazio, e quem está na fila continua esperando.
@@ -64,7 +68,7 @@ A secretária quer contratar **um cientista de dados** para resolver.
 ## O que essa pessoa teria de fazer
 
 ::: {.secao-livro}
-Nosso livro 3.1
+Pagliares (2027, seção 3.1)
 :::
 
 - Tirar os registros de um sistema antigo.
@@ -79,13 +83,13 @@ São pelo menos **quatro profissões** num cargo só.
 # Seis competências
 
 ::: {.secao-livro}
-Nosso livro, seção 3.1
+Pagliares (2027, seção 3.1)
 :::
 
 ## Para que serve cada uma
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *As competências, uma a uma*
+Pagliares (2027, seção 3.1) · *As competências, uma a uma*
 :::
 
 | Competência | No caso das consultas | Sem ela |
@@ -100,7 +104,7 @@ Nosso livro 3.1 · *As competências, uma a uma*
 ## Você já tem uma delas
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *As competências, uma a uma*
+Pagliares (2027, seção 3.1) · *As competências, uma a uma*
 :::
 
 O **conhecimento do assunto** não vem do curso de ciência de dados. Ele vem da vida, de outro emprego, de um estágio ou de muita conversa.
@@ -112,7 +116,7 @@ Se você cresceu numa família que planta café, já trabalhou num comércio ou 
 ## Duas maneiras de contar o mesmo resultado
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *As competências, uma a uma*
+Pagliares (2027, seção 3.1) · *As competências, uma a uma*
 :::
 
 > **Versão 1.** O modelo obteve acurácia de 0,81 no conjunto de teste, e a variável de maior importância foi o intervalo entre marcação e atendimento.
@@ -124,13 +128,13 @@ Os números são inventados. **Qual das duas diz o que fazer na segunda-feira de
 # Ninguém tem tudo
 
 ::: {.secao-livro}
-Nosso livro, seção 3.1
+Pagliares (2027, seção 3.1)
 :::
 
 ## À procura do unicórnio
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *Ninguém tem tudo*
+Pagliares (2027, seção 3.1) · *Ninguém tem tudo*
 :::
 
 Por volta de 2012, as vagas pediam tanta coisa que surgiu uma piada: as empresas procuravam **unicórnios**, um animal que todos sabem descrever e ninguém encontrou.
@@ -145,7 +149,7 @@ Naquele ano, Harlan Harris, Sean Murphy e Marck Vaisman perguntaram a mais de **
 ## Um perfil em forma de T
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *Ninguém tem tudo*
+Pagliares (2027, seção 3.1) · *Ninguém tem tudo*
 :::
 
 - O **traço horizontal** é saber um pouco de cada coisa. Ele permite conversar com os colegas.
@@ -172,13 +176,13 @@ Na primeira aula do curso em Columbia, Rachel Schutt perguntou à turma:
 # O perfil é da equipe
 
 ::: {.secao-livro}
-Nosso livro, seção 3.1
+Pagliares (2027, seção 3.1)
 :::
 
 ## Três candidatos
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *O perfil é da equipe*
+Pagliares (2027, seção 3.1) · *O perfil é da equipe*
 :::
 
 ![](../../livro/figuras/perfis-equipe.svg){.figura-livro .figura-larga fig-alt="Quatro gráficos de barras com notas de 0 a 5. Ana tem 5 em estatística e 1 em conhecimento do assunto. Bruno tem 5 em programação. Célia tem 5 em conhecimento do assunto e 4 em comunicação. Juntos, chegam a 4 em matemática e em comunicação, 5 em estatística, programação e conhecimento do assunto, e 3 em visualização."}
@@ -192,7 +196,7 @@ Perfis de três pessoas inventadas e a maior nota da equipe em cada competência
 ## O que o gráfico esconde
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *O perfil é da equipe*
+Pagliares (2027, seção 3.1) · *O perfil é da equipe*
 :::
 
 - Ele supõe que os três **se entendem**. Se Ana não consegue explicar a Célia o que é uma margem de erro, a nota 5 dela não chega à equipe.
@@ -202,7 +206,7 @@ Nosso livro 3.1 · *O perfil é da equipe*
 ## Cargos que você vai encontrar
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *O perfil é da equipe*
+Pagliares (2027, seção 3.1) · *O perfil é da equipe*
 :::
 
 | Cargo | Pergunta que ocupa o dia | O que pesa mais |
@@ -216,7 +220,7 @@ As fronteiras mudam de uma empresa para outra. Ao ler uma vaga, olhe as **tarefa
 ## As ferramentas da equipe
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *As ferramentas da equipe*
+Pagliares (2027, seção 3.1) · *As ferramentas da equipe*
 :::
 
 | Ferramenta | No caso das consultas | Onde ela para |
@@ -231,13 +235,13 @@ Nosso livro 3.1 · *As ferramentas da equipe*
 # Na universidade e na empresa
 
 ::: {.secao-livro}
-Nosso livro, seção 3.1
+Pagliares (2027, seção 3.1)
 :::
 
 ## O mesmo título, outro trabalho
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *Na universidade e na empresa*
+Pagliares (2027, seção 3.1) · *Na universidade e na empresa*
 :::
 
 | | Na universidade | Na empresa ou no governo |
@@ -252,7 +256,7 @@ Nosso livro 3.1 · *Na universidade e na empresa*
 ## Quem lidera
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *Na universidade e na empresa*
+Pagliares (2027, seção 3.1) · *Na universidade e na empresa*
 :::
 
 Quem lidera uma equipe de dados precisa:
@@ -267,13 +271,13 @@ Nenhuma dessas tarefas exige escrever código. Todas exigem saber o que o códig
 # Monte o seu perfil
 
 ::: {.secao-livro}
-Nosso livro, seção 3.1
+Pagliares (2027, seção 3.1)
 :::
 
 ## Uma régua para as notas
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *Monte o seu perfil*
+Pagliares (2027, seção 3.1) · *Monte o seu perfil*
 :::
 
 | Nota | Você consegue... |
@@ -288,7 +292,7 @@ Nosso livro 3.1 · *Monte o seu perfil*
 ## Atividade: o seu perfil numa folha
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *Monte o seu perfil*
+Pagliares (2027, seção 3.1) · *Monte o seu perfil*
 :::
 
 **1. Individual (10 min).** Numa folha, desenhe seis barras, uma por competência, com notas de 0 a 5. Escreva um **exemplo** ao lado de cada nota. Se não vier nenhum exemplo, a nota é menor.
@@ -300,7 +304,7 @@ Não se assuste com zeros. Um calouro com quase tudo entre 0 e 2 está no lugar 
 ## A nota da equipe em Python
 
 ::: {.secao-livro}
-Nosso livro 3.1 · *Uma espiada no código*
+Pagliares (2027, seção 3.1) · *Uma espiada no código*
 :::
 
 ```python

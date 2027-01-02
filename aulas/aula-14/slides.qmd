@@ -38,21 +38,25 @@ Aula 14
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 4.3](../../livro/4-3-listas-tuplas-e-dicionarios.qmd)
+Pagliares (2027, [seção 4.3](../../livro/4-3-listas-tuplas-e-dicionarios.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Quanto custa o queijo?
 
 ::: {.secao-livro}
-Nosso livro, seção 4.3
+Pagliares (2027, seção 4.3)
 :::
 
 ## Uma chave e um valor
 
 ::: {.secao-livro}
-Nosso livro 4.3 · *Dicionários*
+Pagliares (2027, seção 4.3) · *Dicionários*
 :::
 
 Uma lista responde “o que está na posição 3?”. Na feira, a pergunta é outra: “quanto custa o queijo?”.
@@ -78,7 +82,7 @@ True
 ## Quando a chave não existe
 
 ::: {.secao-livro}
-Nosso livro 4.3 · *Dicionários*
+Pagliares (2027, seção 4.3) · *Dicionários*
 :::
 
 `precos["ovo"]` dá `KeyError`. Se você não tem certeza, use `get`:
@@ -100,13 +104,13 @@ Cada chave aparece **uma vez**. Atribuir a uma chave que existe troca o valor an
 # Uma linha de tabela
 
 ::: {.secao-livro}
-Nosso livro, seção 4.3
+Pagliares (2027, seção 4.3)
 :::
 
 ## Uma lista de dicionários
 
 ::: {.secao-livro}
-Nosso livro 4.3 · *Dicionários*
+Pagliares (2027, seção 4.3) · *Dicionários*
 :::
 
 ```python
@@ -132,7 +136,7 @@ Extrema 0.0 ha por habitante
 ## Leia da esquerda para a direita
 
 ::: {.secao-livro}
-Nosso livro 4.3 · *Dicionários*
+Pagliares (2027, seção 4.3) · *Dicionários*
 :::
 
 `municipios[1]["nome"]`
@@ -151,13 +155,13 @@ O `for` repete o bloco para cada município. Ele volta, com calma, na aula 17.
 # Contar e agrupar
 
 ::: {.secao-livro}
-Nosso livro, seção 4.3
+Pagliares (2027, seção 4.3)
 :::
 
 ## De onde vieram os clientes?
 
 ::: {.secao-livro}
-Nosso livro 4.3 · *Contar com dicionários*
+Pagliares (2027, seção 4.3) · *Contar com dicionários*
 :::
 
 ```python
@@ -179,7 +183,7 @@ Leia a linha do meio: pegue a contagem atual dessa cidade, ou **zero** se for a 
 ## Com lápis e papel
 
 ::: {.secao-livro}
-Nosso livro 4.3 · *Contar com dicionários*
+Pagliares (2027, seção 4.3) · *Contar com dicionários*
 :::
 
 Em duplas (5 min), completem a tabela **sem executar**:
@@ -196,7 +200,7 @@ Quando essa linha fizer sentido, você terá entendido dicionários.
 ## A ferramenta pronta
 
 ::: {.secao-livro}
-Nosso livro 4.3 · *Contar com dicionários*
+Pagliares (2027, seção 4.3) · *Contar com dicionários*
 :::
 
 Como todo mundo precisa contar, já existe o `Counter`:
@@ -217,7 +221,7 @@ Então por que fizemos à mão? Para saber o que a ferramenta faz e desconfiar q
 ## Agrupar
 
 ::: {.secao-livro}
-Nosso livro 4.3 · *Contar com dicionários*
+Pagliares (2027, seção 4.3) · *Contar com dicionários*
 :::
 
 O `defaultdict` cria uma lista vazia na primeira vez que uma chave aparece:
@@ -247,13 +251,13 @@ Separar, calcular em cada grupo e juntar: você vai repetir esse movimento a vid
 # Conjuntos
 
 ::: {.secao-livro}
-Nosso livro, seção 4.3
+Pagliares (2027, seção 4.3)
 :::
 
 ## Sem repetição e sem ordem
 
 ::: {.secao-livro}
-Nosso livro 4.3 · *Conjuntos*
+Pagliares (2027, seção 4.3) · *Conjuntos*
 :::
 
 ```python
@@ -277,7 +281,7 @@ False
 ## Acessos não são visitantes
 
 ::: {.secao-livro}
-Nosso livro 4.3 · *Conjuntos*
+Pagliares (2027, seção 4.3) · *Conjuntos*
 :::
 
 “Tivemos 10 mil **acessos**” e “tivemos 10 mil **visitantes**” são frases muito diferentes. A primeira conta uma lista, e a segunda, um conjunto.

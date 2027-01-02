@@ -39,21 +39,25 @@ Aula 05
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 2.2](../../livro/2-2-de-onde-veio-o-cientista-de-dados.qmd)
+Pagliares (2027, [seção 2.2](../../livro/2-2-de-onde-veio-o-cientista-de-dados.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Um cargo novo
 
 ::: {.secao-livro}
-Nosso livro, seção 2.2
+Pagliares (2027, seção 2.2)
 :::
 
 ## Em 2005, ninguém conhecia
 
 ::: {.secao-livro}
-Nosso livro 2.2
+Pagliares (2027, seção 2.2)
 :::
 
 - Em 2005, as empresas não usavam o nome “cientista de dados”, e o Brasil não tinha nenhuma graduação na área.
@@ -67,13 +71,13 @@ Esse código fica na família 2112, a dos **profissionais de estatística**.
 # Três linhas
 
 ::: {.secao-livro}
-Nosso livro, seção 2.2
+Pagliares (2027, seção 2.2)
 :::
 
 ## A linha da estatística
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *A linha da estatística*
+Pagliares (2027, seção 2.2) · *A linha da estatística*
 :::
 
 - “Estatística” vem de “Estado”: governos contam gente há muito tempo.
@@ -86,7 +90,7 @@ Estatísticos propuseram a expressão bem antes de ela virar moda nas empresas.
 ## A linha da computação
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *A linha da computação*
+Pagliares (2027, seção 2.2) · *A linha da computação*
 :::
 
 - **1890:** Herman Hollerith cria uma máquina que lê cartões perfurados para apurar o censo dos Estados Unidos. A empresa dele é uma das que deram origem à IBM.
@@ -96,7 +100,7 @@ Nosso livro 2.2 · *A linha da computação*
 ## Duas culturas
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *A linha da computação*
+Pagliares (2027, seção 2.2) · *A linha da computação*
 :::
 
 Em 2001, o estatístico Leo Breiman descreveu um desencontro:
@@ -113,7 +117,7 @@ Ele deu uma bronca nos colegas: estavam perdendo bons problemas por ignorar a se
 ## A linha dos negócios
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *A linha dos negócios*
+Pagliares (2027, seção 2.2) · *A linha dos negócios*
 :::
 
 - **1958:** Hans Peter Luhn, da IBM, descreve um “sistema de inteligência de negócios” (*business intelligence*).
@@ -123,13 +127,13 @@ Nosso livro 2.2 · *A linha dos negócios*
 # O encontro
 
 ::: {.secao-livro}
-Nosso livro, seção 2.2
+Pagliares (2027, seção 2.2)
 :::
 
 ## Uma ideia que não empolgou
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *O encontro*
+Pagliares (2027, seção 2.2) · *O encontro*
 :::
 
 Em 2006, o físico **Jonathan Goldman** entrou no LinkedIn, que tinha menos de 8 milhões de contas.
@@ -143,7 +147,7 @@ Em 2006, o físico **Jonathan Goldman** entrou no LinkedIn, que tinha menos de 8
 ## Que nome dar ao cargo?
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *O encontro*
+Pagliares (2027, seção 2.2) · *O encontro*
 :::
 
 Em **2008**, DJ Patil, do LinkedIn, e Jeff Hammerbacher, do Facebook, compararam as opções:
@@ -157,7 +161,7 @@ Em **2008**, DJ Patil, do LinkedIn, e Jeff Hammerbacher, do Facebook, compararam
 ## “A profissão mais sexy do século XXI”
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *O encontro*
+Pagliares (2027, seção 2.2) · *O encontro*
 :::
 
 Em outubro de **2012**, a revista *Harvard Business Review* publicou esse título, e aí todo mundo quis ser cientista de dados.
@@ -169,7 +173,7 @@ Um dos autores do artigo era DJ Patil, que tinha ajudado a escolher o nome do ca
 ## A história em uma tabela
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *O encontro*
+Pagliares (2027, seção 2.2) · *O encontro*
 :::
 
 | Ano | O que aconteceu | Linha |
@@ -187,13 +191,13 @@ Nosso livro 2.2 · *O encontro*
 # Um desenho que ficou famoso
 
 ::: {.secao-livro}
-Nosso livro, seção 2.2
+Pagliares (2027, seção 2.2)
 :::
 
 ## O diagrama de Conway
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Um desenho que ficou famoso*
+Pagliares (2027, seção 2.2) · *Um desenho que ficou famoso*
 :::
 
 :::: {.columns}
@@ -212,7 +216,7 @@ Redesenhado e traduzido. No original, o círculo da programação se chama *hack
 ## Quando falta um círculo
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Um desenho que ficou famoso*
+Pagliares (2027, seção 2.2) · *Um desenho que ficou famoso*
 :::
 
 - **Sem conhecimento do assunto:** aprendizado de máquina. O modelo pode acertar bastante, mas ninguém sabe se a pergunta importava.
@@ -232,7 +236,7 @@ Em duplas (4 min):
 ## Os limites do desenho
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Um desenho que ficou famoso*
+Pagliares (2027, seção 2.2) · *Um desenho que ficou famoso*
 :::
 
 - Ele não mostra a **comunicação** nem a **ética**.
@@ -257,13 +261,13 @@ Para ele, é um conhecimento **prático** de ferramentas e materiais, aliado a u
 # Quem pergunta pelas pessoas
 
 ::: {.secao-livro}
-Nosso livro, seção 2.2
+Pagliares (2027, seção 2.2)
 :::
 
 ## O emprego em Carmo da Cachoeira
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Quem pergunta pelas pessoas*
+Pagliares (2027, seção 2.2) · *Quem pergunta pelas pessoas*
 :::
 
 ![](../../livro/figuras/emprego-carmo.svg){.figura-livro .figura-larga fig-alt="Gráfico com duas linhas, de janeiro a dezembro. As admissões ficam perto de 110 por mês, saltam para 284 em maio e junho e voltam a 120 em julho. Os desligamentos ficam perto de 100 até julho, sobem para 220 em agosto e continuam altos até outubro."}
@@ -277,7 +281,7 @@ Admissões e desligamentos com carteira, por mês, na média de cinco anos. Font
 ## Cada círculo faz a sua parte
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Quem pergunta pelas pessoas*
+Pagliares (2027, seção 2.2) · *Quem pergunta pelas pessoas*
 :::
 
 - A **programação** baixou as planilhas e juntou os 60 meses.
@@ -289,7 +293,7 @@ Poderíamos parar aqui. **O que ainda falta perguntar?**
 ## O que um cientista social pergunta
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Quem pergunta pelas pessoas*
+Pagliares (2027, seção 2.2) · *Quem pergunta pelas pessoas*
 :::
 
 - Quem **não aparece**? A tabela só tem carteira assinada. Quem colhe sem registro não existe para ela.
@@ -302,7 +306,7 @@ A área que junta os dois mundos se chama **ciência social computacional** (*co
 ## Uma manchete
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Quem pergunta pelas pessoas*
+Pagliares (2027, seção 2.2) · *Quem pergunta pelas pessoas*
 :::
 
 > “Carmo da Cachoeira perde 130 empregos em agosto.”
@@ -314,13 +318,13 @@ Conversem em duplas (3 min) e escrevam uma versão melhor.
 # Nomes que se misturam
 
 ::: {.secao-livro}
-Nosso livro, seção 2.2
+Pagliares (2027, seção 2.2)
 :::
 
 ## Que pergunta cada um responde?
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Nomes que se misturam*
+Pagliares (2027, seção 2.2) · *Nomes que se misturam*
 :::
 
 Uma cooperativa de café guarda o registro de cada entrega:
@@ -337,7 +341,7 @@ A **ciência de dados** usa qualquer uma quando a pergunta pede. Às vezes, bast
 ## E a inteligência artificial?
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Nomes que se misturam*
+Pagliares (2027, seção 2.2) · *Nomes que se misturam*
 :::
 
 - **IA** é o nome mais amplo, de 1955: fazer o computador executar tarefas que associamos à inteligência.
@@ -351,13 +355,13 @@ Um programa de xadrez com as regras escritas à mão é IA e não aprende com da
 # Debate: é um campo novo?
 
 ::: {.secao-livro}
-Nosso livro, seção 2.2
+Pagliares (2027, seção 2.2)
 :::
 
 ## Três respostas comuns
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Afinal, é um campo novo?*
+Pagliares (2027, seção 2.2) · *Afinal, é um campo novo?*
 :::
 
 1. **“É estatística com nome novo.”** Os métodos vêm de lá.
@@ -369,7 +373,7 @@ Nosso livro 2.2 · *Afinal, é um campo novo?*
 ## A minha posição
 
 ::: {.secao-livro}
-Nosso livro 2.2 · *Afinal, é um campo novo?*
+Pagliares (2027, seção 2.2) · *Afinal, é um campo novo?*
 :::
 
 Fico com a segunda, com uma dívida grande para com a primeira.

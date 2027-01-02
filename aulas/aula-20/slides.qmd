@@ -40,21 +40,25 @@ Aula 20
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 4.8](../../livro/4-8-etica-e-responsabilidade.qmd)
+Pagliares (2027, [seção 4.8](../../livro/4-8-etica-e-responsabilidade.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Uma nota de risco
 
 ::: {.secao-livro}
-Nosso livro, seção 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 ## Quem recebe o acompanhamento?
 
 ::: {.secao-livro}
-Nosso livro 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 Hospitais dos Estados Unidos usavam um programa que dava uma **nota de risco** a cada paciente. Os de nota mais alta recebiam um acompanhamento especial. A cor da pele não entrava na conta.
@@ -66,7 +70,7 @@ Em 2019, quatro pesquisadores compararam pacientes com a **mesma nota**: os negr
 ## Custo não é doença
 
 ::: {.secao-livro}
-Nosso livro 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 Os criadores precisavam de um número para “precisar de cuidado” e escolheram **quanto o paciente custou** no ano.
@@ -80,13 +84,13 @@ Os problemas éticos costumam aparecer assim: uma decisão técnica que ninguém
 # Onde as escolhas se escondem
 
 ::: {.secao-livro}
-Nosso livro, seção 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 ## Você já fez algumas
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Onde as escolhas se escondem*
+Pagliares (2027, seção 4.8) · *Onde as escolhas se escondem*
 :::
 
 | Escolha técnica | A pergunta por trás | Aula |
@@ -100,7 +104,7 @@ Nosso livro 4.8 · *Onde as escolhas se escondem*
 ## Substitutos
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Onde as escolhas se escondem*
+Pagliares (2027, seção 4.8) · *Onde as escolhas se escondem*
 :::
 
 Quando não dá para medir o que interessa, usamos um **substituto** (*proxy*). Eles são inevitáveis. O perigo é esquecer que são substitutos.
@@ -115,13 +119,13 @@ Quando não dá para medir o que interessa, usamos um **substituto** (*proxy*). 
 # Quando o erro tem endereço
 
 ::: {.secao-livro}
-Nosso livro, seção 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 ## Cento e cinquenta e uma prisões
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Quando o erro tem endereço*
+Pagliares (2027, seção 4.8) · *Quando o erro tem endereço*
 :::
 
 Em 2019, polícias de alguns estados brasileiros começaram a usar câmeras com **reconhecimento facial**.
@@ -134,7 +138,7 @@ Em 2019, polícias de alguns estados brasileiros começaram a usar câmeras com 
 ## O que dá para concluir
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Quando o erro tem endereço*
+Pagliares (2027, seção 4.8) · *Quando o erro tem endereço*
 :::
 
 Não prova. Ele pode refletir também **onde** as câmeras foram postas e **quem** já estava na lista de procurados.
@@ -145,7 +149,7 @@ Não prova. Ele pode refletir também **onde** as câmeras foram postas e **quem
 ## Meça o erro em cada grupo
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Uma espiada no código*
+Pagliares (2027, seção 4.8) · *Uma espiada no código*
 :::
 
 ```python
@@ -170,7 +174,7 @@ Os dados são inventados. Você já viu esse movimento na aula 14: separar, calc
 ## Noventa por cento, para quem?
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Uma espiada no código*
+Pagliares (2027, seção 4.8) · *Uma espiada no código*
 :::
 
 ```
@@ -186,13 +190,13 @@ Se você só publicar o primeiro número, ninguém ficará sabendo. Talvez nem v
 # Quando o modelo cria a prova
 
 ::: {.secao-livro}
-Nosso livro, seção 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 ## O bairro arriscado
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Quando o modelo cria a prova*
+Pagliares (2027, seção 4.8) · *Quando o modelo cria a prova*
 :::
 
 1. Um banco nega crédito a moradores de um bairro, porque ali houve muitos atrasos.
@@ -205,7 +209,7 @@ Nosso livro 4.8 · *Quando o modelo cria a prova*
 ## Três marcas
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Quando o modelo cria a prova*
+Pagliares (2027, seção 4.8) · *Quando o modelo cria a prova*
 :::
 
 A matemática **Cathy O'Neil**, uma das autoras de *Doing Data Science*, chamou os piores casos de **algoritmos de destruição em massa**. Eles são:
@@ -219,13 +223,13 @@ As três marcas servem de teste para qualquer sistema, inclusive os seus.
 # Privacidade não é segredo
 
 ::: {.secao-livro}
-Nosso livro, seção 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 ## Onde a informação pode circular
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Privacidade não é segredo*
+Pagliares (2027, seção 4.8) · *Privacidade não é segredo*
 :::
 
 Você conta um problema de saúde ao médico e não o conta ao chefe.
@@ -239,7 +243,7 @@ Você conta um problema de saúde ao médico e não o conta ao chefe.
 ## Tirar o nome basta?
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Tirar o nome não basta*
+Pagliares (2027, seção 4.8) · *Tirar o nome não basta*
 :::
 
 | Cidade | Sexo | Nascimento | Diagnóstico |
@@ -254,7 +258,7 @@ Estas pessoas são inventadas. **Em que linha alguém poderia ser reconhecido? O
 ## Não basta
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Tirar o nome não basta*
+Pagliares (2027, seção 4.8) · *Tirar o nome não basta*
 :::
 
 Quantos homens nascidos em 1941 moram numa cidade de 1.500 habitantes? Talvez uns cinco.
@@ -268,13 +272,13 @@ Para reduzir o risco: publicar a **faixa de idade**, juntar cidades pequenas num
 # O que diz a lei brasileira
 
 ::: {.secao-livro}
-Nosso livro, seção 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 ## A LGPD em cinco ideias
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *O que diz a lei brasileira*
+Pagliares (2027, seção 4.8) · *O que diz a lei brasileira*
 :::
 
 A **Lei Geral de Proteção de Dados** (2018) vale para empresas, governos e para o seu estágio.
@@ -288,7 +292,7 @@ A **Lei Geral de Proteção de Dados** (2018) vale para empresas, governos e par
 ## Pode ou não pode?
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *O que diz a lei brasileira*
+Pagliares (2027, seção 4.8) · *O que diz a lei brasileira*
 :::
 
 **Em duplas (5 min):** que ideia da LGPD está em jogo?
@@ -306,13 +310,13 @@ A lei é o **piso**. Muita coisa permitida continua sendo uma má ideia.
 # Um dilema sem resposta pronta
 
 ::: {.secao-livro}
-Nosso livro, seção 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 ## Ligar os dois sistemas?
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Um dilema sem resposta pronta*
+Pagliares (2027, seção 4.8) · *Um dilema sem resposta pronta*
 :::
 
 Uma cidade tem um pronto-socorro e um serviço de saúde mental. Os sistemas não conversam. Às vezes chega à emergência alguém em crise, e a equipe não sabe que remédios a pessoa toma.
@@ -338,13 +342,13 @@ Depois, dois grupos leem a sua regra, e a turma procura o furo.
 # O vício da certeza
 
 ::: {.secao-livro}
-Nosso livro, seção 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 ## A dúvida organizada
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *O vício da certeza*
+Pagliares (2027, seção 4.8) · *O vício da certeza*
 :::
 
 A ferramenta nova funciona tão bem num problema que parece servir para todos. Foi o que houve com o Google Flu, na aula 3.
@@ -372,13 +376,13 @@ O juramento dos médicos, adaptado aos modelos financeiros por Emanuel Derman e 
 # Sete perguntas antes de entregar
 
 ::: {.secao-livro}
-Nosso livro, seção 4.8
+Pagliares (2027, seção 4.8)
 :::
 
 ## Leve estas perguntas com você
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Sete perguntas antes de entregar*
+Pagliares (2027, seção 4.8) · *Sete perguntas antes de entregar*
 :::
 
 1. O que o modelo tenta prever é mesmo **o que importa**, ou um substituto?
@@ -394,7 +398,7 @@ Nosso livro 4.8 · *Sete perguntas antes de entregar*
 ## “Como profissional de dados, eu não...”
 
 ::: {.secao-livro}
-Nosso livro 4.8 · *Sete perguntas antes de entregar*
+Pagliares (2027, seção 4.8) · *Sete perguntas antes de entregar*
 :::
 
 E se mandarem seguir mesmo assim?

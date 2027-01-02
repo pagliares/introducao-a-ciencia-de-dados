@@ -22,7 +22,7 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler a [seção 5.8](../../livro/5-8-engenharia-de-dados.qmd) do nosso livro | 35 min |
+| Ler a [seção 5.8](../../livro/5-8-engenharia-de-dados.qmd) de Pagliares (2027) | 35 min |
 | Ler a [seção 6.1](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd) até "Carteira ou contrato?" | 30 min |
 | Ler o resumo do *State of Data Brazil 2025-2026* e anotar um número que surpreendeu você | 35 min |
 | Escolher três vagas reais de dados e anotar o que cada uma pede | 50 min |

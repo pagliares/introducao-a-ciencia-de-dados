@@ -39,21 +39,25 @@ Aula 19
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 4.6](../../livro/4-6-aleatoriedade-e-proximos-passos.qmd)
+Pagliares (2027, [seção 4.6](../../livro/4-6-aleatoriedade-e-proximos-passos.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Dois aniversários no mesmo dia
 
 ::: {.secao-livro}
-Nosso livro, seção 4.6
+Pagliares (2027, seção 4.6)
 :::
 
 ## Qual é a chance?
 
 ::: {.secao-livro}
-Nosso livro 4.6
+Pagliares (2027, seção 4.6)
 :::
 
 Numa turma de **40 alunos**, qual é a chance de que pelo menos dois façam aniversário no mesmo dia?
@@ -67,13 +71,13 @@ Dá para calcular com probabilidade, e você fará isso em outra disciplina. Hoj
 # Sortear
 
 ::: {.secao-livro}
-Nosso livro, seção 4.6
+Pagliares (2027, seção 4.6)
 :::
 
 ## O módulo `random`
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *Sortear*
+Pagliares (2027, seção 4.6) · *Sortear*
 :::
 
 ```python
@@ -96,7 +100,7 @@ coroa
 ## A semente
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *Sortear*
+Pagliares (2027, seção 4.6) · *Sortear*
 :::
 
 Os números são **pseudoaleatórios**: parecem sorteados, mas saem todos de um ponto de partida, a **semente** (*seed*). Mesma semente, mesma sequência.
@@ -107,7 +111,7 @@ Os números são **pseudoaleatórios**: parecem sorteados, mas saem todos de um 
 ## Embaralhar e tirar amostras
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *Sortear*
+Pagliares (2027, seção 4.6) · *Sortear*
 :::
 
 ```python
@@ -130,13 +134,13 @@ print(alunos)
 # O acaso tem hábitos
 
 ::: {.secao-livro}
-Nosso livro, seção 4.6
+Pagliares (2027, seção 4.6)
 :::
 
 ## Dois mil lançamentos de moeda
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *O acaso tem hábitos*
+Pagliares (2027, seção 4.6) · *O acaso tem hábitos*
 :::
 
 ![](../../livro/figuras/moedas.svg){.figura-livro .figura-larga fig-alt="Gráfico com cinco linhas que mostram a porcentagem acumulada de caras. Nos primeiros dez lançamentos, elas variam entre 0% e 100%. Depois de cem, ficam entre 40% e 60%. Perto de dois mil, todas estão quase em 50%."}
@@ -148,7 +152,7 @@ Cinco sequências de lançamentos simulados. A escala horizontal multiplica por 
 ## A moeda não tem memória
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *O acaso tem hábitos*
+Pagliares (2027, seção 4.6) · *O acaso tem hábitos*
 :::
 
 Com muitos lançamentos, a proporção se aproxima de 50%. É a **lei dos grandes números**.
@@ -160,13 +164,13 @@ Ela não diz que a moeda “compensa”. Depois de cinco caras seguidas, a chanc
 # A resposta dos aniversários
 
 ::: {.secao-livro}
-Nosso livro, seção 4.6
+Pagliares (2027, seção 4.6)
 :::
 
 ## Dez mil turmas
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *A resposta dos aniversários*
+Pagliares (2027, seção 4.6) · *A resposta dos aniversários*
 :::
 
 ```python
@@ -188,7 +192,7 @@ O resultado é cerca de **0,89**. O valor exato, pela probabilidade, é 89,1%.
 ## Por que o palpite falha
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *A resposta dos aniversários*
+Pagliares (2027, seção 4.6) · *A resposta dos aniversários*
 :::
 
 Pensamos em alguém que faz aniversário no **nosso** dia. A pergunta é sobre **qualquer par**, e 40 pessoas formam **780 pares**.
@@ -200,13 +204,13 @@ O modelo ignora o dia 29 de fevereiro e supõe que todos os dias são igualmente
 # Duas ferramentas para terminar
 
 ::: {.secao-livro}
-Nosso livro, seção 4.6
+Pagliares (2027, seção 4.6)
 :::
 
 ## `zip`: duas listas ao mesmo tempo
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *Duas ferramentas para terminar*
+Pagliares (2027, seção 4.6) · *Duas ferramentas para terminar*
 :::
 
 ```python
@@ -231,7 +235,7 @@ Como num zíper, os dentes dos dois lados se encaixam um a um. Se uma lista for 
 ## `assert`: o que tem de ser verdade
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *Duas ferramentas para terminar*
+Pagliares (2027, seção 4.6) · *Duas ferramentas para terminar*
 :::
 
 ```python
@@ -252,13 +256,13 @@ print("tudo certo")
 # O que você já sabe
 
 ::: {.secao-livro}
-Nosso livro, seção 4.6
+Pagliares (2027, seção 4.6)
 :::
 
 ## E o que vem depois
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *O que você já sabe, e o que vem depois*
+Pagliares (2027, seção 4.6) · *O que você já sabe, e o que vem depois*
 :::
 
 Com variáveis, funções, listas, dicionários, laços, condições e sorteios, você já resolve problemas inteiros. Os próximos passos economizam trabalho:
@@ -273,7 +277,7 @@ Com variáveis, funções, listas, dicionários, laços, condições e sorteios,
 ## Por que não começamos pelo pandas?
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *O que você já sabe, e o que vem depois*
+Pagliares (2027, seção 4.6) · *O que você já sabe, e o que vem depois*
 :::
 
 A média de cada cidade, em pandas, é uma linha:
@@ -289,7 +293,7 @@ Você usará pandas na disciplina de Visualização de Dados.
 ## Código é para gente ler
 
 ::: {.secao-livro}
-Nosso livro 4.6 · *Código é para gente ler*
+Pagliares (2027, seção 4.6) · *Código é para gente ler*
 :::
 
 1. **Explique o porquê, e não o quê.** `# soma 1 ao total` não ajuda. `# a primeira resposta era teste, por isso começa em 1` ajuda muito.

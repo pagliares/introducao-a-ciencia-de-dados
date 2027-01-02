@@ -38,21 +38,25 @@ Aula 18
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 4.5](../../livro/4-5-perguntas-a-uma-rede-de-pessoas.qmd)
+Pagliares (2027, [seção 4.5](../../livro/4-5-perguntas-a-uma-rede-de-pessoas.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # De volta às caronas
 
 ::: {.secao-livro}
-Nosso livro, seção 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 ## O que já temos
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Uma rede vira dados*
+Pagliares (2027, seção 4.5) · *Uma rede vira dados*
 :::
 
 ```python
@@ -76,13 +80,13 @@ Na aula 15, perguntamos quem é importante. Hoje faltam duas perguntas: **quem d
 # Quem deveria conhecer quem?
 
 ::: {.secao-livro}
-Nosso livro, seção 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 ## Contatos dos contatos
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem deveria conhecer quem?*
+Pagliares (2027, seção 4.5) · *Quem deveria conhecer quem?*
 :::
 
 As redes sociais sugerem “pessoas que talvez você conheça”. Uma regra simples:
@@ -96,7 +100,7 @@ As redes sociais sugerem “pessoas que talvez você conheça”. Uma regra simp
 ## A regra em código
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem deveria conhecer quem?*
+Pagliares (2027, seção 4.5) · *Quem deveria conhecer quem?*
 :::
 
 ```python
@@ -126,7 +130,7 @@ Gabi e Iara têm dois colegas em comum, Fábio e Hugo.
 ## Por interesse
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem deveria conhecer quem?*
+Pagliares (2027, seção 4.5) · *Quem deveria conhecer quem?*
 :::
 
 Alguém pode combinar com você sem ter nenhum colega na mesma roda:
@@ -151,7 +155,7 @@ interesses = {
 ## Os mais parecidos
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem deveria conhecer quem?*
+Pagliares (2027, seção 4.5) · *Quem deveria conhecer quem?*
 :::
 
 ```python
@@ -175,7 +179,7 @@ Vários colegas têm **um** interesse em comum com Ana. **Por que João apareceu
 ## O acidente do empate
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem deveria conhecer quem?*
+Pagliares (2027, seção 4.5) · *Quem deveria conhecer quem?*
 :::
 
 No empate, a função `sorted` ordenou pelo **nome**, de trás para a frente. Ninguém decidiu isso: foi um acidente do código.
@@ -189,13 +193,13 @@ Num sistema real, um acidente desses poderia dar vantagem permanente a quem se c
 # Do que o grupo mais gosta?
 
 ::: {.secao-livro}
-Nosso livro, seção 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 ## Três linhas, uma resposta
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem deveria conhecer quem?*
+Pagliares (2027, seção 4.5) · *Quem deveria conhecer quem?*
 :::
 
 ```python
@@ -212,13 +216,13 @@ Serve para escolher o tema de um encontro. E o texto precisa estar **padronizado
 # Quanto custa uma carona?
 
 ::: {.secao-livro}
-Nosso livro, seção 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 ## Quilômetros e reais
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quanto custa uma carona?*
+Pagliares (2027, seção 4.5) · *Quanto custa uma carona?*
 :::
 
 ```python
@@ -235,7 +239,7 @@ Cada grupo teria uma viagem só. Quando os grupos ficam pequenos demais, a saíd
 ## A média de cada faixa
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quanto custa uma carona?*
+Pagliares (2027, seção 4.5) · *Quanto custa uma carona?*
 :::
 
 ```python
@@ -261,7 +265,7 @@ for f in por_faixa:
 ## Uma frase útil
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quanto custa uma carona?*
+Pagliares (2027, seção 4.5) · *Quanto custa uma carona?*
 :::
 
 ```
@@ -278,7 +282,7 @@ mais de 60 km: média de R$ 37.67 em 3 viagens
 ## Ou uma reta
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quanto custa uma carona?*
+Pagliares (2027, seção 4.5) · *Quanto custa uma carona?*
 :::
 
 ```python
@@ -301,13 +305,13 @@ Para o cartaz do corredor, a faixa. Para o aplicativo, a reta.
 # O que os dados não disseram
 
 ::: {.secao-livro}
-Nosso livro, seção 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 ## Antes de entregar o sistema
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *O que os dados não disseram*
+Pagliares (2027, seção 4.5) · *O que os dados não disseram*
 :::
 
 Sugerir companhia de carona tem **consequências**. Alguém pode ter um bom motivo para não querer viajar com certa pessoa.

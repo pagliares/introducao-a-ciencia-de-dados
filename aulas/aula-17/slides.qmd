@@ -40,21 +40,25 @@ Aula 17
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 4.4](../../livro/4-4-decisoes-e-repeticoes.qmd)
+Pagliares (2027, [seção 4.4](../../livro/4-4-decisoes-e-repeticoes.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # O olhar da enfermeira
 
 ::: {.secao-livro}
-Nosso livro, seção 4.4
+Pagliares (2027, seção 4.4)
 :::
 
 ## As temperaturas do posto
 
 ::: {.secao-livro}
-Nosso livro 4.4
+Pagliares (2027, seção 4.4)
 :::
 
 Um posto de saúde mede a temperatura de quem chega:
@@ -74,13 +78,13 @@ Para o computador fazer o mesmo, ele precisa **decidir** e **repetir**.
 # Decidir
 
 ::: {.secao-livro}
-Nosso livro, seção 4.4
+Pagliares (2027, seção 4.4)
 :::
 
 ## `if`, `elif`, `else`
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Decidir: if, elif, else*
+Pagliares (2027, seção 4.4) · *Decidir: if, elif, else*
 :::
 
 ```python
@@ -107,7 +111,7 @@ Os limites são simplificados e não servem de orientação médica.
 ## Comparar e combinar
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Decidir: if, elif, else*
+Pagliares (2027, seção 4.4) · *Decidir: if, elif, else*
 :::
 
 | Escreva | Para perguntar |
@@ -127,13 +131,13 @@ Cuidado com `=` e `==`. Um sinal **guarda**, dois **comparam**.
 # Repetir
 
 ::: {.secao-livro}
-Nosso livro, seção 4.4
+Pagliares (2027, seção 4.4)
 :::
 
 ## `for` e o acumulador
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Repetir: for*
+Pagliares (2027, seção 4.4) · *Repetir: for*
 :::
 
 ```python
@@ -156,7 +160,7 @@ print(com_febre)
 ## Números em sequência
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Repetir: for*
+Pagliares (2027, seção 4.4) · *Repetir: for*
 :::
 
 ```python
@@ -177,7 +181,7 @@ volta 2
 ## Pular e parar
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Repetir: for*
+Pagliares (2027, seção 4.4) · *Repetir: for*
 :::
 
 ```python
@@ -204,7 +208,7 @@ Pare e confira: 385
 ## Enquanto: `while`
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Repetir: for*
+Pagliares (2027, seção 4.4) · *Repetir: for*
 :::
 
 Quantos anos leva para dobrar um dinheiro que rende 10% ao ano? **Dê um palpite.**
@@ -227,13 +231,13 @@ Um `while` cuja condição nunca fica falsa **não termina jamais**. Se isso aco
 # O que conta como falso
 
 ::: {.secao-livro}
-Nosso livro, seção 4.4
+Pagliares (2027, seção 4.4)
 :::
 
 ## Zero também é um valor
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *O que conta como falso*
+Pagliares (2027, seção 4.4) · *O que conta como falso*
 :::
 
 São falsos `False`, `None`, o zero, o texto vazio `""` e as caixas vazias. O resto é verdadeiro.
@@ -253,7 +257,7 @@ Quando a pergunta for “foi informado?”, escreva-a por inteiro: `if faltas is
 ## Todos? Algum?
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *O que conta como falso*
+Pagliares (2027, seção 4.4) · *O que conta como falso*
 :::
 
 ```python
@@ -274,13 +278,13 @@ Duas linhas como essas, no começo de um programa, evitam muita vergonha.
 # Pôr em ordem
 
 ::: {.secao-livro}
-Nosso livro, seção 4.4
+Pagliares (2027, seção 4.4)
 :::
 
 ## Por qual informação?
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Pôr em ordem*
+Pagliares (2027, seção 4.4) · *Pôr em ordem*
 :::
 
 ```python
@@ -306,7 +310,7 @@ Rosa 37.9
 ## Quem escolheu a prioridade?
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Pôr em ordem*
+Pagliares (2027, seção 4.4) · *Pôr em ordem*
 :::
 
 Troque `p["temp"]` por `p["idade"]`, e Rosa passa a ser a primeira. O código é o mesmo, e a **prioridade** é outra.
@@ -318,13 +322,13 @@ Quem escolheu? Você, ao escrever a chave. Em muitos programas que ordenam pesso
 # Compreensões
 
 ::: {.secao-livro}
-Nosso livro, seção 4.4
+Pagliares (2027, seção 4.4)
 :::
 
 ## Transformar uma lista numa linha
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Compreensões: transformar uma lista numa linha*
+Pagliares (2027, seção 4.4) · *Compreensões: transformar uma lista numa linha*
 :::
 
 ```python
@@ -350,7 +354,7 @@ Leia: “`t`, para cada `t` em temperaturas, se estiver entre 35 e 42”.
 ## Também com dicionários
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Compreensões: transformar uma lista numa linha*
+Pagliares (2027, seção 4.4) · *Compreensões: transformar uma lista numa linha*
 :::
 
 ```python
@@ -371,13 +375,13 @@ Agora releia a aula 15: o que faz `{p: [] for p in pessoas}`?
 # Juntar tudo: o posto de saúde
 
 ::: {.secao-livro}
-Nosso livro, seção 4.4
+Pagliares (2027, seção 4.4)
 :::
 
 ## Corrigir e classificar
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Juntar tudo: o posto de saúde*
+Pagliares (2027, seção 4.4) · *Juntar tudo: o posto de saúde*
 :::
 
 ```python
@@ -402,7 +406,7 @@ def classifica(t):
 ## Contar e prestar contas
 
 ::: {.secao-livro}
-Nosso livro 4.4 · *Juntar tudo: o posto de saúde*
+Pagliares (2027, seção 4.4) · *Juntar tudo: o posto de saúde*
 :::
 
 ```python

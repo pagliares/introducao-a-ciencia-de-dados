@@ -38,21 +38,25 @@ Aula 27
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 5.5](../../livro/5-5-redes-sociais-e-jornalismo-de-dados.qmd)
+Pagliares (2027, [seção 5.5](../../livro/5-5-redes-sociais-e-jornalismo-de-dados.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Três milhões de recibos
 
 ::: {.secao-livro}
-Nosso livro, seção 5.5
+Pagliares (2027, seção 5.5)
 :::
 
 ## A Operação Serenata de Amor
 
 ::: {.secao-livro}
-Nosso livro 5.5
+Pagliares (2027, seção 5.5)
 :::
 
 Em janeiro de 2017, um grupo de voluntários enviou à Câmara dos Deputados **629 denúncias**, envolvendo 216 deputados.
@@ -67,13 +71,13 @@ Ninguém lê três milhões de recibos. Um programa lê. Ele aponta os estranhos
 # Quando o dado é a ligação
 
 ::: {.secao-livro}
-Nosso livro, seção 5.5
+Pagliares (2027, seção 5.5)
 :::
 
 ## Uma rede de verdade
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *Quando o dado é a ligação*
+Pagliares (2027, seção 5.5) · *Quando o dado é a ligação*
 :::
 
 ![](../../livro/figuras/rede-de-divisas.svg){.figura-livro .figura-larga fig-alt="Rede com o formato aproximado do Sul de Minas. Os círculos maiores, em laranja, são Alfenas, Carmo do Rio Claro e Três Corações, no centro. Os municípios das bordas têm círculos pequenos."}
@@ -85,7 +89,7 @@ Nosso livro 5.5 · *Quando o dado é a ligação*
 ## Três perguntas à rede
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *Quando o dado é a ligação*
+Pagliares (2027, seção 5.5) · *Quando o dado é a ligação*
 :::
 
 - **Quem tem mais vizinhos?** Alfenas e Carmo do Rio Claro, com dez cada. É o **grau** (*degree*), da aula 15.
@@ -95,7 +99,7 @@ Nosso livro 5.5 · *Quando o dado é a ligação*
 ## E Varginha?
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *A rede responde à pergunta que você desenhou*
+Pagliares (2027, seção 5.5) · *A rede responde à pergunta que você desenhou*
 :::
 
 Varginha tem só 5 divisas e fica em **trigésimo** lugar em intermediação. Qualquer morador sabe que ela é um dos principais centros da região.
@@ -110,7 +114,7 @@ Antes de calcular o mais importante, pergunte **o que a linha significa**.
 ## A rede da sua família
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *A rede responde à pergunta que você desenhou*
+Pagliares (2027, seção 5.5) · *A rede responde à pergunta que você desenhou*
 :::
 
 **Individual (5 min), no papel:** desenhe a rede da sua família ou dos seus amigos no aplicativo de mensagens.
@@ -124,13 +128,13 @@ Nosso livro 5.5 · *A rede responde à pergunta que você desenhou*
 # Como as coisas se espalham
 
 ::: {.secao-livro}
-Nosso livro, seção 5.5
+Pagliares (2027, seção 5.5)
 :::
 
 ## Uma notícia, dia a dia {.codigo-compacto}
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *Uma espiada no código*
+Pagliares (2027, seção 5.5) · *Uma espiada no código*
 :::
 
 ```python
@@ -161,7 +165,7 @@ print(dias_ate("Três Corações"))
 ## A mesma função, com um acréscimo
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *Uma espiada no código*
+Pagliares (2027, seção 5.5) · *Uma espiada no código*
 :::
 
 ```
@@ -178,13 +182,13 @@ Nosso livro 5.5 · *Uma espiada no código*
 # Jornalismo que investiga com dados
 
 ::: {.secao-livro}
-Nosso livro, seção 5.5
+Pagliares (2027, seção 5.5)
 :::
 
 ## A tabela como fonte
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *Jornalismo que investiga com dados*
+Pagliares (2027, seção 5.5) · *Jornalismo que investiga com dados*
 :::
 
 O **jornalismo de dados** usa tabelas como o repórter tradicional usa entrevistas: como fonte. E toda fonte precisa ser interrogada.
@@ -200,7 +204,7 @@ Os dados existiam no Ministério da Saúde. A equipe pediu as planilhas e fez um
 ## O que a equipe fez além de contar
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *Jornalismo que investiga com dados*
+Pagliares (2027, seção 5.5) · *Jornalismo que investiga com dados*
 :::
 
 1. **Explicou de onde vinha o dado.** As medições são das próprias empresas, e não de um fiscal independente.
@@ -235,13 +239,13 @@ Os dados são parecidos. A **pergunta** é outra.
 # Um nome não é um culpado
 
 ::: {.secao-livro}
-Nosso livro, seção 5.5
+Pagliares (2027, seção 5.5)
 :::
 
 ## Treze refeições no mesmo dia
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *Um nome não é um culpado*
+Pagliares (2027, seção 5.5) · *Um nome não é um culpado*
 :::
 
 A Rosie marcou cerca de oito mil reembolsos suspeitos. Num deles havia **treze refeições** de um deputado no mesmo dia, e ele devolveu o dinheiro.
@@ -254,13 +258,13 @@ Um reembolso estranho também pode ser um erro de digitação ou um lançamento 
 # Como conseguir os dados
 
 ::: {.secao-livro}
-Nosso livro, seção 5.5
+Pagliares (2027, seção 5.5)
 :::
 
 ## Quatro portas
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *Como conseguir os dados*
+Pagliares (2027, seção 5.5) · *Como conseguir os dados*
 :::
 
 Tente nesta ordem:
@@ -275,7 +279,7 @@ Tente nesta ordem:
 ## A porta de serviço do IBGE
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *Uma espiada no código*
+Pagliares (2027, seção 5.5) · *Uma espiada no código*
 :::
 
 ```python
@@ -299,7 +303,7 @@ O endereço é uma pergunta: a tabela 4709, o ano 2022, a variável 93 (populaç
 ## Posso baixar. Devo?
 
 ::: {.secao-livro}
-Nosso livro 5.5 · *Posso baixar. Devo?*
+Pagliares (2027, seção 5.5) · *Posso baixar. Devo?*
 :::
 
 - **O site permite?** Leia os termos de uso e o arquivo `robots.txt`.

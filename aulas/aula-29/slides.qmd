@@ -38,21 +38,25 @@ Aula 29
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 5.7](../../livro/5-7-competicoes-de-dados.qmd)
+Pagliares (2027, [seção 5.7](../../livro/5-7-competicoes-de-dados.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Vinte e quatro minutos
 
 ::: {.secao-livro}
-Nosso livro, seção 5.7
+Pagliares (2027, seção 5.7)
 :::
 
 ## Um milhão de dólares
 
 ::: {.secao-livro}
-Nosso livro 5.7
+Pagliares (2027, seção 5.7)
 :::
 
 - Em 2006, a Netflix ofereceu **um milhão de dólares** a quem melhorasse em 10% as previsões de notas de filmes.
@@ -66,13 +70,13 @@ Não usou. O ganho de precisão não parecia justificar o esforço de engenharia
 # Como funciona uma competição
 
 ::: {.secao-livro}
-Nosso livro, seção 5.7
+Pagliares (2027, seção 5.7)
 :::
 
 ## Quatro passos
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Como funciona uma competição*
+Pagliares (2027, seção 5.7) · *Como funciona uma competição*
 :::
 
 O site mais conhecido é o **Kaggle**.
@@ -87,7 +91,7 @@ O site mais conhecido é o **Kaggle**.
 ## O que se aprende, e o que não
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Como funciona uma competição*
+Pagliares (2027, seção 5.7) · *Como funciona uma competição*
 :::
 
 | Se aprende | Não se aprende |
@@ -104,7 +108,7 @@ No curso da Universidade Columbia contado por O'Neil e Schutt, metade do projeto
 # Quem procura, acha
 
 ::: {.secao-livro}
-Nosso livro, seção 5.7
+Pagliares (2027, seção 5.7)
 :::
 
 ## Vamos sortear um campeão
@@ -122,7 +126,7 @@ Agora, só o campeão: mais **dez** lançamentos.
 ## Duzentos modelos que chutam
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Quem procura, acha*
+Pagliares (2027, seção 5.7) · *Quem procura, acha*
 :::
 
 ![](../../livro/figuras/placar-chutes.svg){.figura-livro .figura-larga fig-alt="Gráfico de dispersão. No eixo horizontal, os acertos no placar público, de 36 a 63. No vertical, os acertos no teste guardado, de 37 a 64. A nuvem não tem direção. O campeão do placar, com 63 acertos, fez 49 no teste final."}
@@ -136,7 +140,7 @@ O campeão acertou 63 no placar e **49** no teste guardado: moeda.
 ## Quem decorou foi a pessoa
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Quem procura, acha*
+Pagliares (2027, seção 5.7) · *Quem procura, acha*
 :::
 
 Ninguém trapaceou. Quando se testam muitas coisas e se mostra a melhor, **a sorte vai junto**.
@@ -149,7 +153,7 @@ Na aula 8, o sobreajuste era o modelo que decora os dados. Aqui, quem decora é 
 ## Três partes
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Quem procura, acha*
+Pagliares (2027, seção 5.7) · *Quem procura, acha*
 :::
 
 | Parte | Para quê | Quantas vezes posso olhar |
@@ -163,7 +167,7 @@ Nosso livro 5.7 · *Quem procura, acha*
 ## O melhor dos chutadores {.codigo-compacto}
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Uma espiada no código*
+Pagliares (2027, seção 5.7) · *Uma espiada no código*
 :::
 
 ```python
@@ -196,13 +200,13 @@ Lembre disso quando alguém mostrar o fundo de investimento campeão do ano.
 # Bom demais para ser verdade
 
 ::: {.secao-livro}
-Nosso livro, seção 5.7
+Pagliares (2027, seção 5.7)
 :::
 
 ## Onde está o vazamento?
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Bom demais para ser verdade*
+Pagliares (2027, seção 5.7) · *Bom demais para ser verdade*
 :::
 
 Na aula 24, o futuro entrou escondido numa média. Há outros disfarces. **Em grupos (6 min), descubram o problema de cada modelo:**
@@ -216,7 +220,7 @@ Os três casos são inventados, mas parecidos com histórias reais.
 ## Três disfarces
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Bom demais para ser verdade*
+Pagliares (2027, seção 5.7) · *Bom demais para ser verdade*
 :::
 
 - **A pista que vem depois.** Quem devolve a carteirinha já saiu. No dia em que a previsão seria útil, a coluna está vazia.
@@ -247,7 +251,7 @@ Os organizadores **apagaram** as joias, mas só deixaram na tabela quem comprou 
 ## Como se proteger
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Como se proteger*
+Pagliares (2027, seção 5.7) · *Como se proteger*
 :::
 
 1. Escreva em que **momento** a previsão será usada. Para cada coluna, pergunte: nesse momento, eu já saberia isto?
@@ -260,13 +264,13 @@ Nosso livro 5.7 · *Como se proteger*
 # Uma nota só não basta
 
 ::: {.secao-livro}
-Nosso livro, seção 5.7
+Pagliares (2027, seção 5.7)
 :::
 
 ## Duas perguntas melhores
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Uma nota só não basta*
+Pagliares (2027, seção 5.7) · *Uma nota só não basta*
 :::
 
 - **Ele ordena bem?** Uma ONG tem dinheiro para mil cartas e dez mil contatos. Precisa que os mil mais prováveis estejam **no alto da lista**.
@@ -279,13 +283,13 @@ Se eu dividir todas as chances por dois, a ordem não muda, e a calibração se 
 # Conferir a calibração
 
 ::: {.secao-livro}
-Nosso livro, seção 5.7
+Pagliares (2027, seção 5.7)
 :::
 
 ## Disse 80%. Choveu em quantos?
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Uma espiada no código*
+Pagliares (2027, seção 5.7) · *Uma espiada no código*
 :::
 
 ```python
@@ -310,7 +314,7 @@ Python trata `True` como 1 e `False` como 0, por isso a soma funciona.
 ## Dá para acusar o terceiro?
 
 ::: {.secao-livro}
-Nosso livro 5.7 · *Uma espiada no código*
+Pagliares (2027, seção 5.7) · *Uma espiada no código*
 :::
 
 ```

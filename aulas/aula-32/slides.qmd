@@ -39,21 +39,25 @@ Aula 32
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, seções [6.1](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd) e [6.2](../../livro/6-2-do-curso-ao-mercado.qmd)
+Pagliares (2027, seções [6.1](../../livro/6-1-o-mercado-de-dados-no-brasil.qmd) e [6.2](../../livro/6-2-do-curso-ao-mercado.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Vai faltar ou sobrar gente?
 
 ::: {.secao-livro}
-Nosso livro, seção 6.1
+Pagliares (2027, seção 6.1)
 :::
 
 ## “Sobram vagas em tecnologia”
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *Vai faltar ou sobrar gente?*
+Pagliares (2027, seção 6.1) · *Vai faltar ou sobrar gente?*
 :::
 
 Você já ouviu essa frase. O que dizem os números da Brasscom, a associação das empresas do ramo?
@@ -71,7 +75,7 @@ Entre os formados, as mulheres são só **19%**.
 ## Sobram 78 mil formados?
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *Vai faltar ou sobrar gente?*
+Pagliares (2027, seção 6.1) · *Vai faltar ou sobrar gente?*
 :::
 
 111 mil menos 33 mil são 78 mil. **Dá para anunciar que sobram 78 mil formados?** Votem.
@@ -87,7 +91,7 @@ Os números também não autorizam o contrário: não provam que “sobram vagas
 ## O que dá para dizer
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *Vai faltar ou sobrar gente?*
+Pagliares (2027, seção 6.1) · *Vai faltar ou sobrar gente?*
 :::
 
 - O setor **cresce**.
@@ -99,13 +103,13 @@ Nosso livro 6.1 · *Vai faltar ou sobrar gente?*
 # “Em alta” não quer dizer “muitas vagas”
 
 ::: {.secao-livro}
-Nosso livro, seção 6.1
+Pagliares (2027, seção 6.1)
 :::
 
 ## Velocidade não é tamanho
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *“Em alta” não quer dizer “muitas vagas”*
+Pagliares (2027, seção 6.1) · *“Em alta” não quer dizer “muitas vagas”*
 :::
 
 | Cargo | Antes | Depois | Crescimento | Pessoas a mais |
@@ -122,7 +126,7 @@ Os cargos A e B são inventados.
 ## Dados sem “dados” no nome
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *“Em alta” não quer dizer “muitas vagas”*
+Pagliares (2027, seção 6.1) · *“Em alta” não quer dizer “muitas vagas”*
 :::
 
 Na mesma lista estão **analista de energia** e **analista de orçamento**. Passam o dia com tabelas, e pedem alguém que entenda do assunto.
@@ -134,13 +138,13 @@ Numa região de cooperativas, indústrias e hospitais, essas vagas podem estar *
 # Como ler uma vaga
 
 ::: {.secao-livro}
-Nosso livro, seção 6.1
+Pagliares (2027, seção 6.1)
 :::
 
 ## Uma vaga inventada
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *Como ler uma vaga*
+Pagliares (2027, seção 6.1) · *Como ler uma vaga*
 :::
 
 > **Analista de Dados Júnior.** Cooperativa agrícola, Sul de Minas, híbrido.
@@ -156,7 +160,7 @@ Nosso livro 6.1 · *Como ler uma vaga*
 ## Três passadas
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *Como ler uma vaga*
+Pagliares (2027, seção 6.1) · *Como ler uma vaga*
 :::
 
 1. **As tarefas.** Relatório, conferência e apresentação. É um trabalho de conversa e cuidado. Imagine-se fazendo isso numa terça-feira. Agrada?
@@ -182,13 +186,13 @@ Três duplas apresentam em um minuto cada.
 # O seu perfil e a vaga
 
 ::: {.secao-livro}
-Nosso livro, seção 6.1
+Pagliares (2027, seção 6.1)
 :::
 
 ## O que estudar primeiro?
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *Uma espiada no código*
+Pagliares (2027, seção 6.1) · *Uma espiada no código*
 :::
 
 ```python
@@ -215,7 +219,7 @@ As notas que a vaga “pede” são estimativas minhas, na régua de 0 a 5 da au
 ## Ninguém cumpre tudo
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *Uma espiada no código*
+Pagliares (2027, seção 6.1) · *Uma espiada no código*
 :::
 
 ```
@@ -232,13 +236,13 @@ estudar primeiro: [(3, 'SQL'), (2, 'Power BI')]
 # O que mostrar sem ter experiência
 
 ::: {.secao-livro}
-Nosso livro, seção 6.1
+Pagliares (2027, seção 6.1)
 :::
 
 ## Mostrar trabalho
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *O que mostrar sem ter experiência*
+Pagliares (2027, seção 6.1) · *O que mostrar sem ter experiência*
 :::
 
 Para ter experiência é preciso emprego, e para ter emprego, experiência. A saída é **mostrar trabalho**. Dois ou três projetos pequenos, seus, publicados, valem mais do que uma lista de cursos. Um bom projeto tem:
@@ -252,13 +256,13 @@ Para ter experiência é preciso emprego, e para ter emprego, experiência. A sa
 # Do curso ao mercado
 
 ::: {.secao-livro}
-Nosso livro, seção 6.2
+Pagliares (2027, seção 6.2)
 :::
 
 ## Estágio ajuda mesmo?
 
 ::: {.secao-livro}
-Nosso livro 6.2 · *Estágio ajuda mesmo?*
+Pagliares (2027, seção 6.2) · *Estágio ajuda mesmo?*
 :::
 
 Nos Estados Unidos, em 2013: 9.400 **currículos fictícios** enviados a vagas reais. Um **sorteio** decidia quais traziam um estágio (Nunley e outros, 2016).
@@ -272,7 +276,7 @@ Nos Estados Unidos, em 2013: 9.400 **currículos fictícios** enviados a vagas r
 ## O estágio no nosso curso
 
 ::: {.secao-livro}
-Nosso livro 6.2 · *O estágio no nosso curso*
+Pagliares (2027, seção 6.2) · *O estágio no nosso curso*
 :::
 
 | | Obrigatório | Não obrigatório |
@@ -289,7 +293,7 @@ Nosso livro 6.2 · *O estágio no nosso curso*
 ## Por onde começar
 
 ::: {.secao-livro}
-Nosso livro 6.2 · *Dentro da universidade; Fora dela, no Sul de Minas*
+Pagliares (2027, seção 6.2) · *Dentro da universidade; Fora dela, no Sul de Minas*
 :::
 
 | Na universidade | Na região | Nas comunidades |
@@ -306,7 +310,7 @@ Um **projeto por semestre** mostra uma evolução. Três na última semana do cu
 ## Quem você mal conhece
 
 ::: {.secao-livro}
-Nosso livro 6.2 · *A força de quem você mal conhece*
+Pagliares (2027, seção 6.2) · *A força de quem você mal conhece*
 :::
 
 Num experimento com mais de 20 milhões de usuários do LinkedIn, quem mais ajudou a mudar de emprego foram os **conhecidos distantes**. Eles são as **pontes** da rede de caronas (aula 15).
@@ -320,13 +324,13 @@ Peça uma **conversa**, e não um emprego.
 # Duas perguntas antes de escolher
 
 ::: {.secao-livro}
-Nosso livro, seção 6.1
+Pagliares (2027, seção 6.1)
 :::
 
 ## O alvo e os limites
 
 ::: {.secao-livro}
-Nosso livro 6.1 · *Duas perguntas antes de escolher*
+Pagliares (2027, seção 6.1) · *Duas perguntas antes de escolher*
 :::
 
 O emprego que é ótimo para o seu colega pode ser péssimo para você.

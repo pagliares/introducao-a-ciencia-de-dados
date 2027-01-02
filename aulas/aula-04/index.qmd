@@ -22,7 +22,7 @@ Nesta aula não há nada para me entregar.
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler a [seção 2.1](../../livro/2-1-big-data-e-datificacao.qmd) do nosso livro, anotando as ideias principais | 1h10 |
+| Ler a [seção 2.1](../../livro/2-1-big-data-e-datificacao.qmd) de Pagliares (2027), anotando as ideias principais | 1h10 |
 | Fazer os [exercícios](../../livro/2-1-big-data-e-datificacao.qmd#exercicios) da seção 2.1 do livro, com a resposta do exercício 5 em um parágrafo, e só depois conferir no [Apêndice A](../../livro/apendice-a-respostas.qmd#respostas-2-1) | 1h |
 | Encontrar uma notícia recente sobre Big Data ou inteligência artificial e aplicar a ela as quatro perguntas da aula 3 | 50 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
