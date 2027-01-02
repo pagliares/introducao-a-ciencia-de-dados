@@ -742,3 +742,4 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - "Como usar este livro" ganha um parágrafo de abertura, que diz o que o aluno encontra ali.
 - Seção 1.1: "sobra de outra atividade" passa a "consequência de outra atividade", também no resumo, na seção 2.1 e no slide da aula 2.
 - "Guardar ficou barato" passa a "Guardar dados ficou barato", na seção 1.1, na 5.8 e no slide da aula 2.
+- Seção 1.1.2: a frase solta "Vamos voltar à cooperativa." vira um parágrafo de abertura, com as quatro etapas da seção.
