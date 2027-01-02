@@ -747,3 +747,4 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Seção 1.1.2: a resposta ao diretor vem entre aspas, num bloco recuado e alinhado à esquerda. No PDF, os trechos em destaque de todo o livro ganham um traço à esquerda, como no site.
 - Seção 1.1.3: o título passa a "Uma definição de ciência de dados", também nos slides da aula 2. Fica em minúsculas, como nos títulos das seções 1.1, 1.1.6, 3.4 e 4.7.
 - Seção 1.1.3: "Pouca gente domina os três" passa a fechar o parágrafo sobre os três ingredientes.
+- Seção 1.1.4: a abertura passa a dizer que cuidado cada pergunta exige.

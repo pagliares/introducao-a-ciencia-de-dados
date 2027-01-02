@@ -81,7 +81,9 @@ A minha definição não é a única. Quem vem da estatística, da computação 
 
 ## Que perguntas os dados respondem
 
-Nem toda pergunta exige o mesmo cuidado. Os pesquisadores Jeffery Leek e Roger Peng propõem seis tipos de pergunta. Para começar, bastam quatro:
+Nem toda pergunta exige o mesmo cuidado na hora de responder. Algumas se resolvem com uma soma ou um gráfico. Outras exigem comparar situações e descartar explicações alternativas antes de chegar a uma conclusão.
+
+Os pesquisadores Jeffery Leek e Roger Peng propõem seis tipos de pergunta. Para começar, bastam quatro:
 
 | Tipo | A pergunta é... | Exemplo com o café |
 |---|---|---|
