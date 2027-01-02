@@ -24,7 +24,7 @@ O Pix é um bom exemplo. Ele foi criado para transferir dinheiro, e não para pr
 Três mudanças ajudam a explicar esse crescimento:
 
 - **Mais gente conectada.** Em 2025, 90,5% dos brasileiros com 10 anos ou mais usaram a internet, segundo o IBGE.
-- **Guardar ficou barato.** Quando apagar dá mais trabalho do que manter, as organizações guardam quase tudo.
+- **Guardar dados ficou barato.** Quando apagá-los dá mais trabalho do que mantê-los, as organizações guardam quase tudo.
 - **Mais dados abertos.** Órgãos públicos como o IBGE e o Tesouro Nacional publicam na internet dados que qualquer pessoa pode baixar. Os números desta seção vieram deles.
 
 Mas dado guardado não é resposta. Um arquivo com 80 bilhões de linhas não diz nada até que alguém faça uma pergunta a ele.
