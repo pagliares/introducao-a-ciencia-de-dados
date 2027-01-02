@@ -25,9 +25,9 @@ Use o Google Colab, que é gratuito e roda no navegador. Cada capítulo tem um n
 - **Digite, principalmente no capítulo 4.** Se travar, compare com o notebook do capítulo. Não copie do PDF: a cópia pode perder os recuos, e em Python eles fazem parte do código.
 - **Mude alguma coisa.** Troque um valor, tente prever o resultado e execute de novo.
 
-## Como aproveitar o "Pratique"
+## Como aproveitar os exercícios
 
-Toda seção tem exercícios, e as respostas ficam no [Apêndice A](apendice-a-respostas.qmd), no fim do livro. Tente resolver antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta do livro é apenas um exemplo: a sua pode ser diferente e também estar correta.
+Toda seção tem exercícios de fixação, e as respostas ficam no [Apêndice A](apendice-a-respostas.qmd), no fim do livro. Tente resolver antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta do livro é apenas um exemplo: a sua pode ser diferente e também estar correta.
 
 ## Site, PDF e repositório
 

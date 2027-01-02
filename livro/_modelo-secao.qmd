@@ -20,7 +20,7 @@ idades = [18, 19, 18, 22]
 print(sum(idades) / len(idades))
 ```
 
-## Pratique
+## Exercícios de fixação
 
 1. Exercício curto.
 

@@ -2,7 +2,7 @@
 -- O número da seção vem do título dela, no site (título da página) e no PDF
 -- (título de nível 2 criado por scripts/livro-pdf.js). O nível seguinte fica sem
 -- número, assim como as partes que se repetem no fim de toda seção.
-local SEM_NUMERO = { Pratique = true, Respostas = true, Resumo = true, Fontes = true }
+local SEM_NUMERO = { ["Exercícios de fixação"] = true, Pratique = true, Respostas = true, Resumo = true, Fontes = true }
 
 local function numero(inlines)
   return inlines and pandoc.utils.stringify(inlines):match("^(%d+%.%d+) ")

@@ -169,7 +169,7 @@ A linha que começa com `variacao` calcula uma **variação percentual**. Ela re
 
 Dois cuidados evitam os erros mais comuns. Divida sempre pelo valor **inicial**: dividir pela produção de 2021 daria -65,8%, uma queda que não aconteceu. E mantenha os parênteses: a linguagem Python, como a matemática, divide e multiplica antes de subtrair, e sem eles a conta seria outra.
 
-## Pratique
+## Exercícios de fixação
 
 1. A produção de 2022 foi de 521.753 toneladas. Mude o código acima para calcular a variação de 2021 para 2022. O notebook tem uma célula vazia para isso.
 2. Classifique cada pergunta como descritiva, exploratória, preditiva ou causal:
