@@ -1,1 +1,1 @@
-PAGLIARES, Rodrigo Martins. *Introdução à Ciência de Dados: com Python e dados do Sul de Minas Gerais*. Varginha: Ed. do Autor, 2027. E-book. Disponível em: <https://pagliares.github.io/introducao-a-ciencia-de-dados/livro/>. Acesso em: 2 jan. 2027.
+PAGLIARES, Rodrigo Martins. *Introdução à Ciência de Dados: com Python e dados do Sul de Minas Gerais*. Varginha, 2027. E-book. Disponível em: <https://pagliares.github.io/introducao-a-ciencia-de-dados/livro/>. Acesso em: 2 jan. 2027.

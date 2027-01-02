@@ -812,4 +812,4 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - A referência completa fica no pé do roteiro de cada aula, na aula 1 e na página Referências. O texto está num lugar só, `recursos/_referencia-livro.qmd`.
 - "Livro da disciplina" continua onde apresenta o livro ou conversa com o aluno. "Nosso livro" não se usa.
 - Dentro do próprio livro nada muda: o texto é do professor, em primeira pessoa. A nota sobre o uso de inteligência artificial também continua.
-- O livro não tem editora, e a referência traz "Ed. do Autor". O ano é o desta edição: muda quando sair outra.
+- O livro não tem editora, e, por decisão do professor, a referência não traz nenhuma por enquanto: "Varginha, 2027". O ano é o desta edição: muda quando sair outra.
