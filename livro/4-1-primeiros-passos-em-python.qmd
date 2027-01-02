@@ -15,11 +15,13 @@ Uma calculadora resolve. Mas amanhã o preço muda, o vizinho quer a mesma conta
 
 Um programa é uma conta que você escreve uma vez e usa quantas quiser. Nesta seção você vai escrever o primeiro. Os preços e os custos são inventados.
 
+A ordem dos assuntos deste capítulo segue o curso rápido de Python de Grus (2016, cap. 2), com outros exemplos. Quem preferir um ritmo mais lento encontra os mesmos assuntos desta seção em Perkovic (2016, caps. 1 e 2) e no tutorial oficial da linguagem (Python Software Foundation, 2026).
+
 Este capítulo só funciona se você **digitar e executar** os exemplos. Ler código sem executar é como aprender a nadar por correspondência.
 
 ## Onde escrever: o Google Colab
 
-O **Python** é uma linguagem de programação: um conjunto de regras para dar instruções ao computador. Ele é gratuito, tem bibliotecas prontas para quase tudo e é muito usado em ciência de dados.
+O **Python** é uma linguagem de programação: um conjunto de regras para dar instruções ao computador. Ele é gratuito, tem bibliotecas prontas para quase tudo e é muito usado em ciência de dados. Para VanderPlas (2025, prefácio), é justamente aí que está a sua força: no conjunto de bibliotecas que a comunidade criou em volta da linguagem.
 
 Para não instalar nada, usaremos o **Google Colab**, que roda no navegador. Entre em <https://colab.research.google.com>, faça login com uma conta Google e crie um notebook. O passo a passo está na página [Ambiente](../ambiente.qmd).
 
@@ -162,7 +164,7 @@ O erro mais perigoso é o que **não** aparece em vermelho. Se você escrever `s
 
 ## O jeito Python de fazer
 
-Execute `import this`. Aparece um pequeno texto em inglês, o **Zen do Python**, escrito por Tim Peters em 1999. São frases sobre o que faz um código ser bom. Fico com três ideias:
+Execute `import this`. Aparece um pequeno texto em inglês, o **Zen do Python**, que Tim Peters (2004) escreveu em 1999. São frases sobre o que faz um código ser bom. Fico com três ideias:
 
 - **O simples é melhor do que o complicado.**
 - **A leitura conta.** Você escreve o código uma vez e o lê muitas.
@@ -211,10 +213,10 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-1).
 
 ## Fontes
 
-- PYTHON SOFTWARE FOUNDATION. [*O tutorial de Python*](https://docs.python.org/pt-br/3/tutorial/). (O tutorial oficial, em português. Esta seção corresponde aos caps. 1 a 3.)
-- PETERS, Tim. [*PEP 20: The Zen of Python*](https://peps.python.org/pep-0020/). 2004. (O texto que aparece com `import this`. Circulou pela primeira vez em 1999. Em inglês.)
+Obras citadas:
 
-Para ir além:
-
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 2. (O curso relâmpago de Python que as aulas seguem.)
-- PERKOVIC, Ljubomir. *Introdução à computação usando Python*. Rio de Janeiro: LTC, 2016. Caps. 1 e 2. (Uma apresentação mais lenta, com muitos exercícios.)
+- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Cap. 2. (O curso relâmpago de Python que as aulas seguem.)
+- PERKOVIC, Ljubomir. *Introdução à computação usando Python: um foco no desenvolvimento de aplicações*. Rio de Janeiro: LTC, 2016. Caps. 1 e 2. (Uma apresentação mais lenta, com muitos exercícios.)
+- PETERS, Tim. *PEP 20: The Zen of Python*. 2004. Disponível em: <https://peps.python.org/pep-0020/>. Acesso em: 23 dez. 2026. (O texto que aparece com `import this`. Circulou pela primeira vez em 1999. Em inglês.)
+- PYTHON SOFTWARE FOUNDATION. *O tutorial de Python*. [S. l.], 2026. Disponível em: <https://docs.python.org/pt-br/3/tutorial/>. Acesso em: 23 dez. 2026. (O tutorial oficial, em português. Esta seção corresponde aos caps. 1 a 3.)
+- VANDERPLAS, Jake. *Guia do Python para data science: ferramentas essenciais para trabalhar com dados*. Rio de Janeiro: Alta Books, 2025. Prefácio. (Por que usar Python para trabalhar com dados.)

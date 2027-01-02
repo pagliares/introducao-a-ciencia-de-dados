@@ -13,7 +13,7 @@ Dez estudantes de um campus inventado organizam caronas. Quem já viajou com que
 - Quem deveria conhecer quem?
 - Quanto deve custar uma carona?
 
-No exercício 2 da disciplina, fazemos perguntas parecidas à DataSciencester, a rede social imaginada por Joel Grus no livro *Data science do zero*. Aqui a rede é outra, e o código é novo. Não há nenhum comando que você não tenha visto nas seções 4.1 a 4.4. O que muda é o tamanho do problema: agora as peças trabalham juntas.
+No exercício 2 da disciplina, fazemos perguntas parecidas à DataSciencester, a rede social imaginada por Grus (2016, cap. 1). Aqui a rede é outra, e o código é novo. Não há nenhum comando que você não tenha visto nas seções 4.1 a 4.4. O que muda é o tamanho do problema: agora as peças trabalham juntas.
 
 ## Uma rede vira dados
 
@@ -68,7 +68,7 @@ Ana 3
 Caio 3
 ```
 
-Fábio lidera. Essa medida se chama **centralidade de grau** (*degree centrality*). Ela é simples e, muitas vezes, basta. Elisa, com dois contatos, fica entre as últimas.
+Fábio lidera. Essa medida se chama **centralidade de grau** (*degree centrality*), e é com ela que Grus (2016, cap. 1) procura os conectores mais importantes da DataSciencester. Ela é simples e, muitas vezes, basta. Elisa, com dois contatos, fica entre as últimas.
 
 Mas olhe a figura de novo. O que acontece se Elisa trancar a matrícula?
 
@@ -93,7 +93,7 @@ print(alcanca("Ana", ausente="Caio"))
 ['Ana', 'Bia', 'Davi', 'Elisa', 'Fábio', 'Gabi', 'Hugo', 'Iara', 'João']
 ```
 
-Sem Caio, que tem três contatos, o recado de Ana chega a todos os outros. Sem Elisa, que tem dois, a rede se parte em duas. Ela é uma **ponte**.
+Sem Caio, que tem três contatos, o recado de Ana chega a todos os outros. Sem Elisa, que tem dois, a rede se parte em duas. Ela é uma **ponte**, um papel que Easley e Kleinberg (2010) estudam em detalhe.
 
 Quem é mais importante, Fábio ou Elisa? Depende da pergunta. Para reunir muita gente depressa, Fábio. Para que os dois grupos continuem ligados, Elisa. Uma empresa que demitisse "quem tem poucas conexões" poderia estar cortando justamente a ponte.
 
@@ -104,7 +104,7 @@ O laço `for p in avisados` percorre uma lista que cresce enquanto é percorrida
 
 ## Quem deveria conhecer quem?
 
-As redes sociais sugerem "pessoas que talvez você conheça". Uma regra simples é procurar os **contatos dos contatos**: gente com quem você nunca viajou, mas que viajou com colegas seus. E quanto mais colegas em comum, melhor.
+As redes sociais sugerem "pessoas que talvez você conheça". Uma regra simples, usada por Grus (2016, cap. 1), é procurar os **contatos dos contatos**: gente com quem você nunca viajou, mas que viajou com colegas seus. E quanto mais colegas em comum, melhor.
 
 ```python
 from collections import Counter
@@ -132,7 +132,7 @@ As duas condições do `if` tiram a própria pessoa e quem já é contato. Exper
 
 ### Por interesse
 
-Contato em comum não é o único critério. Alguém pode combinar com você sem ter nenhum colega na mesma roda:
+Contato em comum não é o único critério. Grus (2016, cap. 1) propõe também olhar os interesses. Alguém pode combinar com você sem ter nenhum colega na mesma roda:
 
 ```python
 interesses = {
@@ -184,7 +184,7 @@ viagens = [(12, 8), (18, 10), (25, 12), (27, 15), (35, 16), (48, 22),
            (52, 20), (60, 27), (75, 30), (90, 38), (110, 45)]
 ```
 
-São pares de quilômetros e reais. Alguém pergunta: "quanto se paga, em média, por cada distância?". Se agruparmos por distância exata, cada grupo terá uma viagem só, e a média não dirá nada. Quando os grupos ficam pequenos demais, a saída é criar **faixas**:
+São pares de quilômetros e reais. Alguém pergunta: "quanto se paga, em média, por cada distância?". Se agruparmos por distância exata, cada grupo terá uma viagem só, e a média não dirá nada. Quando os grupos ficam pequenos demais, a saída é criar **faixas**. Grus (2016, cap. 1) faz isso com salários e anos de experiência. Nós faremos com a distância:
 
 ```python
 def faixa(km):
@@ -261,10 +261,9 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-5).
 
 ## Fontes
 
-As pessoas, os interesses e as viagens são inventados. As perguntas seguem a ideia do primeiro capítulo de Grus:
+Obras citadas:
 
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 1. (A DataSciencester, a rede social do exercício 2.)
+- EASLEY, David; KLEINBERG, Jon. *Networks, crowds, and markets*. Cambridge: Cambridge University Press, 2010. Disponível em: <https://www.cs.cornell.edu/home/kleinber/networks-book/>. Acesso em: 23 dez. 2026. (Redes de pessoas, com pontes e laços fracos. Em inglês, com leitura gratuita no site.)
+- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Cap. 1. (A DataSciencester, a rede social do exercício 2.)
 
-Para ir além:
-
-- EASLEY, David; KLEINBERG, Jon. [*Networks, crowds, and markets*](https://www.cs.cornell.edu/home/kleinber/networks-book/). Cambridge: Cambridge University Press, 2010. (Redes de pessoas, com pontes e laços fracos. Em inglês, com leitura gratuita no site.)
+As pessoas, os interesses e as viagens são inventados. As perguntas seguem a ideia de Grus (2016, cap. 1).

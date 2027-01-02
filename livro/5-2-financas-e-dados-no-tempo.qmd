@@ -5,7 +5,7 @@ subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [24](../aulas/aula-24/index.qmd).
 
-Em agosto de 2002, a saca de 60 quilos de café saía de Minas Gerais para o exterior por 46 dólares, em média. Em dezembro de 2025, saiu por 463. Um produtor do Sul de Minas que tenha vivido os dois momentos cuidou da mesma planta, na mesma serra, e viu o preço em dólares multiplicar por dez.
+Em agosto de 2002, a saca de 60 quilos de café saía de Minas Gerais para o exterior por 46 dólares, em média. Em dezembro de 2025, saiu por 463 (Brasil, 2025). Um produtor do Sul de Minas que tenha vivido os dois momentos cuidou da mesma planta, na mesma serra, e viu o preço em dólares multiplicar por dez.
 
 A pergunta que ele faz todo ano é: vendo agora ou espero? Nesta seção vamos olhar para essa pergunta com dados. Já adianto que não sairemos daqui sabendo o preço do mês que vem. Sairemos sabendo desconfiar de quem diz que sabe.
 
@@ -15,7 +15,7 @@ Até aqui, quase todas as nossas tabelas podiam ser embaralhadas. Se eu trocar a
 
 ![Preço médio mensal da saca de 60 quilos de café exportada por Minas Gerais, de 2000 a 2025, e a mudança de cada mês. Fonte: MDIC, Comex Stat, posição 0901. [Baixar os dados](dados/exportacao-cafe-mg-mensal.csv).](figuras/preco-cafe.svg){fig-alt="Dois gráficos com o mesmo eixo de anos. No de cima, o preço em dólares cai até perto de 50 em 2002, chega a cerca de 310 em 2011, volta para perto de 130 em 2019 e sobe a mais de 460 no fim de 2025. No de baixo, as mudanças mensais em porcentagem ficam quase sempre entre menos 10 e mais 10, com sequências longas de meses positivos e de meses negativos."}
 
-Antes de qualquer conta, olhe. Costumo procurar três coisas numa série:
+Antes de qualquer conta, olhe. O conselho é de O'Neil e Schutt (2014, cap. 6), que começam pelos gráficos de poucos casos antes de modelar. Costumo procurar três coisas numa série:
 
 - **Tendência:** para onde ela vai no longo prazo? Aqui ela sobe, cai e sobe, sem uma direção única.
 - **Repetição:** existe um desenho que volta todo ano? No preço, não vejo. Na quantidade exportada, sim: ela depende da colheita e do embarque.
@@ -25,13 +25,13 @@ Uma quebra é um convite a perguntar o que aconteceu, e a resposta quase nunca e
 
 ### A data também é um dado sujo
 
-Horas e datas enganam mais do que parecem. "03/04" é 3 de abril em Varginha e 4 de março em Nova York. Um site registra acessos no horário de Londres, e o pico das 9 da manhã aparece ao meio-dia. O horário de verão cria um dia de 23 horas e outro de 25.
+Horas e datas enganam mais do que parecem, e O'Neil e Schutt (2014, cap. 6) as colocam entre as coisas mais difíceis de acertar. "03/04" é 3 de abril em Varginha e 4 de março em Nova York. Um site registra acessos no horário de Londres, e o pico das 9 da manhã aparece ao meio-dia. O horário de verão cria um dia de 23 horas e outro de 25.
 
 Há ainda uma escolha escondida: **de quanto em quanto tempo** contar. Acessos por minuto mostram ruído. Por ano, escondem o Natal. Eu usei o mês porque é assim que o governo publica o preço da exportação, e perdi tudo o que aconteceu dentro de cada mês.
 
 ## O que importa é a mudança
 
-Quem tem café para vender quer saber quanto o preço **mudou**. Em finanças, quase toda análise troca o preço pela mudança em porcentagem, chamada de **retorno** (*return*). Ela permite comparar uma saca com um boi, ou 2002 com 2025: subir 10 dólares era muito em 2002 e é pouco hoje.
+Quem tem café para vender quer saber quanto o preço **mudou**. Em finanças, quase toda análise troca o preço pela mudança em porcentagem, chamada de **retorno** (*return*). É o primeiro passo de O'Neil e Schutt (2014, cap. 6) ao tratar de finanças. A porcentagem permite comparar uma saca com um boi, ou 2002 com 2025: subir 10 dólares era muito em 2002 e é pouco hoje.
 
 Porcentagens têm uma pegadinha. Se o preço cai 50% e depois sobe 50%, voltou ao início? De 200 cai para 100, e 50% de 100 são 50. Ficou em 150. Para recuperar uma queda de 50% é preciso subir **100%**. Quem lê "caiu 50%, mas já subiu 50%" costuma respirar aliviado cedo demais.
 
@@ -54,7 +54,7 @@ Vamos tentar. Fiz quatro regras simples e testei cada uma em todos os meses de 2
 
 : {tbl-colwidths="[70,30]"}
 
-A regra mais preguiçosa ganhou de longe. Isso acontece muito com preços: o valor de hoje já carrega quase tudo o que se sabe, e o passado mais distante só atrapalha. A regra "igual ao último" é o **ponto de comparação** (*baseline*) obrigatório de qualquer previsão. Se um modelo sofisticado errar 3,1%, ele não serve para muita coisa. Pergunte sempre qual é o erro da regra preguiçosa.
+A regra mais preguiçosa ganhou de longe. Isso acontece muito com preços: o valor de hoje já carrega quase tudo o que se sabe, e o passado mais distante só atrapalha. A regra "igual ao último", que Hyndman e Athanasopoulos (2021) chamam de método ingênuo, é o **ponto de comparação** (*baseline*) obrigatório de qualquer previsão. Se um modelo sofisticado errar 3,1%, ele não serve para muita coisa. Pergunte sempre qual é o erro da regra preguiçosa.
 
 E ela não ajuda o produtor. Dizer "mês que vem será parecido com este" não responde se ele deve vender ou esperar.
 
@@ -66,7 +66,7 @@ Não. A média de março, com março no centro, usa fevereiro, março e **abril*
 
 Aqui o truque está à vista. Em geral, ele se esconde. Muitos programas calculam médias móveis centradas, e basta esquecer uma opção. Guarde uma regra: **quando o resultado parecer bom demais, procure o futuro dentro dos seus dados**. A seção [5.7](5-7-competicoes-de-dados.qmd) mostra outros disfarces.
 
-Cada informação tem duas datas: a do fato e a da **publicação**. O preço de março só foi divulgado em abril. Se eu fingir que o conhecia no dia 31 de março, já trapaceei.
+A regra de ouro de O'Neil e Schutt (2014, cap. 6) é nunca usar informação do futuro para prever algo agora. Segundo as autoras, cada informação tem duas datas: a do fato e a da **publicação**. O preço de março só foi divulgado em abril. Se eu fingir que o conhecia no dia 31 de março, já trapaceei.
 
 ### Treinar no passado, testar no depois
 
@@ -74,7 +74,7 @@ Na seção [3.3](3-3-modelos-e-analise-exploratoria.qmd), separamos uma parte do
 
 ## Por que é tão difícil
 
-Prever o preço do café não é como prever a hora do nascer do sol. O sol não lê previsões. O mercado lê. Se todos souberem que o preço vai subir amanhã, compram hoje, e ele sobe hoje. A previsão que se espalha destrói a si mesma.
+Prever o preço do café não é como prever a hora do nascer do sol. O sol não lê previsões. O mercado lê. Se todos souberem que o preço vai subir amanhã, compram hoje, e ele sobe hoje. A previsão que se espalha destrói a si mesma. O'Neil e Schutt (2014, cap. 6) tratam disso como o ciclo de retroalimentação do mercado.
 
 Além disso, o sinal é pequeno e o barulho é grande. Uma geada, uma guerra ou uma mudança de imposto valem mais do que todo o histórico. Com 312 meses de dados e milhares de regras possíveis, alguma terá funcionado muito bem **por sorte**. Quem testa mil regras e mostra só a melhor não descobriu nada.
 
@@ -147,11 +147,8 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-2).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- BRASIL. Ministério do Desenvolvimento, Indústria, Comércio e Serviços. *Comex Stat*. [Documentação da API](https://api-comexstat.mdic.gov.br/docs). (Valor e peso das exportações de café, posição 0901, por Minas Gerais, de janeiro de 2000 a dezembro de 2025. O preço é o valor dividido pelo peso, em dólares da época, sem descontar a inflação.)
-
-Para ir além:
-
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 6. (Registros com data e hora e modelagem financeira, em inglês.)
-- HYNDMAN, Rob J.; ATHANASOPOULOS, George. [*Forecasting: principles and practice*](https://otexts.com/fpp3/). 3. ed. Melbourne: OTexts, 2021. (O livro de referência sobre previsão, gratuito, em inglês.)
+- BRASIL. Ministério do Desenvolvimento, Indústria, Comércio e Serviços. *Comex Stat*. Brasília, DF, 2025. Disponível em: <https://api-comexstat.mdic.gov.br/docs>. Acesso em: 23 dez. 2026. (Valor e peso das exportações de café, posição 0901, por Minas Gerais, de janeiro de 2000 a dezembro de 2025. O preço é o valor dividido pelo peso, em dólares da época, sem descontar a inflação.)
+- HYNDMAN, Rob J.; ATHANASOPOULOS, George. *Forecasting: principles and practice*. 3. ed. Melbourne: OTexts, 2021. Disponível em: <https://otexts.com/fpp3/>. Acesso em: 23 dez. 2026. (O livro de referência sobre previsão, gratuito, em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 6. (Registros com data e hora e modelagem financeira, em inglês.)

@@ -9,7 +9,7 @@ Os códigos desta seção estão no [notebook do capítulo 4](https://colab.rese
 
 Até aqui, cada variável guardou um valor. Agora imagine as vendas de uma feira com 300 barracas. Criar `venda1`, `venda2`, `venda3` até `venda300` não tem cabimento, e nenhum laço consegue percorrer nomes assim.
 
-Precisamos de caixas em que caibam muitos valores. O Python tem quatro que você usará sempre, e a escolha depende da pergunta que pretende fazer:
+Precisamos de caixas em que caibam muitos valores. O Python tem quatro que você usará sempre, descritas em Grus (2016, cap. 2) e no tutorial oficial (Python Software Foundation, 2026b). A escolha depende da pergunta que pretende fazer:
 
 | Caixa | Pergunta que ela responde bem | Exemplo |
 |---|---|---|
@@ -160,7 +160,7 @@ não vendemos
 
 ### Uma linha de tabela
 
-Um dicionário representa bem uma pessoa, um município ou uma venda, com um nome para cada informação. Uma **lista de dicionários** é uma tabela inteira:
+Um dicionário representa bem uma pessoa, um município ou uma venda, com um nome para cada informação. Uma **lista de dicionários** é uma tabela inteira. Esta traz a população e o café de três municípios (IBGE, 2022, 2024):
 
 ```python
 municipios = [
@@ -203,7 +203,7 @@ print(contagem)
 
 A linha do meio diz: pegue a contagem atual dessa cidade, ou zero se for a primeira vez, some 1 e guarde. Acompanhe com lápis e papel as três primeiras respostas. Quando essa linha fizer sentido, você terá entendido dicionários.
 
-Como todo mundo precisa contar, já existe uma ferramenta pronta:
+Como todo mundo precisa contar, já existe uma ferramenta pronta no módulo `collections` (Python Software Foundation, 2026a):
 
 ```python
 from collections import Counter
@@ -239,7 +239,7 @@ Varginha [80, 120] 100.0
 Machado [45, 55] 50.0
 ```
 
-Separar em grupos, calcular em cada um e juntar os resultados: você vai repetir esse movimento a vida toda, com ferramentas cada vez mais curtas.
+Separar em grupos, calcular em cada um e juntar os resultados: você vai repetir esse movimento a vida toda, com ferramentas cada vez mais curtas. A próxima delas é o pandas, que VanderPlas (2025) ensina com calma.
 
 ## Conjuntos
 
@@ -304,11 +304,11 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-3).
 
 ## Fontes
 
-- PYTHON SOFTWARE FOUNDATION. [*O tutorial de Python: estruturas de dados*](https://docs.python.org/pt-br/3/tutorial/datastructures.html). (Listas, tuplas, conjuntos e dicionários, em português.)
-- PYTHON SOFTWARE FOUNDATION. [*collections: tipos de dados de contêineres*](https://docs.python.org/pt-br/3/library/collections.html). (`Counter` e `defaultdict`, em português.)
-- IBGE. *Censo Demográfico 2022* e *Produção Agrícola Municipal 2024*. Tabelas [4709](https://sidra.ibge.gov.br/tabela/4709) e [1613](https://sidra.ibge.gov.br/tabela/1613). (Os números dos três municípios. As vendas, os preços e as respostas da feira são inventados.)
+Obras citadas:
 
-Para ir além:
-
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 2. (As mesmas estruturas, com outros exemplos.)
-- VANDERPLAS, Jake. *Guia do Python para data science*. Rio de Janeiro: Alta Books, 2025. (O passo seguinte: tabelas com pandas.)
+- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Cap. 2. (As mesmas estruturas, com outros exemplos.)
+- IBGE. *Censo Demográfico 2022*: tabela 4709. Rio de Janeiro: IBGE, 2022. Disponível em: <https://sidra.ibge.gov.br/tabela/4709>. Acesso em: 23 dez. 2026. (A população dos três municípios.)
+- IBGE. *Produção Agrícola Municipal 2024*: tabela 1613. Rio de Janeiro: IBGE, 2024. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. Acesso em: 23 dez. 2026. (O café dos três municípios. As vendas, os preços e as respostas da feira são inventados.)
+- PYTHON SOFTWARE FOUNDATION. *collections: tipos de dados de contêineres*. [S. l.], 2026a. Disponível em: <https://docs.python.org/pt-br/3/library/collections.html>. Acesso em: 23 dez. 2026. (`Counter` e `defaultdict`, em português.)
+- PYTHON SOFTWARE FOUNDATION. *O tutorial de Python: estruturas de dados*. [S. l.], 2026b. Disponível em: <https://docs.python.org/pt-br/3/tutorial/datastructures.html>. Acesso em: 23 dez. 2026. (Listas, tuplas, conjuntos e dicionários, em português.)
+- VANDERPLAS, Jake. *Guia do Python para data science: ferramentas essenciais para trabalhar com dados*. Rio de Janeiro: Alta Books, 2025. (O passo seguinte: tabelas com pandas.)

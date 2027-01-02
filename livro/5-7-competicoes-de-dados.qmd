@@ -5,9 +5,9 @@ subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [29](../aulas/aula-29/index.qmd).
 
-Em 2006, a Netflix ofereceu um milhão de dólares a quem melhorasse em 10% as previsões de notas de filmes. Cerca de 40 mil equipes, de 186 países, tentaram durante quase três anos. No fim, duas empataram. Ganhou a que enviou a resposta **24 minutos** antes.
+Em 2006, a Netflix ofereceu um milhão de dólares a quem melhorasse em 10% as previsões de notas de filmes. Cerca de 40 mil equipes, de 186 países, tentaram durante quase três anos. No fim, duas empataram. Ganhou a que enviou a resposta **24 minutos** antes (Fortune, 2009).
 
-E o que a empresa fez com o programa vencedor? Não usou. Segundo a própria Netflix, o ganho de precisão não parecia justificar o esforço de engenharia para colocá-lo no ar.
+E o que a empresa fez com o programa vencedor? Não usou. Segundo a própria Netflix, o ganho de precisão não parecia justificar o esforço de engenharia para colocá-lo no ar (FlowingData, 2012).
 
 Essa história tem as duas metades desta seção. Competições são uma ótima escola, e o que elas premiam não é tudo o que importa.
 
@@ -22,7 +22,7 @@ O desenho é quase sempre o mesmo, e o site mais conhecido é o Kaggle:
 
 Repare no cuidado do item 4. Alguém pensou em como você trapacearia, mesmo sem querer.
 
-O que se aprende competindo: a terminar uma análise, a comparar ideias com um número, a ler a solução dos outros. O que não se aprende: a encontrar a pergunta, a conseguir os dados, a convencer alguém e a manter o programa funcionando. Na competição, alguém já fez essa parte.
+O'Neil e Schutt (2014, cap. 13) separam a competição "limpa", em que a tabela chega pronta, da que imita o mundo real. Aqui falo da primeira. O que se aprende competindo: a terminar uma análise, a comparar ideias com um número, a ler a solução dos outros. O que não se aprende: a encontrar a pergunta, a conseguir os dados, a convencer alguém e a manter o programa funcionando. Na competição, alguém já fez essa parte.
 
 ## Quem procura, acha
 
@@ -46,7 +46,7 @@ A defesa é dividir os dados em três partes:
 
 ## Bom demais para ser verdade
 
-Na seção [5.2](5-2-financas-e-dados-no-tempo.qmd), o futuro entrou escondido numa média. Esse é um dos disfarces do **vazamento**. Há outros. Os três casos abaixo são inventados, mas parecidos com histórias reais:
+Na seção [5.2](5-2-financas-e-dados-no-tempo.qmd), o futuro entrou escondido numa média. Esse é um dos disfarces do **vazamento**. Há outros. O'Neil e Schutt (2014, cap. 13) contam vários, da experiência de Claudia Perlich, que venceu competições e ajudou a achar vazamentos nelas. Os três casos abaixo são inventados, e o segundo se inspira num dos que estão no livro:
 
 **A pista que vem depois.** Um modelo prevê quais alunos vão abandonar o curso. Acerta 98%. A coluna mais importante é "data de devolução da carteirinha". Claro: quem devolve a carteirinha já saiu. No dia em que a previsão seria útil, essa coluna está vazia.
 
@@ -54,7 +54,7 @@ Na seção [5.2](5-2-financas-e-dados-no-tempo.qmd), o futuro entrou escondido n
 
 **A mesma pessoa dos dois lados.** A tabela tem dez exames de cada paciente. Embaralhei as linhas e separei treino e teste. Agora quase todo paciente está nas duas partes, e o modelo pode ir bem só por reconhecer a pessoa. É preciso sortear **pacientes**, e não linhas.
 
-Não é problema de iniciante. Em 2023, dois pesquisadores de Princeton reuniram levantamentos de 17 áreas científicas e contaram 294 artigos afetados por vazamento. Em vários, as conclusões otimistas desapareceram com a correção.
+Não é problema de iniciante. Kapoor e Narayanan (2023) reuniram levantamentos de 17 áreas científicas e contaram 294 artigos afetados por vazamento. Em vários, as conclusões otimistas desapareceram com a correção.
 
 ### Como se proteger
 
@@ -63,11 +63,11 @@ Não é problema de iniciante. Em 2023, dois pesquisadores de Princeton reuniram
 3. Separe o teste **antes** de limpar, preencher ou escolher colunas.
 4. Prefira dados em que você sabe como cada linha entrou na tabela.
 
-O item 4 é o mais trabalhoso e o mais importante. Nenhum programa descobre sozinho que duas listas foram coladas.
+O primeiro e o último conselhos são de O'Neil e Schutt (2014, cap. 13). O item 4 é o mais trabalhoso e o mais importante. Nenhum programa descobre sozinho que duas listas foram coladas.
 
 ## Uma nota só não basta
 
-O placar resume um modelo num número. Já vimos na seção [5.4](5-4-visualizacao-e-deteccao-de-fraudes.qmd) como a porcentagem de acertos engana. Há duas perguntas melhores, e elas não são a mesma.
+O placar resume um modelo num número. Já vimos na seção [5.4](5-4-visualizacao-e-deteccao-de-fraudes.qmd) como a porcentagem de acertos engana. Há duas perguntas melhores, e elas não são a mesma. O'Neil e Schutt (2014, cap. 13) tratam das duas, e o exemplo das cartas também vem de lá.
 
 **Ele ordena bem?** Uma ONG tem dinheiro para mil cartas e dez mil contatos. Não precisa saber a chance exata de cada um doar. Precisa que os mil mais prováveis estejam no alto da lista.
 
@@ -158,13 +158,13 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-7).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- FORTUNE. [*Box office boffo for brainiacs: the Netflix Prize*](https://fortune.com/2009/09/21/box-office-boffo-for-brainiacs-the-netflix-prize/). 21 set. 2009. (O prêmio, o número de equipes e os 24 minutos.)
-- FLOWINGDATA. [*Netflix never used its $1 million algorithm due to engineering costs*](https://flowingdata.com/?p=23269). 2012. (O trecho em que a Netflix explica por que não usou a solução vencedora.)
-- KAPOOR, Sayash; NARAYANAN, Arvind. [*Leakage and the reproducibility crisis in machine-learning-based science*](https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/). *Patterns*, v. 4, n. 9, 2023. (As 17 áreas e os 294 artigos.)
+- FLOWINGDATA. *Netflix never used its $1 million algorithm due to engineering costs*. 2012. Disponível em: <https://flowingdata.com/?p=23269>. Acesso em: 23 dez. 2026. (O trecho em que a Netflix explica por que não usou a solução vencedora.)
+- FORTUNE. *Box office boffo for brainiacs: the Netflix Prize*. 21 set. 2009. Disponível em: <https://fortune.com/2009/09/21/box-office-boffo-for-brainiacs-the-netflix-prize/>. Acesso em: 23 dez. 2026. (O prêmio, o número de equipes e os 24 minutos.)
+- KAPOOR, Sayash; NARAYANAN, Arvind. Leakage and the reproducibility crisis in machine-learning-based science. *Patterns*, v. 4, n. 9, 2023. Disponível em: <https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/>. Acesso em: 23 dez. 2026. (As 17 áreas e os 294 artigos.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Caps. 7 e 13. (Competições, vazamento e avaliação de modelos, em inglês.)
 
 Para ir além:
 
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Caps. 7 e 13. (Competições, vazamento e avaliação de modelos, em inglês.)
-- KAGGLE. [*Learn*](https://www.kaggle.com/learn). (Cursos curtos e gratuitos, com competições para iniciantes, em inglês.)
+- KAGGLE. *Learn*. [S. l.], [2026]. Disponível em: <https://www.kaggle.com/learn>. Acesso em: 23 dez. 2026. (Cursos curtos e gratuitos, com competições para iniciantes, em inglês.)

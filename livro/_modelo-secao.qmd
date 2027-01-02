@@ -13,7 +13,7 @@ Um parágrafo com o problema que motiva a seção, de preferência com dados bra
 
 ## Primeira ideia
 
-Texto próprio, com um exemplo próprio. Na primeira vez que um termo técnico aparece, traga também o nome em inglês: aprendizado de máquina (*machine learning*).
+Texto próprio, com um exemplo próprio. Quando a ideia for de outra pessoa, diga de quem, no sistema autor-data da ABNT: "Segundo Grus (2016, cap. 2), ..." ou, no fim da frase, (O'Neil; Schutt, 2014, cap. 1). Comece pelos livros da [bibliografia da disciplina](../referencias.qmd). Na primeira vez que um termo técnico aparece, traga também o nome em inglês: aprendizado de máquina (*machine learning*).
 
 ```python
 idades = [18, 19, 18, 22]
@@ -32,4 +32,10 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-X-Y).
 
 ## Fontes
 
-- SOBRENOME, Nome. *Título*. Cidade: Editora, ano. Cap. N. (Diga em uma linha o que o leitor encontra ali.)
+Obras citadas:
+
+- SOBRENOME, Nome. *Título*. Cidade: Editora, ano. Cap. N. Disponível em: <https://exemplo.org>. Acesso em: 2 jan. 2027. (Diga em uma linha o que o leitor encontra ali.)
+
+Para ir além:
+
+- Obras que o texto não cita, no mesmo formato. Confira as citações com `python3 scripts/conferir_citacoes_livro.py`.

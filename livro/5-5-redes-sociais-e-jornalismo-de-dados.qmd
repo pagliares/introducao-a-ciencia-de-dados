@@ -5,7 +5,7 @@ subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [27](../aulas/aula-27/index.qmd).
 
-Em janeiro de 2017, um grupo de voluntários enviou à Câmara dos Deputados 629 denúncias, envolvendo 216 deputados. Eles não tinham informante nem documento secreto. Tinham os recibos de reembolso que a própria Câmara publica e um programa que lia todos. Batizaram o programa de Rosie e o projeto de **Operação Serenata de Amor**.
+Em janeiro de 2017, um grupo de voluntários enviou à Câmara dos Deputados 629 denúncias, envolvendo 216 deputados. Eles não tinham informante nem documento secreto. Tinham os recibos de reembolso que a própria Câmara publica e um programa que lia todos. Batizaram o programa de Rosie e o projeto de **Operação Serenata de Amor** (Wikipedia, 2026).
 
 Ninguém lê três milhões de recibos. Um programa lê. Ele aponta os estranhos, e pessoas conferem. É a mesma receita da seção [5.4](5-4-visualizacao-e-deteccao-de-fraudes.qmd), agora do lado do cidadão.
 
@@ -13,7 +13,7 @@ Esta seção trata de dois tipos de história: as que aparecem quando olhamos pa
 
 ## Quando o dado é a ligação
 
-Quase todas as nossas tabelas descrevem coisas: municípios, pessoas, mensagens. Uma rede descreve o que há **entre** elas. Na seção [4.5](4-5-perguntas-a-uma-rede-de-pessoas.qmd) montamos uma com dez estudantes. Agora, uma de verdade: os 146 municípios do Sul e Sudoeste de Minas, ligados quando fazem divisa.
+Quase todas as nossas tabelas descrevem coisas: municípios, pessoas, mensagens. Uma rede descreve o que há **entre** elas. Na seção [4.5](4-5-perguntas-a-uma-rede-de-pessoas.qmd) montamos uma com dez estudantes. Agora, uma de verdade: os 146 municípios do Sul e Sudoeste de Minas, ligados quando fazem divisa (IBGE, 2022).
 
 ![Cada círculo é um município, e cada linha, uma divisa. O tamanho mostra quantos caminhos curtos passam por ali. Fonte: IBGE, malha municipal. [Baixar os dados](dados/divisas-sul-de-minas.csv).](figuras/rede-de-divisas.svg){fig-alt="Rede com o formato aproximado do Sul de Minas. Os círculos maiores, em laranja, são Alfenas, Carmo do Rio Claro e Três Corações, no centro. Os municípios das bordas têm círculos pequenos."}
 
@@ -21,7 +21,7 @@ São 381 divisas. Que perguntas esse desenho responde e a tabela não respondia?
 
 **Quem tem mais vizinhos?** Alfenas e Carmo do Rio Claro, com dez cada. A média é cinco. Contar as ligações de cada um é a medida de importância mais simples, o **grau** (*degree*).
 
-**Quem está no meio do caminho?** Para cada par de municípios, procurei o caminho que atravessa menos divisas e contei por onde passa. Alfenas aparece em cerca de um quarto de todos os pares. Essa medida se chama **intermediação** (*betweenness*). Quem tem intermediação alta liga partes que, sem ele, ficariam mais distantes.
+**Quem está no meio do caminho?** Para cada par de municípios, procurei o caminho que atravessa menos divisas e contei por onde passa. Alfenas aparece em cerca de um quarto de todos os pares. Essa medida se chama **intermediação** (*betweenness*). As duas medidas são explicadas por O'Neil e Schutt (2014, cap. 10), e Grus (2016, cap. 22) programa a segunda passo a passo. Quem tem intermediação alta liga partes que, sem ele, ficariam mais distantes.
 
 **Em quantos passos uma notícia chega?** Suponha que ela atravesse uma divisa por dia. Saindo de Alfenas, chega a todos em 10 dias. Saindo de Extrema, na ponta sul, em 14. O melhor ponto de partida é Elói Mendes ou Cordislândia: 8 dias. Nenhum dos dois é grande nem tem muitos vizinhos. Estão bem no centro.
 
@@ -35,7 +35,7 @@ Isso vale em dobro para as redes sociais. "Seguir" não é ser amigo. "Compartil
 
 ### Como as coisas se espalham
 
-Quando alguém compartilha uma notícia, a rede guarda **de quem veio** e **a que horas**. Com isso se reconstrói o caminho. Uma notícia com cem mil visualizações pode ter vindo de uma página enorme que falou com todos de uma vez, ou de uma corrente que passou de mão em mão. O total é igual, e as histórias são opostas.
+Quando alguém compartilha uma notícia, a rede guarda **de quem veio** e **a que horas**. Com isso se reconstrói o caminho. O'Neil e Schutt (2014, cap. 9) descrevem um projeto que fez isso com as notícias do *New York Times* no Twitter, e avisam que parte das ligações é estimada. Uma notícia com cem mil visualizações pode ter vindo de uma página enorme que falou com todos de uma vez, ou de uma corrente que passou de mão em mão. O total é igual, e as histórias são opostas.
 
 É assim que pesquisadores estudam boatos. Cem contas criadas na mesma semana que publicam a mesma frase no mesmo minuto não são cem pessoas com a mesma opinião.
 
@@ -43,7 +43,7 @@ Quando alguém compartilha uma notícia, a rede guarda **de quem veio** e **a qu
 
 O **jornalismo de dados** usa tabelas como o repórter tradicional usa entrevistas: como fonte. E toda fonte precisa ser interrogada. Quem fez a tabela? Para quê? O que ficou de fora?
 
-Um exemplo brasileiro. Em 2019, a Repórter Brasil, a Agência Pública e a organização suíça Public Eye publicaram um mapa dos agrotóxicos encontrados na água de cada município do país. Os dados existiam no Ministério da Saúde: eram os testes de 27 substâncias que as empresas de abastecimento devem fazer. Estavam lá, mas quase ninguém sabia. A equipe pediu as planilhas pela Lei de Acesso à Informação e as transformou numa pergunta que qualquer pessoa faz: **o que tem na água da minha cidade?**
+Um exemplo brasileiro. Em 2019, a Repórter Brasil, a Agência Pública e a organização suíça Public Eye publicaram um mapa dos agrotóxicos encontrados na água de cada município do país (Agência Pública; Repórter Brasil, 2019). Os dados existiam no Ministério da Saúde: eram os testes de 27 substâncias que as empresas de abastecimento devem fazer. Estavam lá, mas quase ninguém sabia. A equipe pediu as planilhas pela Lei de Acesso à Informação e as transformou numa pergunta que qualquer pessoa faz: **o que tem na água da minha cidade?**
 
 Veja o que a equipe fez além de contar:
 
@@ -61,11 +61,11 @@ Quando o caso estranho é uma prefeitura, publicar cedo demais já é ruim. Quan
 
 ## Como conseguir os dados
 
-Há quatro portas. Tente nesta ordem.
+Há quatro portas. A API e a raspagem são as que O'Neil e Schutt (2014, cap. 4) e Grus (2016, cap. 9) ensinam. Acrescentei o arquivo pronto e o pedido. Tente nesta ordem.
 
 1. **O arquivo pronto.** Portais como o do IBGE, o Dados Abertos do governo federal e o Tesouro Nacional oferecem tabelas para baixar.
 2. **A API.** É uma porta de serviço do site, feita para programas. Você pede por um endereço e recebe os dados já organizados.
-3. **O pedido.** A **Lei de Acesso à Informação** (Lei 12.527, de 2011) obriga os órgãos públicos a responder em até 20 dias, com mais 10 de prorrogação. Qualquer pessoa pode pedir, sem explicar o motivo.
+3. **O pedido.** A **Lei de Acesso à Informação** (Brasil, 2011) obriga os órgãos públicos a responder em até 20 dias, com mais 10 de prorrogação. Qualquer pessoa pode pedir, sem explicar o motivo.
 4. **A raspagem** (*web scraping*). Um programa abre a página, como o navegador, e copia o que interessa.
 
 A quarta porta fica por último por uma razão prática: o site muda o desenho, e o seu programa quebra. E por uma razão de respeito.
@@ -152,14 +152,11 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-5).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- WIKIPEDIA. [*Operation Serenata de Amor*](https://en.wikipedia.org/wiki/Operation_Serenata_de_Amor). (Os números da Rosie e das denúncias de 2017, com as reportagens da época.)
-- AGÊNCIA PÚBLICA; REPÓRTER BRASIL. [*Sobre o mapa dos agrotóxicos na água*](https://apublica.org/2019/05/sobre-o-mapa-dos-agrotoxicos-na-agua/). 2019. (A origem dos dados, os 27 agrotóxicos, os anos de 2014 a 2017 e os limites do levantamento.)
-- BRASIL. [*Lei nº 12.527, de 18 de novembro de 2011*](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm). (A Lei de Acesso à Informação. O prazo está no artigo 11.)
-- IBGE. *Malha municipal digital* e *Censo Demográfico 2022*, tabela 4709. [Documentação da API](https://servicodados.ibge.gov.br/api/docs/agregados?versao=3). (As divisas foram calculadas a partir da malha.)
-
-Para ir além:
-
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 10. (Redes sociais e jornalismo de dados, em inglês.)
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Caps. 9 e 22. (Como obter dados pela internet e como analisar redes.)
+- AGÊNCIA PÚBLICA; REPÓRTER BRASIL. *Sobre o mapa dos agrotóxicos na água*. 2019. Disponível em: <https://apublica.org/2019/05/sobre-o-mapa-dos-agrotoxicos-na-agua/>. Acesso em: 23 dez. 2026. (A origem dos dados, os 27 agrotóxicos, os anos de 2014 a 2017 e os limites do levantamento.)
+- BRASIL. Lei nº 12.527, de 18 de novembro de 2011. Regula o acesso a informações [...]. Brasília, DF: Presidência da República, 2011. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm>. Acesso em: 23 dez. 2026. (A Lei de Acesso à Informação. O prazo está no artigo 11.)
+- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Caps. 9 e 22. (Como obter dados pela internet e como analisar redes.)
+- IBGE. *Malha municipal digital* e *Censo Demográfico 2022*, tabela 4709. Rio de Janeiro: IBGE, 2022. Disponível em: <https://servicodados.ibge.gov.br/api/docs/agregados?versao=3>. Acesso em: 23 dez. 2026. (As divisas foram calculadas a partir da malha.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Caps. 4, 9 e 10. (Redes sociais e jornalismo de dados, em inglês.)
+- WIKIPEDIA. *Operation Serenata de Amor*. [S. l.], 2026. Disponível em: <https://en.wikipedia.org/wiki/Operation_Serenata_de_Amor>. Acesso em: 23 dez. 2026. (Os números da Rosie e das denúncias de 2017, com as reportagens da época.)

@@ -15,9 +15,9 @@ A seção [6.1](6-1-o-mercado-de-dados-no-brasil.qmd) mostrou como ler o mercado
 
 "Quem faz estágio consegue emprego mais fácil." Parece óbvio. Mas você leu a seção [5.6](5-6-causalidade-e-saude.qmd) e já tem uma pergunta pronta: quem faz estágio não é diferente de quem não faz? Talvez seja mais organizado, tenha mais contatos ou more numa cidade com mais empresas. Comparar os dois grupos não separa o efeito do estágio do efeito de tudo isso.
 
-Um grupo de economistas dos Estados Unidos resolveu o problema com um sorteio. Em 2013, eles enviaram cerca de 9.400 **currículos fictícios** a vagas reais de início de carreira em áreas de negócios, como bancos, seguros e vendas. Um sorteio decidia quais currículos traziam um estágio de três meses, feito antes da formatura. Depois, bastou contar os convites para entrevista.
+Nunley *et al.* (2016), economistas dos Estados Unidos, resolveram o problema com um sorteio. Em 2013, eles enviaram cerca de 9.400 **currículos fictícios** a vagas reais de início de carreira em áreas de negócios, como bancos, seguros e vendas. Um sorteio decidia quais currículos traziam um estágio de três meses, feito antes da formatura. Depois, bastou contar os convites para entrevista.
 
-![De cada cem currículos, quantos receberam convite para entrevista. O experimento foi feito em sete cidades dos Estados Unidos, em 2013. Fonte: Nunley e outros (2016).](figuras/curriculos-com-estagio.svg){fig-alt="Dois quadros com cem pontos cada. Entre os currículos sem estágio, 16 pontos estão destacados. Entre os currículos com estágio, 18."}
+![De cada cem currículos, quantos receberam convite para entrevista. O experimento foi feito em sete cidades dos Estados Unidos, em 2013. Fonte: Nunley *et al.* (2016).](figuras/curriculos-com-estagio.svg){fig-alt="Dois quadros com cem pontos cada. Entre os currículos sem estágio, 16 pontos estão destacados. Entre os currículos com estágio, 18."}
 
 O estágio aumentou os convites em cerca de **14%**. Parece muito. Olhe agora os pontos: são 16 convites em cada cem sem estágio e 18 com. As duas frases contam o mesmo resultado, a primeira em relação ao que já havia, a segunda em pontos. Peça sempre as duas.
 
@@ -31,7 +31,7 @@ E um currículo só mostra que o estágio existiu. O que você aprende nele, e q
 
 ## O estágio no nosso curso
 
-O projeto pedagógico do Bacharelado em Ciência de Dados da UNIFAL-MG prevê dois tipos:
+O projeto pedagógico do Bacharelado em Ciência de Dados (UNIFAL-MG, 2027) prevê dois tipos:
 
 | | Obrigatório | Não obrigatório |
 |---|---|---|
@@ -45,7 +45,7 @@ Horas de um estágio não obrigatório não viram estágio obrigatório sozinhas
 
 ### O que a lei garante
 
-Estágio não é emprego barato. A Lei nº 11.788, de 2008, chama-o de **ato educativo** e impõe limites:
+Estágio não é emprego barato. A lei do estágio (Brasil, 2008) chama-o de **ato educativo** e impõe limites:
 
 - no ensino superior, até **6 horas por dia e 30 por semana**, e a jornada cai pelo menos à metade no período de provas;
 - até **dois anos** no mesmo lugar, com exceção para estagiários com deficiência;
@@ -57,7 +57,7 @@ O último item é o que eu mais valorizo. Um estágio sem ninguém que responda 
 
 ### Antes do primeiro dia
 
-Na UNIFAL-MG, ninguém começa a estagiar antes de o **Termo de Compromisso de Estágio** (TCE) e o plano de atividades estarem assinados por todos. O caminho é este:
+Na UNIFAL-MG, ninguém começa a estagiar antes de o **Termo de Compromisso de Estágio** (TCE) e o plano de atividades estarem assinados por todos (UNIFAL-MG, [2027b]). O caminho é este:
 
 1. Procure a **Comissão de Estágio** do curso. Ela informa as regras, entre elas a partir de que período você pode estagiar.
 2. Combine com um professor a orientação.
@@ -93,8 +93,8 @@ E há o que **não** se publica: dados do estágio ou do emprego, mesmo sem os n
 
 As primeiras oportunidades ficam a poucos metros da sala de aula, e quem está começando costuma descobri-las tarde.
 
-- **Projetos de extensão.** A universidade trabalha com gente de fora dela. Um dos projetos registrados, *Programação no dia a dia de empresas e pessoas comuns*, entrevista empresários e moradores, encontra tarefas repetitivas e escreve soluções em Python. É o processo da seção [3.4](3-4-o-processo-de-ciencia-de-dados.qmd) com pessoas de verdade.
-- **Empresa júnior.** É uma associação de estudantes que presta serviços com a orientação de professores. O trabalho é voluntário, e o dinheiro dos projetos volta para a própria empresa. No campus Varginha há a **Valor Jr.**, tocada por alunos de Economia, Administração Pública e Ciências Atuariais. Pergunte como alunos do nosso curso podem participar.
+- **Projetos de extensão.** A universidade trabalha com gente de fora dela. Um dos projetos registrados, *Programação no dia a dia de empresas e pessoas comuns*, entrevista empresários e moradores, encontra tarefas repetitivas e escreve soluções em Python (UNIFAL-MG, 2025). É o processo da seção [3.4](3-4-o-processo-de-ciencia-de-dados.qmd) com pessoas de verdade.
+- **Empresa júnior.** É uma associação de estudantes que presta serviços com a orientação de professores. O trabalho é voluntário, e o dinheiro dos projetos volta para a própria empresa (Brasil, 2016). No campus Varginha há a **Valor Jr.**, tocada por alunos de Economia, Administração Pública e Ciências Atuariais (Jornal UNIFAL-MG, 2026). Pergunte como alunos do nosso curso podem participar.
 - **Monitoria e pesquisa.** Explicar a matéria a um colega é treino para explicar um resultado a um chefe.
 - **Evento Compartilhe.** É organizado pelo Programa Tutorial Acadêmico. Ex-alunos contam o que fizeram depois do curso. É o lugar mais fácil para a conversa que proponho adiante.
 
@@ -102,12 +102,12 @@ Parte disso também conta horas para o diploma, em extensão ou em atividades co
 
 ## Fora dela, no Sul de Minas
 
-A página do setor de estágio traz uma lista de lugares que já receberam alunos do campus: prefeituras da região, como as de Varginha, Três Pontas e Elói Mendes, a Receita Federal, bancos, cooperativas de crédito, indústrias, transportadoras, o Sebrae. A lista não tem data, e nem todos devem ter vaga agora. Mas repare: quase nenhum é uma "empresa de dados", e todos têm dados.
+A página do campus (UNIFAL-MG, [2027a]) traz uma lista de lugares que já receberam os nossos alunos: prefeituras da região, como as de Varginha, Três Pontas e Elói Mendes, a Receita Federal, bancos, cooperativas de crédito, indústrias, transportadoras, o Sebrae. A lista não tem data, e nem todos devem ter vaga agora. Mas repare: quase nenhum é uma "empresa de dados", e todos têm dados.
 
 Vale acompanhar também:
 
-- o **Porto Inovação**, parque tecnológico instalado no Porto Seco, em Varginha, que apoiou por carta a criação do nosso curso;
-- o **HackTown**, festival de inovação em Santa Rita do Sapucaí. Em setembro de 2026 foram cinco dias e mais de 700 atividades, com um público estimado em 15 mil pessoas. Até o começo de 2027, não encontrei a data da próxima edição.
+- o **Porto Inovação**, parque tecnológico instalado no Porto Seco, em Varginha (Agência Minas, 2024), que apoiou por carta a criação do nosso curso;
+- o **HackTown**, festival de inovação em Santa Rita do Sapucaí. Em setembro de 2026 foram cinco dias e mais de 700 atividades, com um público estimado em 15 mil pessoas (Diário do Comércio, 2026). Até o começo de 2027, não encontrei a data da próxima edição.
 
 ### Comunidades e eventos
 
@@ -128,7 +128,7 @@ Num evento, não tente ver tudo. Escolha três palestras, faça uma pergunta e f
 
 Quem ajuda mais a achar trabalho: o melhor amigo ou um conhecido distante?
 
-Pesquisadores testaram isso com a rede profissional LinkedIn. Ao longo de cinco anos, o site variou por sorteio as sugestões de "pessoas que você talvez conheça" de mais de **20 milhões** de usuários. Uns receberam mais sugestões de gente próxima. Outros, de gente distante. Depois se viu quem mudou de emprego.
+Rajkumar *et al.* (2022) testaram isso com a rede profissional LinkedIn. Ao longo de cinco anos, o site variou por sorteio as sugestões de "pessoas que você talvez conheça" de mais de **20 milhões** de usuários. Uns receberam mais sugestões de gente próxima. Outros, de gente distante. Depois se viu quem mudou de emprego.
 
 Ganharam os **laços moderadamente fracos**: pessoas com quem se tem alguns conhecidos em comum, por volta de dez, e pouca conversa. Amigos muito próximos ajudaram menos. Nas áreas mais digitais, a vantagem dos laços fracos foi maior.
 
@@ -237,17 +237,19 @@ O livro termina aqui, e o curso está começando. Guarde este plano e abra-o de 
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- NUNLEY, John M. *et al.* College major, internship experience, and employment opportunities: estimates from a résumé audit. *Labour Economics*, v. 38, p. 37–46, 2016. [Versão aberta, de 2015](https://cla.auburn.edu/econwp/Archives/2015/2015-09.pdf). (O experimento com os currículos. Em inglês.)
-- RAJKUMAR, Karthik *et al.* A causal test of the strength of weak ties. *Science*, v. 377, n. 6612, p. 1304–1310, 2022. [Resumo](https://pubmed.ncbi.nlm.nih.gov/36107999/) e [notícia do MIT](https://news.mit.edu/2022/weak-ties-linkedin-employment-0915). (O experimento do LinkedIn. Em inglês.)
-- BRASIL. [Lei nº 11.788, de 25 de setembro de 2008](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm). (A lei do estágio: veja os arts. 3º e 9º a 14.)
-- BRASIL. [Lei nº 13.267, de 6 de abril de 2016](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13267.htm). (As empresas juniores.)
-- UNIFAL-MG. [*Projeto pedagógico do curso de Ciência de Dados*](https://academico.unifal-mg.edu.br/sitecurso/arquivositecurso.php?arquivoId=837). Varginha, 2027. (Itens 3.4.1 a 3.4.6: disciplinas, atividades complementares, Evento Compartilhe e estágio.)
-- UNIFAL-MG. [*Estágio*](https://www.unifal-mg.edu.br/graduacao/cursos/estagio/), da Prograd, e [*Parcerias*](https://www.unifal-mg.edu.br/varginha/parcerias/), do campus Varginha. Consulta em jan. 2027. (O passo a passo, as perguntas frequentes e os lugares que já receberam estagiários.)
-- UNIFAL-MG. [*Portfólio de programas e projetos de extensão*](https://www.unifal-mg.edu.br/extensao/wp-content/uploads/sites/96/2025/10/PORTFOLIO-PROGRAMAS-E-PROJETOS.pdf). 2025. (O projeto de programação para a comunidade.)
-- JORNAL UNIFAL-MG. [*Empresa Júnior da UNIFAL-MG participa de curso de capacitação em parceria com o Sebrae*](https://jornal.unifal-mg.edu.br/empresa-junior-da-unifal-mg-participa-de-curso-de-capacitacao-em-parceria-com-o-sebrae/). 26 ago. 2026. (A Valor Jr.)
-- DIÁRIO DO COMÉRCIO. [*HackTown 2026: dez anos depois, festival consolida Santa Rita do Sapucaí como vitrine de inovação em Minas*](https://diariodocomercio.com.br/economia/hacktown-2026-balanco-completo-destaques/). 7 set. 2026; AGÊNCIA MINAS. [*Varginha lança primeiro parque tecnológico 100% privado de Minas*](https://www.agenciaminas.mg.gov.br/noticia/varginha-lanca-primeiro-parque-tecnologico-100-privado-de-minas-e-impulsiona-ambiente-de-inovacao-no-estado). Nov. 2024. (O festival e o parque.)
+- AGÊNCIA MINAS. *Varginha lança primeiro parque tecnológico 100% privado de Minas*. Nov. 2024. Disponível em: <https://www.agenciaminas.mg.gov.br/noticia/varginha-lanca-primeiro-parque-tecnologico-100-privado-de-minas-e-impulsiona-ambiente-de-inovacao-no-estado>. Acesso em: 1 jan. 2027. (O parque.)
+- BRASIL. Lei nº 11.788, de 25 de setembro de 2008. Dispõe sobre o estágio de estudantes [...]. Brasília, DF: Presidência da República, 2008. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm>. Acesso em: 1 jan. 2027. (A lei do estágio: veja os arts. 3º e 9º a 14.)
+- BRASIL. Lei nº 13.267, de 6 de abril de 2016. Disciplina a criação e a organização das [...] empresas juniores [...]. Brasília, DF: Presidência da República, 2016. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13267.htm>. Acesso em: 1 jan. 2027. (As empresas juniores.)
+- DIÁRIO DO COMÉRCIO. *HackTown 2026: dez anos depois, festival consolida Santa Rita do Sapucaí como vitrine de inovação em Minas*. 7 set. 2026. Disponível em: <https://diariodocomercio.com.br/economia/hacktown-2026-balanco-completo-destaques/>. Acesso em: 1 jan. 2027. (O festival.)
+- JORNAL UNIFAL-MG. *Empresa Júnior da UNIFAL-MG participa de curso de capacitação em parceria com o Sebrae*. 26 ago. 2026. Disponível em: <https://jornal.unifal-mg.edu.br/empresa-junior-da-unifal-mg-participa-de-curso-de-capacitacao-em-parceria-com-o-sebrae/>. Acesso em: 1 jan. 2027. (A Valor Jr.)
+- NUNLEY, John M. *et al.* College major, internship experience, and employment opportunities: estimates from a résumé audit. *Labour Economics*, v. 38, p. 37–46, 2016. Versão aberta, de 2015: <https://cla.auburn.edu/econwp/Archives/2015/2015-09.pdf>. Acesso em: 1 jan. 2027. (O experimento com os currículos. Em inglês.)
+- RAJKUMAR, Karthik *et al.* A causal test of the strength of weak ties. *Science*, v. 377, n. 6612, p. 1304–1310, 2022. Resumo: <https://pubmed.ncbi.nlm.nih.gov/36107999/>. Acesso em: 1 jan. 2027. Notícia do MIT: <https://news.mit.edu/2022/weak-ties-linkedin-employment-0915>. Acesso em: 1 jan. 2027. (O experimento do LinkedIn. Em inglês.)
+- UNIFAL-MG. Campus Varginha. *Parcerias*. Varginha, [2027a]. Disponível em: <https://www.unifal-mg.edu.br/varginha/parcerias/>. Acesso em: 1 jan. 2027. (Os lugares que já receberam estagiários.)
+- UNIFAL-MG. *Portfólio de programas e projetos de extensão*. Alfenas, 2025. Disponível em: <https://www.unifal-mg.edu.br/extensao/wp-content/uploads/sites/96/2025/10/PORTFOLIO-PROGRAMAS-E-PROJETOS.pdf>. Acesso em: 1 jan. 2027. (O projeto de programação para a comunidade.)
+- UNIFAL-MG. Pró-Reitoria de Graduação. *Estágio*. Alfenas, [2027b]. Disponível em: <https://www.unifal-mg.edu.br/graduacao/cursos/estagio/>. Acesso em: 1 jan. 2027. (O passo a passo e as perguntas frequentes.)
+- UNIFAL-MG. *Projeto pedagógico do curso de Ciência de Dados*. Varginha, 2027. Disponível em: <https://academico.unifal-mg.edu.br/sitecurso/arquivositecurso.php?arquivoId=837>. Acesso em: 1 jan. 2027. (Itens 3.4.1 a 3.4.6: disciplinas, atividades complementares, Evento Compartilhe e estágio.)
 
 Este resumo da lei não substitui a leitura dela. As regras da universidade mudam: confira a versão atual.
 
