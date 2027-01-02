@@ -27,7 +27,7 @@ Use o Google Colab, que é gratuito e roda no navegador. Cada capítulo tem um n
 
 ## Como aproveitar o "Pratique"
 
-Toda seção tem exercícios, e as respostas ficam no [Apêndice A](apendice-a-respostas.qmd), no fim do livro. Tente resolver antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta é um exemplo, e a sua pode ser diferente e boa.
+Toda seção tem exercícios, e as respostas ficam no [Apêndice A](apendice-a-respostas.qmd), no fim do livro. Tente resolver antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta do livro é apenas um exemplo: a sua pode ser diferente e também estar correta.
 
 ## Site, PDF e repositório
 
