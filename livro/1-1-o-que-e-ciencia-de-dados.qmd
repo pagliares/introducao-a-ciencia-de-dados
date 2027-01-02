@@ -17,7 +17,7 @@ Com dois números, quase nada. Falta saber se quedas assim são comuns, o que ac
 
 ## Por que há tantos dados
 
-Contar safras não é novidade. O que mudou foi a quantidade de coisas que deixam registro. Durante a maior parte da história, registrar custava caro: alguém precisava ir até o lugar, perguntar, anotar e guardar o papel. Hoje, muitos registros nascem sozinhos, como sobra de outra atividade.
+Contar safras não é novidade. O que mudou foi a quantidade de coisas que deixam registro. Durante a maior parte da história, registrar custava caro: alguém precisava ir até o lugar, perguntar, anotar e guardar o papel. Hoje, muitos registros são gerados automaticamente, como consequência de outra atividade.
 
 O Pix é um bom exemplo. Ele foi criado para transferir dinheiro, e não para produzir dados. Mesmo assim, cada transferência registra quem pagou, quem recebeu, quanto e quando. Foram quase 80 bilhões de transações em 2025, cerca de 2.500 por segundo.
 
@@ -180,7 +180,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-1-1).
 
 ## Resumo
 
-- Muitos dados nascem como sobra de outras atividades, mas só viram resposta quando alguém faz uma boa pergunta.
+- Muitos dados são gerados como consequência de outras atividades, mas só viram resposta quando alguém faz uma boa pergunta.
 - Ciência de dados é responder perguntas sobre o mundo a partir de dados, com estatística, computação e conhecimento do assunto, de um jeito que se possa conferir.
 - Um número sozinho engana. Compare-o com outros anos, outros lugares ou outros grupos.
 - Perguntas descritivas, exploratórias, preditivas e causais pedem cuidados diferentes.

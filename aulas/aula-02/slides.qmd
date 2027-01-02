@@ -107,7 +107,7 @@ Nosso livro 1.1 · *Por que há tantos dados*
 :::
 
 - **Antes:** alguém precisava ir até o lugar, perguntar, anotar e guardar o papel.
-- **Hoje:** muitos registros nascem sozinhos, como **sobra de outra atividade**.
+- **Hoje:** muitos registros são gerados automaticamente, como **consequência de outra atividade**.
 
 O Pix foi criado para transferir dinheiro, e não para produzir dados. Mesmo assim, cada transferência registra quem pagou, quem recebeu, quanto e quando.
 
