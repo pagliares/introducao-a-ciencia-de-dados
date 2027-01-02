@@ -11,7 +11,7 @@ Este capítulo conta como a ciência de dados se tornou uma área e uma profiss�
 
 Até uns vinte anos atrás, uma loja de Varginha anotava a venda num talão de papel. Uma via ia para o cliente e a outra ficava numa caixa, no fundo da loja. Para saber quantos pacotes de café a cidade comprou em março, alguém teria de abrir as caixas de todas as lojas. Ninguém fazia isso.
 
-A primeira nota fiscal eletrônica do Brasil foi emitida em setembro de 2006. Desde então, só o sistema do Rio Grande do Sul, que atende também outros estados, autorizou 147 bilhões de documentos fiscais. O volume passa de 65 milhões por dia.
+A primeira nota fiscal eletrônica do Brasil foi emitida em setembro de 2006. Desde então, só o sistema do Rio Grande do Sul, que atende também outros estados, autorizou 147 bilhões de documentos fiscais. O volume passa de 65 milhões por dia (Rio Grande do Sul, 2026).
 
 A venda de café é a mesma. O que mudou é que ela agora deixa um registro que um computador consegue ler, somar e comparar com milhões de outros. Nesta seção, vamos ver o que essa mudança tem de novo, o que há de exagero no que se fala dela e o que acontece quando os dados passam a mexer com a gente.
 
@@ -19,7 +19,10 @@ A venda de café é a mesma. O que mudou é que ela agora deixa um registro que 
 
 Você vai ouvir muito a expressão **Big Data**, que quer dizer "dados grandes". Ela circula desde os anos 1990 e virou moda por volta de 2010. Quase nunca vem com uma medida.
 
-Em 2001, o analista Doug Laney descreveu três dificuldades que o comércio eletrônico trazia para quem cuidava dos dados das empresas. As três começam com V, e a lista pegou:
+O analista Doug Laney (2001) descreveu três dificuldades que o comércio eletrônico trazia para quem cuidava dos dados das empresas. As três começam com V, e a lista pegou. Elas estão no @quadro-tres-v.
+
+::: {#quadro-tres-v}
+As três dificuldades descritas por Laney
 
 | Dificuldade | O problema | Exemplo |
 |---|---|---|
@@ -29,9 +32,12 @@ Em 2001, o analista Doug Laney descreveu três dificuldades que o comércio elet
 
 : {tbl-colwidths="[18,42,40]"}
 
+Fonte: elaboração do autor, com base em Laney (2001).
+:::
+
 Depois disso, outras pessoas acrescentaram mais palavras com V. Para começar, três bastam.
 
-Vale fazer uma conta para sentir o tamanho. A tabela do café da seção [1.1](1-1-o-que-e-ciencia-de-dados.qmd), com 146 municípios e 25 anos, tem 3.650 linhas e ocupa cerca de 200 KB, menos do que uma foto do seu celular. O Pix teve quase 80 bilhões de transações em 2025. Se cada uma ocupar 200 bytes, um valor que estou supondo, são 16 terabytes por ano. Não cabe no seu notebook, e ler tudo em sequência levaria muitas horas.
+Vale fazer uma conta para sentir o tamanho. A tabela do café da seção [1.1](1-1-o-que-e-ciencia-de-dados.qmd), com 146 municípios e 25 anos, tem 3.650 linhas e ocupa cerca de 200 KB, menos do que uma foto do seu celular. O Pix teve quase 80 bilhões de transações em 2025 (Itatiaia, 2026). Se cada uma ocupar 200 bytes, um valor que estou supondo, são 16 terabytes por ano. Não cabe no seu notebook, e ler tudo em sequência levaria muitas horas.
 
 Daí vem uma definição prática, que não depende de um número fixo:
 
@@ -41,7 +47,7 @@ Por essa definição, "grande" depende de quem trabalha e de quando. O que era g
 
 ## O que é exagero
 
-Quando uma ideia vira moda, as promessas crescem mais depressa do que os resultados. O mercado chama isso de ***hype***: a empolgação que a propaganda alimenta e que os fatos ainda não sustentam. Já aconteceu com o Big Data e acontece hoje com a inteligência artificial. Três frases aparecem sempre.
+Quando uma ideia vira moda, as promessas crescem mais depressa do que os resultados. O mercado chama isso de ***hype***: a empolgação que a propaganda alimenta e que os fatos ainda não sustentam. O'Neil e Schutt (2014, cap. 1) abrem o livro com a mesma desconfiança: reclamam de termos sem definição clara e da falta de respeito por quem já trabalhava com isso. Já aconteceu com o Big Data e acontece hoje com a inteligência artificial. Três frases aparecem sempre.
 
 ### "Com dados suficientes, não é preciso teoria"
 
@@ -49,9 +55,9 @@ Em 2008, o Google lançou um serviço que estimava os casos de gripe nos Estados
 
 Funcionou por um tempo. Depois, a partir de agosto de 2011, a estimativa ficou acima do valor oficial em 100 de 108 semanas. No inverno de 2012 para 2013, chegou a mais do que o dobro.
 
-Quatro pesquisadores analisaram o caso em 2014. Uma das causas é fácil de entender. Com 50 milhões de termos e pouco mais de mil observações de gripe, muitos termos combinam com a doença por acaso. Os criadores do sistema tiveram de descartar, por exemplo, buscas sobre basquete escolar, que também acontecem no inverno. Além disso, o próprio Google mudava o buscador, e isso mudava o que as pessoas digitavam.
+Lazer *et al.* (2014) analisaram o caso. Uma das causas é fácil de entender. Com 50 milhões de termos e pouco mais de mil observações de gripe, muitos termos combinam com a doença por acaso. Os criadores do sistema tiveram de descartar, por exemplo, buscas sobre basquete escolar, que também acontecem no inverno. Além disso, o próprio Google mudava o buscador, e isso mudava o que as pessoas digitavam.
 
-Os autores não concluíram que os dados eram inúteis. Eles mostraram que as buscas ajudavam quando eram **somadas** aos dados tradicionais da saúde. O erro foi tratá-las como substitutas.
+Os autores não concluíram que os dados eram inúteis. Eles mostraram que as buscas ajudavam quando eram **somadas** aos dados tradicionais da saúde. O erro foi tratá-las como substitutas. O'Neil e Schutt (2014, cap. 2) também criticam a ideia de que os dados falam sozinhos.
 
 ### "Se há muitos dados, a resposta está certa"
 
@@ -62,19 +68,25 @@ A cidade tem 100 mil adultos, e 64% deles estão satisfeitos com o transporte. S
 - o aplicativo pergunta a **todos os 60 mil** usuários, e todos respondem;
 - uma pesquisadora **sorteia 500** moradores e pergunta só a eles.
 
-Sorteio tem sorte e azar, então repeti a pesquisa pequena 200 vezes no computador:
+Sorteio tem sorte e azar, então repeti a pesquisa pequena 200 vezes no computador. O @grafico-amostra-grande compara as duas maneiras.
 
-![Simulação numa cidade inventada. Cada ponto azul é uma pesquisa com 500 moradores sorteados. O ponto laranja é a pesquisa com 60 mil usuários do aplicativo.](figuras/amostra-grande.svg){fig-alt="Gráfico de pontos. As 200 pesquisas pequenas se espalham entre 58% e 71%, em torno do valor verdadeiro, 64%. A pesquisa do aplicativo, com 60 mil pessoas, dá 80%, longe do valor verdadeiro."}
+::: {#grafico-amostra-grande}
+Duas maneiras de pesquisar uma cidade inventada
+
+![](figuras/amostra-grande.svg){fig-alt="Gráfico de pontos. As 200 pesquisas pequenas se espalham entre 58% e 71%, em torno do valor verdadeiro, 64%. A pesquisa do aplicativo, com 60 mil pessoas, dá 80%, longe do valor verdadeiro."}
+
+Cada ponto azul é uma pesquisa com 500 moradores sorteados. O ponto laranja é a pesquisa com 60 mil usuários do aplicativo. Fonte: simulação do autor.
+:::
 
 As pesquisas pequenas erram um pouco, para mais ou para menos, em torno do valor verdadeiro. A pesquisa grande erra muito e sempre para o mesmo lado. Se o aplicativo dobrasse de tamanho com gente parecida, continuaria errado, e com mais confiança.
 
 O nome desse defeito é **viés de seleção** (*selection bias*): quem entrou nos dados é diferente de quem ficou de fora. Quantidade não corrige viés. Antes de perguntar quantas linhas a tabela tem, pergunte **quem está nela e quem falta**.
 
-Já aconteceu de verdade. Em 1936, a revista americana *Literary Digest* recebeu 2,4 milhões de respostas numa pesquisa para presidente e previu a vitória de Alf Landon. Ganhou Franklin Roosevelt, com 61% dos votos. Os eleitores de Landon tinham devolvido a cédula com mais frequência do que os de Roosevelt.
+Já aconteceu de verdade. Em 1936, a revista americana *Literary Digest* recebeu 2,4 milhões de respostas numa pesquisa para presidente e previu a vitória de Alf Landon. Ganhou Franklin Roosevelt, com 61% dos votos. Os eleitores de Landon tinham devolvido a cédula com mais frequência do que os de Roosevelt (Lusinchi, 2012).
 
 ### "Isso nunca existiu antes"
 
-O Brasil fez o primeiro censo em 1872, e o IBGE existe desde os anos 1930. Bancos, seguradoras e astrônomos lidam com muitos dados há bastante tempo. Boa parte dos métodos que hoje aparecem como novidade tem décadas, e quem os criou merece o crédito. A seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd) conta uma parte dessa história.
+O Brasil fez o primeiro censo em 1872, e o IBGE existe desde os anos 1930. Bancos, seguradoras e astrônomos lidam com muitos dados há bastante tempo. Boa parte dos métodos que hoje aparecem como novidade tem décadas, e quem os criou merece o crédito, como cobram O'Neil e Schutt (2014, cap. 1). A seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd) conta uma parte dessa história.
 
 ### Um teste para notícias
 
@@ -89,9 +101,12 @@ Se a notícia passar no teste, pode haver algo de novo ali.
 
 ## O que é novo de verdade
 
-Tirado o exagero, sobra uma mudança real. O jornalista Kenneth Cukier e o professor Viktor Mayer-Schoenberger deram um nome a ela em 2013: **datificação** (*datafication*). É transformar em dado uma parte da vida que antes não era registrada nem medida.
+Tirado o exagero, sobra uma mudança real. Cukier e Mayer-Schoenberger (2013), um jornalista e um professor, deram um nome a ela: **datificação** (*datafication*). É transformar em dado uma parte da vida que antes não era registrada nem medida.
 
-Datificar é diferente de **digitalizar**. Digitalizar é passar para o computador algo que já existia no papel. Datificar é fazer com que aquilo possa ser contado e comparado.
+Datificar é diferente de **digitalizar**. Digitalizar é passar para o computador algo que já existia no papel. Datificar é fazer com que aquilo possa ser contado e comparado. O @quadro-digitalizar-e-datificar mostra a diferença.
+
+::: {#quadro-digitalizar-e-datificar}
+Digitalizar e datificar o caderno de fiado de uma padaria
 
 | | Digitalizar | Datificar |
 |---|---|---|
@@ -100,11 +115,14 @@ Datificar é diferente de **digitalizar**. Digitalizar é passar para o computad
 
 : {tbl-colwidths="[24,34,42]"}
 
+Fonte: elaboração do autor.
+:::
+
 A foto é uma cópia da página. A tabela responde a perguntas que o dono da padaria nem tinha pensado em fazer.
 
 ### Você participou? Você sabia?
 
-Nem todo dado nasce do mesmo jeito. Acompanhe a Lívia, uma aluna inventada, numa quinta-feira:
+Nem todo dado nasce do mesmo jeito. O'Neil e Schutt (2014, cap. 1) separam três graus de intenção de quem é registrado. Acompanhe a Lívia, uma aluna inventada, numa quinta-feira:
 
 - **Ela quis registrar.** Avaliou a lanchonete com cinco estrelas. A intenção era deixar a opinião ali.
 - **Ela registrou sem pensar.** Abriu o mapa para achar um endereço. Queria chegar ao lugar, e o trajeto ficou guardado.
@@ -120,18 +138,21 @@ Guarde esta ideia: o dado é uma **versão reduzida** do que aconteceu. Ela é �
 
 ## Por que agora?
 
-A curiosidade sobre o comportamento das pessoas é antiga. O que faltava era uma combinação de condições, que se completou mais ou menos entre 2005 e 2015:
+A curiosidade sobre o comportamento das pessoas é antiga. O que faltava era uma combinação de condições, que se completou mais ou menos entre 2005 e 2015. O'Neil e Schutt (2014, cap. 1) apontam a fartura de dados e a computação barata. Junto outras duas e chego a quatro:
 
 - **O registro ficou automático.** Com celulares, sensores e sistemas de pagamento, ninguém precisa parar para anotar.
 - **Guardar e processar ficou barato.** Uma empresa pequena aluga computadores pela internet por hora, sem comprar nenhum.
-- **As ferramentas ficaram livres.** Python e R são gratuitos. Você vai usar neste curso programas que também são usados em grandes empresas.
+- **As ferramentas ficaram livres.** As linguagens de programação Python e R são gratuitas. Você vai usar neste curso programas que também são usados em grandes empresas.
 - **As pessoas se acostumaram.** Hoje parece normal um aplicativo pedir a sua localização. Isso é uma mudança de costume, e não de tecnologia.
 
 Tire uma dessas condições e a história muda. Sem celular barato, por exemplo, não há mapa de trânsito ao vivo.
 
 ## Quando o dado vira produto
 
-O dado que sobra de uma atividade pode servir para construir outra coisa. Um **produto de dados** (*data product*) é um produto que funciona à base de dados e, em geral, melhora quando recebe mais deles.
+O dado que sobra de uma atividade pode servir para construir outra coisa. Um **produto de dados** (*data product*) é um produto que funciona à base de dados e, em geral, melhora quando recebe mais deles. O @quadro-produtos-de-dados traz quatro exemplos.
+
+::: {#quadro-produtos-de-dados}
+Quatro produtos de dados
 
 | Produto | Dado que usa | O que entrega |
 |---|---|---|
@@ -142,15 +163,18 @@ O dado que sobra de uma atividade pode servir para construir outra coisa. Um **p
 
 : {tbl-colwidths="[24,42,34]"}
 
+Fonte: elaboração do autor, com base em O'Neil e Schutt (2014, cap. 1).
+:::
+
 Repare que os três primeiros usam dados sobre pessoas, e as decisões deles atingem pessoas. O quarto fala da lavoura. Os cuidados não são os mesmos.
 
 ### O ciclo
 
 Nos produtos que lidam com gente, acontece uma coisa que a safra de café não faz: a previsão muda aquilo que ela tenta prever.
 
-O serviço de música sugere o que é mais tocado. Você ouve a sugestão. Ela fica ainda mais tocada e passa a ser sugerida para mais gente. O comportamento alimenta o produto, e o produto molda o comportamento. O nome disso é **ciclo de retroalimentação** (*feedback loop*).
+O serviço de música sugere o que é mais tocado. Você ouve a sugestão. Ela fica ainda mais tocada e passa a ser sugerida para mais gente. O comportamento alimenta o produto, e o produto molda o comportamento. O nome disso é **ciclo de retroalimentação** (*feedback loop*). O'Neil e Schutt (2014, cap. 1) o descrevem como enorme e ainda no início.
 
-Esse ciclo atrapalha uma conclusão que parece natural: "se é a mais ouvida, é a melhor". Três sociólogos testaram a ideia em 2006, com 14.341 participantes. Eles montaram um site com 48 músicas de bandas desconhecidas e dividiram os visitantes. Um grupo escolhia sem saber o que os outros tinham baixado. Os demais foram distribuídos em oito "mundos" separados, e cada um via o número de downloads do próprio mundo.
+Esse ciclo atrapalha uma conclusão que parece natural: "se é a mais ouvida, é a melhor". Salganik, Dodds e Watts (2006) testaram a ideia com 14.341 participantes. Eles montaram um site com 48 músicas de bandas desconhecidas e dividiram os visitantes. Um grupo escolhia sem saber o que os outros tinham baixado. Os demais foram distribuídos em oito "mundos" separados, e cada um via o número de downloads do próprio mundo.
 
 Onde as pessoas viam os números, os sucessos ficaram maiores e os fracassos, mais fundos. E cada mundo elegeu os seus sucessos. As melhores músicas raramente iam mal e as piores raramente iam bem, mas quase qualquer outro resultado era possível. Uma parte da fama vinha da sorte no começo.
 
@@ -173,9 +197,15 @@ for pessoa in range(1000):
 print(ouvidas)
 ```
 
-O resultado é `[308, 25, 315, 61, 296]`. A música B tocou 25 vezes e a C, 315, sem nenhuma diferença de qualidade entre elas. Troque o 1 de `random.seed(1)` por 2, 3 e 4 para visitar outros mundos:
+O resultado é `[308, 25, 315, 61, 296]`. A música B tocou 25 vezes e a C, 315, sem nenhuma diferença de qualidade entre elas. Troque o 1 de `random.seed(1)` por 2, 3 e 4 para visitar outros mundos, como os do @grafico-mundos-musicais.
 
-![A mesma simulação em quatro mundos. As cinco músicas têm a mesma qualidade, e a mais ouvida de cada mundo está em laranja.](figuras/mundos-musicais.svg){fig-alt="Quatro gráficos de colunas com as músicas A a E. No mundo 1, C, A e E tocam cerca de 300 vezes cada. No mundo 2, E dispara com 570. No mundo 3, C lidera com 354. No mundo 4, A lidera com 415."}
+::: {#grafico-mundos-musicais}
+A mesma simulação em quatro mundos
+
+![](figuras/mundos-musicais.svg){fig-alt="Quatro gráficos de colunas com as músicas A a E. No mundo 1, C, A e E tocam cerca de 300 vezes cada. No mundo 2, E dispara com 570. No mundo 3, C lidera com 354. No mundo 4, A lidera com 415."}
+
+As cinco músicas têm a mesma qualidade, e a mais ouvida de cada mundo está em laranja. Fonte: simulação do autor.
+:::
 
 É um modelo de brinquedo, e as pessoas de verdade não escolhem só pela popularidade. Ele serve para uma lição: num produto com retroalimentação, os dados registram também o efeito do próprio produto.
 
@@ -205,17 +235,17 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-2-1).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- RIO GRANDE DO SUL. *Nota Fiscal Eletrônica gaúcha completa 20 anos e serviço eletrônico supera 17 bilhões de documentos processados*. 2026. [Disponível on-line](https://estado.rs.gov.br/nota-fiscal-eletronica-gaucha-completa-20-anos-e-servico-eletronico-supera-17-bilhoes-de-documentos-processados). (A primeira nota, de 2006, e o total de documentos.)
-- LANEY, Doug. *3-D data management: controlling data volume, velocity and variety*. META Group, 6 fev. 2001. [Comentado pelo autor em 2012](https://community.aiim.org/blogs/doug-laney/2012/08/25/deja-vvvu-gartners-original-volume-velocity-variety-definition-of-big-data). (A origem dos três V. Em inglês.)
-- LAZER, David; KENNEDY, Ryan; KING, Gary; VESPIGNANI, Alessandro. The parable of Google Flu: traps in big data analysis. *Science*, v. 343, n. 6176, p. 1203–1205, 2014. (O que deu errado na previsão da gripe. Em inglês.)
-- LUSINCHI, Dominic. "President" Landon and the 1936 *Literary Digest* poll. *Social Science History*, v. 36, n. 1, p. 23–54, 2012. (Por que uma pesquisa com 2,4 milhões de respostas errou. Em inglês.)
 - CUKIER, Kenneth; MAYER-SCHOENBERGER, Viktor. The rise of big data. *Foreign Affairs*, v. 92, n. 3, p. 28–40, 2013. (O artigo da datificação. Em inglês.)
-- SALGANIK, Matthew J.; DODDS, Peter Sheridan; WATTS, Duncan J. Experimental study of inequality and unpredictability in an artificial cultural market. *Science*, v. 311, n. 5762, p. 854–856, 2006. [Disponível em PDF](https://pdodds.w3.uvm.edu/research/papers/years/2006/salganik2006a.pdf). (O experimento das 48 músicas. Em inglês.)
-- A origem do número de transações do Pix está nas fontes da seção [1.1](1-1-o-que-e-ciencia-de-dados.qmd).
+- ITATIAIA. *Pix: transações crescem 25,7% em 2025*. 11 ago. 2026. Disponível em: <https://www.itatiaia.com.br/economia/pix-transacoes-crescem-25-7-em-2025-bc-relatorio/>. Acesso em: 23 dez. 2026. (Notícia sobre o *Relatório de Gestão do Pix*, do Banco Central.)
+- LANEY, Doug. *3-D data management: controlling data volume, velocity and variety*. META Group, 6 fev. 2001. Comentado pelo autor em 2012. Disponível em: <https://community.aiim.org/blogs/doug-laney/2012/08/25/deja-vvvu-gartners-original-volume-velocity-variety-definition-of-big-data>. Acesso em: 23 dez. 2026. (A origem dos três V. Em inglês.)
+- LAZER, David *et al.* The parable of Google Flu: traps in big data analysis. *Science*, v. 343, n. 6176, p. 1203–1205, 2014. (O que deu errado na previsão da gripe. Em inglês.)
+- LUSINCHI, Dominic. "President" Landon and the 1936 *Literary Digest* poll. *Social Science History*, v. 36, n. 1, p. 23–54, 2012. (Por que uma pesquisa com 2,4 milhões de respostas errou. Em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Caps. 1 e 2. (O ceticismo das autoras com o *hype*, a datificação e os produtos de dados. É a leitura das aulas 3 e 4. Em inglês.)
+- RIO GRANDE DO SUL. *Nota Fiscal Eletrônica gaúcha completa 20 anos e serviço eletrônico supera 17 bilhões de documentos processados*. 2026. Disponível em: <https://estado.rs.gov.br/nota-fiscal-eletronica-gaucha-completa-20-anos-e-servico-eletronico-supera-17-bilhoes-de-documentos-processados>. Acesso em: 23 dez. 2026. (A primeira nota, de 2006, e o total de documentos.)
+- SALGANIK, Matthew J.; DODDS, Peter Sheridan; WATTS, Duncan J. Experimental study of inequality and unpredictability in an artificial cultural market. *Science*, v. 311, n. 5762, p. 854–856, 2006. Disponível em: <https://pdodds.w3.uvm.edu/research/papers/years/2006/salganik2006a.pdf>. Acesso em: 23 dez. 2026. (O experimento das 48 músicas. Em inglês.)
 
 Para ir além:
 
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 1. (O ceticismo das autoras com o *hype*, a datificação e os produtos de dados. É a leitura das aulas 3 e 4. Em inglês.)
 - BOYD, danah; CRAWFORD, Kate. Critical questions for big data. *Information, Communication & Society*, v. 15, n. 5, p. 662–679, 2012. (Seis provocações sobre o uso de grandes volumes de dados. Em inglês.)

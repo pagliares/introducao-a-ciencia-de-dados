@@ -751,7 +751,7 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Só se atribui a um autor o que foi conferido na obra, num texto público dela ou nos slides que a traduziam, guardados no histórico do repositório. O que é do professor continua em primeira pessoa.
 - "Acesso em" é o dia em que o endereço entrou no livro. Em dados de órgãos públicos, o ano é o do dado. Páginas sem data levam o ano da consulta entre colchetes.
 - `scripts/conferir_citacoes_livro.py` confere se toda citação tem referência, se toda referência é citada e a ordem da lista.
-- Capítulo 1 e seção 2.1: entram depois da revisão que o professor está fazendo neles.
+- Capítulo 1: entra depois da revisão que o professor está fazendo nele.
 
 ## 2027-01-02 · Número, título e fonte em quadros, tabelas, gráficos e figuras
 
@@ -763,7 +763,7 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - No texto, a menção vem antes: "O @quadro-cargos mostra...", que vira um link "Quadro 3.2".
 - `scripts/conferir_legendas_livro.py` confere título, fonte, menção e o que ficou sem número.
 - Ficam de fora os códigos, as fórmulas e as tabelas da página inicial do livro, que são o sumário e o registro de mudanças.
-- Capítulo 1 e seção 2.1: entram depois da revisão que o professor está fazendo neles.
+- Capítulo 1: entra depois da revisão que o professor está fazendo nele.
 
 ## 2027-01-02 · O nome da linguagem Python
 
