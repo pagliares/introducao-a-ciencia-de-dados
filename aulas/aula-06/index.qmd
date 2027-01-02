@@ -22,7 +22,7 @@ Lançamento do [exercício 1](../../exercicios/exercicio-01.qmd).
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler as seções [2.2](../../livro/2-2-de-onde-veio-o-cientista-de-dados.qmd) e [3.1](../../livro/3-1-o-perfil-do-cientista-de-dados.qmd) do nosso livro, anotando as ideias principais | 1h30 |
+| Ler as seções [2.2](../../livro/2-2-de-onde-veio-o-cientista-de-dados.qmd) e [3.1](../../livro/3-1-o-perfil-do-cientista-de-dados.qmd) de Pagliares (2027), anotando as ideias principais | 1h30 |
 | Fazer os [exercícios](../../livro/2-2-de-onde-veio-o-cientista-de-dados.qmd#exercicios) da seção 2.2 do livro e só depois conferir no [Apêndice A](../../livro/apendice-a-respostas.qmd#respostas-2-2) | 50 min |
 | Ler o enunciado do [exercício 1](../../exercicios/exercicio-01.qmd) e fazer um primeiro rascunho do seu perfil de competências | 40 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |

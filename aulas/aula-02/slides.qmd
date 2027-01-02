@@ -39,21 +39,25 @@ Aula 02
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 1.1](../../livro/1-1-o-que-e-ciencia-de-dados.qmd)
+Pagliares (2027, [seção 1.1](../../livro/1-1-o-que-e-ciencia-de-dados.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # O que aconteceu com o café?
 
 ::: {.secao-livro}
-Nosso livro, seção 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 ## Dois números
 
 ::: {.secao-livro}
-Nosso livro 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 Produção de café nos municípios do Sul de Minas:
@@ -68,7 +72,7 @@ Em um ano, a produção **caiu 40%**, numa região cuja economia depende muito d
 ## Você trabalha numa cooperativa
 
 ::: {.secao-livro}
-Nosso livro 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 O diretor de uma cooperativa de Varginha recebe esses dois números e pergunta a você:
@@ -83,7 +87,7 @@ O diretor de uma cooperativa de Varginha recebe esses dois números e pergunta a
 ## Com dois números, quase nada
 
 ::: {.secao-livro}
-Nosso livro 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 Falta saber, pelo menos:
@@ -97,13 +101,13 @@ Ir dos dois números até uma resposta em que o diretor possa confiar é o traba
 # Por que há tantos dados
 
 ::: {.secao-livro}
-Nosso livro, seção 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 ## Registrar custava caro
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Por que há tantos dados*
+Pagliares (2027, seção 1.1) · *Por que há tantos dados*
 :::
 
 - **Antes:** alguém precisava ir até o lugar, perguntar, anotar e guardar o papel.
@@ -116,7 +120,7 @@ Foram quase **80 bilhões** de transações em 2025, cerca de 2.500 por segundo.
 ## Três mudanças
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Por que há tantos dados*
+Pagliares (2027, seção 1.1) · *Por que há tantos dados*
 :::
 
 - **Mais gente conectada.** Em 2025, 90,5% dos brasileiros com 10 anos ou mais usaram a internet, segundo o IBGE.
@@ -132,13 +136,13 @@ Um arquivo com 80 bilhões de linhas não diz nada até que alguém faça uma pe
 # Da pergunta à resposta
 
 ::: {.secao-livro}
-Nosso livro, seção 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 ## Primeiro, melhorar a pergunta
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
+Pagliares (2027, seção 1.1) · *Uma pergunta, do começo ao fim*
 :::
 
 | | Pergunta |
@@ -151,7 +155,7 @@ A segunda versão indica o que procurar: a produção de **muitos anos**, e não
 ## Depois, buscar os dados
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
+Pagliares (2027, seção 1.1) · *Uma pergunta, do começo ao fim*
 :::
 
 ![](../../livro/figuras/cafe-sul-de-minas.svg){.figura-livro .figura-larga fig-alt="Gráfico de linha da produção de café no Sul de Minas de 2000 a 2024. A linha sobe e desce quase todo ano. O ponto mais alto é 2020, com 940 mil toneladas. Em 2021 cai para 567 mil e, em 2022, para 522 mil."}
@@ -165,7 +169,7 @@ Produção de café em grão nos 146 municípios do Sul/Sudoeste de Minas. Fonte
 ## Então, entender o que se vê
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
+Pagliares (2027, seção 1.1) · *Uma pergunta, do começo ao fim*
 :::
 
 - A linha anda em **ziguezague**. Quedas parecidas já tinham acontecido: 42% em 2003 e 41% em 2007.
@@ -175,7 +179,7 @@ Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
 ## Por fim, responder
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
+Pagliares (2027, seção 1.1) · *Uma pergunta, do começo ao fim*
 :::
 
 > A queda de 2021 está dentro do que já aconteceu depois de um ano muito bom, e a seca contribuiu. O que saiu do padrão foi 2022, e a seca e as geadas de 2021 são a explicação mais provável.
@@ -187,13 +191,13 @@ Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
 # O que é ciência de dados?
 
 ::: {.secao-livro}
-Nosso livro, seção 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 ## Uma definição de ciência de dados
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma definição de ciência de dados*
+Pagliares (2027, seção 1.1) · *Uma definição de ciência de dados*
 :::
 
 > **Ciência de dados** (*data science*) é o trabalho de **responder perguntas** sobre o mundo a partir de dados, combinando **estatística**, **computação** e **conhecimento do assunto**, de um jeito que outras pessoas possam **conferir**.
@@ -201,7 +205,7 @@ Nosso livro 1.1 · *Uma definição de ciência de dados*
 ## Três ingredientes
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma definição de ciência de dados*
+Pagliares (2027, seção 1.1) · *Uma definição de ciência de dados*
 :::
 
 | Ingrediente | No exemplo do café | Se faltar... |
@@ -215,7 +219,7 @@ Pouca gente domina os três. Por isso, esse trabalho costuma ser feito em equipe
 ## Não é a única definição
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma definição de ciência de dados*
+Pagliares (2027, seção 1.1) · *Uma definição de ciência de dados*
 :::
 
 - Joel Grus, em *Data science do zero*, diz que cientista de dados é quem extrai *insights* de dados bagunçados. [Grus cap. 1]{.secao-inline}
@@ -227,7 +231,7 @@ Nosso livro 1.1 · *Uma definição de ciência de dados*
 ## O que não é ciência de dados
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *O que não é ciência de dados*
+Pagliares (2027, seção 1.1) · *O que não é ciência de dados*
 :::
 
 - **Não é só programar.** Um programa sem erros pode responder à pergunta errada.
@@ -239,13 +243,13 @@ Nosso livro 1.1 · *O que não é ciência de dados*
 # Que perguntas os dados respondem
 
 ::: {.secao-livro}
-Nosso livro, seção 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 ## Quatro tipos de pergunta
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Que perguntas os dados respondem*
+Pagliares (2027, seção 1.1) · *Que perguntas os dados respondem*
 :::
 
 | Tipo | A pergunta é... | Exemplo com o café |
@@ -258,7 +262,7 @@ Nosso livro 1.1 · *Que perguntas os dados respondem*
 ## Cuidado com as causais
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Que perguntas os dados respondem*
+Pagliares (2027, seção 1.1) · *Que perguntas os dados respondem*
 :::
 
 As fazendas irrigadas produzem mais. Foi a irrigação?
@@ -287,13 +291,13 @@ Em duplas, classifiquem (4 min):
 # Os dados chegam bagunçados
 
 ::: {.secao-livro}
-Nosso livro, seção 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 ## Quanto Varginha gastou?
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Os dados chegam bagunçados*
+Pagliares (2027, seção 1.1) · *Os dados chegam bagunçados*
 :::
 
 ![](../../livro/figuras/despesa-varginha.svg){.figura-livro .figura-larga fig-alt="Gráfico de colunas da despesa declarada por Varginha de 2015 a 2024, em bilhões de reais. Os valores sobem aos poucos de 0,3 a 0,6 entre 2015 e 2021, saltam para 8,3 em 2022 e em 2023 e voltam a 0,9 em 2024."}
@@ -307,7 +311,7 @@ Despesa empenhada (compromissos de pagamento assumidos), em reais da época, com
 ## Três pistas de que há um erro
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Os dados chegam bagunçados*
+Pagliares (2027, seção 1.1) · *Os dados chegam bagunçados*
 :::
 
 1. Os valores de 2022 e 2023 são **idênticos até os centavos**.
@@ -319,7 +323,7 @@ A explicação mais razoável é um erro na declaração.
 ## Desconfiar é tarefa sua
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Os dados chegam bagunçados*
+Pagliares (2027, seção 1.1) · *Os dados chegam bagunçados*
 :::
 
 Em 2023, esse único valor muda a despesa média dos municípios da região:
@@ -334,13 +338,13 @@ O computador calcula a média com o valor errado sem reclamar. Por isso, boa par
 # Dados no seu dia
 
 ::: {.secao-livro}
-Nosso livro, seção 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 ## Seu rastro de dados
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Dados no seu dia*
+Pagliares (2027, seção 1.1) · *Dados no seu dia*
 :::
 
 **1. Rastro de dados (5 min, individual).** Liste os dados que você gerou desde que acordou hoje. Ideias: celular, Pix, música, redes sociais, ônibus, Wi-Fi da UNIFAL, Moodle.
@@ -355,7 +359,7 @@ Nosso livro 1.1 · *Dados no seu dia*
 ## Registros juntos contam mais
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Dados no seu dia*
+Pagliares (2027, seção 1.1) · *Dados no seu dia*
 :::
 
 Um registro sozinho parece inofensivo. Juntos, eles dizem onde você mora, a que horas sai de casa e com quem anda.
@@ -388,13 +392,13 @@ Essa pergunta volta na aula de ética.
 # Um primeiro contato com o código
 
 ::: {.secao-livro}
-Nosso livro, seção 1.1
+Pagliares (2027, seção 1.1)
 :::
 
 ## A queda de 2021 em Python
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Um primeiro contato com o código*
+Pagliares (2027, seção 1.1) · *Um primeiro contato com o código*
 :::
 
 Você ainda não precisa entender Python. Este é um primeiro exemplo:

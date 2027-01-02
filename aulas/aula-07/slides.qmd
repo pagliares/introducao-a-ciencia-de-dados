@@ -38,21 +38,25 @@ Aula 07
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 3.2](../../livro/3-2-pensamento-estatistico.qmd)
+Pagliares (2027, [seção 3.2](../../livro/3-2-pensamento-estatistico.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # 42 vezes mais café
 
 ::: {.secao-livro}
-Nosso livro, seção 3.2
+Pagliares (2027, seção 3.2)
 :::
 
 ## Dois números oficiais
 
 ::: {.secao-livro}
-Nosso livro 3.2
+Pagliares (2027, seção 3.2)
 :::
 
 Varginha, 2024:
@@ -67,7 +71,7 @@ Os dois números são oficiais, e **os dois estão certos**. Como isso é possí
 ## Onde a empresa tem endereço
 
 ::: {.secao-livro}
-Nosso livro 3.2
+Pagliares (2027, seção 3.2)
 :::
 
 A exportação é registrada no município em que a empresa tem o seu **domicílio fiscal**, e Varginha é uma cidade de exportadores. O café vem de dezenas de municípios.
@@ -80,13 +84,13 @@ O pensamento estatístico começa aí, antes de qualquer conta. Ele é o hábito
 # Do mundo aos dados, e de volta
 
 ::: {.secao-livro}
-Nosso livro, seção 3.2
+Pagliares (2027, seção 3.2)
 :::
 
 ## Uma viagem de ida e volta
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *Do mundo aos dados, e de volta*
+Pagliares (2027, seção 3.2) · *Do mundo aos dados, e de volta*
 :::
 
 - **Ida:** o mundo produz acontecimentos, e alguém escolhe quais registrar. O que sobra é a tabela.
@@ -99,7 +103,7 @@ A secretaria da saúde não quer saber quantas pessoas faltaram às consultas de
 ## Uma incerteza em cada trecho
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *Do mundo aos dados, e de volta*
+Pagliares (2027, seção 3.2) · *Do mundo aos dados, e de volta*
 :::
 
 - **Na ida**, os dados dependem de quem foi registrado e de como. Outro dia ou outro entrevistador dariam uma tabela diferente.
@@ -110,13 +114,13 @@ Nosso livro 3.2 · *Do mundo aos dados, e de volta*
 # População e amostra
 
 ::: {.secao-livro}
-Nosso livro, seção 3.2
+Pagliares (2027, seção 3.2)
 :::
 
 ## A colher e a panela
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *População e amostra*
+Pagliares (2027, seção 3.2) · *População e amostra*
 :::
 
 - **População** (*population*): o conjunto completo sobre o qual queremos concluir. Podem ser pessoas, municípios ou notas fiscais.
@@ -129,7 +133,7 @@ A cozinheira prova uma colher e decide se falta sal na panela inteira. Funciona 
 ## O tamanho da panela quase não importa
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *População e amostra*
+Pagliares (2027, seção 3.2) · *População e amostra*
 :::
 
 Uma colher bem tirada serve para uma panela pequena ou para o caldeirão da festa. O que importa é:
@@ -142,7 +146,7 @@ Vamos ver isso com dados.
 ## Uma população que conhecemos inteira
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *População e amostra*
+Pagliares (2027, seção 3.2) · *População e amostra*
 :::
 
 Em 2020, morreram **19.926** moradores dos 146 municípios do Sul de Minas. É um assunto triste e muito importante para a saúde pública, a previdência e os seguros. A idade média ao morrer foi de **68,7 anos**.
@@ -154,7 +158,7 @@ Repeti o sorteio **mil vezes** com 25, 100 e 400 registros. **O que você espera
 ## Mil sorteios de cada tamanho
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *População e amostra*
+Pagliares (2027, seção 3.2) · *População e amostra*
 :::
 
 ![](../../livro/figuras/medias-de-amostras.svg){.figura-livro .figura-larga fig-alt="Três histogramas empilhados. Com amostras de 25 registros, as médias se espalham de cerca de 60 a 77 anos. Com 100, de 64 a 73. Com 400, ficam entre 66 e 71. Os três têm o centro em 68,7."}
@@ -166,7 +170,7 @@ Médias de mil amostras sorteadas entre os 19.926 óbitos de 2020 no Sul de Mina
 ## Três coisas para notar
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *População e amostra*
+Pagliares (2027, seção 3.2) · *População e amostra*
 :::
 
 1. As amostras erram **em volta do valor certo**, umas para cima e outras para baixo.
@@ -178,7 +182,7 @@ Essa é a ideia por trás da **margem de erro**. “42%, com margem de 2 pontos�
 ## Sorteie a sua amostra
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *Uma espiada no código*
+Pagliares (2027, seção 3.2) · *Uma espiada no código*
 :::
 
 Entre os óbitos de 2020, 25,4% foram de pessoas com menos de 60 anos. O que dizem cinco amostras de 400?
@@ -201,13 +205,13 @@ Abra o [notebook do capítulo 3](https://colab.research.google.com/github/paglia
 # Quando a colher é ruim
 
 ::: {.secao-livro}
-Nosso livro, seção 3.2
+Pagliares (2027, seção 3.2)
 :::
 
 ## Viés não é azar
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *Quando a colher é ruim*
+Pagliares (2027, seção 3.2) · *Quando a colher é ruim*
 :::
 
 > **Viés** (*bias*) é um erro que empurra o resultado sempre para o mesmo lado. Ele não diminui quando a amostra cresce.
@@ -219,7 +223,7 @@ Na aula 3, vimos o **viés de seleção**, com o aplicativo de corridas. Há out
 ## Mais três vieses
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *Quando a colher é ruim*
+Pagliares (2027, seção 3.2) · *Quando a colher é ruim*
 :::
 
 | Viés | Como acontece | Exemplo |
@@ -256,13 +260,13 @@ Em duplas (5 min):
 # “Mas agora temos todos os dados”
 
 ::: {.secao-livro}
-Nosso livro, seção 3.2
+Pagliares (2027, seção 3.2)
 :::
 
 ## N = todos?
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *"Mas agora temos todos os dados"*
+Pagliares (2027, seção 3.2) · *"Mas agora temos todos os dados"*
 :::
 
 Essa é a promessa do Big Data: em vez da colher, a panela inteira. Há três motivos para desconfiar:
@@ -274,7 +278,7 @@ Essa é a promessa do Big Data: em vez da colher, a panela inteira. Há três mo
 ## Nem o Censo alcança todo mundo
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *"Mas agora temos todos os dados"*
+Pagliares (2027, seção 3.2) · *"Mas agora temos todos os dados"*
 :::
 
 Depois do Censo de 2022, o IBGE voltou a uma amostra de lugares para avaliar o próprio trabalho:
@@ -290,7 +294,7 @@ O IBGE mede e publica o próprio erro. E foi uma **amostra** bem feita que mediu
 ## Todos de quando?
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *"Mas agora temos todos os dados"*
+Pagliares (2027, seção 3.2) · *"Mas agora temos todos os dados"*
 :::
 
 Os 19.926 óbitos são todos os de **2020**. Mas 2020 é um ano só, e um ano estranho, o primeiro da pandemia de COVID-19.
@@ -300,7 +304,7 @@ O que queremos entender é o **processo** que gera esses números ano após ano.
 ## “Os números não mentem”
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *"Mas agora temos todos os dados"*
+Pagliares (2027, seção 3.2) · *"Mas agora temos todos os dados"*
 :::
 
 Alguém decidiu o que contar. Suponha que uma empresa use o histórico de contratações para ensinar um programa a escolher currículos.
@@ -312,13 +316,13 @@ Se nos últimos vinte anos ela só promoveu homens, **o que o programa vai apren
 # E quando n = 1?
 
 ::: {.secao-livro}
-Nosso livro, seção 3.2
+Pagliares (2027, seção 3.2)
 :::
 
 ## Do grupo para você
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *E quando n = 1?*
+Pagliares (2027, seção 3.2) · *E quando n = 1?*
 :::
 
 - Um serviço de música tem milhões de usuários. Para recomendar algo a **você**, interessam os seus registros.
@@ -329,7 +333,7 @@ Se 70% das pessoas com o seu perfil gostaram de um filme, três em cada dez não
 ## Quatro perguntas antes de concluir
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *Quatro perguntas antes de concluir*
+Pagliares (2027, seção 3.2) · *Quatro perguntas antes de concluir*
 :::
 
 Diante de qualquer tabela, grande ou pequena:
@@ -342,7 +346,7 @@ Diante de qualquer tabela, grande ou pequena:
 ## Atividade: aplique as quatro perguntas
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *Exercícios*
+Pagliares (2027, seção 3.2) · *Exercícios*
 :::
 
 > “Analisamos todas as 2 milhões de mensagens enviadas na nossa rede social e concluímos que o brasileiro está mais triste.”

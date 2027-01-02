@@ -28,6 +28,6 @@ Nesta aula não há nada para me entregar.
 | Revisar e entregar | 10 min |
 | **Total** | **3h20** |
 
-**Para ir além (opcional):** As seções 3.2 e 3.3 do nosso livro, base das aulas 7 e 8, entram no estudo da semana 5.
+**Para ir além (opcional):** As seções 3.2 e 3.3 de Pagliares (2027), base das aulas 7 e 8, entram no estudo da semana 5.
 
 A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

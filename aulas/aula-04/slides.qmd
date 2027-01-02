@@ -38,21 +38,25 @@ Aula 04
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 2.1](../../livro/2-1-big-data-e-datificacao.qmd)
+Pagliares (2027, [seção 2.1](../../livro/2-1-big-data-e-datificacao.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # O que é novo de verdade
 
 ::: {.secao-livro}
-Nosso livro, seção 2.1
+Pagliares (2027, seção 2.1)
 :::
 
 ## Uma palavra para a mudança
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é novo de verdade*
+Pagliares (2027, seção 2.1) · *O que é novo de verdade*
 :::
 
 Na aula 3, tiramos o exagero. Sobra uma mudança real, que ganhou nome em 2013, com o jornalista Kenneth Cukier e o professor Viktor Mayer-Schoenberger:
@@ -62,7 +66,7 @@ Na aula 3, tiramos o exagero. Sobra uma mudança real, que ganhou nome em 2013, 
 ## Digitalizar não é datificar
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é novo de verdade*
+Pagliares (2027, seção 2.1) · *O que é novo de verdade*
 :::
 
 | | Digitalizar | Datificar |
@@ -86,7 +90,7 @@ Responda com a mão (esquerda: digitalizar; direita: datificar):
 ## Você participou? Você sabia?
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é novo de verdade*
+Pagliares (2027, seção 2.1) · *O que é novo de verdade*
 :::
 
 Acompanhe a Lívia, uma aluna inventada, numa quinta-feira:
@@ -127,7 +131,7 @@ Cathy O'Neil e Rachel Schutt desconfiam da frase:
 ## O que não vira dado
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *O que é novo de verdade*
+Pagliares (2027, seção 2.1) · *O que é novo de verdade*
 :::
 
 O aplicativo de corrida da Lívia sabe a distância e o ritmo. Ele não sabe que ela correu mais devagar porque foi conversando com uma amiga. Quem só olha os números conclui que ela piorou.
@@ -137,13 +141,13 @@ O aplicativo de corrida da Lívia sabe a distância e o ritmo. Ele não sabe que
 # Por que agora?
 
 ::: {.secao-livro}
-Nosso livro, seção 2.1
+Pagliares (2027, seção 2.1)
 :::
 
 ## Quatro condições que se juntaram
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Por que agora?*
+Pagliares (2027, seção 2.1) · *Por que agora?*
 :::
 
 A curiosidade sobre o comportamento das pessoas é antiga. Entre 2005 e 2015, mais ou menos, completou-se uma combinação:
@@ -170,13 +174,13 @@ O mapa de trânsito ao vivo depende das quatro condições. Em grupos (5 min), r
 # Quando o dado vira produto
 
 ::: {.secao-livro}
-Nosso livro, seção 2.1
+Pagliares (2027, seção 2.1)
 :::
 
 ## Produtos de dados
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Quando o dado vira produto*
+Pagliares (2027, seção 2.1) · *Quando o dado vira produto*
 :::
 
 Um **produto de dados** (*data product*) funciona à base de dados e, em geral, melhora quando recebe mais deles.
@@ -193,7 +197,7 @@ Um **produto de dados** (*data product*) funciona à base de dados e, em geral, 
 ## Pessoas não são lavouras
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Quando o dado vira produto*
+Pagliares (2027, seção 2.1) · *Quando o dado vira produto*
 :::
 
 - Os três primeiros usam dados sobre **pessoas**, e as decisões deles atingem pessoas.
@@ -203,7 +207,7 @@ Nosso livro 2.1 · *Quando o dado vira produto*
 ## O ciclo de retroalimentação
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Quando o dado vira produto*
+Pagliares (2027, seção 2.1) · *Quando o dado vira produto*
 :::
 
 1. O serviço de música **sugere** o que é mais tocado.
@@ -216,7 +220,7 @@ Nosso livro 2.1 · *Quando o dado vira produto*
 ## “Se é a mais ouvida, é a melhor”?
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Quando o dado vira produto*
+Pagliares (2027, seção 2.1) · *Quando o dado vira produto*
 :::
 
 Em 2006, três sociólogos testaram a ideia com **14.341** participantes e **48** músicas de bandas desconhecidas:
@@ -229,7 +233,7 @@ Em 2006, três sociólogos testaram a ideia com **14.341** participantes e **48*
 ## Cada mundo, os seus sucessos
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Quando o dado vira produto*
+Pagliares (2027, seção 2.1) · *Quando o dado vira produto*
 :::
 
 - Onde as pessoas viam os números, os sucessos ficaram maiores e os fracassos, mais fundos.
@@ -241,13 +245,13 @@ Uma parte da fama vinha da **sorte no começo**.
 # Uma simulação em Python
 
 ::: {.secao-livro}
-Nosso livro, seção 2.1
+Pagliares (2027, seção 2.1)
 :::
 
 ## Cinco músicas igualmente boas
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Uma espiada no código*
+Pagliares (2027, seção 2.1) · *Uma espiada no código*
 :::
 
 Cada pessoa escolhe uma música. A chance de cada uma é proporcional às vezes em que já tocou:
@@ -272,7 +276,7 @@ print(ouvidas)
 ## Visite outros mundos
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Uma espiada no código*
+Pagliares (2027, seção 2.1) · *Uma espiada no código*
 :::
 
 Abra o [notebook do capítulo 2](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-2.ipynb) no Colab e execute a célula das músicas com **Shift+Enter** (10 min).
@@ -286,7 +290,7 @@ Você ainda não precisa entender cada linha. Mude só o número.
 ## Quatro mundos, quatro resultados
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Uma espiada no código*
+Pagliares (2027, seção 2.1) · *Uma espiada no código*
 :::
 
 ![](../../livro/figuras/mundos-musicais.svg){.figura-livro .figura-larga fig-alt="Quatro gráficos de colunas com as músicas A a E. No mundo 1, C, A e E tocam cerca de 300 vezes cada. No mundo 2, E dispara com 570. No mundo 3, C lidera com 354. No mundo 4, A lidera com 415."}
@@ -298,7 +302,7 @@ A mesma simulação em quatro mundos. As cinco músicas têm a mesma qualidade, 
 ## O que a simulação ensina
 
 ::: {.secao-livro}
-Nosso livro 2.1 · *Uma espiada no código*
+Pagliares (2027, seção 2.1) · *Uma espiada no código*
 :::
 
 - A música B tocou 25 vezes e a C, 315, **sem nenhuma diferença de qualidade**.

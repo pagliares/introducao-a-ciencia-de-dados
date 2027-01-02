@@ -9,7 +9,7 @@ Rascunho do enunciado.
 
 ## Objetivo
 
-Na aula 6, vimos que o cientista de dados combina várias competências (nosso livro, [seção 3.1](../livro/3-1-o-perfil-do-cientista-de-dados.qmd)). Neste exercício, você avalia o seu ponto de partida em cada uma delas e faz um plano para o primeiro ano do curso. Na aula 36, você refaz o perfil e compara com este.
+Na aula 6, vimos que o cientista de dados combina várias competências (Pagliares, 2027, [seção 3.1](../livro/3-1-o-perfil-do-cientista-de-dados.qmd)). Neste exercício, você avalia o seu ponto de partida em cada uma delas e faz um plano para o primeiro ano do curso. Na aula 36, você refaz o perfil e compara com este.
 
 ## O que fazer
 

@@ -38,21 +38,25 @@ Aula 10
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 3.5](../../livro/3-5-algoritmos-em-linguagem-simples.qmd)
+Pagliares (2027, [seção 3.5](../../livro/3-5-algoritmos-em-linguagem-simples.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Três perguntas, três ferramentas
 
 ::: {.secao-livro}
-Nosso livro, seção 3.5
+Pagliares (2027, seção 3.5)
 :::
 
 ## Sobre os 146 municípios
 
 ::: {.secao-livro}
-Nosso livro 3.5
+Pagliares (2027, seção 3.5)
 :::
 
 1. Um município plantou 5 mil hectares de café. **Quanto** deve colher?
@@ -64,7 +68,7 @@ Nosso livro 3.5
 ## O que é um algoritmo
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *O que é um algoritmo*
+Pagliares (2027, seção 3.5) · *O que é um algoritmo*
 :::
 
 > **Algoritmo** (*algorithm*) é uma sequência de passos **sem ambiguidade** que leva a um resultado.
@@ -77,7 +81,7 @@ Na aula 8, o **modelo** era a simplificação do mundo. O **algoritmo** é o pro
 ## Os três tipos de tarefa
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *O que é um algoritmo*
+Pagliares (2027, seção 3.5) · *O que é um algoritmo*
 :::
 
 | Pergunta | Tipo de tarefa | Os exemplos vêm com a resposta? |
@@ -102,13 +106,13 @@ Levantem um dedo para regressão, dois para classificação e três para agrupam
 # Quanto? A regressão linear
 
 ::: {.secao-livro}
-Nosso livro, seção 3.5
+Pagliares (2027, seção 3.5)
 :::
 
 ## Área e produção de café
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Quanto? A regressão linear*
+Pagliares (2027, seção 3.5) · *Quanto? A regressão linear*
 :::
 
 ![](../../livro/figuras/reta-cafe.svg){.figura-livro .figura-larga fig-alt="Gráfico de dispersão com 120 municípios. Os pontos seguem de perto uma reta que sobe da origem até cerca de 29 mil toneladas em 19,5 mil hectares. Ibiraci fica bem acima da reta e Três Pontas, um pouco abaixo."}
@@ -120,7 +124,7 @@ Cada ponto é um município produtor. Área colhida e produção de café em 202
 ## Qual é a melhor reta?
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Quanto? A regressão linear*
+Pagliares (2027, seção 3.5) · *Quanto? A regressão linear*
 :::
 
 Os pontos quase formam uma reta. A **regressão linear** (*linear regression*) encontra a que melhor os acompanha:
@@ -134,7 +138,7 @@ A melhor reta é a que dá a **menor soma**. O nome do método é **mínimos qua
 ## O que a reta diz
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Quanto? A regressão linear*
+Pagliares (2027, seção 3.5) · *Quanto? A regressão linear*
 :::
 
 > produção = 61 + 1,47 × área
@@ -147,7 +151,7 @@ Nosso livro 3.5 · *Quanto? A regressão linear*
 ## O que sobra da reta também ensina
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Quanto? A regressão linear*
+Pagliares (2027, seção 3.5) · *Quanto? A regressão linear*
 :::
 
 **Resíduo** (*residual*) é a diferença entre o valor real e o previsto:
@@ -162,7 +166,7 @@ A reta não sabe por quê. Pode ser o clima, a idade das lavouras, a irrigação
 ## Três cuidados
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Quanto? A regressão linear*
+Pagliares (2027, seção 3.5) · *Quanto? A regressão linear*
 :::
 
 - **Não saia da faixa dos dados.** A reta foi ajustada com até 19 mil hectares. Para 500 mil, a resposta não vale nada.
@@ -172,7 +176,7 @@ Nosso livro 3.5 · *Quanto? A regressão linear*
 ## A reta em Python
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Uma espiada no código*
+Pagliares (2027, seção 3.5) · *Uma espiada no código*
 :::
 
 ```python
@@ -195,13 +199,13 @@ O código está no [notebook do capítulo 3](https://colab.research.google.com/g
 # Qual? Os vizinhos mais próximos
 
 ::: {.secao-livro}
-Nosso livro, seção 3.5
+Pagliares (2027, seção 3.5)
 :::
 
 ## Esconda o dado de Varginha
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Qual? Os vizinhos mais próximos*
+Pagliares (2027, seção 3.5) · *Qual? Os vizinhos mais próximos*
 :::
 
 ![](../../livro/figuras/vizinhos-cafe.svg){.figura-livro .figura-larga fig-alt="Mapa de pontos do Sul de Minas. Os municípios cafeeiros, em azul, se concentram no norte e no centro da região. Os não cafeeiros, em cinza, ficam no sul e no leste. Varginha está em laranja, ligada a três vizinhos azuis."}
@@ -215,7 +219,7 @@ Chamei de “cafeeiro” o município com 10% ou mais do território com café c
 ## O algoritmo dos k vizinhos
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Qual? Os vizinhos mais próximos*
+Pagliares (2027, seção 3.5) · *Qual? Os vizinhos mais próximos*
 :::
 
 Você olhou em volta. É o que faz o ***k-nearest neighbors*** (k-NN):
@@ -240,7 +244,7 @@ O k-NN só funciona quando a distância escolhida **tem a ver com a pergunta**.
 ## Quantos vizinhos ouvir?
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Qual? Os vizinhos mais próximos*
+Pagliares (2027, seção 3.5) · *Qual? Os vizinhos mais próximos*
 :::
 
 Escondi um município de cada vez e pedi a previsão:
@@ -259,7 +263,7 @@ Com um só, um caso esquisito estraga a previsão. Com todos, a resposta é semp
 ## Perto em que sentido?
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Qual? Os vizinhos mais próximos*
+Pagliares (2027, seção 3.5) · *Qual? Os vizinhos mais próximos*
 :::
 
 No mapa, “perto” é uma distância em quilômetros. Uma loja pode procurar os clientes de **idade** e **gasto** mais parecidos com os seus.
@@ -272,13 +276,13 @@ A saída é colocar as duas medidas na **mesma escala** antes de calcular.
 # Que grupos existem? O k-médias
 
 ::: {.secao-livro}
-Nosso livro, seção 3.5
+Pagliares (2027, seção 3.5)
 :::
 
 ## Sem gabarito
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Que grupos existem? O k-médias*
+Pagliares (2027, seção 3.5) · *Que grupos existem? O k-médias*
 :::
 
 O **k-médias** (*k-means*) recebe o número de grupos e trabalha assim:
@@ -291,7 +295,7 @@ O **k-médias** (*k-means*) recebe o número de grupos e trabalha assim:
 ## Um exemplo à mão
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Que grupos existem? O k-médias*
+Pagliares (2027, seção 3.5) · *Que grupos existem? O k-médias*
 :::
 
 Seis colegas levam 5, 8, 10, 35, 40 e 48 minutos até o campus. Quero dois grupos, e começo mal de propósito, com os centros em 5 e 8:
@@ -327,7 +331,7 @@ Ninguém mudou da rodada 2 para a 3: acabou. Que **nome** você daria a cada gru
 ## Os municípios em quatro grupos
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Que grupos existem? O k-médias*
+Pagliares (2027, seção 3.5) · *Que grupos existem? O k-médias*
 :::
 
 ![](../../livro/figuras/grupos-municipios.svg){.figura-livro .figura-larga fig-alt="Gráfico de dispersão com a parte do território com café na horizontal e o PIB por habitante na vertical. Um grupo cinza fica no canto de baixo à esquerda. Um grupo azul se estende para a direita, com mais café. Um grupo verde fica acima, com PIB maior. Extrema aparece sozinha no topo, em laranja."}
@@ -339,7 +343,7 @@ Os quatro grupos, um por cor. Fontes: IBGE, PAM 2024, Censo 2022 e PIB dos Munic
 ## Quem dá nome aos grupos é você
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Que grupos existem? O k-médias*
+Pagliares (2027, seção 3.5) · *Que grupos existem? O k-médias*
 :::
 
 | Cor | Municípios | Café no território | PIB por habitante | Alguns deles |
@@ -355,13 +359,13 @@ Nosso livro 3.5 · *Que grupos existem? O k-médias*
 # E os programas que escrevem?
 
 ::: {.secao-livro}
-Nosso livro, seção 3.5
+Pagliares (2027, seção 3.5)
 :::
 
 ## Qual é a próxima palavra?
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *E os programas que escrevem?*
+Pagliares (2027, seção 3.5) · *E os programas que escrevem?*
 :::
 
 Cada um escreve, sem mostrar, a palavra que completa: **“O café está...”**. Contamos as respostas no quadro.
@@ -373,7 +377,7 @@ Cada um escreve, sem mostrar, a palavra que completa: **“O café está...”**
 ## Um modelo com quatro frases
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Um modelo de linguagem com quatro frases*
+Pagliares (2027, seção 3.5) · *Um modelo de linguagem com quatro frases*
 :::
 
 > o café está quente. o café está caro. a xícara está quente. o leite está frio.
@@ -389,7 +393,7 @@ Este modelo olha **só a última palavra** e escolhe a continuação mais freque
 ## Provável não é verdadeiro
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Um modelo de linguagem com quatro frases*
+Pagliares (2027, seção 3.5) · *Um modelo de linguagem com quatro frases*
 :::
 
 > o leite está **quente**.
@@ -404,13 +408,13 @@ Mude as frases no [notebook do capítulo 3](https://colab.research.google.com/gi
 # Construir ou duvidar
 
 ::: {.secao-livro}
-Nosso livro, seção 3.5
+Pagliares (2027, seção 3.5)
 :::
 
 ## Duas perguntas
 
 ::: {.secao-livro}
-Nosso livro 3.5 · *Construir ou duvidar*
+Pagliares (2027, seção 3.5) · *Construir ou duvidar*
 :::
 
 - Quem vem da computação costuma perguntar: **acerta?**

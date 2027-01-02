@@ -23,7 +23,7 @@ Lançamento do [exercício 2](../../exercicios/exercicio-02.qmd).
 
 | Atividade | Tempo |
 |---|:-:|
-| Ler a [seção 4.4](../../livro/4-4-decisoes-e-repeticoes.qmd) do nosso livro e resolver três exercícios dela | 1h |
+| Ler a [seção 4.4](../../livro/4-4-decisoes-e-repeticoes.qmd) de Pagliares (2027) e resolver três exercícios dela | 1h |
 | Ler o restante da [seção 4.5](../../livro/4-5-perguntas-a-uma-rede-de-pessoas.qmd) | 20 min |
 | Refazer o notebook do laboratório Python V (decisões e repetições) | 40 min |
 | Refazer o notebook do laboratório Rede de caronas II | 40 min |

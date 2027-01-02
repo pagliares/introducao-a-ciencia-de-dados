@@ -39,21 +39,25 @@ Aula 25
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 5.3](../../livro/5-3-sistemas-de-recomendacao.qmd)
+Pagliares (2027, [seção 5.3](../../livro/5-3-sistemas-de-recomendacao.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Quem escolheu o seu filme?
 
 ::: {.secao-livro}
-Nosso livro, seção 5.3
+Pagliares (2027, seção 5.3)
 :::
 
 ## Oito de cada dez horas
 
 ::: {.secao-livro}
-Nosso livro 5.3
+Pagliares (2027, seção 5.3)
 :::
 
 Em 2015, dois diretores da Netflix publicaram um número: de cada dez horas assistidas, cerca de **oito** começavam numa sugestão do próprio serviço. Só **duas** vinham da busca.
@@ -65,13 +69,13 @@ Quase ninguém chegava com o filme escolhido. Um **sistema de recomendação** (
 # O problema é uma tabela com buracos
 
 ::: {.secao-livro}
-Nosso livro, seção 5.3
+Pagliares (2027, seção 5.3)
 :::
 
 ## As notas de cinco amigos
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *O problema é uma tabela com buracos*
+Pagliares (2027, seção 5.3) · *O problema é uma tabela com buracos*
 :::
 
 | | Auto da Compadecida | Cidade de Deus | Tropa de Elite | Que Horas Ela Volta? | Lisbela | Bacurau |
@@ -89,7 +93,7 @@ Recomendar é **adivinhar os pontos de interrogação** e sugerir o de maior not
 ## Casas vazias
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *O problema é uma tabela com buracos*
+Pagliares (2027, seção 5.3) · *O problema é uma tabela com buracos*
 :::
 
 - Num serviço com milhões de pessoas e milhares de títulos, mais de **99%** das casas ficam vazias.
@@ -120,13 +124,13 @@ Qual dos dois você prefere que façam com você?
 # Primeira tentativa: o mais popular
 
 ::: {.secao-livro}
-Nosso livro, seção 5.3
+Pagliares (2027, seção 5.3)
 :::
 
 ## A mesma lista para todos
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *Primeira tentativa: o mais popular*
+Pagliares (2027, seção 5.3) · *Primeira tentativa: o mais popular*
 :::
 
 Para Ana, as médias dos dois filmes que faltam:
@@ -141,13 +145,13 @@ Mesmo assim, é o nosso ponto de comparação, como o “igual ao mês passado�
 # Segunda tentativa: gente parecida
 
 ::: {.secao-livro}
-Nosso livro, seção 5.3
+Pagliares (2027, seção 5.3)
 :::
 
 ## Quem se parece com Ana?
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *Segunda tentativa: gente parecida*
+Pagliares (2027, seção 5.3) · *Segunda tentativa: gente parecida*
 :::
 
 | Ana e... | Filmes em comum | Diferenças | Média |
@@ -164,7 +168,7 @@ São os **vizinhos mais próximos** da aula 10. Lá a distância estava no mapa.
 ## Um voto que pesa mais
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *Segunda tentativa: gente parecida*
+Pagliares (2027, seção 5.3) · *Segunda tentativa: gente parecida*
 :::
 
 - Diferença pequena é semelhança grande: **1 ÷ (1 + diferença)**. Quem concorda em tudo tem semelhança 1.
@@ -177,7 +181,7 @@ Ninguém precisou dizer ao computador o que é uma comédia.
 ## Quão parecidos? {.codigo-compacto}
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *Uma espiada no código*
+Pagliares (2027, seção 5.3) · *Uma espiada no código*
 :::
 
 ```python
@@ -205,7 +209,7 @@ def semelhanca(a, b):
 ## A nota prevista {.codigo-compacto}
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *Uma espiada no código*
+Pagliares (2027, seção 5.3) · *Uma espiada no código*
 :::
 
 ```python
@@ -233,13 +237,13 @@ A média empatava os dois em 3,7. Ouvindo mais quem se parece com Ana, a recomen
 # Onde complica
 
 ::: {.secao-livro}
-Nosso livro, seção 5.3
+Pagliares (2027, seção 5.3)
 :::
 
 ## Quatro problemas do mundo real
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *Onde complica*
+Pagliares (2027, seção 5.3) · *Onde complica*
 :::
 
 - **A chegada:** uma pessoa nova não deu nota, e um filme novo não recebeu nenhuma. É a **partida a frio** (*cold start*).
@@ -252,7 +256,7 @@ Nosso livro 5.3 · *Onde complica*
 ## De noite e na hora
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *Onde complica*
+Pagliares (2027, seção 5.3) · *Onde complica*
 :::
 
 Os sistemas grandes **dividem o trabalho**:
@@ -265,13 +269,13 @@ O resumo pode guardar **características escondidas** que o computador descobre 
 # Acertar o quê?
 
 ::: {.secao-livro}
-Nosso livro, seção 5.3
+Pagliares (2027, seção 5.3)
 :::
 
 ## Um acerto inútil
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *Acertar o quê?*
+Pagliares (2027, seção 5.3) · *Acertar o quê?*
 :::
 
 Você ouviu os cinco discos de uma banda. Sugerir o sexto é um acerto fácil e quase inútil. Uma boa recomendação também tem **novidade**, **variedade** e, às vezes, **surpresa**.
@@ -297,13 +301,13 @@ Cada grupo diz o seu alvo numa frase. A turma procura o efeito indesejado.
 # Bolhas de filtro
 
 ::: {.secao-livro}
-Nosso livro, seção 5.3
+Pagliares (2027, seção 5.3)
 :::
 
 ## Cada vez mais do mesmo
 
 ::: {.secao-livro}
-Nosso livro 5.3 · *Bolhas de filtro*
+Pagliares (2027, seção 5.3) · *Bolhas de filtro*
 :::
 
 Ana vê comédias, o sistema sugere comédias, ela vê mais comédias, e o sistema fica mais convencido. *Bacurau* some da tela dela. Talvez ela gostasse.

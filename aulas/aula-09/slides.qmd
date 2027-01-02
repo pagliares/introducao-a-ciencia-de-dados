@@ -38,21 +38,25 @@ Aula 09
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 3.4](../../livro/3-4-o-processo-de-ciencia-de-dados.qmd)
+Pagliares (2027, [seção 3.4](../../livro/3-4-o-processo-de-ciencia-de-dados.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Quantas refeições preparar amanhã?
 
 ::: {.secao-livro}
-Nosso livro, seção 3.4
+Pagliares (2027, seção 3.4)
 :::
 
 ## Seis da manhã, na cozinha
 
 ::: {.secao-livro}
-Nosso livro 3.4
+Pagliares (2027, seção 3.4)
 :::
 
 A cozinheira-chefe de um restaurante universitário decide quantas refeições preparar.
@@ -67,7 +71,7 @@ O restaurante e os números são inventados. Escondi dois defeitos nos dados de 
 ## O caminho inteiro
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *O caminho inteiro*
+Pagliares (2027, seção 3.4) · *O caminho inteiro*
 :::
 
 ![](../../livro/figuras/processo-ciclo.svg){.figura-livro .figura-larga fig-alt="Diagrama com sete etapas ligadas por setas: pergunta, coleta, limpeza, exploração, modelo, decisão e uso. Uma seta tracejada volta da exploração para a coleta. Outra vai do uso para a pergunta, porque o uso gera dados e perguntas novas."}
@@ -77,13 +81,13 @@ Não existe um desenho oficial. O mais conhecido nas empresas, o **CRISP-DM**, t
 # As sete etapas
 
 ::: {.secao-livro}
-Nosso livro, seção 3.4
+Pagliares (2027, seção 3.4)
 :::
 
 ## 1. Pergunta
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *1. Pergunta*
+Pagliares (2027, seção 3.4) · *1. Pergunta*
 :::
 
 “Usar os dados do restaurante” não é uma pergunta. **Que pergunta você faria à cozinha antes de começar?**
@@ -98,7 +102,7 @@ Conversando com a equipe, chegamos a:
 ## 2. Coleta
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *2. Coleta*
+Pagliares (2027, seção 3.4) · *2. Coleta*
 :::
 
 Conseguimos 16 semanas de registros, de segunda a sexta: **80 linhas**. O calendário da universidade diz quais semanas são de prova.
@@ -110,7 +114,7 @@ Se num dia a comida acabou às 12h30, o registro mostra 480, e talvez a procura 
 ## 3. Limpeza
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *3. Limpeza*
+Pagliares (2027, seção 3.4) · *3. Limpeza*
 :::
 
 Duas linhas chamaram a atenção:
@@ -125,7 +129,7 @@ Duas linhas chamaram a atenção:
 ## Dois defeitos, duas soluções
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *3. Limpeza*
+Pagliares (2027, seção 3.4) · *3. Limpeza*
 :::
 
 - **O zero** era feriado, e o restaurante não abriu. A linha **sai** da conta.
@@ -141,7 +145,7 @@ Anote cada decisão: o que mudou, por quê e quem confirmou. Daqui a seis meses,
 ## 4. Exploração
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *4. Exploração*
+Pagliares (2027, seção 3.4) · *4. Exploração*
 :::
 
 ![](../../livro/figuras/restaurante.svg){.figura-livro .figura-larga fig-alt="Gráfico de refeições por dia em 16 semanas. De segunda a quinta, os valores ficam entre 390 e 490. Nas sextas, caem para cerca de 300. Nas semanas 7, 8, 14 e 15, de provas, tudo sobe."}
@@ -155,7 +159,7 @@ Dados simulados.
 ## A cozinheira já sabia
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *4. Exploração*
+Pagliares (2027, seção 3.4) · *4. Exploração*
 :::
 
 - Às **sextas**, o movimento cai: muita gente viaja para casa.
@@ -167,7 +171,7 @@ Quando os dados concordam com quem tem experiência, os dois ganham confiança.
 ## 5. Modelo
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *5. Modelo*
+Pagliares (2027, seção 3.4) · *5. Modelo*
 :::
 
 Ajustei três modelos com as semanas 1 a 12 e testei nas semanas 13 a 16:
@@ -185,7 +189,7 @@ O modelo A é a **linha de base** (*baseline*). Sem ela, “erro de 13” não q
 ## Saber a hora de parar
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *5. Modelo*
+Pagliares (2027, seção 3.4) · *5. Modelo*
 :::
 
 - O modelo C já fica dentro do limite de 20 que a cozinha tolera.
@@ -195,7 +199,7 @@ Nosso livro 3.4 · *5. Modelo*
 ## Como calcular o erro médio
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *Uma espiada no código*
+Pagliares (2027, seção 3.4) · *Uma espiada no código*
 :::
 
 ```python
@@ -220,7 +224,7 @@ A função `abs` tira o sinal de menos. **O que aconteceria sem ela?** Teste no 
 ## 6. Decisão
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *6. Decisão*
+Pagliares (2027, seção 3.4) · *6. Decisão*
 :::
 
 > Prepare a quantidade da tabela para o dia da semana. Em semana de prova, some 16%. Faça mais 20, por segurança. Em semana de feriado, a tabela não vale: decidam como sempre decidiram.
@@ -232,7 +236,7 @@ Nosso livro 3.4 · *6. Decisão*
 ## 7. Uso
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *7. Uso*
+Pagliares (2027, seção 3.4) · *7. Uso*
 :::
 
 O cartão vai para a parede, e o projeto começa a **envelhecer**: um curso novo abre à noite, o preço muda, um concorrente se instala na rua.
@@ -244,13 +248,13 @@ E a seta volta para a **pergunta**.
 # Quando a previsão muda o que ela prevê
 
 ::: {.secao-livro}
-Nosso livro, seção 3.4
+Pagliares (2027, seção 3.4)
 :::
 
 ## “Hoje o restaurante estará lotado”
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *Quando a previsão muda o que ela prevê*
+Pagliares (2027, seção 3.4) · *Quando a previsão muda o que ela prevê*
 :::
 
 Suponha que a universidade mostre essa mensagem num aplicativo. **O que você faz?**
@@ -263,13 +267,13 @@ A chuva não lê o jornal. Pessoas leem. É o ciclo de retroalimentação da aul
 # Onde entra o cientista de dados
 
 ::: {.secao-livro}
-Nosso livro, seção 3.4
+Pagliares (2027, seção 3.4)
 :::
 
 ## Em todas as etapas
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *Onde entra o cientista de dados*
+Pagliares (2027, seção 3.4) · *Onde entra o cientista de dados*
 :::
 
 O computador fez as contas da etapa 5 em menos de um segundo. Mas foi uma pessoa que:
@@ -283,7 +287,7 @@ O computador fez as contas da etapa 5 em menos de um segundo. Mas foi uma pessoa
 ## Parente do método científico
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *Onde entra o cientista de dados*
+Pagliares (2027, seção 3.4) · *Onde entra o cientista de dados*
 :::
 
 O caminho lembra o da escola: observar, levantar uma hipótese, testar, concluir e publicar para que outros confiram.
@@ -310,13 +314,13 @@ A RealDirect era uma empresa de Nova York que queria usar dados para mudar a ven
 # E quando tudo está confuso?
 
 ::: {.secao-livro}
-Nosso livro, seção 3.4
+Pagliares (2027, seção 3.4)
 :::
 
 ## Quatro saídas para começar
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *E quando tudo está confuso?*
+Pagliares (2027, seção 3.4) · *E quando tudo está confuso?*
 :::
 
 Você recebe uma pasta com vinte arquivos, sem explicação, e o pedido “vê o que dá para tirar daí”.
@@ -331,7 +335,7 @@ Um projeto pequeno que chega à etapa 7 ensina mais do que um enorme que morre n
 ## Atividade: um projeto em sete frases
 
 ::: {.secao-livro}
-Nosso livro 3.4 · *Exercícios*
+Pagliares (2027, seção 3.4) · *Exercícios*
 :::
 
 Individual (12 min). Escolha uma pergunta do seu dia a dia e escreva **uma frase para cada etapa**:

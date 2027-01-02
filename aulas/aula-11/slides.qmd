@@ -40,21 +40,25 @@ Aula 11
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 4.1](../../livro/4-1-primeiros-passos-em-python.qmd)
+Pagliares (2027, [seção 4.1](../../livro/4-1-primeiros-passos-em-python.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Uma conta que se repete
 
 ::: {.secao-livro}
-Nosso livro, seção 4.1
+Pagliares (2027, seção 4.1)
 :::
 
 ## A produtora de Três Pontas
 
 ::: {.secao-livro}
-Nosso livro 4.1
+Pagliares (2027, seção 4.1)
 :::
 
 Ela colheu **312 sacas** de café, de 60 quilos cada, e quer saber:
@@ -82,13 +86,13 @@ Abra o notebook da aula: [![Abrir no Colab](https://colab.research.google.com/as
 # O notebook
 
 ::: {.secao-livro}
-Nosso livro, seção 4.1
+Pagliares (2027, seção 4.1)
 :::
 
 ## Onde escrever: o Google Colab
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Onde escrever: o Google Colab*
+Pagliares (2027, seção 4.1) · *Onde escrever: o Google Colab*
 :::
 
 **Python** é uma linguagem de programação: um conjunto de regras para dar instruções ao computador. Usaremos o **Google Colab**, que roda no navegador.
@@ -107,7 +111,7 @@ print("Olá, Varginha!")
 ## A armadilha da ordem
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Onde escrever: o Google Colab*
+Pagliares (2027, seção 4.1) · *Onde escrever: o Google Colab*
 :::
 
 O notebook lembra o que você **executou**, na ordem em que executou, e não o que está escrito de cima para baixo.
@@ -121,13 +125,13 @@ Quando algo parecer impossível, use **Ambiente de execução → Reiniciar e ex
 # Python como calculadora
 
 ::: {.secao-livro}
-Nosso livro, seção 4.1
+Pagliares (2027, seção 4.1)
 :::
 
 ## As operações
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Python como calculadora*
+Pagliares (2027, seção 4.1) · *Python como calculadora*
 :::
 
 ```python
@@ -151,7 +155,7 @@ As 312 sacas pesam **18,72 toneladas**.
 ## Três observações
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Python como calculadora*
+Pagliares (2027, seção 4.1) · *Python como calculadora*
 :::
 
 - Em Python, um **ponto** separa os decimais. `3,5` não é três e meio.
@@ -168,13 +172,13 @@ print((8 - 2) * 3)
 # Variáveis
 
 ::: {.secao-livro}
-Nosso livro, seção 4.1
+Pagliares (2027, seção 4.1)
 :::
 
 ## Dar nome aos valores
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Variáveis: dar nome aos valores*
+Pagliares (2027, seção 4.1) · *Variáveis: dar nome aos valores*
 :::
 
 ```python
@@ -199,7 +203,7 @@ O sinal `=` não é o “igual” da matemática. Leia “**recebe**”: `sacas`
 ## Chegaram mais 50 sacas
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Variáveis: dar nome aos valores*
+Pagliares (2027, seção 4.1) · *Variáveis: dar nome aos valores*
 :::
 
 ```python
@@ -220,7 +224,7 @@ Ela foi calculada antes, e Python não volta para refazer a conta. Para ter o va
 ## Bons nomes
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Variáveis: dar nome aos valores*
+Pagliares (2027, seção 4.1) · *Variáveis: dar nome aos valores*
 :::
 
 Compare `x = 312` com `sacas = 312`. Os dois funcionam. O segundo você ainda vai entender daqui a um mês.
@@ -235,7 +239,7 @@ Compare `x = 312` com `sacas = 312`. Os dois funcionam. O segundo você ainda va
 ## Tipos de valor
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Variáveis: dar nome aos valores*
+Pagliares (2027, seção 4.1) · *Variáveis: dar nome aos valores*
 :::
 
 | Tipo | O que é | Exemplo |
@@ -256,7 +260,7 @@ print(int("2") + int("2"))
 ## Com textos, `+` cola
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Variáveis: dar nome aos valores*
+Pagliares (2027, seção 4.1) · *Variáveis: dar nome aos valores*
 :::
 
 ```
@@ -272,13 +276,13 @@ Para converter, use `int("2")` ou `float("2.5")`.
 # Blocos e indentação
 
 ::: {.secao-livro}
-Nosso livro, seção 4.1
+Pagliares (2027, seção 4.1)
 :::
 
 ## O recuo marca o grupo
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Blocos e indentação*
+Pagliares (2027, seção 4.1) · *Blocos e indentação*
 :::
 
 ```python
@@ -299,13 +303,13 @@ O `for` é assunto da aula 17. Por ora, repare só no recuo.
 # Erros são mensagens
 
 ::: {.secao-livro}
-Nosso livro, seção 4.1
+Pagliares (2027, seção 4.1)
 :::
 
 ## Leia de baixo para cima
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Erros são mensagens*
+Pagliares (2027, seção 4.1) · *Erros são mensagens*
 :::
 
 Quem programa há vinte anos também vê mensagens em vermelho. Elas não são uma bronca, são uma pista. A última linha diz o que aconteceu, e a seta mostra onde.
@@ -322,7 +326,7 @@ Quem programa há vinte anos também vê mensagens em vermelho. Elas não são u
 ## O erro que não aparece
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *Erros são mensagens*
+Pagliares (2027, seção 4.1) · *Erros são mensagens*
 :::
 
 O mais perigoso é o que **não** aparece em vermelho:
@@ -341,13 +345,13 @@ A resposta veio sem nenhuma reclamação. Por isso, antes de executar, **adivinh
 # O jeito Python de fazer
 
 ::: {.secao-livro}
-Nosso livro, seção 4.1
+Pagliares (2027, seção 4.1)
 :::
 
 ## *The Zen of Python*
 
 ::: {.secao-livro}
-Nosso livro 4.1 · *O jeito Python de fazer*
+Pagliares (2027, seção 4.1) · *O jeito Python de fazer*
 :::
 
 ```python

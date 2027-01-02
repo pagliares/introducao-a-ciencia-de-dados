@@ -2,7 +2,17 @@
 title: "Referências"
 ---
 
-Os títulos abaixo são a bibliografia da ementa. Para acompanhar os mesmos temas em português, use também o [livro da disciplina](livro/index.qmd), que escrevo e publico neste site, seção a seção.
+## Livro da disciplina
+
+O [livro da disciplina](livro/index.qmd), que escrevo e publico neste site, traz os temas das aulas em português. Nos slides, aparece como Pagliares (2027).
+
+::: {.livro}
+![](recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro width="84" fig-alt="Capa do livro Introdução à Ciência de Dados, de Rodrigo Martins Pagliares." loading="lazy"}
+
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
+Os títulos abaixo são a bibliografia da ementa.
 
 ## Básicas
 

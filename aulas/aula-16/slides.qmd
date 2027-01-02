@@ -39,21 +39,25 @@ Aula 16
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 4.7](../../livro/4-7-aprender-ciencia-de-dados.qmd)
+Pagliares (2027, [seção 4.7](../../livro/4-7-aprender-ciencia-de-dados.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Reler ou lembrar?
 
 ::: {.secao-livro}
-Nosso livro, seção 4.7
+Pagliares (2027, seção 4.7)
 :::
 
 ## Duas formas de estudar o mesmo texto
 
 ::: {.secao-livro}
-Nosso livro 4.7
+Pagliares (2027, seção 4.7)
 :::
 
 Em 2006, dois pesquisadores pediram a estudantes que lessem um texto curto. Depois:
@@ -66,7 +70,7 @@ Em 2006, dois pesquisadores pediram a estudantes que lessem um texto curto. Depo
 ## O que aconteceu
 
 ::: {.secao-livro}
-Nosso livro 4.7
+Pagliares (2027, seção 4.7)
 :::
 
 ![](../../livro/figuras/reler-ou-lembrar.svg){.figura-livro .figura-larga fig-alt="Gráfico com duas linhas. Quem só releu lembrou 81% depois de 5 minutos e 40% depois de uma semana. Quem tentou lembrar ficou com 75% e 61%."}
@@ -80,13 +84,13 @@ Os que releram estavam mais **confiantes** de que iriam se lembrar.
 # Uma área sem manual
 
 ::: {.secao-livro}
-Nosso livro, seção 4.7
+Pagliares (2027, seção 4.7)
 :::
 
 ## O exercício e a vida
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Uma área sem manual*
+Pagliares (2027, seção 4.7) · *Uma área sem manual*
 :::
 
 | No exercício de livro | No problema de verdade |
@@ -101,7 +105,7 @@ O exercício treina a técnica, como a escala treina o músico. Ninguém vira m�
 ## Sentir-se perdido é normal
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Uma área sem manual*
+Pagliares (2027, seção 4.7) · *Uma área sem manual*
 :::
 
 Ficar perdido diante de um problema aberto não é sinal de que você escolheu o curso errado. É a sensação normal de quem está trabalhando **sem gabarito**.
@@ -115,13 +119,13 @@ Ficar perdido diante de um problema aberto não é sinal de que você escolheu o
 # Dois analistas, duas respostas
 
 ::: {.secao-livro}
-Nosso livro, seção 4.7
+Pagliares (2027, seção 4.7)
 :::
 
 ## Vinte e nove equipes, os mesmos dados
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Dois analistas, duas respostas*
+Pagliares (2027, seção 4.7) · *Dois analistas, duas respostas*
 :::
 
 > Juízes de futebol dão mais cartões vermelhos a jogadores de pele escura?
@@ -136,7 +140,7 @@ Nosso livro 4.7 · *Dois analistas, duas respostas*
 ## As decisões no caminho
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Dois analistas, duas respostas*
+Pagliares (2027, seção 4.7) · *Dois analistas, duas respostas*
 :::
 
 Cada equipe tomou dezenas de decisões razoáveis: que jogadores incluir, que outras informações levar em conta, que modelo usar.
@@ -149,13 +153,13 @@ Você já fez isso na aula 15: quem era “importante” dependia da medida esco
 # Estudar de um jeito que funcione
 
 ::: {.secao-livro}
-Nosso livro, seção 4.7
+Pagliares (2027, seção 4.7)
 :::
 
 ## Dez técnicas avaliadas
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Estudar de um jeito que funcione*
+Pagliares (2027, seção 4.7) · *Estudar de um jeito que funcione*
 :::
 
 Em 2013, uma equipe de psicólogos avaliou dez técnicas de estudo à luz de décadas de pesquisa.
@@ -168,7 +172,7 @@ Em 2013, uma equipe de psicólogos avaliou dez técnicas de estudo à luz de dé
 ## Nesta disciplina
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Estudar de um jeito que funcione*
+Pagliares (2027, seção 4.7) · *Estudar de um jeito que funcione*
 :::
 
 - **Feche o livro e tente.** Leia o exemplo de Python, feche a página e escreva de memória. O lugar em que travou é o que falta aprender.
@@ -179,7 +183,7 @@ Nosso livro 4.7 · *Estudar de um jeito que funcione*
 ## Digite, não copie
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Digite, não copie*
+Pagliares (2027, seção 4.7) · *Digite, não copie*
 :::
 
 Copiar e colar um código que funciona dá a mesma **ilusão** da releitura.
@@ -193,7 +197,7 @@ Copiar e colar um código que funciona dá a mesma **ilusão** da releitura.
 ## Onde você travou?
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Contar com dicionários*
+Pagliares (2027, seção 4.7) · *Contar com dicionários*
 :::
 
 ```python
@@ -211,13 +215,13 @@ Isso que você acabou de fazer é **testar a si mesmo**. Anote o ponto em que tr
 # E a inteligência artificial?
 
 ::: {.secao-livro}
-Nosso livro, seção 4.7
+Pagliares (2027, seção 4.7)
 :::
 
 ## Quase mil estudantes
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *E a inteligência artificial?*
+Pagliares (2027, seção 4.7) · *E a inteligência artificial?*
 :::
 
 Pesquisadores acompanharam estudantes de matemática do ensino médio.
@@ -230,7 +234,7 @@ Pesquisadores acompanharam estudantes de matemática do ensino médio.
 ## Bom uso e mau uso
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *E a inteligência artificial?*
+Pagliares (2027, seção 4.7) · *E a inteligência artificial?*
 :::
 
 | Bom uso | Mau uso |
@@ -244,13 +248,13 @@ Tente primeiro, por pelo menos **quinze minutos**. E confira sempre: o assistent
 # Ninguém aprende sozinho
 
 ::: {.secao-livro}
-Nosso livro, seção 4.7
+Pagliares (2027, seção 4.7)
 :::
 
 ## Perguntar bem
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Perguntar bem*
+Pagliares (2027, seção 4.7) · *Perguntar bem*
 :::
 
 > “Gente, meu código não funciona, alguém ajuda?”
@@ -262,7 +266,7 @@ Nosso livro 4.7 · *Perguntar bem*
 ## Uma boa pergunta diz
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Perguntar bem*
+Pagliares (2027, seção 4.7) · *Perguntar bem*
 :::
 
 1. **o que você queria**;
@@ -277,7 +281,7 @@ Muitas vezes, ao escrever uma pergunta assim, você acha a resposta antes de env
 ## A comparação que atrapalha
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *A comparação que atrapalha*
+Pagliares (2027, seção 4.7) · *A comparação que atrapalha*
 :::
 
 Numa turma de primeiro período há quem programe desde os doze anos e quem nunca abriu um editor de código.
@@ -289,7 +293,7 @@ Numa turma de primeiro período há quem programe desde os doze anos e quem nunc
 ## Coisas pequenas, com perguntas suas
 
 ::: {.secao-livro}
-Nosso livro 4.7 · *Aprenda fazendo coisas pequenas*
+Pagliares (2027, seção 4.7) · *Aprenda fazendo coisas pequenas*
 :::
 
 - Anote por duas semanas quanto tempo leva até o campus e descubra o melhor horário para sair.

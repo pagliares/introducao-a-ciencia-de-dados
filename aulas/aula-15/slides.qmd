@@ -38,21 +38,25 @@ Aula 15
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 4.5](../../livro/4-5-perguntas-a-uma-rede-de-pessoas.qmd)
+Pagliares (2027, [seção 4.5](../../livro/4-5-perguntas-a-uma-rede-de-pessoas.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Dez estudantes e um caderno
 
 ::: {.secao-livro}
-Nosso livro, seção 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 ## As caronas do campus
 
 ::: {.secao-livro}
-Nosso livro 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 Dez estudantes de um campus inventado organizam caronas. Quem já viajou com quem está anotado num caderno. Eles pedem a você um pequeno sistema que responda:
@@ -66,13 +70,13 @@ Você já tem quase todas as peças: variáveis, funções, listas, tuplas e dic
 # Uma rede vira dados
 
 ::: {.secao-livro}
-Nosso livro, seção 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 ## Cada viagem é um par
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Uma rede vira dados*
+Pagliares (2027, seção 4.5) · *Uma rede vira dados*
 :::
 
 ```python
@@ -91,7 +95,7 @@ pares = [("Ana", "Bia"), ("Ana", "Caio"), ("Ana", "Davi"),
 ## A rede de caronas
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Uma rede vira dados*
+Pagliares (2027, seção 4.5) · *Uma rede vira dados*
 :::
 
 ![](../../livro/figuras/rede-de-caronas.svg){.figura-livro .figura-larga fig-alt="Rede com dez pessoas. Ana, Bia, Caio e Davi formam um grupo à esquerda. Fábio, Gabi, Hugo, Iara e João formam outro à direita. Elisa, em laranja, liga os dois grupos, por Davi e por Fábio."}
@@ -105,7 +109,7 @@ Em computação, isso se chama **grafo** (*graph*): os **nós** (*nodes*) são o
 ## Boa para anotar, ruim para consultar
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Uma rede vira dados*
+Pagliares (2027, seção 4.5) · *Uma rede vira dados*
 :::
 
 Com quem Fábio já viajou? Com a lista de pares, seria preciso ler tudo.
@@ -119,7 +123,7 @@ Um dicionário, com a pessoa como chave e a **lista de contatos** como valor:
 ## Mudar a forma, sem mudar o conteúdo
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Uma rede vira dados*
+Pagliares (2027, seção 4.5) · *Uma rede vira dados*
 :::
 
 ```python
@@ -140,18 +144,18 @@ print(contatos["Fábio"])
 
 **Por que cada par entra duas vezes?**
 
-O livro cria o dicionário vazio numa linha só, `{p: [] for p in pessoas}`. Veremos essa forma na aula 17.
+Pagliares (2027, seção 4.5) cria o dicionário vazio numa linha só, `{p: [] for p in pessoas}`. Veremos essa forma na aula 17.
 
 # Quem é importante?
 
 ::: {.secao-livro}
-Nosso livro, seção 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 ## Contar contatos
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem é importante?*
+Pagliares (2027, seção 4.5) · *Quem é importante?*
 :::
 
 ```python
@@ -173,7 +177,7 @@ Média de contatos: 2.6
 ## Os mais conectados
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem é importante?*
+Pagliares (2027, seção 4.5) · *Quem é importante?*
 :::
 
 ```python
@@ -195,7 +199,7 @@ Essa medida se chama **centralidade de grau** (*degree centrality*). Elisa, com 
 ## Ela não conta tudo
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem é importante?*
+Pagliares (2027, seção 4.5) · *Quem é importante?*
 :::
 
 **Olhe a figura de novo.** O que acontece com a rede se uma destas pessoas trancar a matrícula?
@@ -209,13 +213,13 @@ Cubram cada uma com o dedo e vejam quem ainda consegue mandar um recado a quem (
 # A ponte
 
 ::: {.secao-livro}
-Nosso livro, seção 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 ## Um recado de contato em contato
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem é importante?*
+Pagliares (2027, seção 4.5) · *Quem é importante?*
 :::
 
 ```python
@@ -238,7 +242,7 @@ Cada pessoa avisada entra no fim da fila e, na sua vez, avisa os próprios conta
 ## Sem Elisa, a rede se parte
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem é importante?*
+Pagliares (2027, seção 4.5) · *Quem é importante?*
 :::
 
 ```
@@ -253,7 +257,7 @@ Nosso livro 4.5 · *Quem é importante?*
 ## Fábio ou Elisa?
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *Quem é importante?*
+Pagliares (2027, seção 4.5) · *Quem é importante?*
 :::
 
 Quem é mais importante? **Depende da pergunta.**
@@ -268,13 +272,13 @@ Uma empresa que demitisse “quem tem poucas conexões” poderia estar cortando
 # O que os dados não disseram
 
 ::: {.secao-livro}
-Nosso livro, seção 4.5
+Pagliares (2027, seção 4.5)
 :::
 
 ## Releia o que foi feito
 
 ::: {.secao-livro}
-Nosso livro 4.5 · *O que os dados não disseram*
+Pagliares (2027, seção 4.5) · *O que os dados não disseram*
 :::
 
 - A rede registra viagens **em comum**, e não amizade nem confiança. Ana pode ter viajado com Davi e jurado nunca mais.

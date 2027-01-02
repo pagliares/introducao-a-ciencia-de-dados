@@ -40,21 +40,25 @@ Aula 26
 ![](../../recursos/livros/introducao-a-ciencia-de-dados.jpg){.capa-livro fig-alt="Capa do livro Introdução à Ciência de Dados, com Python e dados do Sul de Minas, de Rodrigo Martins Pagliares, com a foto de um pé de café carregado de frutos vermelhos"}
 
 ::: {.credito-capa}
-*Introdução à Ciência de Dados*, [seção 5.4](../../livro/5-4-visualizacao-e-deteccao-de-fraudes.qmd)
+Pagliares (2027, [seção 5.4](../../livro/5-4-visualizacao-e-deteccao-de-fraudes.qmd))
 :::
 :::
 ::::
 
+::: {.referencia-livro}
+{{< include /recursos/_referencia-livro.qmd >}}
+:::
+
 # Noventa e um de cada cem reais
 
 ::: {.secao-livro}
-Nosso livro, seção 5.4
+Pagliares (2027, seção 5.4)
 :::
 
 ## Depois que o dinheiro sai, é tarde
 
 ::: {.secao-livro}
-Nosso livro 5.4
+Pagliares (2027, seção 5.4)
 :::
 
 Entre janeiro de 2022 e abril de 2026, golpes e fraudes com Pix somaram **R$ 24,5 bilhões**. Voltaram para as vítimas **R$ 2,2 bilhões**.
@@ -70,13 +74,13 @@ Dados do Banco Central, obtidos pelo jornal O Povo.
 # Um gráfico para ver, outro para mostrar
 
 ::: {.secao-livro}
-Nosso livro, seção 5.4
+Pagliares (2027, seção 5.4)
 :::
 
 ## Dois motivos
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *Um gráfico para ver, outro para mostrar*
+Pagliares (2027, seção 5.4) · *Um gráfico para ver, outro para mostrar*
 :::
 
 - **Explorar:** o gráfico é para **mim**, rápido e feio, e serve para eu descobrir o que há nos dados.
@@ -92,7 +96,7 @@ Nosso livro 5.4 · *Um gráfico para ver, outro para mostrar*
 ## Qual você usaria?
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *Um gráfico para ver, outro para mostrar*
+Pagliares (2027, seção 5.4) · *Um gráfico para ver, outro para mostrar*
 :::
 
 **Em duplas (3 min):** escolham o gráfico e rabisquem no papel.
@@ -106,7 +110,7 @@ Para comunicar, faltam ainda o **título**, o nome e a **unidade** dos eixos e a
 ## O eixo que mente
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *O eixo que mente*
+Pagliares (2027, seção 5.4) · *O eixo que mente*
 :::
 
 ![](../../livro/figuras/eixo-cortado.svg){.figura-livro .figura-larga fig-alt="Dois gráficos de barras da colheita de 2022, 2023 e 2024. À esquerda, o eixo começa em 500 mil toneladas e a barra de 2024 parece quase dez vezes maior que a de 2022. À direita, o eixo começa em zero e a diferença é de pouco mais de um terço."}
@@ -120,7 +124,7 @@ Colheita de café do Sul de Minas. Os mesmos três valores, com dois eixos. Font
 ## Barras começam no zero
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *O eixo que mente*
+Pagliares (2027, seção 5.4) · *O eixo que mente*
 :::
 
 - A colheita foi de 522 mil toneladas em 2022 e 707 mil em 2024. Cresceu **35%**.
@@ -131,7 +135,7 @@ Nosso livro 5.4 · *O eixo que mente*
 ## Em Python
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *Uma espiada no código*
+Pagliares (2027, seção 5.4) · *Uma espiada no código*
 :::
 
 ```python
@@ -152,7 +156,7 @@ Troque `plt.ylim(0, 800)` por `plt.ylim(500, 740)` e você terá o gráfico que 
 ## Qual semana foi melhor?
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *Do registro ao indicador*
+Pagliares (2027, seção 5.4) · *Do registro ao indicador*
 :::
 
 O restaurante universitário da aula 9, em duas semanas inventadas:
@@ -167,7 +171,7 @@ O restaurante universitário da aula 9, em duas semanas inventadas:
 ## Do registro ao indicador
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *Do registro ao indicador*
+Pagliares (2027, seção 5.4) · *Do registro ao indicador*
 :::
 
 Por refeição, sobraram **80 g** na semana 1 e **100 g** na semana 2. A segunda foi pior.
@@ -213,13 +217,13 @@ A obra foi feita em Helsinque, em 2008. Lá a nuvem crescia quando a cidade gast
 # Olhar para achar o estranho
 
 ::: {.secao-livro}
-Nosso livro, seção 5.4
+Pagliares (2027, seção 5.4)
 :::
 
 ## Cento e quarenta e seis municípios
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *Olhar para achar o estranho*
+Pagliares (2027, seção 5.4) · *Olhar para achar o estranho*
 :::
 
 Na aula 2, achamos um erro na despesa de Varginha porque olhamos para Varginha. E com 146 municípios e dez anos?
@@ -233,7 +237,7 @@ Compare cada município **com ele mesmo**: a despesa de cada ano dividida pela d
 ## Um ponto grita
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *Olhar para achar o estranho*
+Pagliares (2027, seção 5.4) · *Olhar para achar o estranho*
 :::
 
 ![](../../livro/figuras/saltos-despesa.svg){.figura-livro .figura-larga fig-alt="Gráfico de pontos por ano, de 2016 a 2024. Quase todos os 1.309 pontos ficam entre 0,8 e 1,7. Varginha, em 2022, está sozinha em 14. Dois pontos de 2024 ficam abaixo de 0,5."}
@@ -245,7 +249,7 @@ Quantas vezes a despesa cresceu de um ano para o outro, em 146 municípios. Font
 ## Anomalia
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *Olhar para achar o estranho*
+Pagliares (2027, seção 5.4) · *Olhar para achar o estranho*
 :::
 
 - Um ponto grita (Varginha, 2022), e dois sussurram lá embaixo, em 2024.
@@ -259,7 +263,7 @@ Em 2022, a nuvem inteira subiu: a despesa do município do meio cresceu 36%. Com
 ## A caça aos saltos {.codigo-compacto}
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *Uma espiada no código*
+Pagliares (2027, seção 5.4) · *Uma espiada no código*
 :::
 
 ```python
@@ -288,7 +292,7 @@ Em milhões de reais. **Por que a mediana, e não a média?**
 ## Anomalia não é acusação
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *O padrão também muda*
+Pagliares (2027, seção 5.4) · *O padrão também muda*
 :::
 
 ```
@@ -306,13 +310,13 @@ O terceiro eu não sei explicar. Pode ser um erro, uma declaração incompleta o
 # Da anomalia à fraude
 
 ::: {.secao-livro}
-Nosso livro, seção 5.4
+Pagliares (2027, seção 5.4)
 :::
 
 ## Quatro pistas ao mesmo tempo
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *Da anomalia à fraude*
+Pagliares (2027, seção 5.4) · *Da anomalia à fraude*
 :::
 
 > Uma transferência de R$ 4.800, às 3 da manhã, de um celular novo, para alguém que você nunca pagou.
@@ -337,13 +341,13 @@ Talvez ele ponha **folha de ouro** no hambúrguer. Talvez seja **fraude**.
 # A armadilha dos 99%
 
 ::: {.secao-livro}
-Nosso livro, seção 5.4
+Pagliares (2027, seção 5.4)
 :::
 
 ## O programa que não faz nada
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *A armadilha dos 99%*
+Pagliares (2027, seção 5.4) · *A armadilha dos 99%*
 :::
 
 São 10 mil transferências, das quais **100** são fraudes. Um programa responde sempre “está tudo bem”.
@@ -358,7 +362,7 @@ Acerta 9.900: **99%**. E não pega nenhum golpe. Quando o caso procurado é raro
 ## Onde passar o limite?
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *A armadilha dos 99%*
+Pagliares (2027, seção 5.4) · *A armadilha dos 99%*
 :::
 
 | Limite | Avisos | Fraudes pegas | Honestos bloqueados | Revocação | Precisão |
@@ -374,7 +378,7 @@ Um meio-termo é **perguntar**: “você reconhece esta transferência?”. O al
 ## Faça a conta
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *A armadilha dos 99%*
+Pagliares (2027, seção 5.4) · *A armadilha dos 99%*
 :::
 
 Um modelo examinou **5.000** compras e avisou sobre **40**. Dessas, **30** eram fraude. Outras **20** fraudes passaram.
@@ -392,13 +396,13 @@ Um modelo examinou **5.000** compras e avisou sobre **40**. Dessas, **30** eram 
 # O adversário aprende
 
 ::: {.secao-livro}
-Nosso livro, seção 5.4
+Pagliares (2027, seção 5.4)
 :::
 
 ## O golpista estuda o banco
 
 ::: {.secao-livro}
-Nosso livro 5.4 · *O adversário aprende*
+Pagliares (2027, seção 5.4) · *O adversário aprende*
 :::
 
 Um terremoto não estuda o sismógrafo. Se transferências acima de R$ 1.000 são examinadas, o golpista faz **cinco de R$ 990**.

@@ -235,6 +235,12 @@ O cronograma completo, aula a aula, está no site.
 
 # Bibliografia
 
+## Livro da disciplina
+
+{{< include /recursos/_referencia-livro.qmd >}}
+
+Escrevo e publico este livro no site da disciplina. Nos slides, ele aparece como **Pagliares (2027)**, com o número da seção.
+
 ## Bibliografia básica
 
 - GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. E-book na Minha Biblioteca.
@@ -253,7 +259,7 @@ O cronograma completo, aula a aula, está no site.
 
 ## Como vamos usar os livros
 
-- **O livro da disciplina** (*Introdução à Ciência de Dados*), escrito por mim e publicado no site, é a base dos slides, dos laboratórios e do estudo em casa.
+- **Pagliares** (*Introdução à Ciência de Dados*), o livro da disciplina, escrito por mim e publicado no site, é a base dos slides, dos laboratórios e do estudo em casa.
 - **O'Neil e Schutt** (*Doing data science*) e **Grus** (*Data science do zero*) completam o assunto, quase sempre como leitura opcional.
 - Zumel e Mount, Wickham et al. e Braun usam a linguagem R: servem como leitura sobre o **processo** de ciência de dados. A prática da disciplina é em **Python**, linguagem central do curso.
 - Para o mercado brasileiro, usaremos também relatórios recentes de mercado de trabalho, indicados no site.
@@ -290,7 +296,7 @@ O notebook da aula 11 aberto no Colab: células de texto, células de código e 
 
 ## Para a próxima aula
 
-- Comece a ler a [seção 1.1](../../livro/1-1-o-que-e-ciencia-de-dados.qmd) do nosso livro, no site da disciplina.
+- Comece a ler a [seção 1.1](../../livro/1-1-o-que-e-ciencia-de-dados.qmd) do livro da disciplina, no site.
 - Confirme que consegue abrir o Colab e rodar uma célula.
 - Comece a reparar nos dados que você gera no seu dia a dia: vamos usá-los na aula 2.
 
