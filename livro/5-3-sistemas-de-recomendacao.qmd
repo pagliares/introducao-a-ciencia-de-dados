@@ -5,9 +5,9 @@ subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [25](../aulas/aula-25/index.qmd).
 
-De cada dez horas que as pessoas passavam assistindo à Netflix, cerca de oito começavam numa sugestão do próprio serviço. Só duas vinham da busca. O número é de 2015 e foi publicado por dois diretores da empresa. Ou seja, quase ninguém chegava com o filme escolhido. Alguém escolhia, e a pessoa aceitava.
+De cada dez horas que as pessoas passavam assistindo à Netflix, cerca de oito começavam numa sugestão do próprio serviço. Só duas vinham da busca. O número foi publicado por dois diretores da empresa (Gomez-Uribe; Hunt, 2015). Ou seja, quase ninguém chegava com o filme escolhido. Alguém escolhia, e a pessoa aceitava.
 
-Esse "alguém" é um **sistema de recomendação** (*recommender system*). Você conversa com vários deles por dia: a próxima música, o próximo vídeo, "quem comprou este produto também levou". Nesta seção vamos construir um e, depois, perguntar o que ele faz conosco.
+Esse "alguém" é um **sistema de recomendação** (*recommender system*). Você conversa com vários deles por dia: a próxima música, o próximo vídeo, "quem comprou este produto também levou". O'Neil e Schutt (2014, cap. 8) sugerem começar por eles quando alguém da família perguntar o que você estuda. Nesta seção vamos construir um e, depois, perguntar o que ele faz conosco.
 
 ## O problema é uma tabela com buracos
 
@@ -33,7 +33,7 @@ Pouca gente dá notas. Então os serviços observam o comportamento: você viu a
 
 ## Primeira tentativa: o mais popular
 
-A regra mais simples é recomendar a todos o que tem a maior média. Para Ana, as médias dos dois filmes que faltam são:
+Sigo aqui o caminho de Grus (2019, cap. 23), que começa pelo mais popular e só depois passa às pessoas parecidas. A regra mais simples é recomendar a todos o que tem a maior média. Para Ana, as médias dos dois filmes que faltam são:
 
 - *Lisbela e o Prisioneiro*: (5 + 2 + 4) ÷ 3 = 3,7
 - *Bacurau*: (4 + 5 + 2) ÷ 3 = 3,7
@@ -44,7 +44,7 @@ Empate. A média não sabe nada sobre Ana. Ela é o nosso ponto de comparação,
 
 Olhe outra vez para a tabela. Ana adora comédia e drama e não gosta de tiroteio. Elisa e Célia são assim também. Bruno e Davi são o contrário. Faz sentido ouvir mais a opinião de quem se parece com ela.
 
-É a ideia dos vizinhos mais próximos, da seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd). Lá a distância estava no mapa. Aqui está no gosto. Para medi-la, comparo as notas dos filmes que as duas pessoas viram:
+É a ideia dos vizinhos mais próximos, usada também por O'Neil e Schutt (2014, cap. 8) e já vista na seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd). Lá a distância estava no mapa. Aqui está no gosto. Para medi-la, comparo as notas dos filmes que as duas pessoas viram:
 
 | Ana e... | Filmes em comum | Diferenças | Média das diferenças |
 |---|---|---|---|
@@ -113,7 +113,7 @@ A média empatava os dois filmes em 3,7. Ouvindo mais quem se parece com Ana, *L
 
 ## Onde complica
 
-Meu exemplo funciona porque eu o inventei. No mundo real aparecem quatro problemas.
+Meu exemplo funciona porque eu o inventei. No mundo real aparecem problemas. O'Neil e Schutt (2014, cap. 8) listam uma dezena. Fico com quatro.
 
 **A chegada.** Uma pessoa nova não deu nota nenhuma, e um filme novo não recebeu nenhuma. Não há com quem comparar. É a **partida a frio** (*cold start*). As saídas são perguntar três gostos no cadastro, mostrar o mais popular ou usar o que se sabe do item, como gênero e elenco.
 
@@ -137,7 +137,7 @@ E há a pergunta de quem paga a conta. O que o sistema tenta aumentar? A sua sat
 
 Na seção [2.1](2-1-big-data-e-datificacao.qmd) vimos que mostrar o que faz sucesso produz mais sucesso. A recomendação pessoal tem um círculo parecido. Ana vê comédias, o sistema sugere comédias, ela vê mais comédias, e o sistema fica mais convencido. Em pouco tempo, *Bacurau* some da tela dela. Talvez ela gostasse.
 
-A essa vizinhança cada vez mais estreita, o ativista Eli Pariser deu em 2011 o nome de **bolha de filtro** (*filter bubble*). Com filmes, o prejuízo é pequeno. Com notícias, duas pessoas da mesma rua podem receber retratos diferentes da mesma cidade e estranhar que a outra "não veja o óbvio".
+A essa vizinhança cada vez mais estreita, o ativista Eli Pariser (2012) deu o nome de **bolha de filtro** (*filter bubble*). O'Neil e Schutt (2014, cap. 8) fecham o capítulo sobre recomendação com essa mesma preocupação. Com filmes, o prejuízo é pequeno. Com notícias, duas pessoas da mesma rua podem receber retratos diferentes da mesma cidade e estranhar que a outra "não veja o óbvio".
 
 Vale um cuidado: o tamanho desse efeito é discutido. Também escolhemos amigos, jornais e assuntos parecidos conosco sem ajuda de algoritmo nenhum. Medir a parte que cabe ao sistema exigiria um experimento, assunto da seção [5.6](5-6-causalidade-e-saude.qmd).
 
@@ -167,14 +167,11 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-3).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- GOMEZ-URIBE, Carlos A.; HUNT, Neil. [*The Netflix recommender system: algorithms, business value, and innovation*](https://doi.org/10.1145/2843948). *ACM Transactions on Management Information Systems*, v. 6, n. 4, 2015. (Os 80% das horas vindas de recomendação e 20% da busca, medidos pela própria empresa.)
+- GOMEZ-URIBE, Carlos A.; HUNT, Neil. The Netflix recommender system: algorithms, business value, and innovation. *ACM Transactions on Management Information Systems*, v. 6, n. 4, 2015. Disponível em: <https://doi.org/10.1145/2843948>. Acesso em: 23 dez. 2026. (Os 80% das horas vindas de recomendação e 20% da busca, medidos pela própria empresa.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 23. (Recomendação em Python, com notas reais de filmes. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 8. (Um sistema de recomendação contado por quem o construiu, em inglês.)
 - PARISER, Eli. *O filtro invisível: o que a internet está escondendo de você*. Rio de Janeiro: Zahar, 2012. (O livro que popularizou a expressão "bolha de filtro". O original é de 2011.)
 
 As notas dos cinco amigos são inventadas.
-
-Para ir além:
-
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 8. (Um sistema de recomendação contado por quem o construiu, em inglês.)
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 23. (Recomendação em Python, com notas reais de filmes.)

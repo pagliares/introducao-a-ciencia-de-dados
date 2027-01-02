@@ -7,7 +7,7 @@ subtitle: "Capítulo 2 · Evolução da área de Ciência de Dados"
 
 Em 2005, se você dissesse à família que queria ser cientista de dados, quase ninguém saberia do que você estava falando. As empresas não usavam esse nome, e o Brasil não tinha nenhum curso de graduação na área.
 
-O primeiro curso brasileiro abriu as portas em 2018, segundo um levantamento de cinco pesquisadores. Hoje o cargo tem até código oficial na Classificação Brasileira de Ocupações, a lista do Ministério do Trabalho: 2112-20, cientista de dados. E um detalhe desse código conta meia história. Ele fica na família 2112, a dos **profissionais de estatística**.
+O primeiro curso brasileiro abriu as portas em 2018, segundo o levantamento de Ara *et al.* (2023). Hoje o cargo tem até código oficial na Classificação Brasileira de Ocupações, a lista do Ministério do Trabalho: 2112-20, cientista de dados (Brasil, [2026]). E um detalhe desse código conta meia história. Ele fica na família 2112, a dos **profissionais de estatística**.
 
 Então cientista de dados é um estatístico com nome novo? Muita gente acha que sim, e muita gente se ofende com a ideia. Para formar a sua opinião, vale saber de onde a profissão veio. São três linhas que correram separadas por décadas: a estatística, a computação e os negócios.
 
@@ -15,23 +15,23 @@ Então cientista de dados é um estatístico com nome novo? Muita gente acha que
 
 Governos contam gente há muito tempo, para cobrar impostos e montar exércitos. A própria palavra "estatística" vem de "Estado". No século XX, a área ganhou uma base matemática sólida: aprendeu a tirar conclusões sobre uma população inteira a partir de uma amostra e a dizer o tamanho da incerteza.
 
-Essa conquista trouxe um incômodo. Parte dos estatísticos achava que a área tinha ficado matemática demais e se afastado dos dados. Em **1962**, John Tukey escreveu que o interesse dele era a **análise de dados**, e que ela era uma ciência própria, mais ampla do que a estatística dos livros. Você já o encontrou na seção [1.1](1-1-o-que-e-ciencia-de-dados.qmd).
+Essa conquista trouxe um incômodo. Parte dos estatísticos achava que a área tinha ficado matemática demais e se afastado dos dados. Donoho (2017) conta que, em **1962**, John Tukey escreveu que o interesse dele era a **análise de dados**, e que ela era uma ciência própria, mais ampla do que a estatística dos livros. Você já o encontrou na seção [1.1](1-1-o-que-e-ciencia-de-dados.qmd).
 
-Outros insistiram no assunto. Em **1997**, Jeff Wu deu uma palestra com uma pergunta no título, "Estatística = ciência de dados?", e sugeriu que a profissão trocasse de nome. Em **2001**, William Cleveland publicou um plano para reformar os cursos de estatística, com mais computação e mais trabalho em conjunto com outras áreas. O título já trazia a expressão *data science*. No plano dele, a teoria ficava com 20% do esforço.
+Outros insistiram no assunto. Em **1997**, Jeff Wu deu uma palestra com uma pergunta no título, "Estatística = ciência de dados?", e sugeriu que a profissão trocasse de nome (Alvarado, 2023). Quatro anos depois, Cleveland (2001) publicou um plano para reformar os cursos de estatística, com mais computação e mais trabalho em conjunto com outras áreas. O título já trazia a expressão *data science*. No plano dele, a teoria ficava com 20% do esforço.
 
 Repare nas datas. A expressão "ciência de dados" foi proposta por estatísticos bem antes de virar moda nas empresas.
 
 ## A linha da computação
 
-Os Estados Unidos fizeram um censo em 1880 e ficaram soterrados: a apuração dos papéis levou anos. Para o censo de **1890**, Herman Hollerith criou uma máquina que lia cartões perfurados. Cada furo era uma resposta. Os resultados saíram um ano e meio mais cedo do que os do censo anterior, e a empresa de Hollerith foi uma das que deram origem à IBM.
+Os Estados Unidos fizeram um censo em 1880 e ficaram soterrados: a apuração dos papéis levou anos. Para o censo de **1890**, Herman Hollerith criou uma máquina que lia cartões perfurados. Cada furo era uma resposta. Os resultados saíram um ano e meio mais cedo do que os do censo anterior, e a empresa de Hollerith foi uma das que deram origem à IBM (United States Census Bureau, 2016).
 
-O computador herdou essa tarefa. Em **1974**, o dinamarquês Peter Naur, um dos pioneiros da área, já usava a expressão *data science* para falar do trato dos dados dentro do computador. O sentido dele era outro, mais próximo do que hoje chamamos de computação.
+O computador herdou essa tarefa. Em **1974**, o dinamarquês Peter Naur, um dos pioneiros da área, já usava a expressão *data science* para falar do trato dos dados dentro do computador (Alvarado, 2023). O sentido dele era outro, mais próximo do que hoje chamamos de computação.
 
-Da computação vieram também os bancos de dados, que guardam e encontram registros, e o **aprendizado de máquina** (*machine learning*), em que o programa aprende uma regra a partir de exemplos. O objetivo costumava ser diferente do da estatística. O estatístico queria **explicar** como os dados surgiram. Quem vinha da computação queria **acertar** a próxima previsão, mesmo sem saber explicar. O estatístico Leo Breiman descreveu esse desencontro em 2001, num artigo chamado "as duas culturas", e deu uma bronca nos colegas: eles estavam perdendo bons problemas por ignorar a segunda.
+Da computação vieram também os bancos de dados, que guardam e encontram registros, e o **aprendizado de máquina** (*machine learning*), em que o programa aprende uma regra a partir de exemplos. O objetivo costumava ser diferente do da estatística. O estatístico queria **explicar** como os dados surgiram. Quem vinha da computação queria **acertar** a próxima previsão, mesmo sem saber explicar. O estatístico Leo Breiman (2001) descreveu esse desencontro num artigo chamado "as duas culturas", e deu uma bronca nos colegas: eles estavam perdendo bons problemas por ignorar a segunda.
 
 ## A linha dos negócios
 
-Decidir com base em registros também é coisa antiga. Em **1958**, Hans Peter Luhn, pesquisador da IBM, descreveu um "sistema de inteligência de negócios" (*business intelligence*), que levaria a informação certa à pessoa certa dentro de uma organização. O nome pegou décadas depois. Até hoje, BI é o nome dos relatórios e painéis que mostram o que aconteceu com as vendas, os estoques e os clientes.
+Decidir com base em registros também é coisa antiga. Hans Peter Luhn (1958), pesquisador da IBM, descreveu um "sistema de inteligência de negócios" (*business intelligence*), que levaria a informação certa à pessoa certa dentro de uma organização. O nome pegou décadas depois. Até hoje, BI é o nome dos relatórios e painéis que mostram o que aconteceu com as vendas, os estoques e os clientes.
 
 O que faltava aos negócios era gente capaz de ir além do relatório: inventar uma pergunta, buscar dados que ninguém tinha juntado, testar a resposta e colocá-la dentro do produto.
 
@@ -39,11 +39,11 @@ O que faltava aos negócios era gente capaz de ir além do relatório: inventar 
 
 A internet juntou as três linhas. Empresas como LinkedIn e Facebook tinham registros de milhões de pessoas, precisavam de programação para mexer neles, de estatística para não se enganar e de uma ideia clara do que ajudava o negócio.
 
-Em 2006, o físico Jonathan Goldman entrou no LinkedIn, que tinha menos de 8 milhões de contas. Ele percebeu que dava para adivinhar quem se conhecia, porque pessoas que estudaram na mesma escola ou trabalharam na mesma empresa tendem a se conhecer. Os engenheiros não se empolgaram. Goldman testou a ideia num pequeno anúncio dentro do site, com sugestões de contatos, e o resultado foi tão bom que virou parte do produto. Hoje, quase toda rede social tem um "pessoas que talvez você conheça".
+Davenport e Patil (2012) contam um caso que mostra como isso funcionava. Em 2006, o físico Jonathan Goldman entrou no LinkedIn, que tinha menos de 8 milhões de contas. Ele percebeu que dava para adivinhar quem se conhecia, porque pessoas que estudaram na mesma escola ou trabalharam na mesma empresa tendem a se conhecer. Os engenheiros não se empolgaram. Goldman testou a ideia num pequeno anúncio dentro do site, com sugestões de contatos, e o resultado foi tão bom que virou parte do produto. Hoje, quase toda rede social tem um "pessoas que talvez você conheça".
 
-Que cargo dar a alguém assim? Em **2008**, DJ Patil, do LinkedIn, e Jeff Hammerbacher, do Facebook, compararam as opções. "Analista" parecia pouco para quem também construía coisas. "Cientista pesquisador" lembrava alguém isolado num laboratório, longe do produto. Ficou **cientista de dados** (*data scientist*).
+Que cargo dar a alguém assim? Em **2008**, DJ Patil, do LinkedIn, e Jeff Hammerbacher, do Facebook, compararam as opções. "Analista" parecia pouco para quem também construía coisas. "Cientista pesquisador" lembrava alguém isolado num laboratório, longe do produto. Ficou **cientista de dados** (*data scientist*). Quem conta a escolha é o próprio Patil (2011), e O'Neil e Schutt (2014, cap. 1) também ligam o nome do cargo aos dois.
 
-Em outubro de **2012**, a revista *Harvard Business Review* chamou a profissão de "a mais sexy do século XXI", e aí todo mundo quis ser um. Patil era um dos autores do artigo. Lembre-se da quarta pergunta do teste da seção [2.1](2-1-big-data-e-datificacao.qmd): quem conta a história ganha com ela?
+Em outubro de **2012**, a revista *Harvard Business Review* chamou a profissão de "a mais sexy do século XXI" (Davenport; Patil, 2012), e aí todo mundo quis ser um. Patil era um dos autores do artigo. Lembre-se da quarta pergunta do teste da seção [2.1](2-1-big-data-e-datificacao.qmd): quem conta a história ganha com ela?
 
 A história em uma tabela:
 
@@ -63,7 +63,7 @@ A história em uma tabela:
 
 ## Um desenho que ficou famoso
 
-Em 2010, Drew Conway, que estudava ciência política, desenhou três círculos para explicar o que se espera de um cientista de dados. O desenho circula até hoje:
+Drew Conway (2010), que estudava ciência política, desenhou três círculos para explicar o que se espera de um cientista de dados. O desenho circula até hoje:
 
 ![Diagrama de Venn da ciência de dados. Redesenhado e traduzido a partir de Drew Conway (2010).](figuras/venn-conway.svg){width=75% fig-alt="Três círculos que se cruzam: habilidades de programação, matemática e estatística, e conhecimento do assunto. Programação com matemática dá aprendizado de máquina. Matemática com conhecimento do assunto dá pesquisa tradicional. Programação com conhecimento do assunto dá zona de perigo. No centro, onde os três se cruzam, está a ciência de dados."}
 
@@ -75,13 +75,15 @@ O mais útil no desenho são os lugares em que falta um círculo:
 - **Sem programação**, você tem a pesquisa tradicional. É um trabalho sério, que esbarra quando os dados não cabem na planilha.
 - **Sem estatística**, você está na zona de perigo. A pessoa conhece o assunto, sabe fazer o computador cuspir um resultado e não sabe que ele pode ser fruto do acaso. É perigoso porque parece convincente.
 
-O diagrama também tem limites. Ele não mostra a comunicação nem a ética, e dá a impressão de que cada pessoa precisa estar no centro. Quase ninguém está. O centro costuma ser ocupado por uma **equipe**, como veremos na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd).
+O desenho aparece em dois livros da nossa bibliografia. O'Neil e Schutt (2014, cap. 1) o usam para discutir o que é a profissão. VanderPlas (2025, prefácio) diz que ele é, provavelmente, a melhor definição de ciência de dados que existe.
+
+O diagrama também tem limites. Ele não mostra a comunicação nem a ética, e dá a impressão de que cada pessoa precisa estar no centro. Quase ninguém está. O'Neil e Schutt (2014, cap. 1) lembram que ninguém é especialista em tudo e, por isso, faz mais sentido montar uma **equipe**, como veremos na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd).
 
 ## Quem pergunta pelas pessoas
 
 Os três círculos parecem cobrir tudo. Um exemplo mostra o que ainda pode escapar.
 
-Carmo da Cachoeira fica ao lado de Varginha e tem 11,5 mil habitantes. O Ministério do Trabalho publica, mês a mês, quantas pessoas foram contratadas e demitidas com carteira assinada em cada município. Fiz a média de cinco anos:
+Carmo da Cachoeira fica ao lado de Varginha e tem 11,5 mil habitantes. O Ministério do Trabalho publica, mês a mês, quantas pessoas foram contratadas e demitidas com carteira assinada em cada município (Brasil, 2025). Fiz a média de cinco anos:
 
 ![Admissões e desligamentos com carteira em Carmo da Cachoeira, por mês. Fonte: Ministério do Trabalho e Emprego, Novo CAGED. [Baixar os dados](dados/emprego-carmo-da-cachoeira.csv).](figuras/emprego-carmo.svg){fig-alt="Gráfico com duas linhas, de janeiro a dezembro. As admissões ficam perto de 110 por mês, saltam para 284 em maio e junho e voltam a 120 em julho. Os desligamentos ficam perto de 100 até julho, sobem para 220 em agosto e continuam altos até outubro."}
 
@@ -89,7 +91,7 @@ Cada círculo faz a sua parte:
 
 - A **programação** baixou as planilhas e juntou os 60 meses.
 - A **estatística** mostrou que o desenho se repete nos cinco anos. As demissões de agosto não são uma crise, e sim um padrão.
-- O **conhecimento do assunto** sugere o motivo. É uma cidade de café, e em Minas a colheita começa a ganhar força em maio e tem o pico entre junho e agosto. As contratações vêm no começo da safra e as demissões, à medida que ela termina.
+- O **conhecimento do assunto** sugere o motivo. É uma cidade de café, e em Minas a colheita começa a ganhar força em maio e tem o pico entre junho e agosto (Conab, 2025). As contratações vêm no começo da safra e as demissões, à medida que ela termina.
 
 Poderíamos parar aqui, com um gráfico bonito e uma explicação que faz sentido. Quem tem formação em **ciências sociais** faria mais algumas perguntas:
 
@@ -100,7 +102,7 @@ Poderíamos parar aqui, com um gráfico bonito e uma explicação que faz sentid
 
 Nenhuma dessas perguntas se responde com mais programação. Algumas pedem outros dados, e outras pedem uma conversa com quem colhe. O cientista social sabe perguntar, sabe desconfiar das categorias que alguém criou numa planilha e sabe que as pessoas mudam de comportamento quando são observadas.
 
-Não é por acaso que essa formação apareceu cedo nas empresas de redes sociais, cujo produto é a relação entre pessoas. O experimento das músicas da seção [2.1](2-1-big-data-e-datificacao.qmd) também foi feito por sociólogos. A área que junta os dois mundos se chama **ciência social computacional** (*computational social science*).
+Essa defesa do cientista social está em O'Neil e Schutt (2014, cap. 1). Segundo as autoras, ele costuma fazer boas perguntas e investigar bem, e não é por acaso que apareceu cedo nas empresas de redes sociais, cujo produto é a relação entre pessoas. O experimento das músicas da seção [2.1](2-1-big-data-e-datificacao.qmd) também foi feito por sociólogos. A área que junta os dois mundos se chama **ciência social computacional** (*computational social science*), e Salganik (2018) escreveu um livro inteiro sobre ela.
 
 ## Nomes que se misturam
 
@@ -115,7 +117,7 @@ Cada linha trouxe as suas palavras, e hoje elas aparecem juntas no mesmo anúnci
 
 : {tbl-colwidths="[38,62]"}
 
-E a **inteligência artificial** (*artificial intelligence*, ou IA)? É o nome mais amplo e o mais antigo da conversa. Ele aparece em 1955, na proposta de um encontro de verão de pesquisadores, e reúne as tentativas de fazer o computador executar tarefas que associamos à inteligência. Um programa de xadrez com todas as regras escritas à mão já era chamado de IA, mesmo sem aprender nada com dados. O aprendizado de máquina é uma parte da IA: a parte em que a regra vem dos exemplos. A IA generativa, por sua vez, é uma parte do aprendizado de máquina: a que produz texto, imagem ou som novos. Como ela faz isso é assunto da seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd).
+E a **inteligência artificial** (*artificial intelligence*, ou IA)? É o nome mais amplo e o mais antigo da conversa. Ele aparece na proposta de um encontro de verão de pesquisadores (McCarthy *et al.*, 1955) e reúne as tentativas de fazer o computador executar tarefas que associamos à inteligência. Um programa de xadrez com todas as regras escritas à mão já era chamado de IA, mesmo sem aprender nada com dados. O aprendizado de máquina é uma parte da IA: a parte em que a regra vem dos exemplos. VanderPlas (2025, parte V) avisa que essa classificação às vezes engana. Para quem analisa dados, ele acha mais útil pensar no aprendizado de máquina como um jeito de construir modelos dos dados. A IA generativa, por sua vez, é uma parte do aprendizado de máquina: a que produz texto, imagem ou som novos. Como ela faz isso é assunto da seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd).
 
 A **ciência de dados** não é mais uma caixa dentro dessas. Ela usa qualquer uma quando a pergunta pede, e às vezes nenhuma: uma contagem bem-feita pode bastar.
 
@@ -123,15 +125,15 @@ Dois avisos. O primeiro é que as fronteiras são disputadas. Há quem use *anal
 
 ## Afinal, é um campo novo?
 
-Três respostas são comuns, e você vai encontrar gente séria defendendo cada uma:
+O'Neil e Schutt (2014, cap. 1) abrem o livro com essa dúvida, e sem esconder a desconfiança. Três respostas são comuns, e você vai encontrar gente séria defendendo cada uma:
 
 1. **"É estatística com nome novo."** Os métodos vêm de lá, e quem analisa dados desde antes de 2008 tem razão em se incomodar com a fama repentina dos outros.
 2. **"É uma área nova."** Obter dados bagunçados, programar, colocar o modelo para funcionar num produto e conversar com quem decide não faziam parte do curso tradicional de estatística.
 3. **"É um ofício, e não uma ciência."** O que define a área seria a prática, como na engenharia, e não um conjunto de teorias.
 
-A minha posição é a segunda, com uma dívida grande para com a primeira. Os ingredientes são antigos. O que é novo é ter as três linhas trabalhando juntas, com a cobrança de que outras pessoas possam conferir o resultado. Foi por isso que "conferir" entrou na definição da seção 1.1.
+A minha posição é a segunda, com uma dívida grande para com a primeira. Os ingredientes são antigos. O que é novo é ter as três linhas trabalhando juntas, com a cobrança de que outras pessoas possam conferir o resultado. Foi por isso que "conferir" entrou na definição da seção 1.1. VanderPlas (2025, prefácio) pensa diferente. Para ele, a ciência de dados não é um domínio novo, e sim um conjunto de habilidades que cada pessoa aplica na área em que já trabalha.
 
-E existe um argumento prático: há empregos, cursos e problemas à espera. A discussão sobre o nome pode continuar enquanto trabalhamos. O mercado brasileiro é o tema do capítulo [6](6-1-o-mercado-de-dados-no-brasil.qmd).
+E existe um argumento prático, também de O'Neil e Schutt (2014, cap. 1): mesmo que se discuta se o campo é de verdade, os empregos são. A discussão sobre o nome pode continuar enquanto trabalhamos. O mercado brasileiro é o tema do capítulo [6](6-1-o-mercado-de-dados-no-brasil.qmd).
 
 ## Uma espiada no código
 
@@ -185,24 +187,22 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-2-2).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- DONOHO, David. 50 years of data science. *Journal of Computational and Graphical Statistics*, v. 26, n. 4, p. 745–766, 2017. (A história contada a partir da estatística: Tukey, Cleveland, Breiman e outros. Em inglês.)
-- CLEVELAND, William S. Data science: an action plan for expanding the technical areas of the field of statistics. *International Statistical Review*, v. 69, n. 1, p. 21–26, 2001. (O plano de 2001. Em inglês.)
+- ALVARADO, Rafael C. *Data science from 1963 to 2012*. arXiv:2311.03292, 2023. Disponível em: <https://arxiv.org/abs/2311.03292>. Acesso em: 23 dez. 2026. (De onde vem a expressão, com Naur e Wu. Em inglês.)
+- ARA, Anderson *et al.* *Ciência de dados: uma descrição dos primeiros cursos de graduação em universidades brasileiras*. SciELO Preprints, 2023. Disponível em: <https://preprints.scielo.org/index.php/scielo/preprint/view/6570>. Acesso em: 23 dez. 2026. (O primeiro curso, criado em 2017 e iniciado em 2018.)
+- BRASIL. Ministério do Trabalho e Emprego. *Classificação Brasileira de Ocupações*. Brasília, DF, [2026]. Disponível em: <https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/cbo>. Acesso em: 23 dez. 2026. (A lista oficial. O código 2112-20 também aparece, com a descrição do cargo, em [salario.com.br](https://www.salario.com.br/ocupacao/cargos/cbo-211220/).)
+- BRASIL. Ministério do Trabalho e Emprego. *Novo CAGED*. Brasília, DF, 2025. Disponível em: <https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/novo-caged>. Acesso em: 23 dez. 2026. (Admissões e desligamentos por município, de 2021 a 2025.)
 - BREIMAN, Leo. Statistical modeling: the two cultures. *Statistical Science*, v. 16, n. 3, p. 199–231, 2001. (Explicar ou prever. Em inglês.)
-- ALVARADO, Rafael C. [*Data science from 1963 to 2012*](https://arxiv.org/abs/2311.03292). arXiv:2311.03292, 2023. (De onde vem a expressão, com Naur e Wu. Em inglês.)
-- LUHN, Hans Peter. A business intelligence system. *IBM Journal of Research and Development*, v. 2, n. 4, p. 314–319, 1958. (Em inglês.)
-- MCCARTHY, John *et al.* [*A proposal for the Dartmouth summer research project on artificial intelligence*](https://www-formal.stanford.edu/jmc/slides/dartmouth/dartmouth/node1.html). 1955. (A proposta que deu nome à inteligência artificial. Em inglês.)
-- UNITED STATES CENSUS BUREAU. [*Herman Hollerith and mechanical tabulation*](https://www.census.gov/about/history/stories/monthly/2016/january-2016.html). 2016. (O censo de 1890. Em inglês.)
-- PATIL, DJ. [*Building data science teams*](https://oreilly.com/content/building-data-science-teams). O'Reilly Radar, 2011. (Como o nome do cargo foi escolhido. Em inglês.)
+- CLEVELAND, William S. Data science: an action plan for expanding the technical areas of the field of statistics. *International Statistical Review*, v. 69, n. 1, p. 21–26, 2001. (O plano de 2001. Em inglês.)
+- CONAB. *Acompanhamento da safra brasileira de café*. 3º levantamento, set. 2025. Disponível em: <https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2025/boletim-cafe-setembro-2025>. Acesso em: 23 dez. 2026. (Os meses da colheita em Minas.)
+- CONWAY, Drew. *The data science Venn diagram*. 2010. Disponível em: <http://drewconway.com/zia/2013/3/26/the-data-science-venn-diagram>. Acesso em: 23 dez. 2026. (O diagrama original. Em inglês.)
 - DAVENPORT, Thomas H.; PATIL, DJ. Data scientist: the sexiest job of the 21st century. *Harvard Business Review*, v. 90, n. 10, p. 70–76, out. 2012. (O artigo da fama e a história de Goldman. Em inglês.)
-- CONWAY, Drew. *The data science Venn diagram*. 2010. [Página do autor](http://drewconway.com/zia/2013/3/26/the-data-science-venn-diagram). (O diagrama original. Em inglês.)
-- ARA, Anderson *et al.* [*Ciência de dados: uma descrição dos primeiros cursos de graduação em universidades brasileiras*](https://preprints.scielo.org/index.php/scielo/preprint/view/6570). SciELO Preprints, 2023. (O primeiro curso, criado em 2017 e iniciado em 2018.)
-- BRASIL. Ministério do Trabalho e Emprego. [*Classificação Brasileira de Ocupações*](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/cbo). (A lista oficial. O código 2112-20 também aparece, com a descrição do cargo, em [salario.com.br](https://www.salario.com.br/ocupacao/cargos/cbo-211220/).)
-- BRASIL. Ministério do Trabalho e Emprego. *Novo CAGED*. [Página das estatísticas](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/novo-caged). (Admissões e desligamentos por município, de 2021 a 2025.)
-- CONAB. *Acompanhamento da safra brasileira de café*. 3º levantamento, set. 2025. [Disponível on-line](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2025/boletim-cafe-setembro-2025). (Os meses da colheita em Minas.)
-
-Para ir além:
-
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 1. (A discussão sobre o nome, o diagrama e o papel do cientista social. Leitura complementar da aula 5. Em inglês.)
-- SALGANIK, Matthew J. [*Bit by bit: social research in the digital age*](https://www.bitbybitbook.com/). Princeton: Princeton University Press, 2018. (Pesquisa social com dados digitais, escrito por um dos autores do experimento das músicas. Em inglês, com leitura gratuita no site.)
+- DONOHO, David. 50 years of data science. *Journal of Computational and Graphical Statistics*, v. 26, n. 4, p. 745–766, 2017. (A história contada a partir da estatística: Tukey, Cleveland, Breiman e outros. Em inglês.)
+- LUHN, Hans Peter. A business intelligence system. *IBM Journal of Research and Development*, v. 2, n. 4, p. 314–319, 1958. (Em inglês.)
+- MCCARTHY, John *et al.* *A proposal for the Dartmouth summer research project on artificial intelligence*. 1955. Disponível em: <https://www-formal.stanford.edu/jmc/slides/dartmouth/dartmouth/node1.html>. Acesso em: 1 jan. 2027. (A proposta que deu nome à inteligência artificial. Em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 1. (A discussão sobre o nome, o diagrama e o papel do cientista social. Leitura complementar da aula 5. Em inglês.)
+- PATIL, DJ. *Building data science teams*. O'Reilly Radar, 2011. Disponível em: <https://oreilly.com/content/building-data-science-teams>. Acesso em: 23 dez. 2026. (Como o nome do cargo foi escolhido. Em inglês.)
+- SALGANIK, Matthew J. *Bit by bit: social research in the digital age*. Princeton: Princeton University Press, 2018. Disponível em: <https://www.bitbybitbook.com/>. Acesso em: 23 dez. 2026. (Pesquisa social com dados digitais, escrito por um dos autores do experimento das músicas. Em inglês, com leitura gratuita no site.)
+- UNITED STATES CENSUS BUREAU. *Herman Hollerith and mechanical tabulation*. 2016. Disponível em: <https://www.census.gov/about/history/stories/monthly/2016/january-2016.html>. Acesso em: 23 dez. 2026. (O censo de 1890. Em inglês.)
+- VANDERPLAS, Jake. *Guia do Python para data science: ferramentas essenciais para trabalhar com dados*. Rio de Janeiro: Alta Books, 2025. Prefácio e parte V. (A ciência de dados como um conjunto de habilidades.)

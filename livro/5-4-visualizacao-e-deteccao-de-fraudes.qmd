@@ -5,13 +5,13 @@ subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [26](../aulas/aula-26/index.qmd).
 
-Entre janeiro de 2022 e abril de 2026, golpes e fraudes com Pix somaram R$ 24,5 bilhões, segundo dados do Banco Central obtidos pelo jornal O Povo. Voltaram para as vítimas R$ 2,2 bilhões. De cada 100 reais levados, 91 não voltaram.
+Entre janeiro de 2022 e abril de 2026, golpes e fraudes com Pix somaram R$ 24,5 bilhões, segundo dados do Banco Central obtidos por um jornal (O Povo+, 2026). Voltaram para as vítimas R$ 2,2 bilhões. De cada 100 reais levados, 91 não voltaram.
 
 Depois que o dinheiro sai, é tarde. Por isso os bancos tentam reconhecer a transferência suspeita **antes** de concluí-la, em um ou dois segundos, no meio de milhões de transferências honestas. Como se acha uma agulha assim? Começa-se olhando. Esta seção junta duas coisas que parecem distantes: fazer gráficos e caçar o que é estranho.
 
 ## Um gráfico para ver, outro para mostrar
 
-Fazemos gráficos por dois motivos. O primeiro é **explorar**: o gráfico é para mim, rápido e feio, e serve para eu descobrir o que há nos dados. O segundo é **comunicar**: já descobri, e agora quero que outra pessoa veja o mesmo em cinco segundos.
+Fazemos gráficos por dois motivos, como lembra Grus (2019, cap. 3). O primeiro é **explorar**: o gráfico é para mim, rápido e feio, e serve para eu descobrir o que há nos dados. O segundo é **comunicar**: já descobri, e agora quero que outra pessoa veja o mesmo em cinco segundos.
 
 A pergunta escolhe o desenho:
 
@@ -28,13 +28,13 @@ O gráfico que comunica precisa ainda de um título, do nome e da unidade dos ei
 
 ### O eixo que mente
 
-A colheita de café do Sul de Minas foi de 522 mil toneladas em 2022, 669 mil em 2023 e 707 mil em 2024. Os dois gráficos abaixo mostram **os mesmos números**:
+A colheita de café do Sul de Minas foi de 522 mil toneladas em 2022, 669 mil em 2023 e 707 mil em 2024. Os dois gráficos abaixo mostram **os mesmos números** (IBGE, 2024):
 
 ![Os mesmos três valores com dois eixos. Fonte: IBGE, PAM, tabela 1613. [Baixar os dados](dados/cafe-sul-de-minas.csv).](figuras/eixo-cortado.svg){fig-alt="Dois gráficos de barras da colheita de 2022, 2023 e 2024. À esquerda, o eixo começa em 500 mil toneladas e a barra de 2024 parece quase dez vezes maior que a de 2022. À direita, o eixo começa em zero e a diferença é de pouco mais de um terço."}
 
 À esquerda, a colheita parece ter se multiplicado por nove ou dez. Ela cresceu 35%. O truque está no pé do gráfico: o eixo começa em 500. Numa barra, o olho compara **comprimentos**, e cortar o começo destrói a comparação.
 
-Regra: **barras começam no zero**. Linhas podem começar em outro valor, porque nelas o olho segue a inclinação, desde que o eixo esteja bem marcado. O programa de gráficos nem sempre faz a escolha certa sozinho.
+Regra: **barras começam no zero**. Grus (2019, cap. 3) e Wilke (2019) insistem nela. Linhas podem começar em outro valor, porque nelas o olho segue a inclinação, desde que o eixo esteja bem marcado. O programa de gráficos nem sempre faz a escolha certa sozinho.
 
 ### Do registro ao indicador
 
@@ -51,13 +51,13 @@ São três degraus. O **registro** é cada pesagem, no fim do dia. A **medida** 
 
 Uma tabela pequena já permite calcular dezenas de métricas. As poucas que acompanham um objetivo ganham o nome de **indicadores-chave de desempenho** (*key performance indicators*, ou **KPI**). Para escolher, pergunte: **se este número mudar, alguém vai fazer alguma coisa diferente?** Se ninguém vai, ele só ocupa espaço na tela.
 
-E cuidado quando o indicador vira meta. Se a cozinha for cobrada só pela sobra, há um jeito fácil de chegar a zero: fazer comida de menos. O painel fica bonito, e os últimos da fila ficam sem almoço. A antropóloga Marilyn Strathern resumiu o problema, conhecido como **lei de Goodhart**: quando uma medida vira meta, ela deixa de ser uma boa medida. Uma defesa é mostrar, ao lado, o indicador que piora quando alguém trapaceia. Aqui, os dias em que a comida acabou antes da hora.
+E cuidado quando o indicador vira meta. Se a cozinha for cobrada só pela sobra, há um jeito fácil de chegar a zero: fazer comida de menos. O painel fica bonito, e os últimos da fila ficam sem almoço. A antropóloga Marilyn Strathern (1997) resumiu o problema, conhecido como **lei de Goodhart**: quando uma medida vira meta, ela deixa de ser uma boa medida. Uma defesa é mostrar, ao lado, o indicador que piora quando alguém trapaceia. Aqui, os dias em que a comida acabou antes da hora.
 
 ## Olhar para achar o estranho
 
 Na seção [1.1](1-1-o-que-e-ciencia-de-dados.qmd), achamos um erro na despesa declarada por Varginha porque olhamos para Varginha. E se eu tivesse 146 municípios e dez anos? Não dá para examinar 1.457 valores um a um. Preciso de um jeito de os estranhos levantarem a mão.
 
-Procurar o maior valor não serve: Poços de Caldas gasta mais do que uma cidade de 3 mil habitantes, e não há nada de errado nisso. Cada município deve ser comparado **com ele mesmo**. Dividi a despesa de cada ano pela do ano anterior:
+Procurar o maior valor não serve: Poços de Caldas gasta mais do que uma cidade de 3 mil habitantes, e não há nada de errado nisso. Cada município deve ser comparado **com ele mesmo**. Dividi a despesa de cada ano, declarada ao Tesouro Nacional (2024), pela do ano anterior:
 
 ![Quantas vezes a despesa de um ano cabe na do seguinte, em 146 municípios. Fonte: Tesouro Nacional, SICONFI, DCA Anexo I-E. [Baixar os dados](dados/despesa-total-municipios.csv).](figuras/saltos-despesa.svg){fig-alt="Gráfico de pontos por ano, de 2016 a 2024. Quase todos os 1.309 pontos ficam entre 0,8 e 1,7. Varginha, em 2022, está sozinha em 14. Dois pontos de 2024 ficam abaixo de 0,5."}
 
@@ -77,7 +77,7 @@ O terceiro eu não conhecia, e não sei explicar. Pode ser um erro, uma declara�
 
 ## Da anomalia à fraude
 
-Com fraudes é parecido. O banco conhece o seu padrão: valores, horários, lugares, aparelhos. Uma transferência de R$ 4.800, às 3 da manhã, de um celular novo, para alguém que você nunca pagou, foge do padrão em quatro medidas ao mesmo tempo.
+Com fraudes é parecido. O'Neil e Schutt (2014, cap. 9) mostram o trabalho de quem faz isso numa empresa de pagamentos. As três ideias a seguir estão lá: a armadilha do caso raro, o custo dos dois erros e o adversário que reage. O banco conhece o seu padrão: valores, horários, lugares, aparelhos. Uma transferência de R$ 4.800, às 3 da manhã, de um celular novo, para alguém que você nunca pagou, foge do padrão em quatro medidas ao mesmo tempo.
 
 Um modelo junta essas pistas, como o filtro de spam da seção [5.1](5-1-filtros-de-spam.qmd), e dá uma nota de suspeita a cada transferência. O que é diferente aqui? A fraude é **rara**. E isso muda tudo.
 
@@ -191,18 +191,14 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-4).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- O POVO+. [*A cada R$ 100 em golpes no Pix, instituições devolvem apenas R$ 8,90*](https://mais.opovo.com.br/reportagens-especiais/2026/07/24/a-cada-rs-100-em-golpes-no-pix-instituicoes-devolvem-apenas-rs-890.html). 24 jul. 2026. (Dados do Banco Central, de janeiro de 2022 a abril de 2026.)
-- TESOURO NACIONAL. *SICONFI: Declaração de Contas Anuais*, Anexo I-E. Disponível em: <https://apidatalake.tesouro.gov.br/docs/siconfi/>. (Despesa empenhada dos 146 municípios, de 2015 a 2024, em reais da época.)
-- IBGE. *Produção Agrícola Municipal*. Tabela 1613. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. (A colheita de 2022 a 2024.)
-
-- STRATHERN, Marilyn. ["Improving ratings": audit in the British university system](https://www.cambridge.org/core/journals/european-review/article/improving-ratings-audit-inthe-british-university-system/FC2EE640C0C44E3DB87C29FB666E9AAB). *European Review*, v. 5, n. 3, p. 305–321, 1997. (A frase sobre medidas e metas. Em inglês.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 3. (Os gráficos da aula, com `matplotlib`. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
+- IBGE. *Produção Agrícola Municipal 2024*: tabela 1613. Rio de Janeiro: IBGE, 2024. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. Acesso em: 23 dez. 2026. (A colheita de 2022 a 2024.)
+- O POVO+. *A cada R$ 100 em golpes no Pix, instituições devolvem apenas R$ 8,90*. 24 jul. 2026. Disponível em: <https://mais.opovo.com.br/reportagens-especiais/2026/07/24/a-cada-rs-100-em-golpes-no-pix-instituicoes-devolvem-apenas-rs-890.html>. Acesso em: 23 dez. 2026. (Dados do Banco Central, de janeiro de 2022 a abril de 2026.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 9. (Visualização e detecção de fraudes em pagamentos, em inglês.)
+- STRATHERN, Marilyn. "Improving ratings": audit in the British university system. *European Review*, v. 5, n. 3, p. 305–321, 1997. Disponível em: <https://www.cambridge.org/core/journals/european-review/article/improving-ratings-audit-inthe-british-university-system/FC2EE640C0C44E3DB87C29FB666E9AAB>. Acesso em: 1 jan. 2027. (A frase sobre medidas e metas. Em inglês.)
+- TESOURO NACIONAL. *SICONFI: Declaração de Contas Anuais*, Anexo I-E. Brasília, DF, 2024. Disponível em: <https://apidatalake.tesouro.gov.br/docs/siconfi/>. Acesso em: 23 dez. 2026. (Despesa empenhada dos 146 municípios, de 2015 a 2024, em reais da época.)
+- WILKE, Claus O. *Fundamentals of data visualization*. Sebastopol: O'Reilly, 2019. Disponível em: <https://clauswilke.com/dataviz/>. Acesso em: 23 dez. 2026. (Gratuito on-line, em inglês. O capítulo sobre a proporção da tinta explica por que as barras começam no zero.)
 
 As 10 mil transferências, os três limites e as duas semanas do restaurante são inventados.
-
-Para ir além:
-
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 3. (Os gráficos da aula, com `matplotlib`.)
-- WILKE, Claus O. [*Fundamentals of data visualization*](https://clauswilke.com/dataviz/). Sebastopol: O'Reilly, 2019. (Gratuito on-line, em inglês. O capítulo sobre a proporção da tinta explica por que as barras começam no zero.)
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 9. (Visualização e detecção de fraudes em pagamentos, em inglês.)

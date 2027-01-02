@@ -9,7 +9,7 @@ Este capítulo fala do mercado de dados no Brasil: quanto se paga, que cargos ex
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [31](../aulas/aula-31/index.qmd) e [32](../aulas/aula-32/index.qmd).
 
-Quanto ganha um cientista de dados no Brasil? Procurei em duas fontes sérias no fim de 2026. Numa, o valor do meio é R$ 9,3 mil por mês. Na outra, R$ 19,1 mil. O dobro.
+Quanto ganha um cientista de dados no Brasil? Procurei em duas fontes sérias no fim de 2026. Numa, o valor do meio é R$ 9,3 mil por mês (Portal Salário, 2026). Na outra, R$ 19,1 mil (Canaltech, 2025). O dobro.
 
 As duas falam do mesmo cargo, no mesmo país e quase no mesmo ano. Se você leu este livro até aqui, já sabe que a pergunta certa não é "qual está mentindo?". É **"quem está em cada tabela?"**.
 
@@ -44,11 +44,11 @@ Os três cargos mais comuns, **analista**, **cientista** e **engenheiro de dados
 
 Não há lei que defina esses níveis. O sênior de uma empresa pequena pode ser o pleno de uma grande. E o tempo de casa conta menos do que parece. O que muda de um nível para outro é o tamanho da incerteza que a pessoa consegue enfrentar.
 
-Subir também não significa largar os dados. Claudia Perlich, cientista-chefe entrevistada no livro da nossa bibliografia, dividia o tempo assim: 40% trabalhando com os dados, 40% escrevendo e falando para outras pessoas e 20% conduzindo a equipe. Repare no tamanho da segunda parte.
+Subir também não significa largar os dados. O'Neil e Schutt (2014, cap. 13) contam que Claudia Perlich, cientista-chefe de uma empresa de publicidade, dividia o tempo assim: 40% trabalhando com os dados, 40% escrevendo e falando para outras pessoas e 20% conduzindo a equipe. Repare no tamanho da segunda parte.
 
 ## Onde e como se trabalha
 
-Todo ano, a comunidade Data Hackers e a consultoria Bain fazem uma pesquisa com profissionais de dados, a *State of Data Brazil*. A edição mais recente ouviu 3.200 pessoas entre outubro e dezembro de 2025:
+Todo ano, a comunidade Data Hackers e a consultoria Bain fazem uma pesquisa com profissionais de dados, a *State of Data Brazil* (Bain & Company; Data Hackers, 2026). A edição mais recente ouviu 3.200 pessoas entre outubro e dezembro de 2025:
 
 | Modelo de trabalho | 2024 | 2025 |
 |---|:-:|:-:|
@@ -66,13 +66,13 @@ Para quem mora no Sul de Minas, o remoto importa: permite trabalhar para uma emp
 
 ### Carteira ou contrato?
 
-Entre setembro de 2024 e dezembro de 2025, o setor de tecnologia ganhou 125 mil profissionais, segundo a Brasscom, a associação das empresas do ramo. De cada dez, **sete** entraram como PJ ou MEI, isto é, prestando serviço como se fossem uma empresa.
+Entre setembro de 2024 e dezembro de 2025, o setor de tecnologia ganhou 125 mil profissionais, segundo a associação das empresas do ramo (Brasscom, 2026). De cada dez, **sete** entraram como PJ ou MEI, isto é, prestando serviço como se fossem uma empresa.
 
 Uma proposta de R$ 6 mil como PJ parece melhor do que R$ 5 mil com carteira. Vamos à conta. Com carteira, além dos 12 salários, há o 13º, o adicional de um terço nas férias e 8% de FGTS sobre tudo isso. Dá 14,4 salários por ano: R$ 72 mil. Como PJ, são 12 pagamentos: R$ 72 mil. Empate, e isso **antes** dos impostos de cada um, das férias sem receber e do seguro-desemprego que o PJ não tem. Compare o ano inteiro, e não o número do anúncio.
 
 ## Vai faltar ou sobrar gente?
 
-"Sobram vagas em tecnologia." Você já ouviu essa frase. O que dizem os números da Brasscom?
+"Sobram vagas em tecnologia." Você já ouviu essa frase. O que dizem os números da Brasscom (2026)?
 
 - A projeção para o fim de 2026 é de **2,16 milhões** de empregos com carteira no setor. Um em cada quatro fica **fora** das empresas de tecnologia: em bancos, hospitais, cooperativas.
 - O número de formados em cursos superiores da área passou de 69.750 em 2022 para **110.960** em 2024. As mulheres são só 19%.
@@ -86,7 +86,7 @@ E pergunte sempre quem publica. A Brasscom representa empresas e tem interesse e
 
 ### "Em alta" não quer dizer "muitas vagas"
 
-Na lista *Empregos em Alta 2026*, do LinkedIn, engenheiro de inteligência artificial está em primeiro lugar, e assistente de dados, em décimo primeiro. A lista mede **velocidade**. Um cargo que passou de 100 para 300 pessoas cresceu 200%. Outro que passou de 10 mil para 12 mil cresceu 20% e contratou dez vezes mais gente.
+Na lista *Empregos em Alta 2026*, do LinkedIn, engenheiro de inteligência artificial está em primeiro lugar, e assistente de dados, em décimo primeiro (Correio, 2026; Forbes Brasil, 2026). A lista mede **velocidade**. Um cargo que passou de 100 para 300 pessoas cresceu 200%. Outro que passou de 10 mil para 12 mil cresceu 20% e contratou dez vezes mais gente.
 
 Olhe também para os cargos sem "dados" no nome. Analista de energia e analista de orçamento estão na mesma lista. Passam o dia com tabelas, e pedem alguém que entenda do assunto. Numa região de cooperativas, indústrias e hospitais, essas vagas podem estar mais perto do que as outras.
 
@@ -110,7 +110,7 @@ Esta vaga é inventada, mas você verá muitas como ela:
 Leia em três passadas:
 
 1. **As tarefas.** Relatório, conferência e apresentação. É um trabalho de conversa e cuidado, e não de modelos sofisticados. Imagine-se fazendo isso numa terça-feira. Agrada?
-2. **Os requisitos.** Para cada um, pergunte: aparece nas tarefas? Python não aparece. Spark, para uma cooperativa com algumas filiais, quase certamente é enfeite. Quem escreve o anúncio nem sempre é quem vai trabalhar com você.
+2. **Os requisitos.** Para cada um, pergunte: aparece nas tarefas? Python não aparece. Spark, para uma cooperativa com algumas filiais, quase certamente é enfeite. O'Neil e Schutt (2014, cap. 14) desconfiavam do mesmo nas vagas que exigiam Hadoop: quem escrevia o anúncio nem sempre sabia para que ele servia.
 3. **O que não está escrito.** Salário, vínculo, quem ensina, por que a vaga abriu. São as suas perguntas para a entrevista, porque a entrevista vai nos dois sentidos.
 
 Depois compare com o seu perfil, usando a régua de 0 a 5 da seção 3.1. Não espere cumprir tudo. Uma lista de requisitos descreve a pessoa dos sonhos, e quem contrata raramente a encontra. Se você cumpre bem as tarefas principais e consegue mostrar como aprende o resto, candidate-se.
@@ -127,7 +127,7 @@ Você tem os dados do café, dos óbitos, das despesas e das divisas usados nest
 
 ## Duas perguntas antes de escolher
 
-O último conselho desta seção não é sobre técnica. O emprego que é ótimo para o seu colega pode ser péssimo para você, e uma lista de "melhores profissões" não sabe disso.
+O último conselho desta seção não é sobre técnica, e vem de O'Neil e Schutt (2014, cap. 16). A quem pergunta se deve ser cientista de dados, as autoras respondem com duas perguntas. O emprego que é ótimo para o seu colega pode ser péssimo para você, e uma lista de "melhores profissões" não sabe disso.
 
 - **O que você quer aumentar?** Dinheiro, tempo livre, aprendizado, utilidade para os outros, morar perto da família? Quase nunca dá para ter tudo.
 - **O que você não pode ou não quer mudar?** Cidade, horário, pessoas que dependem de você, coisas que se recusa a fazer.
@@ -210,14 +210,15 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-6-1).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- PORTAL SALÁRIO. [*Cientista de dados: salário 2026*](https://www.salario.com.br/profissao/cientista-de-dados-data-scientist/). Consulta em dez. 2026. (Salário de contratados e demitidos com carteira em 12 meses, a partir do Novo CAGED, para a ocupação 2112-20.)
-- CANALTECH. [*Salário de R$ 19 mil: guia mostra as profissões de tecnologia em alta em 2026*](https://canaltech.com.br/mercado/salario-de-r-19-mil-guia-mostra-as-profissoes-de-tecnologia-em-alta-em-2026/). 28 dez. 2025. (Os valores do *Guia Salarial 2026* da Robert Half.)
-- BAIN & COMPANY; DATA HACKERS. [*State of Data Brazil 2025-2026*](https://www.bain.com/pt-br/insights/state-of-data-2025/). 2026. (Modelos de trabalho e uso de IA, segundo 3.200 profissionais.)
-- BRASSCOM. [*Perspectivas do mercado de trabalho*](https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf). 2026. (Empregos, vínculos, formados e a dificuldade de chegar à entrevista.)
-- FORBES BRASIL. [*Empregos em alta para 2026*](https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/). Jan. 2026; CORREIO. [*LinkedIn revela os 25 empregos em alta*](https://www.correio24horas.com.br/economia/empregos/linkedin-revela-os-25-empregos-em-alta-para-este-ano-confira-0126). Jan. 2026. (A lista do LinkedIn e como ela é feita.)
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Caps. 13, 14 e 16. (O tempo de Claudia Perlich e as duas perguntas sobre a carreira, em inglês.)
+- BAIN & COMPANY; DATA HACKERS. *State of Data Brazil 2025-2026*. 2026. Disponível em: <https://www.bain.com/pt-br/insights/state-of-data-2025/>. Acesso em: 23 dez. 2026. (Modelos de trabalho e uso de IA, segundo 3.200 profissionais.)
+- BRASSCOM. *Perspectivas do mercado de trabalho*. 2026. Disponível em: <https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf>. Acesso em: 23 dez. 2026. (Empregos, vínculos, formados e a dificuldade de chegar à entrevista.)
+- CANALTECH. *Salário de R$ 19 mil: guia mostra as profissões de tecnologia em alta em 2026*. 28 dez. 2025. Disponível em: <https://canaltech.com.br/mercado/salario-de-r-19-mil-guia-mostra-as-profissoes-de-tecnologia-em-alta-em-2026/>. Acesso em: 23 dez. 2026. (Os valores do *Guia Salarial 2026* da Robert Half.)
+- CORREIO. *LinkedIn revela os 25 empregos em alta*. Jan. 2026. Disponível em: <https://www.correio24horas.com.br/economia/empregos/linkedin-revela-os-25-empregos-em-alta-para-este-ano-confira-0126>. Acesso em: 23 dez. 2026. (A lista do LinkedIn e como ela é feita.)
+- FORBES BRASIL. *Empregos em alta para 2026*. Jan. 2026. Disponível em: <https://forbes.com.br/carreira/2026/01/empregos-em-alta-para-2026-linkedin-lista-as-profissoes-que-mais-crescem-no-brasil/>. Acesso em: 23 dez. 2026. (A lista do LinkedIn.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Caps. 13, 14 e 16. (O tempo de Claudia Perlich e as duas perguntas sobre a carreira, em inglês.)
+- PORTAL SALÁRIO. *Cientista de dados: salário 2026*. [S. l.], 2026. Disponível em: <https://www.salario.com.br/profissao/cientista-de-dados-data-scientist/>. Acesso em: 23 dez. 2026. (Salário de contratados e demitidos com carteira em 12 meses, a partir do Novo CAGED, para a ocupação 2112-20.)
 
 A vaga da cooperativa é inventada. O cálculo dos contratos é uma simplificação e não substitui um contador.
 

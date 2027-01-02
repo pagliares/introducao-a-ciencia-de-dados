@@ -5,13 +5,13 @@ subtitle: "Capítulo 3 · Noções de atuação do profissional"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [10](../aulas/aula-10/index.qmd).
 
-Três perguntas sobre os 146 municípios do Sul de Minas:
+Três perguntas sobre os 146 municípios do Sul de Minas, com dados do IBGE (2022a, 2022b, 2024):
 
 1. Um município plantou 5 mil hectares de café. **Quanto** deve colher?
 2. Perdemos os dados de um município. Pela localização, ele é cafeeiro **ou não**?
 3. Dá para separar os municípios em **grupos** parecidos, sem dizer antes que grupos são esses?
 
-As três parecem semelhantes e pedem ferramentas diferentes. Nesta seção você vai conhecer uma para cada: a regressão linear, os vizinhos mais próximos e o k-médias. São simples, antigas e continuam em uso. Quem as entende bem já compreende a ideia por trás de boa parte das outras.
+As três parecem semelhantes e pedem ferramentas diferentes. Nesta seção você vai conhecer uma para cada: a regressão linear, os vizinhos mais próximos e o k-médias. São os três algoritmos básicos de O'Neil e Schutt (2014, cap. 3), e Grus (2019, caps. 12, 14 e 20) programa todos eles do zero. São simples, antigas e continuam em uso. Quem as entende bem já compreende a ideia por trás de boa parte das outras.
 
 ## O que é um algoritmo
 
@@ -29,7 +29,7 @@ Os três que veremos se dividem assim:
 
 : {tbl-colwidths="[24,41,35]"}
 
-"Supervisionado" quer dizer que os exemplos vêm com a resposta, como uma lista de exercícios com gabarito.
+Essa divisão é a mesma que VanderPlas (2025, parte V) apresenta. "Supervisionado" quer dizer que os exemplos vêm com a resposta, como uma lista de exercícios com gabarito.
 
 Existe ainda um terceiro jeito de aprender, que não usaremos: o **aprendizado por reforço** (*reinforcement learning*). Nele não há gabarito, e sim uma recompensa. O programa tenta, recebe pontos quando vai bem e repete o que deu ponto. É assim que um computador aprende a jogar sem que ninguém lhe mostre as jogadas certas.
 
@@ -117,7 +117,7 @@ Seis colegas levam 5, 8, 10, 35, 40 e 48 minutos para chegar ao campus. Quero do
 
 : {tbl-colwidths="[16,24,24,36]"}
 
-Na rodada 3 ninguém mudou, e o algoritmo para. Mesmo com um começo ruim, ele encontrou quem mora perto e quem mora longe. Nem sempre dá certo: com mais dados, começos diferentes podem terminar em grupos diferentes. Por isso se roda várias vezes e se fica com o melhor resultado.
+Na rodada 3 ninguém mudou, e o algoritmo para. Mesmo com um começo ruim, ele encontrou quem mora perto e quem mora longe. Nem sempre dá certo: com mais dados, começos diferentes podem terminar em grupos diferentes. Por isso se roda várias vezes e se fica com o melhor resultado, como recomenda VanderPlas (2025, parte V).
 
 ### Os municípios em grupos
 
@@ -136,7 +136,7 @@ Para cada município usei duas medidas, na mesma escala: a parte do território 
 
 O algoritmo devolve números de grupo, e não nomes. Sou eu que olho e digo: "azul são os cafeeiros, verde são os de PIB mais alto". Extrema ficou sozinha, porque não se parece com ninguém.
 
-Desconfie um pouco desses grupos. O k-médias **sempre** entrega a quantidade que você pediu, exista ela ou não. Se eu pedisse sete, viriam sete. E a escolha das medidas decide quase tudo: com população e área no lugar de café e PIB, os grupos seriam outros. Use o resultado como ponto de partida para pensar, e não como um retrato da realidade.
+Desconfie um pouco desses grupos. VanderPlas (2025, parte V) faz o mesmo alerta: o número de grupos é escolhido antes, e o algoritmo não descobre sozinho qual é o certo. O k-médias **sempre** entrega a quantidade que você pediu, exista ela ou não. Se eu pedisse sete, viriam sete. E a escolha das medidas decide quase tudo: com população e área no lugar de café e PIB, os grupos seriam outros. Use o resultado como ponto de partida para pensar, e não como um retrato da realidade.
 
 ## E os programas que escrevem?
 
@@ -144,7 +144,7 @@ Os assistentes de **IA generativa**, como o ChatGPT, o Gemini e o Claude, parece
 
 Complete: "o café está...". Você pensou em "quente", "pronto" ou "caro", e não em "quinta-feira". Aprendeu isso ouvindo português. Um **modelo de linguagem** (*language model*) aprende lendo uma quantidade enorme de texto. E aqui está o truque: ninguém precisa preparar o gabarito. Basta esconder a palavra seguinte e conferir, porque a resposta já está no próprio texto. Por isso se fala em aprendizado **autossupervisionado** (*self-supervised*).
 
-A ideia é antiga. Em 1951, Claude Shannon pediu a pessoas que adivinhassem um texto letra por letra, para medir o quanto a escrita é previsível. A novidade é o tamanho e o método. Os modelos atuais usam redes neurais com bilhões de parâmetros, ou mais, numa arquitetura de 2017 chamada ***transformer***, que pesa quais das palavras anteriores importam para a próxima. Depois dessa leitura, ainda passam por um treino com exemplos e avaliações de pessoas, para responder a perguntas em vez de só continuar o texto. Na prática, a unidade nem sempre é a palavra inteira. Pode ser um pedaço dela, o *token*.
+A ideia é antiga. Claude Shannon (1951) pediu a pessoas que adivinhassem um texto letra por letra, para medir o quanto a escrita é previsível. A novidade é o tamanho e o método. Os modelos atuais usam redes neurais com bilhões de parâmetros, ou mais, numa arquitetura chamada ***transformer*** (Vaswani *et al.*, 2017), que pesa quais das palavras anteriores importam para a próxima. Depois dessa leitura, ainda passam por um treino com exemplos e avaliações de pessoas, para responder a perguntas em vez de só continuar o texto. Na prática, a unidade nem sempre é a palavra inteira. Pode ser um pedaço dela, o *token*.
 
 ### Um modelo de linguagem com quatro frases
 
@@ -164,11 +164,11 @@ Para quem trabalha com dados, ficam duas consequências. O assistente é ótimo 
 
 ## Construir ou duvidar
 
-Quem vem da computação costuma perguntar: **acerta?** Quem vem da estatística pergunta: **quanta certeza eu tenho, e por que acerta?** As duas perguntas aparecem nesta seção. O k-NN previu bem os cafeeiros e não explicou nada sobre altitude ou solo. A reta deu um número com significado, 1,47 tonelada por hectare, que um agrônomo pode discutir.
+Quem vem da computação costuma perguntar: **acerta?** Quem vem da estatística pergunta: **quanta certeza eu tenho, e por que acerta?** O'Neil e Schutt (2014, cap. 3) descrevem essa diferença de cultura, que já estava em Breiman (2001), e sugerem ficar com o melhor dos dois lados. As duas perguntas aparecem nesta seção. O k-NN previu bem os cafeeiros e não explicou nada sobre altitude ou solo. A reta deu um número com significado, 1,47 tonelada por hectare, que um agrônomo pode discutir.
 
 Escolha conforme o uso. Para recomendar uma música, acertar basta. Para negar um empréstimo ou indicar um tratamento, a pessoa atingida tem o direito de perguntar por quê.
 
-E resista à tentação de começar pelo algoritmo. Quem acabou de ganhar um martelo vê prego em todo canto. O caminho é o inverso: primeiro a pergunta, depois a ferramenta.
+E resista à tentação de começar pelo algoritmo. Quem acabou de ganhar um martelo vê prego em todo canto, e a imagem também está em O'Neil e Schutt (2014, cap. 3). O caminho é o inverso: primeiro a pergunta, depois a ferramenta.
 
 ## Uma espiada no código
 
@@ -247,21 +247,18 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-5).
 
 ## Fontes
 
-Para os dados:
+Obras citadas:
 
-- IBGE. *Produção Agrícola Municipal 2024*, *Censo Demográfico 2022* e *Produto Interno Bruto dos Municípios 2022*. Tabelas [1613](https://sidra.ibge.gov.br/tabela/1613), [4709](https://sidra.ibge.gov.br/tabela/4709) e [5938](https://sidra.ibge.gov.br/tabela/5938). (Café, população e PIB dos municípios. As localizações vêm da [API de malhas](https://servicodados.ibge.gov.br/api/docs/malhas?versao=3).)
-
-Para os modelos de linguagem:
-
-- SHANNON, Claude E. [Prediction and entropy of printed English](https://www.nokia.com/bell-labs/publications-and-media/publications/prediction-and-entropy-of-printed-english/). *Bell System Technical Journal*, v. 30, n. 1, p. 50–64, 1951. (O jogo de adivinhar a próxima letra. Em inglês.)
-- VASWANI, Ashish *et al.* [*Attention is all you need*](https://arxiv.org/html/1706.03762v7). 2017. (O artigo que apresentou o *transformer*. Em inglês, para quem já estudou redes neurais.)
+- BREIMAN, Leo. Statistical modeling: the two cultures. *Statistical Science*, v. 16, n. 3, p. 199–231, 2001. (Acertar ou explicar. Em inglês.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Caps. 12, 14 e 20. (Vizinhos, regressão e agrupamento programados do zero, em Python. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
+- IBGE. *Censo Demográfico 2022*: tabela 4709. Rio de Janeiro: IBGE, 2022a. Disponível em: <https://sidra.ibge.gov.br/tabela/4709>. Acesso em: 23 dez. 2026. (A população.)
+- IBGE. *Produção Agrícola Municipal 2024*: tabela 1613. Rio de Janeiro: IBGE, 2024. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. Acesso em: 23 dez. 2026. (O café. As localizações dos municípios vêm da [API de malhas](https://servicodados.ibge.gov.br/api/docs/malhas?versao=3).)
+- IBGE. *Produto Interno Bruto dos Municípios 2022*: tabela 5938. Rio de Janeiro: IBGE, 2022b. Disponível em: <https://sidra.ibge.gov.br/tabela/5938>. Acesso em: 23 dez. 2026. (O PIB.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 3. (Os mesmos três algoritmos, com mais detalhes. Leitura complementar da aula 10. Em inglês.)
+- SHANNON, Claude E. Prediction and entropy of printed English. *Bell System Technical Journal*, v. 30, n. 1, p. 50–64, 1951. Disponível em: <https://www.nokia.com/bell-labs/publications-and-media/publications/prediction-and-entropy-of-printed-english/>. Acesso em: 1 jan. 2027. (O jogo de adivinhar a próxima letra. Em inglês.)
+- VANDERPLAS, Jake. *Guia do Python para data science: ferramentas essenciais para trabalhar com dados*. Rio de Janeiro: Alta Books, 2025. Parte V. (Os tipos de aprendizado e os cuidados com o k-médias.)
+- VASWANI, Ashish *et al.* *Attention is all you need*. 2017. Disponível em: <https://arxiv.org/html/1706.03762v7>. Acesso em: 1 jan. 2027. (O artigo que apresentou o *transformer*. Em inglês, para quem já estudou redes neurais.)
 
 As quatro frases do café são inventadas.
 
 Os cálculos estão em `scripts/gerar_figuras_livro_cap3.py`, no [repositório da disciplina](https://github.com/pagliares/introducao-a-ciencia-de-dados).
-
-Para ir além:
-
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 3. (Os mesmos três algoritmos, com mais detalhes. Leitura complementar da aula 10. Em inglês.)
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Caps. 12, 14 e 20. (Vizinhos, regressão e agrupamento programados do zero, em Python.)
-- BREIMAN, Leo. Statistical modeling: the two cultures. *Statistical Science*, v. 16, n. 3, p. 199–231, 2001. (Acertar ou explicar. Em inglês.)

@@ -7,7 +7,7 @@ subtitle: "Capítulo 4 · Aspectos da formação profissional"
 
 Hospitais dos Estados Unidos usavam um programa para decidir quais pacientes receberiam um acompanhamento especial. O programa dava uma nota de risco a cada um. A cor da pele não entrava na conta.
 
-Em 2019, quatro pesquisadores compararam pacientes com a **mesma nota**. Os negros estavam bem mais doentes do que os brancos. Se a nota medisse de fato a doença, a parcela de negros entre os escolhidos para o programa subiria de 17,7% para 46,5%.
+Obermeyer *et al.* (2019) compararam pacientes com a **mesma nota**. Os negros estavam bem mais doentes do que os brancos. Se a nota medisse de fato a doença, a parcela de negros entre os escolhidos para o programa subiria de 17,7% para 46,5%.
 
 O que houve? Os criadores precisavam de um número que representasse "precisar de cuidado", e escolheram **quanto o paciente custou** no ano. Parece razoável: quem está mais doente gasta mais. Só que, naquele país, os negros têm menos acesso a médicos e hospitais, e por isso gastam menos com a mesma doença. O programa aprendeu a prever gasto e foi usado como se previsse doença.
 
@@ -33,7 +33,7 @@ O passo mais arriscado do caso dos hospitais tem nome. Quando não dá para medi
 
 Um modelo com 95% de acerto parece bom. Falta perguntar **em quem** ele erra.
 
-Em 2019, polícias de alguns estados brasileiros começaram a usar câmeras com reconhecimento facial. A Rede de Observatórios da Segurança acompanhou os casos divulgados entre março e outubro daquele ano e contou 151 prisões. Entre as pessoas cuja cor era informada, 90,5% eram negras.
+Em 2019, polícias de alguns estados brasileiros começaram a usar câmeras com reconhecimento facial. A Rede de Observatórios da Segurança acompanhou os casos divulgados entre março e outubro daquele ano e contou 151 prisões. Entre as pessoas cuja cor era informada, 90,5% eram negras (Intercept Brasil, 2019).
 
 O que dá para concluir? Com cuidado: o levantamento foi feito a partir de notícias e publicações das polícias, porque não havia dados oficiais, e em muitos casos faltava informação. O número não prova que as câmeras erram mais com pessoas negras. Ele pode refletir também onde as câmeras foram postas e quem já estava na lista de procurados. Seja qual for a combinação, o resultado recaiu sobre um grupo, e o pedido de dados oficiais, que permitiriam explicar por quê, ficou sem resposta.
 
@@ -43,13 +43,13 @@ Fica uma regra: **meça o erro em cada grupo, e não só no total.** Um erro tot
 
 Imagine um banco que nega crédito a moradores de um bairro porque, no passado, ali houve muitos atrasos. Sem crédito, as lojas não abrem, os empregos vão embora, e mais gente atrasa as contas. No ano seguinte, os dados confirmam que o bairro é arriscado.
 
-A matemática Cathy O'Neil, uma das autoras de *Doing data science*, estudou casos assim e deu um nome aos piores: **algoritmos de destruição em massa**. Eles têm três marcas: são **opacos**, porque quem é avaliado não sabe como; agem em **grande escala**; e causam **dano**, muitas vezes realimentado por eles mesmos.
+O'Neil (2020), que é também uma das autoras de *Doing data science*, estudou casos assim e deu um nome aos piores: **algoritmos de destruição em massa**. Eles têm três marcas: são **opacos**, porque quem é avaliado não sabe como; agem em **grande escala**; e causam **dano**, muitas vezes realimentado por eles mesmos.
 
 As três marcas servem de teste para qualquer sistema, inclusive os seus.
 
 ## Privacidade não é segredo
 
-Você conta um problema de saúde ao médico e não o conta ao chefe. O fato é o mesmo, e não é bem um segredo, já que o médico sabe. O que importa é a informação circular **onde você espera que circule**. Quando a farmácia vende o seu histórico a uma seguradora, a informação saiu do lugar.
+Você conta um problema de saúde ao médico e não o conta ao chefe. O fato é o mesmo, e não é bem um segredo, já que o médico sabe. Para Nissenbaum (2010), o que importa é a informação circular **onde você espera que circule**. Quando a farmácia vende o seu histórico a uma seguradora, a informação saiu do lugar.
 
 ### Tirar o nome não basta
 
@@ -66,7 +66,7 @@ Uma pesquisa sobre saúde publica esta tabela, sem os nomes. As pessoas são inv
 
 Quantos homens nascidos em 1941 moram numa cidade de 1.500 habitantes? Talvez uns cinco. Quem conhece a cidade precisa de mais um detalhe, e já sabe de quem é o diagnóstico.
 
-Nos Estados Unidos, a pesquisadora Latanya Sweeney calculou, com o censo de 1990, que sexo, data de nascimento completa e código postal bastavam para identificar 87% da população. Outro pesquisador refez a conta com o censo de 2000 e chegou a 63%. De um jeito ou de outro, é a maioria.
+Nos Estados Unidos, Sweeney (2000) calculou, com o censo de 1990, que sexo, data de nascimento completa e código postal bastavam para identificar 87% da população. Golle (2006) refez a conta com o censo de 2000 e chegou a 63%. De um jeito ou de outro, é a maioria.
 
 Dá para reduzir o risco, e cada medida custa um pouco de informação: publicar a faixa de idade em vez do ano, juntar cidades pequenas numa região, publicar contagens em vez de linhas ou esconder grupos com menos de cinco pessoas.
 
@@ -74,7 +74,7 @@ Outra medida comum é trocar o nome por um código, como "paciente 0417", e guar
 
 ## O que diz a lei brasileira
 
-A **Lei Geral de Proteção de Dados** (LGPD), de 2018, vale para empresas, governos e para o seu estágio. O essencial, em cinco ideias:
+A **Lei Geral de Proteção de Dados**, ou LGPD (Brasil, 2018), vale para empresas, governos e para o seu estágio. O essencial, em cinco ideias:
 
 - **Dado pessoal** é qualquer informação ligada a uma pessoa identificada ou identificável. A linha da tabela acima pode ser um dado pessoal, mesmo sem nome.
 - **Dado sensível** tem proteção maior: saúde, cor ou raça, religião, opinião política, vida sexual, biometria, entre outros.
@@ -82,13 +82,13 @@ A **Lei Geral de Proteção de Dados** (LGPD), de 2018, vale para empresas, gove
 - **A finalidade amarra o uso.** Dado coletado para entregar uma encomenda não pode ser usado para qualquer outra coisa. E só se deve coletar o **necessário**.
 - **A pessoa tem direitos**: saber que dados existem, corrigi-los e pedir a revisão de uma decisão tomada só por computador, como a negativa de um empréstimo.
 
-Quem fiscaliza é a Autoridade Nacional de Proteção de Dados (ANPD). Em julho de 2024, ela mandou a Meta, dona do Facebook e do Instagram, parar de usar publicações de brasileiros para treinar inteligência artificial. No fim de agosto, liberou o uso sob condições: avisar as pessoas, facilitar a recusa e deixar de fora os menores de 18 anos.
+Quem fiscaliza é a Autoridade Nacional de Proteção de Dados (ANPD). Em julho de 2024, ela mandou a Meta, dona do Facebook e do Instagram, parar de usar publicações de brasileiros para treinar inteligência artificial. No fim de agosto, liberou o uso sob condições: avisar as pessoas, facilitar a recusa e deixar de fora os menores de 18 anos (Future of Privacy Forum, 2024).
 
 Este resumo não substitui a leitura da lei nem a orientação de um advogado. E a lei é o piso. Muita coisa permitida continua sendo uma má ideia.
 
 ## Um dilema sem resposta pronta
 
-Uma cidade tem um pronto-socorro e um serviço de saúde mental. Os sistemas não conversam. Às vezes chega à emergência alguém em crise, e a equipe não sabe que remédios a pessoa toma.
+Adaptei este dilema de um experimento mental de O'Neil e Schutt (2014, cap. 14). Uma cidade tem um pronto-socorro e um serviço de saúde mental. Os sistemas não conversam. Às vezes chega à emergência alguém em crise, e a equipe não sabe que remédios a pessoa toma.
 
 Ligar os dois sistemas pode salvar vidas. Pode também fazer com que qualquer funcionário curioso descubra quem faz tratamento, numa cidade em que todos se conhecem. E, se as pessoas souberem disso, algumas deixarão de procurar ajuda.
 
@@ -96,9 +96,9 @@ Não existe a opção "sem risco". Não ligar também é uma escolha, com vítim
 
 ## O vício da certeza
 
-O caso do Google Flu, na seção [2.1](2-1-big-data-e-datificacao.qmd), mostrou uma equipe brilhante que confiou demais no próprio modelo. A história da ciência tem muitos outros exemplos. A ferramenta nova funciona tão bem num problema que parece servir para todos, e quem conhece o assunto passa a ser visto como atrasado.
+O caso do Google Flu, na seção [2.1](2-1-big-data-e-datificacao.qmd), mostrou uma equipe brilhante que confiou demais no próprio modelo. O'Neil e Schutt (2014, cap. 16) dedicam parte do último capítulo a essa arrogância, e mostram que ela é antiga. A ferramenta nova funciona tão bem num problema que parece servir para todos, e quem conhece o assunto passa a ser visto como atrasado.
 
-O remédio é a dúvida organizada:
+O remédio é a dúvida organizada. Os dois primeiros hábitos desta lista vêm de O'Neil e Schutt (2014, cap. 16):
 
 - **Procure onde o seu modelo falha**, antes que outra pessoa encontre. Dê a tarefa a um colega que não gosta da sua ideia.
 - **Diga "não sei".** É difícil, sobretudo no primeiro emprego. "Não sei, e para saber eu precisaria de tais dados" é uma resposta profissional.
@@ -169,17 +169,14 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-8).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- OBERMEYER, Ziad; POWERS, Brian; VOGELI, Christine; MULLAINATHAN, Sendhil. Dissecting racial bias in an algorithm used to manage the health of populations. *Science*, v. 366, n. 6464, p. 447–453, 2019. [Resumo](https://pubmed.ncbi.nlm.nih.gov/31649194/). (O programa que confundia custo com doença. Em inglês.)
-- INTERCEPT BRASIL. [*Exclusivo: levantamento revela que 90,5% dos presos por monitoramento facial no Brasil são negros*](https://intercept.com.br/2019/11/21/presos-monitoramento-facial-brasil-negros/). 21 nov. 2019. (O levantamento da Rede de Observatórios da Segurança e os seus limites.)
-- SWEENEY, Latanya. [*Simple demographics often identify people uniquely*](https://dataprivacylab.org/projects/identifiability/paper1.pdf). Pittsburgh: Carnegie Mellon University, 2000. (Os 87%. Em inglês.)
-- GOLLE, Philippe. [*Revisiting the uniqueness of simple demographics in the US population*](https://crypto.stanford.edu/~pgolle/papers/census.html). 2006. (Os 63%. Em inglês.)
-- BRASIL. [*Lei nº 13.709, de 14 de agosto de 2018*](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm). Lei Geral de Proteção de Dados Pessoais. (Definições no art. 5º, princípios no 6º, motivos nos arts. 7º e 11, direitos nos arts. 18 e 20.)
-- FUTURE OF PRIVACY FORUM. [*Processing of personal data for AI training in Brazil*](https://fpf.org/blog/processing-of-personal-data-for-ai-training-in-brazil-takeaways-from-anpds-preliminary-decisions-in-the-meta-case/). 2024. (As decisões da ANPD no caso da Meta. Em inglês. Em português, há a [notícia da decisão de julho](https://agenciagov.ebc.com.br/noticias/202407/anpd-determina-suspensao-cautelar-do-tratamento-de-dados-pessoais-para-treinamento-da-ia-da-meta).)
-
-Para ir além:
-
-- O'NEIL, Cathy. *Algoritmos de destruição em massa*. [S. l.]: Rua do Sabão, 2020. (A edição brasileira de *Weapons of math destruction*, com muitos casos.)
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 16. (O que se espera da próxima geração. Leitura complementar da aula 20. Em inglês.)
+- BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 23 dez. 2026. (Definições no art. 5º, princípios no 6º, motivos nos arts. 7º e 11, direitos nos arts. 18 e 20.)
+- FUTURE OF PRIVACY FORUM. *Processing of personal data for AI training in Brazil*. 2024. Disponível em: <https://fpf.org/blog/processing-of-personal-data-for-ai-training-in-brazil-takeaways-from-anpds-preliminary-decisions-in-the-meta-case/>. Acesso em: 23 dez. 2026. (As decisões da ANPD no caso da Meta. Em inglês. Em português, há a [notícia da decisão de julho](https://agenciagov.ebc.com.br/noticias/202407/anpd-determina-suspensao-cautelar-do-tratamento-de-dados-pessoais-para-treinamento-da-ia-da-meta).)
+- GOLLE, Philippe. *Revisiting the uniqueness of simple demographics in the US population*. 2006. Disponível em: <https://crypto.stanford.edu/~pgolle/papers/census.html>. Acesso em: 23 dez. 2026. (Os 63%. Em inglês.)
+- INTERCEPT BRASIL. *Exclusivo: levantamento revela que 90,5% dos presos por monitoramento facial no Brasil são negros*. 21 nov. 2019. Disponível em: <https://intercept.com.br/2019/11/21/presos-monitoramento-facial-brasil-negros/>. Acesso em: 23 dez. 2026. (O levantamento da Rede de Observatórios da Segurança e os seus limites.)
 - NISSENBAUM, Helen. *Privacy in context: technology, policy, and the integrity of social life*. Stanford: Stanford University Press, 2010. (A privacidade como informação que circula no lugar esperado. Em inglês.)
+- O'NEIL, Cathy. *Algoritmos de destruição em massa*. [S. l.]: Rua do Sabão, 2020. (A edição brasileira de *Weapons of math destruction*, com muitos casos.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Caps. 14 e 16. (O dilema do pronto-socorro e o que se espera da próxima geração. Leitura complementar da aula 20. Em inglês.)
+- OBERMEYER, Ziad; POWERS, Brian; VOGELI, Christine; MULLAINATHAN, Sendhil. Dissecting racial bias in an algorithm used to manage the health of populations. *Science*, v. 366, n. 6464, p. 447–453, 2019. Resumo: <https://pubmed.ncbi.nlm.nih.gov/31649194/>. Acesso em: 23 dez. 2026. (O programa que confundia custo com doença. Em inglês.)
+- SWEENEY, Latanya. *Simple demographics often identify people uniquely*. Pittsburgh: Carnegie Mellon University, 2000. Disponível em: <https://dataprivacylab.org/projects/identifiability/paper1.pdf>. Acesso em: 23 dez. 2026. (Os 87%. Em inglês.)

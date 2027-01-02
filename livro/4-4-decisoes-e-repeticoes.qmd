@@ -15,7 +15,7 @@ temperaturas = [36.5, 38.2, 37.1, 0, 39.4, 36.8, 385, 37.9]
 
 A enfermeira olha e, em segundos, faz várias coisas ao mesmo tempo. Percebe que 0 é uma medida que falhou. Percebe que 385 deve ser 38,5 sem a vírgula. Separa quem está com febre. E ordena mentalmente quem precisa ser atendido primeiro.
 
-Para o computador fazer o mesmo, ele precisa de duas habilidades: **decidir**, conforme uma condição, e **repetir**, para cada item. Com as duas, mais o que você já sabe, dá para escrever praticamente qualquer programa.
+Para o computador fazer o mesmo, ele precisa de duas habilidades: **decidir**, conforme uma condição, e **repetir**, para cada item. Com as duas, mais o que você já sabe, dá para escrever praticamente qualquer programa. Os mesmos assuntos estão em Grus (2019, cap. 2), em Perkovic (2016, cap. 5), com muitos exercícios, e no tutorial oficial (Python Software Foundation, 2026a).
 
 ## Decidir: `if`, `elif`, `else`
 
@@ -169,7 +169,7 @@ print(sorted([38.2, 36.5, 39.4], reverse=True))
 [39.4, 38.2, 36.5]
 ```
 
-E quando cada item é um dicionário? É preciso dizer **por qual informação** ordenar. O parâmetro `key` recebe uma função que extrai essa informação:
+E quando cada item é um dicionário? É preciso dizer **por qual informação** ordenar. O parâmetro `key` recebe uma função que extrai essa informação (Python Software Foundation, 2026b):
 
 ```python
 pacientes = [
@@ -306,12 +306,11 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-4).
 
 ## Fontes
 
-- PYTHON SOFTWARE FOUNDATION. [*O tutorial de Python: mais ferramentas de controle de fluxo*](https://docs.python.org/pt-br/3/tutorial/controlflow.html). (`if`, `for`, `range`, `break` e `continue`, em português.)
-- PYTHON SOFTWARE FOUNDATION. [*Técnicas de ordenação*](https://docs.python.org/pt-br/3/howto/sorting.html). (`sorted`, `key` e `lambda`, em português.)
+Obras citadas:
+
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 2. (Controle de fluxo, ordenação e compreensões. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
+- PERKOVIC, Ljubomir. *Introdução à computação usando Python: um foco no desenvolvimento de aplicações*. Rio de Janeiro: LTC, 2016. Cap. 5. (Estruturas de decisão e repetição, com exercícios.)
+- PYTHON SOFTWARE FOUNDATION. *O tutorial de Python: mais ferramentas de controle de fluxo*. [S. l.], 2026a. Disponível em: <https://docs.python.org/pt-br/3/tutorial/controlflow.html>. Acesso em: 23 dez. 2026. (`if`, `for`, `range`, `break` e `continue`, em português.)
+- PYTHON SOFTWARE FOUNDATION. *Técnicas de ordenação*. [S. l.], 2026b. Disponível em: <https://docs.python.org/pt-br/3/howto/sorting.html>. Acesso em: 23 dez. 2026. (`sorted`, `key` e `lambda`, em português.)
 
 As temperaturas e os pacientes são inventados.
-
-Para ir além:
-
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 2. (Controle de fluxo, ordenação e compreensões.)
-- PERKOVIC, Ljubomir. *Introdução à computação usando Python*. Rio de Janeiro: LTC, 2016. Cap. 5. (Estruturas de decisão e repetição, com exercícios.)

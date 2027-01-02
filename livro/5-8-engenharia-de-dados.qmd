@@ -5,7 +5,7 @@ subtitle: "Capítulo 5 · Contextos de aplicação de Ciência de Dados"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [30](../aulas/aula-30/index.qmd).
 
-Em agosto de 2004, os computadores do Google executaram 29.423 grandes tarefas de processamento de dados. Cada uma ocupava, em média, 157 máquinas ao mesmo tempo. E, também em média, mais de uma máquina (1,2) morria no meio de cada tarefa.
+Em agosto de 2004, os computadores do Google executaram 29.423 grandes tarefas de processamento de dados. Cada uma ocupava, em média, 157 máquinas ao mesmo tempo. E, também em média, mais de uma máquina (1,2) morria no meio de cada tarefa (Dean; Ghemawat, 2004).
 
 O trabalho terminava mesmo assim. Quem pediu nem ficava sabendo.
 
@@ -15,7 +15,7 @@ Até aqui, neste livro, os dados sempre estiveram à nossa espera, num arquivo q
 
 Suponha que você queira a palavra mais usada em todos os textos da internet em português. Um computador bom lê um arquivo grande a uns 500 megabytes por segundo. Para 100 terabytes, seriam mais de dois dias só **lendo**. E o disco nem comporta tudo.
 
-Você tem três caminhos:
+O'Neil e Schutt (2014, cap. 14) também partem da contagem de palavras, e também recomendam melhorar uma máquina antes de usar várias. Você tem três caminhos:
 
 1. **Pensar melhor.** Preciso de tudo? Uma amostra sorteada talvez responda, como vimos na seção [3.2](3-2-pensamento-estatistico.qmd). É o caminho mais barato e o mais esquecido.
 2. **Usar melhor uma máquina.** Ler linha por linha, guardar só as contagens, aproveitar todos os núcleos do processador.
@@ -25,7 +25,7 @@ Desconfie de quem começa pelo terceiro. Uma planilha de cinco mil linhas não p
 
 ## Mais máquinas, mais defeitos
 
-Um computador bom quase nunca quebra. Digamos que, num dia qualquer, a chance seja de 1 em 1.000. Com **uma** máquina, você passa anos sem susto. E com mil?
+Um computador bom quase nunca quebra. A conta a seguir é de O'Neil e Schutt (2014, cap. 14). Digamos que, num dia qualquer, a chance seja de 1 em 1.000. Com **uma** máquina, você passa anos sem susto. E com mil?
 
 A chance de **nenhuma** quebrar é 0,999 multiplicado por si mesmo mil vezes, que dá 0,37. Ou seja, em 63 de cada 100 dias, pelo menos uma quebra. Com dez mil máquinas, é praticamente certo.
 
@@ -33,7 +33,7 @@ Isso muda o modo de pensar. Com uma máquina, o defeito é um acidente. Com milh
 
 ## Dividir, juntar, somar
 
-Como pôr cem computadores para contar palavras sem que um atrapalhe o outro? Em 2004, dois engenheiros do Google, Jeffrey Dean e Sanjay Ghemawat, publicaram uma receita que ficou famosa, o **MapReduce**:
+Como pôr cem computadores para contar palavras sem que um atrapalhe o outro? Dean e Ghemawat (2004), dois engenheiros do Google, publicaram uma receita que ficou famosa, o **MapReduce**. Grus (2019, cap. 25) a programa em Python. Ela funciona assim:
 
 ![Contar palavras em equipe. Cada linha da segunda coluna pode ser um computador diferente.](figuras/contar-em-equipe.svg){fig-alt="Esquema em quatro etapas. Dividir: três frases, café bom café, bom dia e café dia dia. Cada máquina conta a sua frase. Juntar por palavra: café recebe 2 e 1; bom, 1 e 1; dia, 1 e 2. Somar: café 3, bom 2, dia 3."}
 
@@ -58,7 +58,7 @@ Hoje quase ninguém escreve MapReduce à mão. Ferramentas mais novas, como o Sp
 
 ## Quem faz os dados chegarem
 
-O analista abre a tabela de vendas às 8 da manhã, e ela está lá: atualizada, sem linhas repetidas, com os valores em reais. Isso é trabalho de alguém. A **engenheira** ou o **engenheiro de dados** constrói e mantém o caminho entre o lugar em que o dado nasce e o lugar em que é usado. Esse caminho se chama ***pipeline***, que quer dizer "encanamento":
+O analista abre a tabela de vendas às 8 da manhã, e ela está lá: atualizada, sem linhas repetidas, com os valores em reais. Isso é trabalho de alguém. A **engenheira** ou o **engenheiro de dados** constrói e mantém o caminho entre o lugar em que o dado nasce e o lugar em que é usado. Esse caminho se chama ***pipeline***, que quer dizer "encanamento". Reis e Housley (2023) escreveram um livro inteiro sobre ele. Aqui vai um resumo meu:
 
 | Etapa | O que faz | O que costuma dar errado |
 |---|---|---|
@@ -83,7 +83,7 @@ Muitos sistemas misturam. O seu padrão de gastos é calculado de madrugada, e a
 
 ### Do caderno ao serviço
 
-Um modelo que funciona no seu notebook ainda não funciona. Falta ele receber dados novos, responder rápido, aguentar mil pedidos ao mesmo tempo, registrar o que respondeu e avisar quando algo mudar. Isso se chama **pôr em produção** (*deploy*). Muitas vezes dá mais trabalho do que fazer o modelo. Foi por aí que a solução campeã da Netflix, na seção [5.7](5-7-competicoes-de-dados.qmd), ficou na gaveta.
+Um modelo que funciona no seu notebook ainda não funciona. Falta ele receber dados novos, responder rápido, aguentar mil pedidos ao mesmo tempo, registrar o que respondeu e avisar quando algo mudar. Isso se chama **pôr em produção** (*deploy*), e O'Neil e Schutt (2014, cap. 9) avisam que todo o trabalho se perde se o modelo não aguentar o movimento. Muitas vezes dá mais trabalho do que fazer o modelo. Foi por aí que a solução campeã da Netflix, na seção [5.7](5-7-competicoes-de-dados.qmd), ficou na gaveta.
 
 ### Guardar tudo?
 
@@ -176,14 +176,11 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-8).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- DEAN, Jeffrey; GHEMAWAT, Sanjay. [*MapReduce: simplified data processing on large clusters*](https://courses.cs.cornell.edu/cs5410/2008fa/Readings/mapreduce-osdi04.pdf). In: OSDI, 2004. (O artigo original, com os números de agosto de 2004.)
+- DEAN, Jeffrey; GHEMAWAT, Sanjay. MapReduce: simplified data processing on large clusters. In: SYMPOSIUM ON OPERATING SYSTEMS DESIGN AND IMPLEMENTATION, 6., 2004, San Francisco. *Proceedings* [...]. Berkeley: USENIX, 2004. Disponível em: <https://courses.cs.cornell.edu/cs5410/2008fa/Readings/mapreduce-osdi04.pdf>. Acesso em: 23 dez. 2026. (O artigo original, com os números de agosto de 2004.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 25. (MapReduce em Python, com outros exemplos. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Caps. 9 e 14. (MapReduce e o trabalho de engenharia, em inglês.)
+- REIS, Joe; HOUSLEY, Matt. *Fundamentos de engenharia de dados*. São Paulo: Novatec, 2023. (Uma visão geral da profissão e do caminho dos dados.)
 
 A velocidade de leitura e a chance de defeito são valores que supus para fazer as contas.
-
-Para ir além:
-
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 14. (MapReduce e o trabalho de engenharia, em inglês.)
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 25. (MapReduce em Python, com outros exemplos.)
-- REIS, Joe; HOUSLEY, Matt. *Fundamentos de engenharia de dados*. São Paulo: Novatec, 2023. (Uma visão geral da profissão e do caminho dos dados.)

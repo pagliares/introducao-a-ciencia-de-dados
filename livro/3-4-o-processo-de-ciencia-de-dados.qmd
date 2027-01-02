@@ -17,7 +17,7 @@ Quem vê o resultado de um projeto imagina uma linha reta. Na prática, ele se p
 
 ![As etapas de um projeto de ciência de dados. As setas laranja são as voltas.](figuras/processo-ciclo.svg){fig-alt="Diagrama com sete etapas ligadas por setas: pergunta, coleta, limpeza, exploração, modelo, decisão e uso. Uma seta tracejada volta da exploração para a coleta. Outra vai do uso para a pergunta, porque o uso gera dados e perguntas novas."}
 
-Não existe um desenho oficial. O mais conhecido nas empresas, o **CRISP-DM**, é do fim dos anos 1990 e tem seis fases. Outros autores juntam ou separam etapas. O que todos têm em comum são as setas que voltam. Se um projeto seu andar em linha reta, desconfie.
+Não existe um desenho oficial. O mais conhecido nas empresas, o **CRISP-DM**, nasceu no fim dos anos 1990 e tem seis fases (Chapman *et al.*, 2000). O'Neil e Schutt (2014, cap. 2) desenham o caminho dos dados brutos até o produto que volta ao mundo. Wickham, Çetinkaya-Rundel e Grolemund (2023, introdução) falam em importar, arrumar, transformar, visualizar, modelar e comunicar. O que todos têm em comum são as setas que voltam. Se um projeto seu andar em linha reta, desconfie.
 
 ### 1. Pergunta
 
@@ -100,11 +100,11 @@ Se a previsão aparecesse só na cozinha, ninguém na fila saberia dela. Suponha
 
 O que você faz ao ver isso? Talvez almoce em outro lugar. Se muita gente pensar assim, o restaurante fica vazio, a previsão erra, e o motivo do erro foi a própria previsão. É o ciclo de retroalimentação da seção [2.1](2-1-big-data-e-datificacao.qmd), agora do ponto de vista de quem constrói.
 
-A previsão do tempo não tem esse problema: a chuva não lê o jornal. Pessoas leem. Por isso, quem cria um produto de dados tem uma responsabilidade maior do que quem escreve um relatório. O produto não só descreve o mundo, ele mexe no mundo. Isso volta na seção [4.8](4-8-etica-e-responsabilidade.qmd).
+A previsão do tempo não tem esse problema: a chuva não lê o jornal. Pessoas leem. A comparação é de O'Neil e Schutt (2014, cap. 2), que resumem assim: os modelos não só preveem o futuro, eles também o causam. Por isso, quem cria um produto de dados tem uma responsabilidade maior do que quem escreve um relatório. O produto não só descreve o mundo, ele mexe no mundo. Isso volta na seção [4.8](4-8-etica-e-responsabilidade.qmd).
 
 ## Onde entra o cientista de dados
 
-Em todas as etapas há alguém decidindo. O computador fez as contas da etapa 5 em menos de um segundo. Mas foi uma pessoa que:
+O'Neil e Schutt (2014, cap. 2) notam que os desenhos do processo parecem andar sozinhos, e que falta neles a pessoa. Em todas as etapas há alguém decidindo. O computador fez as contas da etapa 5 em menos de um segundo. Mas foi uma pessoa que:
 
 - transformou "usar os dados" numa pergunta com prazo e limite de erro;
 - perguntou o que a coluna media;
@@ -112,7 +112,7 @@ Em todas as etapas há alguém decidindo. O computador fez as contas da etapa 5 
 - parou no modelo C;
 - escreveu quando não usar.
 
-Compare com o método científico que você viu na escola: observar, levantar uma hipótese, testar, concluir e publicar para que outros confiram. O parentesco é grande. A diferença principal é o fim. A ciência quer saber se a hipótese é verdadeira. Muitos projetos de dados querem saber se a decisão melhora.
+O'Neil e Schutt (2014, cap. 2) comparam o processo com o método científico. Faça a mesma comparação com o que você viu na escola: observar, levantar uma hipótese, testar, concluir e publicar para que outros confiram. O parentesco é grande. A diferença principal é o fim. A ciência quer saber se a hipótese é verdadeira. Muitos projetos de dados querem saber se a decisão melhora.
 
 ### E quando tudo está confuso?
 
@@ -170,13 +170,10 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-4).
 
 ## Fontes
 
-Para os fatos:
+Obras citadas:
 
 - CHAPMAN, Pete *et al.* *CRISP-DM 1.0: step-by-step data mining guide*. SPSS, 2000. (As seis fases do processo mais conhecido nas empresas. Em inglês. O resumo está em [Cross-industry standard process for data mining](https://en.wikipedia.org/wiki/Cross-industry_standard_process_for_data_mining).)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 2. (O processo, o papel do cientista de dados e o estudo de caso da RealDirect. É a leitura das aulas 9 e 10. Em inglês.)
+- WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. *R for data science: import, tidy, transform, visualize, and model data*. 2. ed. Sebastopol: O'Reilly Media, 2023. Introdução. Disponível em: <https://r4ds.hadley.nz/intro.html>. Acesso em: 23 dez. 2026. (Outro desenho do processo. Em inglês, com leitura gratuita no site.)
 
 Os dados do restaurante são uma simulação minha. O código está em `scripts/gerar_figuras_livro_cap3.py`, no [repositório da disciplina](https://github.com/pagliares/introducao-a-ciencia-de-dados).
-
-Para ir além:
-
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 2. (O processo, o papel do cientista de dados e o estudo de caso da RealDirect. É a leitura das aulas 9 e 10. Em inglês.)
-- WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. [*R for data science*](https://r4ds.hadley.nz/intro.html). 2. ed. Sebastopol: O'Reilly Media, 2023. Introdução. (Outro desenho do processo. Em inglês, com leitura gratuita no site.)

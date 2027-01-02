@@ -758,3 +758,16 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Livro inteiro: "a linguagem de programação Python" na primeira menção de cada capítulo, "a linguagem Python" quando a frase pedir artigo e "Python" sem artigo nos demais casos. Nunca "o Python" nem "a Python". Aqui entram o capítulo 1 e as páginas iniciais; os demais capítulos vão em outro PR.
 - Livro inteiro: "Pratique" passa a se chamar "Exercícios", por decisão do professor, com o identificador `{#exercicios}` em todas as seções. Aqui mudam o capítulo 1, as páginas iniciais, o modelo de seção, o título do Apêndice A e os notebooks; as demais seções vão em outro PR. Até lá, os scripts aceitam os dois nomes.
 - Resumo da 1.1 e da aula 2: "pedem cuidados diferentes" dá lugar à explicação de que o tipo de pergunta define o que fazer antes de concluir, e de por que as causais são as mais exigentes.
+
+## 2027-01-02 · Citações no livro, pelas normas da ABNT
+
+**Decidido.** A pedido do professor, todo capítulo do livro diz no próprio texto de quem é cada ideia, em especial quando ela vem dos livros-texto do programa de ensino. Vale também para os textos futuros.
+
+- Sistema autor-data da NBR 10520:2023. Na frase: "Segundo Grus (2019, cap. 2)". Entre parênteses: (O'Neil; Schutt, 2014), sem caixa-alta. Com quatro autores ou mais, o primeiro e *et al.* Obras do mesmo autor e ano levam a, b na citação e na referência.
+- As referências seguem a NBR 6023, em ordem alfabética, na lista "Obras citadas" das Fontes. O que não é citado no texto fica em "Para ir além". O comentário curto depois de cada referência continua.
+- Livros-texto com os dados do programa de ensino, com o capítulo no lugar da página: as edições digitais não têm página fixa. Não se inventa página.
+- Cita-se a edição consultada. De Grus, o professor usa a edição em inglês, e é ela que aparece (2. ed., O'Reilly, 2019). A referência lembra que a edição brasileira, a do programa de ensino, está na biblioteca virtual. O programa de ensino não muda.
+- Só se atribui a um autor o que foi conferido na obra, num texto público dela ou nos slides que a traduziam, guardados no histórico do repositório. O que é do professor continua em primeira pessoa.
+- "Acesso em" é o dia em que o endereço entrou no livro. Em dados de órgãos públicos, o ano é o do dado. Páginas sem data levam o ano da consulta entre colchetes.
+- `scripts/conferir_citacoes_livro.py` confere se toda citação tem referência, se toda referência é citada e a ordem da lista.
+- Capítulo 1 e seção 2.1: entram depois da revisão que o professor está fazendo neles.

@@ -5,7 +5,7 @@ subtitle: "Capítulo 3 · Noções de atuação do profissional"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [7](../aulas/aula-07/index.qmd).
 
-Em 2024, as empresas de Varginha exportaram 464 mil toneladas de café. No mesmo ano, as lavouras de Varginha colheram 11 mil.
+Em 2024, as empresas de Varginha exportaram 464 mil toneladas de café (Brasil, 2024). No mesmo ano, as lavouras de Varginha colheram 11 mil (IBGE, 2024b).
 
 Os dois números são oficiais e os dois estão certos. A exportação é registrada no município em que a empresa tem o seu domicílio fiscal, e Varginha é uma cidade de exportadores. O café vem de dezenas de municípios. Quem abrisse a tabela sem saber disso concluiria que a cidade colhe 42 vezes mais café do que colhe.
 
@@ -13,9 +13,9 @@ O pensamento estatístico começa aí, antes de qualquer conta. Ele é o hábito
 
 ## Do mundo aos dados, e de volta
 
-O mundo produz acontecimentos o tempo todo. Alguém escolhe quais registrar, e de que jeito. O que sobra desse caminho é a tabela.
+O mundo produz acontecimentos o tempo todo. Alguém escolhe quais registrar, e de que jeito. O que sobra desse caminho é a tabela. Para O'Neil e Schutt (2014, cap. 2), os dados são **vestígios** dos processos do mundo, e é o método de coleta que decide quais vestígios guardamos.
 
-Depois fazemos a viagem contrária. A partir da tabela, tentamos dizer algo sobre o mundo. Essa volta se chama **inferência estatística** (*statistical inference*). Ela é necessária porque a pergunta quase nunca é sobre a tabela. A secretaria da saúde não quer saber quantas pessoas faltaram às consultas de março. Quer saber quantas devem faltar em abril.
+Depois fazemos a viagem contrária. A partir da tabela, tentamos dizer algo sobre o mundo. Essa ida e volta é o que O'Neil e Schutt (2014, cap. 2) chamam de **inferência estatística** (*statistical inference*). Ela é necessária porque a pergunta quase nunca é sobre a tabela. A secretaria da saúde não quer saber quantas pessoas faltaram às consultas de março. Quer saber quantas devem faltar em abril.
 
 Em cada trecho do caminho entra uma incerteza diferente:
 
@@ -32,7 +32,7 @@ Repare que o tamanho da panela quase não importa. Uma colher bem tirada serve p
 
 ### Uma população que conhecemos inteira
 
-O Ministério da Saúde registra os óbitos do país. Em 2020, morreram 19.926 moradores dos 146 municípios do Sul de Minas. É um assunto triste e muito importante para a saúde pública, a previdência e os seguros. A idade média ao morrer foi de 68,7 anos.
+O Ministério da Saúde registra os óbitos do país (Brasil, 2020). Em 2020, morreram 19.926 moradores dos 146 municípios do Sul de Minas. É um assunto triste e muito importante para a saúde pública, a previdência e os seguros. A idade média ao morrer foi de 68,7 anos.
 
 Como temos todos os registros, sei a resposta certa. Agora finjo que não sei e que só posso consultar alguns, sorteados. Repeti o sorteio mil vezes para cada tamanho de amostra:
 
@@ -48,7 +48,7 @@ A faixa que cobre a maior parte dos sorteios é a ideia por trás da **margem de
 
 ## Quando a colher é ruim
 
-Tudo isso vale para amostras **sorteadas**. A margem de erro mede o azar do sorteio e não diz nada sobre outros defeitos. Um **viés** (*bias*) é um erro que empurra o resultado sempre para o mesmo lado, e ele não diminui quando a amostra cresce. A seção [2.1](2-1-big-data-e-datificacao.qmd) mostrou o viés de seleção, com o aplicativo de corridas. Aqui estão outros três:
+Tudo isso vale para amostras **sorteadas**. A margem de erro mede o azar do sorteio e não diz nada sobre outros defeitos. Um **viés** (*bias*) é um erro que empurra o resultado sempre para o mesmo lado, e ele não diminui quando a amostra cresce. Meng (2018) mostra, com contas, que uma amostra enorme e torta vale muito menos do que parece. A seção [2.1](2-1-big-data-e-datificacao.qmd) mostrou o viés de seleção, com o aplicativo de corridas. Aqui estão outros três:
 
 | Viés | Como acontece | Exemplo |
 |---|---|---|
@@ -62,11 +62,11 @@ O viés de sobrevivência merece atenção, porque vive em conselhos de carreira
 
 ## "Mas agora temos todos os dados"
 
-Se a amostra traz tantos problemas, por que não usar logo tudo? Essa é a promessa do Big Data, resumida às vezes como **N = todos**: em vez da colher, a panela inteira. Há três motivos para desconfiar.
+Se a amostra traz tantos problemas, por que não usar logo tudo? Essa é a promessa do Big Data, resumida às vezes como **N = todos**: em vez da colher, a panela inteira. A ideia é de Cukier e Mayer-Schoenberger (2013), e O'Neil e Schutt (2014, cap. 2) a criticam com vontade. Há três motivos para desconfiar, e os três estão no livro das autoras.
 
 ### Quase nunca são todos
 
-O Censo tenta contar cada morador do país, e poucas pesquisas no mundo têm um esforço parecido. Depois do Censo de 2022, o IBGE voltou a uma amostra de lugares para avaliar o próprio trabalho. Estimou que 12,2% das pessoas tinham deixado de ser contadas onde deveriam e que 3,3% tinham sido contadas quando não deveriam. O erro líquido ficou em 8,3%.
+O Censo tenta contar cada morador do país, e poucas pesquisas no mundo têm um esforço parecido. Depois do Censo de 2022, o IBGE voltou a uma amostra de lugares para avaliar o próprio trabalho. Estimou que 12,2% das pessoas tinham deixado de ser contadas onde deveriam e que 3,3% tinham sido contadas quando não deveriam. O erro líquido ficou em 8,3% (IBGE, 2024a).
 
 Isso não torna o Censo inútil. O que me parece admirável é o IBGE medir e publicar o próprio erro. E note a ironia: foi uma **amostra** bem feita que mediu a qualidade da contagem de "todos".
 
@@ -74,17 +74,17 @@ Se nem o Censo alcança todo mundo, imagine a base de clientes de um aplicativo.
 
 ### Todos de quando?
 
-Os 19.926 óbitos são todos os de 2020. Se a pergunta for "qual é a idade média ao morrer no Sul de Minas?", 2020 é um ano só, e um ano estranho, o primeiro da pandemia de COVID-19. O que quero entender é o processo que gera esses números ano após ano, e dele continuo tendo uma amostra.
+Os 19.926 óbitos são todos os de 2020. Se a pergunta for "qual é a idade média ao morrer no Sul de Minas?", 2020 é um ano só, e um ano estranho, o primeiro da pandemia de COVID-19. O que quero entender é o processo que gera esses números ano após ano, e dele continuo tendo uma amostra. O'Neil e Schutt (2014, cap. 2) fazem o mesmo raciocínio com os *e-mails* de uma empresa: nem o conjunto completo escapa de ser uma amostra dos hábitos de quem escreve.
 
 ### Os dados não falam por si
 
 Ouve-se muito que "os números não mentem". Mas alguém decidiu o que contar. O caso da exportação de café é um exemplo: "município" pode ser onde se colhe ou onde está a empresa, e a escolha muda a resposta em 42 vezes.
 
-Há casos mais graves. Suponha que uma empresa use o histórico de contratações para ensinar um programa a escolher currículos. Se nos últimos vinte anos ela só promoveu homens, os dados dirão que homens são promovidos. O programa vai repetir a escolha do passado, agora com cara de objetividade. O dado registra o que **foi feito**, e não o que era justo.
+Há casos mais graves, e este eu adaptei de O'Neil e Schutt (2014, cap. 2). Suponha que uma empresa use o histórico de contratações para ensinar um programa a escolher currículos. Se nos últimos vinte anos ela só promoveu homens, os dados dirão que homens são promovidos. O programa vai repetir a escolha do passado, agora com cara de objetividade. O dado registra o que **foi feito**, e não o que era justo.
 
 ## E quando n = 1?
 
-No outro extremo está o caso único. Um serviço de música tem milhões de usuários, mas, para recomendar algo a **você**, o que interessa são os seus registros. Um médico conhece os resultados de milhares de pacientes e trata uma pessoa por vez.
+No outro extremo está o caso único, que O'Neil e Schutt (2014, cap. 2) chamam de *n* = 1. Um serviço de música tem milhões de usuários, mas, para recomendar algo a **você**, o que interessa são os seus registros. Um médico conhece os resultados de milhares de pacientes e trata uma pessoa por vez.
 
 Muitos dados sobre muita gente dão um bom ponto de partida. A passagem do grupo para o indivíduo é outra inferência, com a sua própria incerteza. Se 70% das pessoas com o seu perfil gostaram de um filme, três em cada dez não gostaram, e você pode ser uma delas.
 
@@ -143,14 +143,12 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-2).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- BRASIL. Ministério do Desenvolvimento, Indústria, Comércio e Serviços. *Comex Stat*. Dados por município. [Documentação da API](https://api-comexstat.mdic.gov.br/docs). (A exportação de café de Varginha em 2024, posição 0901.)
-- IBGE. *Produção Agrícola Municipal*. Tabela 1613. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. (A colheita de Varginha em 2024: 10.971 toneladas.)
-- BRASIL. Ministério da Saúde. *Sistema de Informações sobre Mortalidade (SIM)*, 2020. [OpenDataSUS](https://opendatasus.saude.gov.br/). (Os óbitos de residentes no Sul/Sudoeste de Minas. Aqui só aparecem contagens por idade.)
-- IBGE. [*Pesquisa de Pós-Enumeração do Censo Demográfico 2022*](https://www.ibge.gov.br/estatisticas/sociais/populacao/40418-pesquisa-de-pos-enumeracao-do-censo-demografico-2022.html). Rio de Janeiro: IBGE, 2024. [Notícia com os percentuais](https://istoedinheiro.com.br/ibge-corrige-inconsistencias-dos-dados-do-censo-2022). (Quanto o Censo deixou de contar.)
-
-Para ir além:
-
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 2. (O pensamento estatístico e a crítica ao "N = todos". Em inglês.)
+- BRASIL. Ministério da Saúde. *Sistema de Informações sobre Mortalidade (SIM)*. Brasília, DF, 2020. Disponível em: <https://opendatasus.saude.gov.br/>. Acesso em: 23 dez. 2026. (Os óbitos de residentes no Sul/Sudoeste de Minas. Aqui só aparecem contagens por idade.)
+- BRASIL. Ministério do Desenvolvimento, Indústria, Comércio e Serviços. *Comex Stat*: dados por município. Brasília, DF, 2024. Disponível em: <https://api-comexstat.mdic.gov.br/docs>. Acesso em: 23 dez. 2026. (A exportação de café de Varginha em 2024, posição 0901.)
+- CUKIER, Kenneth; MAYER-SCHOENBERGER, Viktor. The rise of big data. *Foreign Affairs*, v. 92, n. 3, p. 28–40, 2013. (De onde vem a ideia de "N = todos". Em inglês.)
+- IBGE. *Pesquisa de Pós-Enumeração do Censo Demográfico 2022*. Rio de Janeiro: IBGE, 2024a. Disponível em: <https://www.ibge.gov.br/estatisticas/sociais/populacao/40418-pesquisa-de-pos-enumeracao-do-censo-demografico-2022.html>. Acesso em: 23 dez. 2026. Notícia com os percentuais: <https://istoedinheiro.com.br/ibge-corrige-inconsistencias-dos-dados-do-censo-2022>. Acesso em: 23 dez. 2026. (Quanto o Censo deixou de contar.)
+- IBGE. *Produção Agrícola Municipal 2024*: tabela 1613. Rio de Janeiro: IBGE, 2024b. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. Acesso em: 23 dez. 2026. (A colheita de Varginha em 2024: 10.971 toneladas.)
 - MENG, Xiao-Li. Statistical paradises and paradoxes in big data (I): law of large populations, big data paradox, and the 2016 US presidential election. *The Annals of Applied Statistics*, v. 12, n. 2, p. 685–726, 2018. (Por que uma amostra enorme e torta vale menos do que parece. Avançado, em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 2. (O pensamento estatístico e a crítica ao "N = todos". Em inglês.)

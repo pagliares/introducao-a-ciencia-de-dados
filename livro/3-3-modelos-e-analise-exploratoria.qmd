@@ -5,9 +5,9 @@ subtitle: "Capítulo 3 · Noções de atuação do profissional"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [8](../aulas/aula-08/index.qmd).
 
-Extrema fica na divisa de Minas com São Paulo e tem 53 mil habitantes. Em 2022, o PIB por habitante da cidade foi de R$ 327 mil. No município do meio da lista do Sul de Minas, foi de R$ 29 mil.
+Extrema fica na divisa de Minas com São Paulo e tem 53 mil habitantes (IBGE, 2022a). Em 2022, o PIB por habitante da cidade foi de R$ 327 mil (IBGE, 2022b). No município do meio da lista do Sul de Minas, foi de R$ 29 mil.
 
-Os moradores de Extrema ganham onze vezes mais do que os vizinhos? Não. O PIB mede o valor do que é produzido no município, e a cidade tem fábricas e grandes centros de distribuição do comércio eletrônico. Boa parte desse valor vai para empresas e pessoas de outros lugares. "PIB por habitante" é uma divisão, e a divisão não diz quem ficou com o dinheiro.
+Os moradores de Extrema ganham onze vezes mais do que os vizinhos? Não. O PIB mede o valor do que é produzido no município, e a cidade tem fábricas e grandes centros de distribuição do comércio eletrônico (Estado de Minas, 2026). Boa parte desse valor vai para empresas e pessoas de outros lugares. "PIB por habitante" é uma divisão, e a divisão não diz quem ficou com o dinheiro.
 
 Eu só descobri que havia algo a explicar porque **olhei** os 146 valores antes de calcular. Esta seção trata de duas coisas que andam juntas: os **modelos**, que simplificam o mundo de propósito, e a **análise exploratória**, que evita que a simplificação vire engano.
 
@@ -15,7 +15,7 @@ Eu só descobri que havia algo a explicar porque **olhei** os 146 valores antes 
 
 Pense no mapa do ônibus. As ruas não são retas como no desenho, as distâncias estão erradas e faltam as árvores. Mesmo assim você chega ao destino, porque o mapa guardou o que importa para essa viagem: a ordem dos pontos e as conexões. Para planejar uma ciclovia, o mesmo mapa seria inútil.
 
-Um **modelo** (*model*) é isso: uma representação simplificada, feita com um objetivo. O estatístico George Box resumiu a ideia numa frase que todo mundo da área conhece: todos os modelos são errados, mas alguns são úteis.
+Um **modelo** (*model*) é isso: uma representação simplificada, feita com um objetivo. O estatístico George Box (1976) discutiu por que todo modelo é errado, e a ideia virou uma frase que todo mundo da área conhece: todos os modelos são errados, mas alguns são úteis.
 
 Em ciência de dados, o modelo costuma ser uma conta. Por exemplo:
 
@@ -27,7 +27,7 @@ O número 1,5 é um **parâmetro** (*parameter*). Eu não o inventei: ele foi es
 
 ### Cuidado com a palavra
 
-"Modelo" quer dizer coisas diferentes conforme a pessoa. Para quem cuida de bancos de dados, é o desenho das tabelas. Para quem trabalha com inteligência artificial, é o programa já treinado. Neste livro, é a simplificação que descreve ou prevê os dados. Numa reunião, vale a pena perguntar.
+"Modelo" quer dizer coisas diferentes conforme a pessoa, e O'Neil e Schutt (2014, cap. 2) fazem questão de separar os sentidos. Para quem cuida de bancos de dados, é o desenho das tabelas. Para quem trabalha com inteligência artificial, é o programa já treinado. Neste livro, é a simplificação que descreve ou prevê os dados. Numa reunião, vale a pena perguntar.
 
 ## O jeito como os números se espalham
 
@@ -37,7 +37,7 @@ O gráfico para isso é o **histograma** (*histogram*). Ele divide os valores em
 
 ![Duas distribuições de formatos opostos. Fontes: Ministério da Saúde, SIM 2020, e IBGE, Censo 2022. [Baixar as idades](dados/obitos-por-idade-2020.csv) e [os municípios](dados/municipios-sul-de-minas.csv).](figuras/duas-distribuicoes.svg){fig-alt="À esquerda, histograma da idade ao morrer: uma coluna alta em menos de 5 anos, valores baixos até os 20 e subida até o pico entre 80 e 85 anos. À direita, histograma da população dos municípios: a maioria tem menos de 15 mil habitantes e poucos passam de 60 mil. A média é 17,8 mil e a mediana, 10,4 mil."}
 
-À esquerda, os números se concentram nas idades altas, com uma cauda longa para a esquerda. Repare na coluna isolada no começo: são as crianças que morreram antes dos cinco anos, quase todas antes de completar um. Uma média de 68,7 anos jamais mostraria essa coluna.
+À esquerda, os números se concentram nas idades altas, com uma cauda longa para a esquerda. Repare na coluna isolada no começo. Segundo os registros (Brasil, 2020), são as crianças que morreram antes dos cinco anos, quase todas antes de completar um. Uma média de 68,7 anos jamais mostraria essa coluna.
 
 À direita, o contrário. Quase todos os municípios são pequenos, e uns poucos são muito maiores. A população média é de 17,8 mil habitantes, mas 111 dos 146 municípios estão **abaixo** da média. Poços de Caldas, Pouso Alegre e Varginha puxam a conta para cima.
 
@@ -51,7 +51,7 @@ Reconhecer a forma ajuda a escolher o modelo. Muitos métodos supõem que os dad
 
 ### Nem todo número é uma quantidade
 
-O histograma e a média só fazem sentido quando o número mede ou conta alguma coisa. Muitas colunas têm algarismos e não são assim. O IBGE dá um código a cada município: Varginha é 3170701 e Alfenas é 3101607. A média dos dois existe, e não quer dizer nada.
+O histograma e a média só fazem sentido quando o número mede ou conta alguma coisa. Muitas colunas têm algarismos e não são assim. O IBGE dá um código a cada município: Varginha é 3170701 e Alfenas é 3101607 (IBGE, [2027]). A média dos dois existe, e não quer dizer nada.
 
 Por isso, antes de calcular, separe as colunas em dois tipos:
 
@@ -70,7 +70,7 @@ O teste é uma pergunta só: **a média desta coluna quer dizer alguma coisa?** 
 
 Se o modelo deve chegar perto dos dados, o melhor modelo é o que acerta todos? Parece lógico, e é um dos enganos mais comuns da área.
 
-Sorteei oito municípios produtores de café e ajustei dois modelos que calculam a produção a partir da área. O primeiro é uma reta. O segundo é uma curva flexível, com parâmetros suficientes para passar exatamente pelos oito pontos:
+Sorteei oito municípios produtores de café (IBGE, 2024) e ajustei dois modelos que calculam a produção a partir da área. O primeiro é uma reta. O segundo é uma curva flexível, com parâmetros suficientes para passar exatamente pelos oito pontos:
 
 ![Os dois modelos foram ajustados aos oito municípios em azul. Os pontos em cinza não participaram do ajuste. Fonte dos dados: IBGE, PAM 2024.](figuras/sobreajuste-cafe.svg){fig-alt="Dois gráficos de produção por área colhida. No primeiro, uma reta passa perto dos oito pontos azuis e dos pontos cinza. No segundo, uma curva passa por todos os oito pontos azuis, mas desce entre 7 e 9 mil hectares e sobe a mais de 23 mil toneladas perto de 11 mil hectares, longe dos pontos cinza."}
 
@@ -85,18 +85,18 @@ O teste de verdade são os outros 97 municípios da mesma faixa de área, que o 
 
 : {tbl-colwidths="[40,30,30]"}
 
-A curva decorou os oito casos, com as particularidades de cada um. O nome disso é **sobreajuste** (*overfitting*). É como o aluno que decora a prova do ano passado: tira dez se ela se repetir e vai mal se mudarem os números.
+A curva decorou os oito casos, com as particularidades de cada um. O nome disso é **sobreajuste** (*overfitting*). O'Neil e Schutt (2014, cap. 2) o descrevem como um modelo que não serve fora dos dados usados para ajustá-lo. É como o aluno que decora a prova do ano passado: tira dez se ela se repetir e vai mal se mudarem os números.
 
 Daí saem duas regras que usaremos no curso inteiro:
 
 - **Avalie o modelo em dados que ele não viu.**
-- **Comece pelo modelo mais simples.** Só complique se o ganho aparecer nos dados novos.
+- **Comece pelo modelo mais simples.** O conselho é de O'Neil e Schutt (2014, cap. 2). Só complique se o ganho aparecer nos dados novos.
 
 ## Análise exploratória: olhar antes de concluir
 
-Antes de escolher um modelo, é preciso conhecer os dados. A **análise exploratória de dados** (*exploratory data analysis*, ou EDA) é essa conversa inicial, com gráficos, contagens e perguntas. O nome vem de um livro de 1977 de John Tukey, o mesmo das seções [1.1](1-1-o-que-e-ciencia-de-dados.qmd) e [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd). Para ele, explorar era menos uma lista de técnicas e mais uma **atitude**: estar disposto a ver o que não se esperava.
+Antes de escolher um modelo, é preciso conhecer os dados. A **análise exploratória de dados** (*exploratory data analysis*, ou EDA) é essa conversa inicial, com gráficos, contagens e perguntas. O nome vem de um livro de John Tukey (1977), o mesmo das seções [1.1](1-1-o-que-e-ciencia-de-dados.qmd) e [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd). Para ele, explorar era menos uma lista de técnicas e mais uma **atitude**: estar disposto a ver o que não se esperava. Os livros da nossa bibliografia repetem a lição. Para Wickham, Çetinkaya-Rundel e Grolemund (2023, cap. 10), a análise exploratória é um estado de espírito, e não um processo formal com regras rígidas.
 
-Ela é diferente da apresentação final. Os gráficos exploratórios são rápidos, feios e feitos para você. Dos trinta que fizer, talvez mostre dois.
+Ela é diferente da apresentação final. O'Neil e Schutt (2014, cap. 2) lembram que a exploração é feita para você, e a visualização final, para os outros. Os gráficos exploratórios são rápidos, feios e feitos para você. Dos trinta que fizer, talvez mostre dois.
 
 ### Um roteiro para começar
 
@@ -119,7 +119,7 @@ O passo 3 costuma dar o maior retorno. Um valor extremo (*outlier*) é uma desta
 
 ### Escreva as suas suposições
 
-Antes de cada gráfico, escreva o que espera ver. "Espero que municípios mais ricos plantem menos café." Se o gráfico confirmar, ótimo. Se não confirmar, você achou uma pergunta. Quem não escreve a expectativa antes tende a achar depois que já sabia.
+O'Neil e Schutt (2014, cap. 2) recomendam pôr as suposições no papel. Antes de cada gráfico, escreva o que espera ver. "Espero que municípios mais ricos plantem menos café." Se o gráfico confirmar, ótimo. Se não confirmar, você achou uma pergunta. Quem não escreve a expectativa antes tende a achar depois que já sabia.
 
 Há um limite nessa liberdade. Quem procura bastante sempre encontra algum padrão, mesmo em números sorteados. O que a exploração dá são **hipóteses**. Para confirmá-las, use outros dados.
 
@@ -164,16 +164,15 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-3).
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- IBGE. *Censo Demográfico 2022*, *Produto Interno Bruto dos Municípios 2022* e *Produção Agrícola Municipal 2024*. Tabelas [4709](https://sidra.ibge.gov.br/tabela/4709), [5938](https://sidra.ibge.gov.br/tabela/5938) e [1613](https://sidra.ibge.gov.br/tabela/1613). (População, PIB e café dos 146 municípios.)
-- BRASIL. Ministério da Saúde. *Sistema de Informações sobre Mortalidade (SIM)*, 2020. [OpenDataSUS](https://opendatasus.saude.gov.br/). (A idade ao morrer.)
-- IBGE. [*Códigos dos municípios*](https://www.ibge.gov.br/explica/codigos-dos-municipios.php). (O número que identifica cada município.)
-- ESTADO DE MINAS. [*Paga produtores rurais para deixar a mata crescer e ajuda a abastecer São Paulo*](https://www.em.com.br/emfoco/2026/08/04/paga-produtores-rurais-para-deixar-a-mata-crescer-e-ajuda-a-abastecer-sao-paulo-a-cidade-mineira-com-um-dos-maiores-pibs-por-habitante-do-pais/). 4 ago. 2026. (A indústria e os centros de distribuição de Extrema, segundo a prefeitura.)
 - BOX, George E. P. Science and statistics. *Journal of the American Statistical Association*, v. 71, n. 356, p. 791–799, 1976. (Onde Box discute por que todo modelo é errado. Em inglês.)
+- BRASIL. Ministério da Saúde. *Sistema de Informações sobre Mortalidade (SIM)*. Brasília, DF, 2020. Disponível em: <https://opendatasus.saude.gov.br/>. Acesso em: 23 dez. 2026. (A idade ao morrer.)
+- ESTADO DE MINAS. *Paga produtores rurais para deixar a mata crescer e ajuda a abastecer São Paulo*. Belo Horizonte, 4 ago. 2026. Disponível em: <https://www.em.com.br/emfoco/2026/08/04/paga-produtores-rurais-para-deixar-a-mata-crescer-e-ajuda-a-abastecer-sao-paulo-a-cidade-mineira-com-um-dos-maiores-pibs-por-habitante-do-pais/>. Acesso em: 23 dez. 2026. (A indústria e os centros de distribuição de Extrema, segundo a prefeitura.)
+- IBGE. *Censo Demográfico 2022*: tabela 4709. Rio de Janeiro: IBGE, 2022a. Disponível em: <https://sidra.ibge.gov.br/tabela/4709>. Acesso em: 23 dez. 2026. (A população dos 146 municípios.)
+- IBGE. *Códigos dos municípios*. Rio de Janeiro: IBGE, [2027]. Disponível em: <https://www.ibge.gov.br/explica/codigos-dos-municipios.php>. Acesso em: 1 jan. 2027. (O número que identifica cada município.)
+- IBGE. *Produção Agrícola Municipal 2024*: tabela 1613. Rio de Janeiro: IBGE, 2024. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. Acesso em: 23 dez. 2026. (A área e a produção de café.)
+- IBGE. *Produto Interno Bruto dos Municípios 2022*: tabela 5938. Rio de Janeiro: IBGE, 2022b. Disponível em: <https://sidra.ibge.gov.br/tabela/5938>. Acesso em: 23 dez. 2026. (O PIB.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 2. (Modelos, distribuições e a filosofia da análise exploratória. Leitura complementar da aula 8. Em inglês.)
 - TUKEY, John W. *Exploratory data analysis*. Reading: Addison-Wesley, 1977. (O livro que deu nome à análise exploratória. Em inglês.)
-
-Para ir além:
-
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 2. (Modelos, distribuições e a filosofia da análise exploratória. Leitura complementar da aula 8. Em inglês.)
-- WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. [*R for data science*](https://r4ds.hadley.nz/eda.html). 2. ed. Sebastopol: O'Reilly Media, 2023. Cap. 10. (Uma análise exploratória passo a passo. Em inglês, com leitura gratuita no site.)
+- WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. *R for data science: import, tidy, transform, visualize, and model data*. 2. ed. Sebastopol: O'Reilly Media, 2023. Cap. 10. Disponível em: <https://r4ds.hadley.nz/eda.html>. Acesso em: 23 dez. 2026. (Uma análise exploratória passo a passo. Em inglês, com leitura gratuita no site.)

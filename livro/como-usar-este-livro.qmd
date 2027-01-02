@@ -14,7 +14,7 @@ São seis capítulos, divididos em seções numeradas. O começo de cada seção
 - *Itálico* entre parênteses traz o nome que o mercado usa em inglês: aprendizado de máquina (*machine learning*).
 - `Letra de máquina` indica código, nomes de arquivo e resultados do programa.
 - Nos textos, os decimais têm vírgula (3,5). No código em Python, têm ponto (`3.5`).
-- Dados inventados são identificados como inventados. Os dados reais têm a fonte indicada.
+- Dados reais e ideias de outros trazem autor e ano: Grus (2019). Dados inventados são identificados.
 - O resultado de um código vem logo abaixo dele ou na frase seguinte.
 
 ## Como executar os códigos
