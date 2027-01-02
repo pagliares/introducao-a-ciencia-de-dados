@@ -740,12 +740,30 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Subtítulo da capa: "Com Python e dados do Sul de Minas Gerais", para quem é de outro estado. No texto do livro, continua "Sul de Minas", o nome corrente da região.
 - Nota depois do sumário do PDF: passa a dizer, em duas frases, para que o livro foi feito. As ideias são do professor, numa versão curta, porque o parágrafo inteiro já abre o prefácio.
 - "Como usar este livro" ganha um parágrafo de abertura, que diz o que o aluno encontra ali.
+- Seção 1.1: "sobra de outra atividade" passa a "consequência de outra atividade", também no resumo, na seção 2.1 e no slide da aula 2.
+- "Guardar ficou barato" passa a "Guardar dados ficou barato", na seção 1.1, na 5.8 e no slide da aula 2.
+- Seção 1.1.2: a frase solta "Vamos voltar à cooperativa." vira um parágrafo de abertura, com as quatro etapas da seção.
+- Seção 1.1.2: "O gráfico muda a conversa" passa a "O gráfico muda a interpretação da queda".
+- Seção 1.1.2: a resposta ao diretor vem entre aspas, num bloco recuado e alinhado à esquerda. No PDF, os trechos em destaque de todo o livro ganham um traço à esquerda, como no site.
+- Seção 1.1.3: o título passa a "Uma definição de ciência de dados", também nos slides da aula 2. Fica em minúsculas, como nos títulos das seções 1.1, 1.1.6, 3.4 e 4.7.
+- Seção 1.1.3: "Pouca gente domina os três" passa a fechar o parágrafo sobre os três ingredientes.
+- Seção 1.1.4: a abertura passa a dizer que cuidado cada pergunta exige.
+- Seção 1.1.4: cita também os dois tipos de pergunta de Leek e Peng que ficavam de fora, a inferencial e a mecanicista, conferidos no artigo.
+- Seção 1.1.5: o texto diz de onde saem as médias de R$ 95 milhões (145 municípios, sem Varginha) e R$ 152 milhões (os 146), e traz o link para os dados da região. O slide da aula 2 usa os mesmos rótulos.
+- Seção 1.1.6: ganha um parágrafo de abertura.
+- Seção 1.1.6: o capítulo 4 ensina os fundamentos de Python, e não "Python".
+- Seção 1.1.7: na linha do carro por aplicativo, o registro passa a incluir a hora, e a pergunta passa a ser uma que esses dados respondem.
+- Seção 1.1.8: aviso de que a primeira execução no Colab demora alguns segundos e de como passar pelo aviso de autoria (textos conferidos na versão em português do Colab). A nota também está no início dos seis notebooks.
+- Seção 1.1.8: abertura menos informal ("Como primeiro exemplo…") e título "Um primeiro contato com o código". O título muda só na 1.1, que é mesmo o primeiro contato; as demais seções mantêm "Uma espiada no código".
+- Livro inteiro: "a linguagem de programação Python" na primeira menção de cada capítulo, "a linguagem Python" quando a frase pedir artigo e "Python" sem artigo nos demais casos. Nunca "o Python" nem "a Python". Aqui entram o capítulo 1 e as páginas iniciais; os demais capítulos vão em outro PR.
+- Livro inteiro: "Pratique" passa a se chamar "Exercícios", por decisão do professor, com o identificador `{#exercicios}` em todas as seções. Aqui mudam o capítulo 1, as páginas iniciais, o modelo de seção, o título do Apêndice A e os notebooks; as demais seções vão em outro PR. Até lá, os scripts aceitam os dois nomes.
+- Resumo da 1.1 e da aula 2: "pedem cuidados diferentes" dá lugar à explicação de que o tipo de pergunta define o que fazer antes de concluir, e de por que as causais são as mais exigentes.
 
 ## 2027-01-02 · Citações no livro, pelas normas da ABNT
 
 **Decidido.** A pedido do professor, todo capítulo do livro diz no próprio texto de quem é cada ideia, em especial quando ela vem dos livros-texto do programa de ensino. Vale também para os textos futuros.
 
-- Sistema autor-data da NBR 10520:2023. Na frase: "Segundo Grus (2016, cap. 2)". Entre parênteses: (O'Neil; Schutt, 2014), sem caixa-alta. Com quatro autores ou mais, o primeiro e *et al.* Obras do mesmo autor e ano levam a, b na citação e na referência.
+- Sistema autor-data da NBR 10520:2023. Na frase: "Segundo Grus (2019, cap. 2)". Entre parênteses: (O'Neil; Schutt, 2014), sem caixa-alta. Com quatro autores ou mais, o primeiro e *et al.* Obras do mesmo autor e ano levam a, b na citação e na referência.
 - As referências seguem a NBR 6023, em ordem alfabética, na lista "Obras citadas" das Fontes. O que não é citado no texto fica em "Para ir além". O comentário curto depois de cada referência continua.
 - Livros-texto com os dados do programa de ensino, com o capítulo no lugar da página: as edições digitais não têm página fixa. Não se inventa página.
 - Cita-se a edição consultada. De Grus, o professor usa a edição em inglês, e é ela que aparece (2. ed., O'Reilly, 2019). A referência lembra que a edição brasileira, a do programa de ensino, está na biblioteca virtual. O programa de ensino não muda.

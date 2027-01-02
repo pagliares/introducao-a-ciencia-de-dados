@@ -87,7 +87,7 @@ Um modelo que funciona no seu notebook ainda não funciona. Falta ele receber da
 
 ### Guardar tudo?
 
-Guardar ficou barato, e a tentação é não jogar nada fora. Só que dado guardado sem descrição vira entulho em dois anos, porque ninguém lembra o que a coluna `vlr_2` significa. E dado pessoal guardado sem necessidade é um risco: não se vaza o que não se tem. A LGPD, da seção [4.8](4-8-etica-e-responsabilidade.qmd), pede que se guarde só o necessário.
+Guardar dados ficou barato, e a tentação é não jogar nada fora. Só que dado guardado sem descrição vira entulho em dois anos, porque ninguém lembra o que a coluna `vlr_2` significa. E dado pessoal guardado sem necessidade é um risco: não se vaza o que não se tem. A LGPD, da seção [4.8](4-8-etica-e-responsabilidade.qmd), pede que se guarde só o necessário.
 
 ## Uma espiada no código
 
