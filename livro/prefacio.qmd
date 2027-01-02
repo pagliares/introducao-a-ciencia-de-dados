@@ -2,11 +2,11 @@
 title: "Prefácio"
 ---
 
-Escrevi este livro para que você tenha, em português e num só lugar, o que a bibliografia da disciplina traz espalhado. São oito títulos, cada um forte numa parte do assunto, e cinco deles estão em inglês. Quem está no primeiro período ainda não sabe por onde começar, e a língua não deveria ser mais uma barreira.
+Este livro foi elaborado com o objetivo de reunir, em língua portuguesa e de forma sistematizada, os principais conteúdos abordados nas referências bibliográficas da disciplina. A bibliografia é composta por oito obras, cada uma com ênfase em diferentes aspectos da área, das quais cinco estão em língua inglesa. Considerando os desafios enfrentados pelos estudantes ingressantes, esta obra busca oferecer um percurso de aprendizagem estruturado, facilitando a compreensão dos conteúdos introdutórios e minimizando as barreiras linguísticas de acesso ao conhecimento.
 
-Por isso, o livro reúne e resume os temas das aulas, com as minhas explicações e os meus exemplos. Ele não substitui a bibliografia. Cada seção termina com as fontes, e espero que você chegue a elas mais preparado para aproveitar o que têm de melhor.
+Nesse sentido, o livro reúne e sistematiza os conteúdos abordados nas aulas, complementando-os com explicações e exemplos elaborados pelo autor.
 
-Escrevo para quem está começando. Você não precisa saber programar nem ter estudado estatística. O Python é ensinado do zero no capítulo 4. Antes disso, o código aparece só em pequenas amostras, para você ver a cara do trabalho.
+Esta obra destina-se a estudantes que estão iniciando sua formação em Ciência de Dados, não exigindo conhecimentos prévios de programação ou estatística. A linguagem Python é introduzida no Capítulo 4, partindo de seus conceitos fundamentais. Nos capítulos anteriores, são apresentados pequenos trechos de código com caráter ilustrativo, com o objetivo de familiarizar o leitor com a aplicação prática dos conceitos estudados.
 
 Muitos exemplos vêm do Sul de Minas: o café, as contas das prefeituras, o emprego nas cidades da região. Dados de perto são mais fáceis de questionar, porque você conhece os lugares por trás dos números.
 
@@ -18,5 +18,5 @@ Se você guardar só uma coisa deste livro, que seja o hábito de perguntar. De 
 
 ::: {.assinatura}
 Rodrigo Martins Pagliares\
-Varginha, dezembro de 2026
+Varginha, janeiro de 2027
 :::
