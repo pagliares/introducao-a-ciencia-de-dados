@@ -2,11 +2,11 @@
 title: "Prefácio"
 ---
 
-Este livro foi elaborado com o objetivo de reunir, em língua portuguesa e de forma sistematizada, os principais conteúdos abordados nas referências bibliográficas da disciplina. A bibliografia é composta por oito obras, cada uma com ênfase em diferentes aspectos da área, das quais cinco estão em língua inglesa. Considerando os desafios enfrentados pelos estudantes ingressantes, esta obra busca oferecer um percurso de aprendizagem estruturado, facilitando a compreensão dos conteúdos introdutórios e minimizando as barreiras linguísticas de acesso ao conhecimento.
+Elaborei este livro para reunir, em português e de forma sistematizada, os principais conteúdos da bibliografia da disciplina. Ela é composta por oito obras, cada uma com ênfase em diferentes aspectos da área, e cinco delas estão em inglês. Pensando nos desafios de quem acaba de entrar na universidade, procurei oferecer um percurso de aprendizagem estruturado, que facilite a compreensão dos conteúdos introdutórios e diminua a barreira da língua.
 
-Nesse sentido, o livro reúne e sistematiza os conteúdos abordados nas aulas, complementando-os com explicações e exemplos elaborados pelo autor.
+Os conteúdos das aulas são acompanhados de explicações e exemplos próprios, desenvolvidos sob a minha orientação e revisão.
 
-Esta obra destina-se a estudantes que estão iniciando sua formação em Ciência de Dados, não exigindo conhecimentos prévios de programação ou estatística. A linguagem Python é introduzida no Capítulo 4, partindo de seus conceitos fundamentais. Nos capítulos anteriores, são apresentados pequenos trechos de código com caráter ilustrativo, com o objetivo de familiarizar o leitor com a aplicação prática dos conceitos estudados.
+Escrevo para você, que está iniciando a sua formação em Ciência de Dados. Não é preciso ter conhecimentos prévios de programação ou estatística. A linguagem Python é introduzida no capítulo 4, a partir dos conceitos fundamentais. Nos capítulos anteriores, apresento pequenos trechos de código, com caráter ilustrativo, para que você se familiarize com a aplicação prática dos conceitos estudados.
 
 Muitos exemplos vêm do Sul de Minas: o café, as contas das prefeituras, o emprego nas cidades da região. Dados de perto são mais fáceis de questionar, porque você conhece os lugares por trás dos números.
 

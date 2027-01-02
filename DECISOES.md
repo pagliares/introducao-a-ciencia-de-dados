@@ -731,4 +731,4 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 ## 2027-01-02 · Nova versão do prefácio
 
-**Decidido.** O professor reescreveu os três primeiros parágrafos do prefácio, em tom mais formal. Os exemplos do Sul de Minas, o hábito de perguntar e o agradecimento continuam como estavam. A data passa a janeiro de 2027.
+**Decidido.** O professor reescreveu os três primeiros parágrafos do prefácio. Depois da avaliação, eles ficaram em primeira pessoa, sem repetição, e dizem que as explicações e os exemplos foram desenvolvidos sob a orientação e a revisão dele, de acordo com a nota sobre o uso de inteligência artificial. Os exemplos do Sul de Minas, o hábito de perguntar e o agradecimento continuam como estavam. A data passa a janeiro de 2027.
