@@ -118,6 +118,8 @@ O computador calcula a média com o valor errado sem reclamar. Desconfiar é tar
 
 ## O que não é ciência de dados
 
+Uma definição também fica mais clara quando dizemos o que ela deixa de fora. Você vai encontrar o termo "ciência de dados" em notícias, cursos e vagas de emprego, nem sempre com o mesmo sentido. Estes cinco lembretes evitam os mal-entendidos mais comuns:
+
 - **Não é só programar.** Python é a ferramenta que usaremos, e você vai aprendê-la no capítulo 4. Um programa que roda sem erros pode responder à pergunta errada.
 - **Não é só ter muitos dados.** A análise do café usou 25 números. Uma boa pergunta com poucos dados vale mais do que milhões de linhas sem pergunta.
 - **Não é só fazer gráficos e painéis.** Eles mostram o que aconteceu. Falta interpretar, desconfiar e apoiar uma decisão.
