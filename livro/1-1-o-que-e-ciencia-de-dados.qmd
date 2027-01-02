@@ -134,7 +134,7 @@ Você também produz dados. Pense numa quinta-feira de aula:
 | O que você faz | O que fica registrado | Quem guarda | Uma pergunta que isso responde |
 |---|---|---|---|
 | Paga o lanche com Pix | Valor, hora, quem pagou e quem recebeu | Os bancos e o Banco Central | Em que horário a lanchonete vende mais? |
-| Pede um carro por aplicativo | Origem, destino, trajeto e preço | A empresa do aplicativo | Onde faltam motoristas às 19h? |
+| Pede um carro por aplicativo | Origem, destino, hora e preço | A empresa do aplicativo | De quais bairros saem mais corridas às 19h? |
 | Ouve música a caminho da aula | Faixas, horários e o que você pulou | O serviço de música | O que sugerir a seguir? |
 | Entrega um exercício no Moodle | Arquivo, data e hora | A universidade | Quantos alunos entregam na última hora? |
 
