@@ -326,8 +326,8 @@ Em 2023, esse único valor muda a despesa média dos municípios da região:
 
 | | Despesa média |
 |---|---:|
-| Sem o valor errado | R$ 95 milhões |
-| Com o valor errado | R$ 152 milhões |
+| Sem Varginha (145 municípios) | R$ 95 milhões |
+| Com Varginha e o valor errado (146) | R$ 152 milhões |
 
 O computador calcula a média com o valor errado sem reclamar. Por isso, boa parte do tempo de quem trabalha com dados vai para **conferir, limpar e organizar**.
 

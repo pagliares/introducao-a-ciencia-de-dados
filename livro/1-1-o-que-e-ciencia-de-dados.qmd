@@ -112,7 +112,7 @@ A cidade gastou nove vezes mais em 2022 e 2023 do que em 2024? Três pistas dize
 2. O total daria cerca de R$ 60 mil por habitante. Em 2024, foram menos de R$ 7 mil.
 3. Entre os 146 municípios da região, nenhum outro dá um salto desse tamanho.
 
-A explicação mais razoável é um erro na declaração. Quem não olha paga caro: em 2023, esse único valor faz a despesa média dos municípios da região passar de R$ 95 milhões para R$ 152 milhões.
+A explicação mais razoável é um erro na declaração, e ele distorce também as contas da região inteira. Em 2023, a despesa média dos outros 145 municípios foi de R$ 95 milhões. Com Varginha e os seus R$ 8,3 bilhões, a média dos 146 sobe para R$ 152 milhões. Um único valor errado aumenta a média em quase 60%. Essa conta não sai do gráfico, que mostra só Varginha: ela foi feita com os [dados dos 146 municípios](dados/despesa-total-municipios.csv).
 
 O computador calcula a média com o valor errado sem reclamar. Desconfiar é tarefa sua. Por isso, boa parte do tempo de quem trabalha com dados vai para conferir, limpar e organizar, e só depois vem a análise.
 

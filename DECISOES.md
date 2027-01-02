@@ -749,3 +749,4 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Seção 1.1.3: "Pouca gente domina os três" passa a fechar o parágrafo sobre os três ingredientes.
 - Seção 1.1.4: a abertura passa a dizer que cuidado cada pergunta exige.
 - Seção 1.1.4: cita também os dois tipos de pergunta de Leek e Peng que ficavam de fora, a inferencial e a mecanicista, conferidos no artigo.
+- Seção 1.1.5: o texto diz de onde saem as médias de R$ 95 milhões (145 municípios, sem Varginha) e R$ 152 milhões (os 146), e traz o link para os dados da região. O slide da aula 2 usa os mesmos rótulos.
