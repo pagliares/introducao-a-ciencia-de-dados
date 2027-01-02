@@ -94,7 +94,9 @@ Os pesquisadores Jeffery Leek e Roger Peng propõem seis tipos de pergunta. Para
 
 : {tbl-colwidths="[20,34,46]"}
 
-As perguntas causais são as mais difíceis. Se as fazendas irrigadas produzem mais, a causa pode ser a irrigação, mas também pode ser que elas pertençam a produtores com mais dinheiro, que adubam melhor. Um erro muito comum é responder a uma pergunta exploratória e anunciar o resultado como se fosse causal. Esse é o tema da seção [5.6](5-6-causalidade-e-saude.qmd).
+Das quatro, as perguntas causais são as mais difíceis. Se as fazendas irrigadas produzem mais, a causa pode ser a irrigação, mas também pode ser que elas pertençam a produtores com mais dinheiro, que adubam melhor. Um erro muito comum é responder a uma pergunta exploratória e anunciar o resultado como se fosse causal. Esse é o tema da seção [5.6](5-6-causalidade-e-saude.qmd).
+
+Os outros dois tipos são a pergunta inferencial e a mecanicista. A **inferencial** quer saber se o padrão encontrado vale também para além dos dados analisados, e voltaremos a ela na seção [3.2](3-2-pensamento-estatistico.qmd). A **mecanicista** quer saber como, exatamente, uma coisa provoca a outra. Segundo os autores, fora da engenharia ela raramente tem resposta, e por isso não a usaremos neste livro.
 
 ## Os dados chegam bagunçados
 
