@@ -1,5 +1,5 @@
 ---
-title: "Apêndice A · Respostas dos exercícios de fixação"
+title: "Apêndice A · Respostas dos exercícios"
 ---
 
 Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta do livro é apenas um exemplo: a sua pode ser diferente e também estar correta.
@@ -15,7 +15,7 @@ Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. 
 **4.** Quem não usa o aplicativo: pessoas sem celular ou internet, quem anda de ônibus ou a pé e quem desistiu do aplicativo por estar insatisfeito. A resposta vale para os usuários, e não para a cidade.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 1.1](1-1-o-que-e-ciencia-de-dados.qmd#exercícios-de-fixação)
+[Voltar aos exercícios da seção 1.1](1-1-o-que-e-ciencia-de-dados.qmd#exercicios)
 :::
 
 ## Seção 2.1 · Big Data, “hype” e datificação {#respostas-2-1}
