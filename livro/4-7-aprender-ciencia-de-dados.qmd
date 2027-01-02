@@ -5,9 +5,15 @@ subtitle: "Capítulo 4 · Aspectos da formação profissional"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [16](../aulas/aula-16/index.qmd).
 
-Roediger e Karpicke (2006) pediram a estudantes que lessem um texto curto. Depois, uma parte releu o texto várias vezes. A outra parte fechou a página e tentou escrever tudo o que lembrava.
+Roediger e Karpicke (2006) pediram a estudantes que lessem um texto curto. Depois, uma parte releu o texto várias vezes. A outra parte fechou a página e tentou escrever tudo o que lembrava. O @grafico-reler-ou-lembrar traz o resultado.
 
-![Porcentagem do texto lembrada em cada teste. Fonte: Roediger e Karpicke (2006).](figuras/reler-ou-lembrar.svg){width=85% fig-alt="Gráfico com duas linhas. Quem só releu lembrou 81% depois de 5 minutos e 40% depois de uma semana. Quem tentou lembrar ficou com 75% e 61%."}
+::: {#grafico-reler-ou-lembrar}
+Porcentagem do texto lembrada em cada teste
+
+![](figuras/reler-ou-lembrar.svg){width=85% fig-alt="Gráfico com duas linhas. Quem só releu lembrou 81% depois de 5 minutos e 40% depois de uma semana. Quem tentou lembrar ficou com 75% e 61%."}
+
+Fonte: elaboração do autor, com dados de Roediger e Karpicke (2006).
+:::
 
 Cinco minutos depois, reler parecia melhor. Uma semana depois, quem tinha feito força para lembrar sabia muito mais. E os que releram estavam mais **confiantes** de que iriam se lembrar.
 
@@ -17,7 +23,10 @@ A prova não costuma ser cinco minutos depois do estudo, e o emprego muito menos
 
 Em outras disciplinas, o exercício vem completo: "um trem parte às 8h a 60 km/h...". Todos os números necessários estão no enunciado, nenhum sobra e existe uma resposta no fim do livro.
 
-Na ciência de dados, a vida é outra:
+Na ciência de dados, a vida é outra. O @quadro-livro-e-vida compara as duas situações.
+
+::: {#quadro-livro-e-vida}
+O exercício de livro e o problema de verdade
 
 | No exercício de livro | No problema de verdade |
 |---|---|
@@ -27,6 +36,9 @@ Na ciência de dados, a vida é outra:
 | Termina quando você acerta | Termina quando alguém consegue decidir |
 
 : {tbl-colwidths="[44,56]"}
+
+Fonte: elaboração do autor.
+:::
 
 As duas colunas têm o seu lugar. O exercício treina a técnica, como a escala treina o músico. Ninguém vira músico só com escalas, e ninguém toca bem sem elas.
 
@@ -61,7 +73,10 @@ Hoje você pode pedir a um assistente que escreva o código inteiro. Funciona mu
 
 Bastani *et al.* (2025) acompanharam quase mil estudantes de matemática do ensino médio. Um grupo pôde usar um assistente comum durante os exercícios e se saiu melhor neles. Na prova, sem o assistente, tirou notas cerca de 17% mais baixas do que os colegas que nunca o tiveram. Outro grupo usou uma versão preparada para dar pistas, em vez da resposta. Nele, o prejuízo quase desapareceu.
 
-A diferença estava em quem fazia o esforço. A minha sugestão:
+A diferença estava em quem fazia o esforço. A minha sugestão está no @quadro-uso-do-assistente.
+
+::: {#quadro-uso-do-assistente}
+Bons e maus pedidos a um assistente de IA
 
 | Bom uso | Mau uso |
 |---|---|
@@ -70,6 +85,9 @@ A diferença estava em quem fazia o esforço. A minha sugestão:
 | "Crie cinco exercícios parecidos com este" | "Resuma o texto que eu deveria ler" |
 
 : {tbl-colwidths="[54,46]"}
+
+Fonte: elaboração do autor.
+:::
 
 Tente primeiro, por pelo menos quinze minutos. E confira sempre, porque o assistente erra com a mesma segurança com que acerta (a seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd) mostra por quê). Para perceber o erro, você precisa saber o assunto, e só vai saber se tiver feito o esforço. No trabalho, a IA será sua ferramenta. O que as empresas pagam é a pessoa que sabe se o resultado presta.
 

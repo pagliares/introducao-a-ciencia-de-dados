@@ -9,7 +9,10 @@ Os códigos desta seção estão no [notebook do capítulo 4](https://colab.rese
 
 Até aqui, cada variável guardou um valor. Agora imagine as vendas de uma feira com 300 barracas. Criar `venda1`, `venda2`, `venda3` até `venda300` não tem cabimento, e nenhum laço consegue percorrer nomes assim.
 
-Precisamos de caixas em que caibam muitos valores. O Python tem quatro que você usará sempre, descritas em Grus (2016, cap. 2) e no tutorial oficial (Python Software Foundation, 2026b). A escolha depende da pergunta que pretende fazer:
+Precisamos de caixas em que caibam muitos valores. O Python tem quatro que você usará sempre, descritas em Grus (2016, cap. 2) e no tutorial oficial (Python Software Foundation, 2026b). A escolha depende da pergunta que pretende fazer, como mostra o @quadro-quatro-caixas.
+
+::: {#quadro-quatro-caixas}
+As quatro caixas do Python e a pergunta de cada uma
 
 | Caixa | Pergunta que ela responde bem | Exemplo |
 |---|---|---|
@@ -19,6 +22,9 @@ Precisamos de caixas em que caibam muitos valores. O Python tem quatro que você
 | **Conjunto** (*set*) | Está ou não está? Quantos diferentes? | As cidades de onde vieram os clientes |
 
 : {tbl-colwidths="[24,42,34]"}
+
+Fonte: elaboração do autor.
+:::
 
 ## Listas
 
@@ -52,7 +58,15 @@ Varginha
 ['Itajubá', 'Lavras']
 ```
 
-![As posições de uma lista com cinco cidades.](figuras/posicoes-da-lista.svg){width=85% fig-alt="Cinco caixas com Alfenas, Itajubá, Lavras, Passos e Varginha. Acima, as posições de 0 a 4. Abaixo, as posições contadas do fim, de menos 5 a menos 1. As caixas 1 e 2 estão destacadas, com a legenda cidades 1 dois-pontos 3 pega as posições 1 e 2."}
+A @figura-posicoes-da-lista mostra o número de cada posição.
+
+::: {#figura-posicoes-da-lista}
+As posições de uma lista com cinco cidades
+
+![](figuras/posicoes-da-lista.svg){width=85% fig-alt="Cinco caixas com Alfenas, Itajubá, Lavras, Passos e Varginha. Acima, as posições de 0 a 4. Abaixo, as posições contadas do fim, de menos 5 a menos 1. As caixas 1 e 2 estão destacadas, com a legenda cidades 1 dois-pontos 3 pega as posições 1 e 2."}
+
+Fonte: elaboração do autor.
+:::
 
 Pense na posição como a **distância até o começo**. O primeiro elemento está a zero passos do início. Posições negativas contam a partir do fim, e `-1` é sempre o último.
 

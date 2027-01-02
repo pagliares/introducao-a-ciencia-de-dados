@@ -1,7 +1,9 @@
 # Vale para todas as páginas do livro: a classe liga o recuo de primeira linha
-# definido em recursos/site.css, e o filtro numera os subtítulos (1.1.1, 1.1.2...).
+# definido em recursos/site.css, e os filtros numeram os
+# subtítulos (1.1.1, 1.1.2...), as tabelas, os quadros, os gráficos e as figuras.
 format:
   html:
     body-classes: pagina-livro
 filters:
   - ../recursos/livro-numeracao.lua
+  - ../recursos/livro-legendas.lua

@@ -61,8 +61,9 @@ O livro tem capítulos (um por unidade da disciplina) e seções numeradas (1.1,
    [Publicada]{.selo .selo-publicado}
    ```
 
-4. Anote a publicação no **Registro de mudanças** de `livro/index.qmd`.
-5. No **Estudo da semana** correspondente, troque a leitura em inglês pela seção, mantendo o total de 3h20.
+4. Quadros, tabelas, gráficos e figuras vão num bloco com título, fonte e uma menção no texto, como no modelo. O número sai na publicação. Confira com `python3 scripts/conferir_legendas_livro.py`, e as citações com `python3 scripts/conferir_citacoes_livro.py`.
+5. Anote a publicação no **Registro de mudanças** de `livro/index.qmd`.
+6. No **Estudo da semana** correspondente, troque a leitura em inglês pela seção, mantendo o total de 3h20.
 
 As respostas do **Pratique** ficam em `livro/apendice-a-respostas.qmd`, uma parte por seção, com o identificador `{#respostas-4-1}`. A seção traz o link para elas.
 

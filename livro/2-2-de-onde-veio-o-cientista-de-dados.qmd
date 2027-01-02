@@ -45,7 +45,10 @@ Que cargo dar a alguém assim? Em **2008**, DJ Patil, do LinkedIn, e Jeff Hammer
 
 Em outubro de **2012**, a revista *Harvard Business Review* chamou a profissão de "a mais sexy do século XXI" (Davenport; Patil, 2012), e aí todo mundo quis ser um. Patil era um dos autores do artigo. Lembre-se da quarta pergunta do teste da seção [2.1](2-1-big-data-e-datificacao.qmd): quem conta a história ganha com ela?
 
-A história em uma tabela:
+O @quadro-linha-do-tempo resume a história:
+
+::: {#quadro-linha-do-tempo}
+Nove datas na história da ciência de dados
 
 | Ano | O que aconteceu | Linha |
 |:-:|---|---|
@@ -61,11 +64,20 @@ A história em uma tabela:
 
 : {tbl-colwidths="[10,68,22]"}
 
+Fonte: elaboração do autor, com base nas obras citadas nesta seção.
+:::
+
 ## Um desenho que ficou famoso
 
-Drew Conway (2010), que estudava ciência política, desenhou três círculos para explicar o que se espera de um cientista de dados. O desenho circula até hoje:
+Drew Conway (2010), que estudava ciência política, desenhou três círculos para explicar o que se espera de um cientista de dados. O desenho, que está na @figura-venn-conway, circula até hoje.
 
-![Diagrama de Venn da ciência de dados. Redesenhado e traduzido a partir de Drew Conway (2010).](figuras/venn-conway.svg){width=75% fig-alt="Três círculos que se cruzam: habilidades de programação, matemática e estatística, e conhecimento do assunto. Programação com matemática dá aprendizado de máquina. Matemática com conhecimento do assunto dá pesquisa tradicional. Programação com conhecimento do assunto dá zona de perigo. No centro, onde os três se cruzam, está a ciência de dados."}
+::: {#figura-venn-conway}
+Os três círculos de Drew Conway
+
+![](figuras/venn-conway.svg){width=75% fig-alt="Três círculos que se cruzam: habilidades de programação, matemática e estatística, e conhecimento do assunto. Programação com matemática dá aprendizado de máquina. Matemática com conhecimento do assunto dá pesquisa tradicional. Programação com conhecimento do assunto dá zona de perigo. No centro, onde os três se cruzam, está a ciência de dados."}
+
+Fonte: Conway (2010), com desenho e tradução do autor.
+:::
 
 No original, o círculo da programação se chama *hacking skills*. O sentido é o de quem se vira com o computador, e não o de quem invade sistemas.
 
@@ -83,9 +95,15 @@ O diagrama também tem limites. Ele não mostra a comunicação nem a ética, e 
 
 Os três círculos parecem cobrir tudo. Um exemplo mostra o que ainda pode escapar.
 
-Carmo da Cachoeira fica ao lado de Varginha e tem 11,5 mil habitantes. O Ministério do Trabalho publica, mês a mês, quantas pessoas foram contratadas e demitidas com carteira assinada em cada município (Brasil, 2025). Fiz a média de cinco anos:
+Carmo da Cachoeira fica ao lado de Varginha e tem 11,5 mil habitantes. O Ministério do Trabalho publica, mês a mês, quantas pessoas foram contratadas e demitidas com carteira assinada em cada município (Brasil, 2025). O @grafico-emprego-carmo traz a média de cinco anos.
 
-![Admissões e desligamentos com carteira em Carmo da Cachoeira, por mês. Fonte: Ministério do Trabalho e Emprego, Novo CAGED. [Baixar os dados](dados/emprego-carmo-da-cachoeira.csv).](figuras/emprego-carmo.svg){fig-alt="Gráfico com duas linhas, de janeiro a dezembro. As admissões ficam perto de 110 por mês, saltam para 284 em maio e junho e voltam a 120 em julho. Os desligamentos ficam perto de 100 até julho, sobem para 220 em agosto e continuam altos até outubro."}
+::: {#grafico-emprego-carmo}
+Admissões e desligamentos com carteira assinada em Carmo da Cachoeira, por mês
+
+![](figuras/emprego-carmo.svg){fig-alt="Gráfico com duas linhas, de janeiro a dezembro. As admissões ficam perto de 110 por mês, saltam para 284 em maio e junho e voltam a 120 em julho. Os desligamentos ficam perto de 100 até julho, sobem para 220 em agosto e continuam altos até outubro."}
+
+Cada valor é a média de cinco anos. Fonte: elaboração do autor, com dados de Brasil (2025). [Baixar os dados](dados/emprego-carmo-da-cachoeira.csv).
+:::
 
 Cada círculo faz a sua parte:
 
@@ -95,7 +113,7 @@ Cada círculo faz a sua parte:
 
 Poderíamos parar aqui, com um gráfico bonito e uma explicação que faz sentido. Quem tem formação em **ciências sociais** faria mais algumas perguntas:
 
-- Quem **não aparece**? A tabela só tem carteira assinada. Quem colhe sem registro não existe para ela.
+- Quem **não aparece**? O @grafico-emprego-carmo só tem carteira assinada. Quem colhe sem registro não existe para ela.
 - De onde vêm as pessoas contratadas em maio, e para onde vão em setembro? Vínculo não é pessoa: a mesma trabalhadora pode ser contratada em dois municípios no mesmo ano.
 - Como se vive o resto do ano com uma renda que dura três ou quatro meses?
 - O que acontece com elas se a colheita for toda feita por máquinas?
@@ -106,7 +124,10 @@ Essa defesa do cientista social está em O'Neil e Schutt (2014, cap. 1). Segundo
 
 ## Nomes que se misturam
 
-Cada linha trouxe as suas palavras, e hoje elas aparecem juntas no mesmo anúncio de vaga. Para separá-las, imagine uma cooperativa de café que guarda o registro de cada entrega. O que muda de um nome para outro é, principalmente, a pergunta:
+Cada linha trouxe as suas palavras, e hoje elas aparecem juntas no mesmo anúncio de vaga. Para separá-las, imagine uma cooperativa de café que guarda o registro de cada entrega. O que muda de um nome para outro é, principalmente, a pergunta, como mostra o @quadro-nomes-da-area.
+
+::: {#quadro-nomes-da-area}
+O que uma cooperativa de café pediria a cada área
 
 | Nome | O que a cooperativa pediria |
 |---|---|
@@ -116,6 +137,9 @@ Cada linha trouxe as suas palavras, e hoje elas aparecem juntas no mesmo anúnci
 | **IA generativa** (*generative AI*) | Escreva um aviso aos cooperados sobre o novo horário de entrega |
 
 : {tbl-colwidths="[38,62]"}
+
+Fonte: elaboração do autor.
+:::
 
 E a **inteligência artificial** (*artificial intelligence*, ou IA)? É o nome mais amplo e o mais antigo da conversa. Ele aparece na proposta de um encontro de verão de pesquisadores (McCarthy *et al.*, 1955) e reúne as tentativas de fazer o computador executar tarefas que associamos à inteligência. Um programa de xadrez com todas as regras escritas à mão já era chamado de IA, mesmo sem aprender nada com dados. O aprendizado de máquina é uma parte da IA: a parte em que a regra vem dos exemplos. VanderPlas (2025, parte V) avisa que essa classificação às vezes engana. Para quem analisa dados, ele acha mais útil pensar no aprendizado de máquina como um jeito de construir modelos dos dados. A IA generativa, por sua vez, é uma parte do aprendizado de máquina: a que produz texto, imagem ou som novos. Como ela faz isso é assunto da seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd).
 
@@ -168,7 +192,7 @@ O resultado é 375, −313 e 97. Quase tudo o que entra em maio e junho sai até
 3. Uma manchete diz: "Carmo da Cachoeira perde 130 empregos em agosto". Os dados desta seção confirmam o número. A manchete é honesta?
 4. Uma prefeitura quer usar os dados de vacinação para descobrir por que alguns pais não vacinam os filhos. Que pergunta um cientista social faria antes de abrir a tabela?
 5. Procure três vagas de cientista de dados na internet e conte quantos dos requisitos pertencem a cada círculo do diagrama. Sobrou algum que não cabe em nenhum?
-6. Uma rede de farmácias fez quatro pedidos. Que nome da tabela da cooperativa combina com cada um?
+6. Uma rede de farmácias fez quatro pedidos. Que nome do @quadro-nomes-da-area combina com cada um?
     a. Um painel com as vendas de ontem, loja por loja.
     b. Uma previsão de quantas vacinas da gripe pedir para maio.
     c. Uma explicação para a queda nas vendas de uma loja.

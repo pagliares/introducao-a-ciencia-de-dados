@@ -134,5 +134,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 01/01/2027 | Nova seção 6.2, sobre como se aproximar do mercado durante o curso |
 | 02/01/2027 | Prefácio reescrito pelo professor |
 | 02/01/2027 | Citações no texto, pelo sistema autor-data da ABNT, nas seções 2.2 a 6.2 |
+| 02/01/2027 | Quadros, tabelas, gráficos e figuras com número, título e fonte, nas seções 2.2 a 6.2 |
 
 : {tbl-colwidths="[22,78]"}

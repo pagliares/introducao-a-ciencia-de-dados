@@ -17,7 +17,15 @@ Este último capítulo trata do seu futuro trabalho e usa para isso o que aprend
 
 ## O caso dos dois salários
 
-![O mesmo cargo em duas fontes. No CAGED, um quarto das pessoas ganha menos que o primeiro valor, metade, menos que o segundo, e três quartos, menos que o terceiro. No guia, os três valores acompanham a experiência. Fontes: Portal Salário, com dados do Novo CAGED; Robert Half, Guia Salarial 2026.](figuras/duas-fontes-de-salario.svg){fig-alt="Duas faixas horizontais em mil reais. Pelo CAGED, 5,4, 9,3 e 13,8. Pelo guia da empresa de recrutamento, 14,7, 19,1 e 24,6. A menor marca do guia é maior que a maior marca do CAGED."}
+O @grafico-duas-fontes-de-salario mostra mais do que o valor do meio. Para cada fonte, ele traz três valores.
+
+::: {#grafico-duas-fontes-de-salario}
+O salário do mesmo cargo em duas fontes
+
+![](figuras/duas-fontes-de-salario.svg){fig-alt="Duas faixas horizontais em mil reais. Pelo CAGED, 5,4, 9,3 e 13,8. Pelo guia da empresa de recrutamento, 14,7, 19,1 e 24,6. A menor marca do guia é maior que a maior marca do CAGED."}
+
+No CAGED, um quarto das pessoas ganha menos que o primeiro valor, metade, menos que o segundo, e três quartos, menos que o terceiro. No guia, os três valores acompanham a experiência. Fonte: elaboração do autor, com dados do Novo CAGED, em Portal Salário (2026), e do *Guia Salarial 2026* da Robert Half, em Canaltech (2025).
+:::
 
 As duas faixas nem se encostam. De onde vem cada uma?
 
@@ -31,7 +39,10 @@ Para quem está começando, a primeira fonte descreve melhor o que vem primeiro.
 
 ## Cargos e níveis
 
-Os três cargos mais comuns, **analista**, **cientista** e **engenheiro de dados**, foram apresentados na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd). O nome do cargo diz a tarefa. O **nível** diz quanto apoio a pessoa precisa:
+Os três cargos mais comuns, **analista**, **cientista** e **engenheiro de dados**, foram apresentados na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd). O nome do cargo diz a tarefa. O **nível** diz quanto apoio a pessoa precisa, como resume o @quadro-niveis.
+
+::: {#quadro-niveis}
+Os níveis de um cargo e o que se espera de cada um
 
 | Nível | O que se espera |
 |---|---|
@@ -42,13 +53,19 @@ Os três cargos mais comuns, **analista**, **cientista** e **engenheiro de dados
 
 : {tbl-colwidths="[22,78]"}
 
+Fonte: elaboração do autor.
+:::
+
 Não há lei que defina esses níveis. O sênior de uma empresa pequena pode ser o pleno de uma grande. E o tempo de casa conta menos do que parece. O que muda de um nível para outro é o tamanho da incerteza que a pessoa consegue enfrentar.
 
 Subir também não significa largar os dados. O'Neil e Schutt (2014, cap. 13) contam que Claudia Perlich, cientista-chefe de uma empresa de publicidade, dividia o tempo assim: 40% trabalhando com os dados, 40% escrevendo e falando para outras pessoas e 20% conduzindo a equipe. Repare no tamanho da segunda parte.
 
 ## Onde e como se trabalha
 
-Todo ano, a comunidade Data Hackers e a consultoria Bain fazem uma pesquisa com profissionais de dados, a *State of Data Brazil* (Bain & Company; Data Hackers, 2026). A edição mais recente ouviu 3.200 pessoas entre outubro e dezembro de 2025:
+Todo ano, a comunidade Data Hackers e a consultoria Bain fazem uma pesquisa com profissionais de dados, a *State of Data Brazil* (Bain & Company; Data Hackers, 2026). A edição mais recente ouviu 3.200 pessoas entre outubro e dezembro de 2025. A @tabela-modelos-de-trabalho traz o que elas responderam.
+
+::: {#tabela-modelos-de-trabalho}
+Modelos de trabalho dos profissionais de dados no Brasil, em 2024 e 2025
 
 | Modelo de trabalho | 2024 | 2025 |
 |---|:-:|:-:|
@@ -57,6 +74,9 @@ Todo ano, a comunidade Data Hackers e a consultoria Bain fazem uma pesquisa com 
 | Híbrido com dias fixos | 17,4% | 20,1% |
 
 : {tbl-colwidths="[50,25,25]"}
+
+Fonte: pesquisa *State of Data Brazil* (Bain & Company; Data Hackers, 2026).
+:::
 
 O restante trabalha em outras formas de híbrido. O remoto ainda é o mais comum, mas está diminuindo, e 72% dizem que procurariam outro emprego se a empresa exigisse presença todos os dias. Dizer é mais fácil do que fazer.
 

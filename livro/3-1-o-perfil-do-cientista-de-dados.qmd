@@ -17,7 +17,10 @@ São pelo menos quatro profissões num cargo só. A secretária pode passar um a
 
 ## As competências, uma a uma
 
-No diagrama da seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd) havia três círculos. Para o trabalho do dia a dia, prefiro a ideia de O'Neil e Schutt (2014, cap. 1), que descrevem cada profissional por uma ficha de competências. A minha ficha tem seis, as mesmas do [exercício 1](../exercicios/exercicio-01.qmd):
+No diagrama da seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd) havia três círculos. Para o trabalho do dia a dia, prefiro a ideia de O'Neil e Schutt (2014, cap. 1), que descrevem cada profissional por uma ficha de competências. A minha ficha, no @quadro-seis-competencias, tem seis, as mesmas do [exercício 1](../exercicios/exercicio-01.qmd).
+
+::: {#quadro-seis-competencias}
+As seis competências do cientista de dados, no caso das consultas
 
 ::: {.table-responsive}
 | Competência | Para que serve no caso das consultas | Sem ela |
@@ -30,6 +33,9 @@ No diagrama da seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd) havia tr
 | **Visualização** | Enxergar o padrão e mostrá-lo aos outros | O achado se perde numa tabela de mil linhas |
 
 : {tbl-colwidths="[24,42,34]"}
+:::
+
+Fonte: elaboração do autor, com base em O'Neil e Schutt (2014, cap. 1).
 :::
 
 Duas dessas costumam surpreender quem está no primeiro período.
@@ -58,19 +64,28 @@ A conclusão que tiro é simples: **"cientista de dados" descreve um tipo de pro
 
 ## O perfil é da equipe
 
-Se ninguém tem tudo, a saída é juntar pessoas. É o que defendem O'Neil e Schutt (2014, cap. 1): faz mais sentido montar uma equipe com perfis diferentes do que procurar o especialista em tudo. Zumel e Mount (2014, cap. 1) também abrem o livro pelos papéis das pessoas num projeto. Veja três candidatos inventados para a vaga da secretaria. Cada nota vai de 0 a 5:
+Se ninguém tem tudo, a saída é juntar pessoas. É o que defendem O'Neil e Schutt (2014, cap. 1): faz mais sentido montar uma equipe com perfis diferentes do que procurar o especialista em tudo. Zumel e Mount (2014, cap. 1) também abrem o livro pelos papéis das pessoas num projeto. Veja, no @grafico-perfis-equipe, três candidatos inventados para a vaga da secretaria. Cada nota vai de 0 a 5.
 
-![Perfis de três pessoas inventadas e a maior nota da equipe em cada competência.](figuras/perfis-equipe.svg){fig-alt="Quatro gráficos de barras com notas de 0 a 5. Ana tem 5 em estatística e 1 em conhecimento do assunto. Bruno tem 5 em programação. Célia tem 5 em conhecimento do assunto e 4 em comunicação. Juntos, chegam a 4 em matemática e em comunicação, 5 em estatística, programação e conhecimento do assunto, e 3 em visualização."}
+::: {#grafico-perfis-equipe}
+Perfis de três candidatos inventados e da equipe formada por eles
+
+![](figuras/perfis-equipe.svg){fig-alt="Quatro gráficos de barras com notas de 0 a 5. Ana tem 5 em estatística e 1 em conhecimento do assunto. Bruno tem 5 em programação. Célia tem 5 em conhecimento do assunto e 4 em comunicação. Juntos, chegam a 4 em matemática e em comunicação, 5 em estatística, programação e conhecimento do assunto, e 3 em visualização."}
+
+Na equipe, vale a maior nota de cada competência. Fonte: elaboração do autor.
+:::
 
 Ana é estatística, Bruno é programador e Célia é enfermeira há vinte anos. Nenhum preenche a vaga. Juntos, cobrem quase tudo, e a barra mais curta, a de visualização, mostra o que falta aprender ou quem falta contratar.
 
-O último gráfico engana num ponto. Ele supõe que os três se entendem. Se Ana não consegue explicar a Célia o que é uma margem de erro, a nota 5 dela não chega à equipe. Por isso todos precisam do traço horizontal do T.
+O último painel do @grafico-perfis-equipe engana num ponto. Ele supõe que os três se entendem. Se Ana não consegue explicar a Célia o que é uma margem de erro, a nota 5 dela não chega à equipe. Por isso todos precisam do traço horizontal do T.
 
 Repare também que três pessoas iguais à Ana seriam uma equipe pior do que esta, mesmo que fossem três Anas brilhantes. Diferença de formação ajuda. Diferença de origem também: alguém que depende do ônibus rural vai fazer uma pergunta que os outros nem pensariam em fazer.
 
 ### Cargos que você vai encontrar
 
-Nas empresas, a equipe costuma ter nomes. Os três mais comuns são:
+Nas empresas, a equipe costuma ter nomes. Os três mais comuns estão no @quadro-cargos.
+
+::: {#quadro-cargos}
+Os três cargos mais comuns numa equipe de dados
 
 | Cargo | Pergunta que ocupa o dia | Competência que pesa mais |
 |---|---|---|
@@ -80,13 +95,19 @@ Nas empresas, a equipe costuma ter nomes. Os três mais comuns são:
 
 : {tbl-colwidths="[27,40,33]"}
 
+Fonte: elaboração do autor.
+:::
+
 As fronteiras mudam de uma empresa para outra. Numa pequena, uma pessoa faz os três papéis. Ao ler uma vaga, olhe as tarefas antes do título. A engenharia de dados é o tema da seção [5.8](5-8-engenharia-de-dados.qmd), e os cargos no Brasil voltam no capítulo [6](6-1-o-mercado-de-dados-no-brasil.qmd).
 
 Outros nomes aparecem nas vagas. O **analista de BI** cuida dos relatórios e painéis. O **administrador de banco de dados** mantém os registros guardados, seguros e disponíveis. O **engenheiro de aprendizado de máquina** põe os modelos para funcionar dentro de um produto.
 
 ### As ferramentas da equipe
 
-Quatro tipos de ferramenta aparecem em quase toda equipe. Nenhum substitui os outros:
+Quatro tipos de ferramenta aparecem em quase toda equipe. Nenhum substitui os outros, como mostra o @quadro-ferramentas.
+
+::: {#quadro-ferramentas}
+As ferramentas de uma equipe de dados, no caso das consultas
 
 | Ferramenta | No caso das consultas | Onde ela para |
 |---|---|---|
@@ -96,6 +117,9 @@ Quatro tipos de ferramenta aparecem em quase toda equipe. Nenhum substitui os ou
 | **Painel de BI** | Mostrar à secretária, toda segunda-feira, as faltas de cada posto | Mostra o que aconteceu, e não por quê |
 
 : {tbl-colwidths="[19,43,38]"}
+
+Fonte: elaboração do autor.
+:::
 
 **SQL** é a linguagem com que se conversa com a maioria dos bancos de dados. Um pedido se parece com uma frase em inglês:
 
@@ -112,7 +136,10 @@ Neste livro usamos Python, que serve para quase todas as etapas e é gratuito. M
 
 ## Na universidade e na empresa
 
-O mesmo título também muda de sentido conforme o lugar. O'Neil e Schutt (2014, cap. 1) descrevem o cargo na academia e na indústria. O quadro abaixo é o meu resumo das diferenças:
+O mesmo título também muda de sentido conforme o lugar. O'Neil e Schutt (2014, cap. 1) descrevem o cargo na academia e na indústria. O @quadro-academia-e-empresa é o meu resumo das diferenças.
+
+::: {#quadro-academia-e-empresa}
+O cientista de dados na universidade e fora dela
 
 | | Na universidade | Na empresa ou no governo |
 |---|---|---|
@@ -124,13 +151,19 @@ O mesmo título também muda de sentido conforme o lugar. O'Neil e Schutt (2014,
 
 : {tbl-colwidths="[26,37,37]"}
 
+Fonte: elaboração do autor, com base em O'Neil e Schutt (2014, cap. 1).
+:::
+
 É um retrato simplificado. Há empresas que publicam artigos e grupos de pesquisa que trabalham com prefeituras. Na universidade, quase ninguém tem o cargo de "cientista de dados". Há biólogos, economistas e sociólogos que fazem ciência de dados porque o problema deles exige.
 
 Quem lidera uma equipe tem ainda outro trabalho: escolher em que problemas **não** mexer, defender a qualidade dos dados quando a pressa aperta, contratar e explicar à direção o que a equipe pode e o que não pode prometer. Nenhuma dessas tarefas exige escrever código, e todas exigem saber o que o código faz. Patil (2011) conta como isso foi feito nas primeiras equipes.
 
 ## Monte o seu perfil
 
-O'Neil e Schutt (2014, cap. 1) pedem aos alunos que avaliem a si mesmos, e proponho o mesmo a você. O perfil serve para decidir o que estudar. Ele só funciona se as notas forem honestas, e a dificuldade é que cada um se mede com uma régua própria. Sugiro esta, que pede uma prova para cada nota:
+O'Neil e Schutt (2014, cap. 1) pedem aos alunos que avaliem a si mesmos, e proponho o mesmo a você. O perfil serve para decidir o que estudar. Ele só funciona se as notas forem honestas, e a dificuldade é que cada um se mede com uma régua própria. Sugiro a do @quadro-regua-de-notas, que pede uma prova para cada nota.
+
+::: {#quadro-regua-de-notas}
+Uma régua para dar nota às próprias competências
 
 | Nota | Você consegue... |
 |:-:|---|
@@ -142,6 +175,9 @@ O'Neil e Schutt (2014, cap. 1) pedem aos alunos que avaliem a si mesmos, e propo
 | 5 | Ensinar e corrigir o trabalho dos outros |
 
 : {tbl-colwidths="[14,86]"}
+
+Fonte: elaboração do autor.
+:::
 
 Três conselhos para usar a régua:
 
@@ -155,7 +191,7 @@ Uma pessoa iniciante com 1 em programação e 4 em conhecimento da lavoura não 
 
 O código desta parte está pronto no [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
 
-O último gráfico da figura foi calculado assim: em cada competência, a nota da equipe é a maior entre as três pessoas.
+O último painel do @grafico-perfis-equipe foi calculado assim: em cada competência, a nota da equipe é a maior entre as três pessoas.
 
 ```python
 competencias = ["matemática", "estatística", "programação",

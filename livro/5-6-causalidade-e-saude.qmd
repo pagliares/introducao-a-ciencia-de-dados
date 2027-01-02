@@ -21,9 +21,15 @@ Sobrou uma diferença. Ela pode vir de renda, de hábitos, de idosos mais velhos
 
 ### Quando a conclusão vira do avesso
 
-Agora um caso mais estranho. Compare Três Corações e Ouro Fino, no mesmo ano:
+Agora um caso mais estranho. Compare Três Corações e Ouro Fino, no mesmo ano, no @grafico-simpson-idades.
 
-![Óbitos de 2020 por mil habitantes. Fontes: Ministério da Saúde, SIM; IBGE, Censo 2022. [Baixar os dados](dados/mortalidade-por-idade-2020.csv).](figuras/simpson-idades.svg){fig-alt="Três gráficos de barras. Todas as idades: Três Corações 7,1 e Ouro Fino 7,8. Menos de 60 anos: Três Corações 2,7 e Ouro Fino 2,3. 60 anos ou mais: Três Corações 28,2 e Ouro Fino 27,5."}
+::: {#grafico-simpson-idades}
+Óbitos de 2020 por mil habitantes em Três Corações e Ouro Fino, por idade
+
+![](figuras/simpson-idades.svg){fig-alt="Três gráficos de barras. Todas as idades: Três Corações 7,1 e Ouro Fino 7,8. Menos de 60 anos: Três Corações 2,7 e Ouro Fino 2,3. 60 anos ou mais: Três Corações 28,2 e Ouro Fino 27,5."}
+
+Fonte: elaboração do autor, com dados de Brasil (2020) e IBGE (2022). [Baixar os dados](dados/mortalidade-por-idade-2020.csv).
+:::
 
 No total, a mortalidade é maior em Ouro Fino. Entre os mais novos, é maior em Três Corações. Entre os mais velhos, também é maior em Três Corações.
 

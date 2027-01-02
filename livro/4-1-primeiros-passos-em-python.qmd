@@ -104,7 +104,10 @@ Compare `x = 312` com `sacas = 312`. Os dois funcionam. O segundo você ainda va
 
 ### Tipos de valor
 
-Cada valor tem um **tipo** (*type*). Por enquanto, quatro bastam:
+Cada valor tem um **tipo** (*type*). Por enquanto, bastam os quatro do @quadro-tipos-de-valor.
+
+::: {#quadro-tipos-de-valor}
+Quatro tipos de valor do Python
 
 | Tipo | O que é | Exemplo |
 |---|---|---|
@@ -114,6 +117,9 @@ Cada valor tem um **tipo** (*type*). Por enquanto, quatro bastam:
 | `bool` | Verdadeiro ou falso | `True`, `False` |
 
 : {tbl-colwidths="[16,44,40]"}
+
+Fonte: elaboração do autor.
+:::
 
 O tipo decide o que cada operação faz:
 
@@ -149,7 +155,10 @@ As duas linhas recuadas pertencem ao `for` e se repetem para cada nome. A últim
 
 ## Erros são mensagens
 
-Você vai ver muitas mensagens em vermelho, e quem programa há vinte anos também vê. A mensagem não é uma bronca, é uma pista. Leia **de baixo para cima**: a última linha diz o que aconteceu, e a seta mostra onde.
+Você vai ver muitas mensagens em vermelho, e quem programa há vinte anos também vê. A mensagem não é uma bronca, é uma pista. Leia **de baixo para cima**: a última linha diz o que aconteceu, e a seta mostra onde. O @quadro-mensagens-de-erro traduz as mais comuns.
+
+::: {#quadro-mensagens-de-erro}
+Mensagens de erro comuns e o que elas costumam ser
 
 | Mensagem | O que costuma ser |
 |---|---|
@@ -159,6 +168,9 @@ Você vai ver muitas mensagens em vermelho, e quem programa há vinte anos tamb�
 | `TypeError` | Tipos que não combinam, como somar texto com número |
 
 : {tbl-colwidths="[46,54]"}
+
+Fonte: elaboração do autor.
+:::
 
 O erro mais perigoso é o que **não** aparece em vermelho. Se você escrever `sacas + preco` em vez de `sacas * preco`, o Python responde 2162 sem reclamar. Por isso, antes de executar, tente adivinhar a ordem de grandeza. Trezentas sacas a quase dois mil reais têm de dar perto de 600 mil.
 

@@ -34,7 +34,10 @@ O resultado é `febre`. O Python testa as condições **de cima para baixo** e e
 
 Por isso a ordem importa. Se o teste `t >= 37.8` viesse primeiro, quem tem 39,4 cairia nele, e "febre alta" nunca apareceria. O programa rodaria sem erro e daria a resposta errada. Os limites deste exemplo são simplificados e não servem de orientação médica.
 
-As comparações são:
+As comparações estão no @quadro-comparacoes.
+
+::: {#quadro-comparacoes}
+As comparações em Python
 
 | Escreva | Para perguntar |
 |:-:|---|
@@ -45,6 +48,9 @@ As comparações são:
 | `in` | Está dentro de? |
 
 : {tbl-colwidths="[24,76]"}
+
+Fonte: elaboração do autor.
+:::
 
 Cuidado com `=` e `==`. Um sinal guarda, dois comparam.
 

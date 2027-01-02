@@ -11,9 +11,15 @@ A pergunta que ele faz todo ano é: vendo agora ou espero? Nesta seção vamos o
 
 ## Uma tabela em que a ordem importa
 
-Até aqui, quase todas as nossas tabelas podiam ser embaralhadas. Se eu trocar a ordem dos municípios, a média continua igual. Numa **série temporal** (*time series*), cada linha tem uma data, e a ordem é parte da informação.
+Até aqui, quase todas as nossas tabelas podiam ser embaralhadas. Se eu trocar a ordem dos municípios, a média continua igual. Numa **série temporal** (*time series*), cada linha tem uma data, e a ordem é parte da informação. É o caso do preço do café, no @grafico-preco-cafe.
 
-![Preço médio mensal da saca de 60 quilos de café exportada por Minas Gerais, de 2000 a 2025, e a mudança de cada mês. Fonte: MDIC, Comex Stat, posição 0901. [Baixar os dados](dados/exportacao-cafe-mg-mensal.csv).](figuras/preco-cafe.svg){fig-alt="Dois gráficos com o mesmo eixo de anos. No de cima, o preço em dólares cai até perto de 50 em 2002, chega a cerca de 310 em 2011, volta para perto de 130 em 2019 e sobe a mais de 460 no fim de 2025. No de baixo, as mudanças mensais em porcentagem ficam quase sempre entre menos 10 e mais 10, com sequências longas de meses positivos e de meses negativos."}
+::: {#grafico-preco-cafe}
+Preço da saca de café exportada por Minas Gerais e mudança de cada mês, de 2000 a 2025
+
+![](figuras/preco-cafe.svg){fig-alt="Dois gráficos com o mesmo eixo de anos. No de cima, o preço em dólares cai até perto de 50 em 2002, chega a cerca de 310 em 2011, volta para perto de 130 em 2019 e sobe a mais de 460 no fim de 2025. No de baixo, as mudanças mensais em porcentagem ficam quase sempre entre menos 10 e mais 10, com sequências longas de meses positivos e de meses negativos."}
+
+O preço é a média mensal da saca de 60 quilos. Fonte: elaboração do autor, com dados de Brasil (2025), posição 0901. [Baixar os dados](dados/exportacao-cafe-mg-mensal.csv).
+:::
 
 Antes de qualquer conta, olhe. O conselho é de O'Neil e Schutt (2014, cap. 6), que começam pelos gráficos de poucos casos antes de modelar. Costumo procurar três coisas numa série:
 
@@ -43,7 +49,10 @@ Para o produtor, volatilidade é risco. Dois anos com o mesmo preço médio pode
 
 ## Prever o mês que vem
 
-Vamos tentar. Fiz quatro regras simples e testei cada uma em todos os meses de 2001 até novembro de 2025. O erro é a distância média entre o previsto e o real, em porcentagem.
+Vamos tentar. Fiz quatro regras simples e testei cada uma em todos os meses de 2001 até novembro de 2025. O erro, na @tabela-regras-de-previsao, é a distância média entre o previsto e o real, em porcentagem.
+
+::: {#tabela-regras-de-previsao}
+Erro médio de quatro regras para prever o preço do mês
 
 | Regra para prever o mês | Erro médio |
 |---|---|
@@ -53,6 +62,9 @@ Vamos tentar. Fiz quatro regras simples e testei cada uma em todos os meses de 2
 | Igual ao mesmo mês do ano passado | 22,8% |
 
 : {tbl-colwidths="[70,30]"}
+
+Fonte: elaboração do autor, com dados de Brasil (2025).
+:::
 
 A regra mais preguiçosa ganhou de longe. Isso acontece muito com preços: o valor de hoje já carrega quase tudo o que se sabe, e o passado mais distante só atrapalha. A regra "igual ao último", que Hyndman e Athanasopoulos (2021) chamam de método ingênuo, é o **ponto de comparação** (*baseline*) obrigatório de qualquer previsão. Se um modelo sofisticado errar 3,1%, ele não serve para muita coisa. Pergunte sempre qual é o erro da regra preguiçosa.
 
@@ -133,7 +145,7 @@ A função `erro_medio` recebe **outra função** como argumento. Assim a conta 
 3. Duas cooperativas tiveram o mesmo preço médio no ano. Numa, o preço variou 1% ao mês, e na outra, 8%. O que muda para quem vende?
 4. Um colega "prevê" as vendas de cada dia usando a média da semana inteira, de segunda a domingo. Onde está o vazamento?
 5. Um site promete um robô que "teria rendido 300% nos últimos dois anos". Escreva três perguntas para o vendedor.
-6. Baixe os dados da figura, calcule o preço por saca de cada mês de 2011 e diga em que mês ele foi maior.
+6. Baixe os dados do @grafico-preco-cafe, calcule o preço por saca de cada mês de 2011 e diga em que mês ele foi maior.
 
 As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-2).
 

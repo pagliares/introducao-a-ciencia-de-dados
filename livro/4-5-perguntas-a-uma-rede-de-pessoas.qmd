@@ -30,7 +30,15 @@ pares = [("Ana", "Bia"), ("Ana", "Caio"), ("Ana", "Davi"),
          ("Iara", "João")]
 ```
 
-![A rede de caronas. O tamanho do círculo mostra com quantas pessoas cada um já viajou.](figuras/rede-de-caronas.svg){fig-alt="Rede com dez pessoas. Ana, Bia, Caio e Davi formam um grupo à esquerda. Fábio, Gabi, Hugo, Iara e João formam outro à direita. Elisa, em laranja, liga os dois grupos, por Davi e por Fábio."}
+A @figura-rede-de-caronas mostra os mesmos pares em forma de desenho.
+
+::: {#figura-rede-de-caronas}
+A rede de caronas
+
+![](figuras/rede-de-caronas.svg){fig-alt="Rede com dez pessoas. Ana, Bia, Caio e Davi formam um grupo à esquerda. Fábio, Gabi, Hugo, Iara e João formam outro à direita. Elisa, em laranja, liga os dois grupos, por Davi e por Fábio."}
+
+O tamanho do círculo mostra com quantas pessoas cada um já viajou. Fonte: elaboração do autor, com dados inventados.
+:::
 
 Em computação, isso se chama **grafo** (*graph*): pontos ligados por linhas. Os pontos são os **nós** (*nodes*) e as linhas, as **arestas** (*edges*). Ruas, amizades, voos e páginas da internet cabem no mesmo desenho.
 
@@ -70,7 +78,7 @@ Caio 3
 
 Fábio lidera. Essa medida se chama **centralidade de grau** (*degree centrality*), e é com ela que Grus (2016, cap. 1) procura os conectores mais importantes da DataSciencester. Ela é simples e, muitas vezes, basta. Elisa, com dois contatos, fica entre as últimas.
 
-Mas olhe a figura de novo. O que acontece se Elisa trancar a matrícula?
+Mas olhe a @figura-rede-de-caronas de novo. O que acontece se Elisa trancar a matrícula?
 
 ```python
 def alcanca(inicio, ausente):

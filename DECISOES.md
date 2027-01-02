@@ -752,3 +752,15 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - "Acesso em" é o dia em que o endereço entrou no livro. Em dados de órgãos públicos, o ano é o do dado. Páginas sem data levam o ano da consulta entre colchetes.
 - `scripts/conferir_citacoes_livro.py` confere se toda citação tem referência, se toda referência é citada e a ordem da lista.
 - Capítulo 1 e seção 2.1: entram depois da revisão que o professor está fazendo neles.
+
+## 2027-01-02 · Número, título e fonte em quadros, tabelas, gráficos e figuras
+
+**Decidido.** A pedido do professor, nenhum quadro, tabela, gráfico ou figura do livro fica sem número, sem título ou sem menção no texto. Vale também para os textos futuros.
+
+- Segue a NBR 14724: o tipo, o número e o título em cima, separados por travessão, e a fonte embaixo, mesmo quando o material é do próprio autor ("Fonte: elaboração do autor").
+- **Quadro** organiza textos e tem bordas em todas as células. **Tabela** tem números como informação central e fica aberta dos lados, como nas normas do IBGE. **Gráfico** desenha dados. **Figura** é o resto: esquemas, mapas e redes.
+- A numeração é por capítulo e por tipo: Quadro 3.1, Tabela 3.1. Quem põe os números é o filtro `recursos/livro-legendas.lua`, no site e no PDF. Incluir ou mover um quadro não exige renumerar os outros. As referências automáticas do Quarto não servem aqui: num site, elas recomeçam a contagem em cada página.
+- No texto, a menção vem antes: "O @quadro-cargos mostra...", que vira um link "Quadro 3.2".
+- `scripts/conferir_legendas_livro.py` confere título, fonte, menção e o que ficou sem número.
+- Ficam de fora os códigos, as fórmulas e as tabelas da página inicial do livro, que são o sumário e o registro de mudanças.
+- Capítulo 1 e seção 2.1: entram depois da revisão que o professor está fazendo neles.

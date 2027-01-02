@@ -33,9 +33,15 @@ O número 1,5 é um **parâmetro** (*parameter*). Eu não o inventei: ele foi es
 
 Um modelo muito simples resume a coluna inteira num número só, a média. Às vezes funciona. Para saber quando, é preciso olhar a **distribuição** (*distribution*): que valores aparecem e com que frequência.
 
-O gráfico para isso é o **histograma** (*histogram*). Ele divide os valores em faixas e conta quantos caem em cada uma. Veja dois:
+O gráfico para isso é o **histograma** (*histogram*). Ele divide os valores em faixas e conta quantos caem em cada uma. Veja dois no @grafico-duas-distribuicoes.
 
-![Duas distribuições de formatos opostos. Fontes: Ministério da Saúde, SIM 2020, e IBGE, Censo 2022. [Baixar as idades](dados/obitos-por-idade-2020.csv) e [os municípios](dados/municipios-sul-de-minas.csv).](figuras/duas-distribuicoes.svg){fig-alt="À esquerda, histograma da idade ao morrer: uma coluna alta em menos de 5 anos, valores baixos até os 20 e subida até o pico entre 80 e 85 anos. À direita, histograma da população dos municípios: a maioria tem menos de 15 mil habitantes e poucos passam de 60 mil. A média é 17,8 mil e a mediana, 10,4 mil."}
+::: {#grafico-duas-distribuicoes}
+Duas distribuições de formatos opostos: idade ao morrer e população dos municípios
+
+![](figuras/duas-distribuicoes.svg){fig-alt="À esquerda, histograma da idade ao morrer: uma coluna alta em menos de 5 anos, valores baixos até os 20 e subida até o pico entre 80 e 85 anos. À direita, histograma da população dos municípios: a maioria tem menos de 15 mil habitantes e poucos passam de 60 mil. A média é 17,8 mil e a mediana, 10,4 mil."}
+
+Fonte: elaboração do autor, com dados de Brasil (2020) e IBGE (2022a). [Baixar as idades](dados/obitos-por-idade-2020.csv) e [os municípios](dados/municipios-sul-de-minas.csv).
+:::
 
 À esquerda, os números se concentram nas idades altas, com uma cauda longa para a esquerda. Repare na coluna isolada no começo. Segundo os registros (Brasil, 2020), são as crianças que morreram antes dos cinco anos, quase todas antes de completar um. Uma média de 68,7 anos jamais mostraria essa coluna.
 
@@ -53,7 +59,10 @@ Reconhecer a forma ajuda a escolher o modelo. Muitos métodos supõem que os dad
 
 O histograma e a média só fazem sentido quando o número mede ou conta alguma coisa. Muitas colunas têm algarismos e não são assim. O IBGE dá um código a cada município: Varginha é 3170701 e Alfenas é 3101607 (IBGE, [2027]). A média dos dois existe, e não quer dizer nada.
 
-Por isso, antes de calcular, separe as colunas em dois tipos:
+Por isso, antes de calcular, separe as colunas nos dois tipos do @quadro-tipos-de-coluna.
+
+::: {#quadro-tipos-de-coluna}
+Os dois tipos de coluna
 
 | Tipo | O que guarda | Exemplos | O que se faz com ela |
 |---|---|---|---|
@@ -61,6 +70,9 @@ Por isso, antes de calcular, separe as colunas em dois tipos:
 | **Categórica** | Nomes e grupos | Município, profissão, código do IBGE, CEP, telefone | Contar quantos há em cada grupo |
 
 : {tbl-colwidths="[17,22,33,28]"}
+
+Fonte: elaboração do autor.
+:::
 
 Há um caso no meio do caminho: as categorias com **ordem**, como "ruim, regular, bom". Sabemos que bom é melhor do que regular, mas não quanto. Quem troca as palavras por 1, 2 e 3 e tira a média está supondo que os degraus têm a mesma altura.
 
@@ -70,13 +82,22 @@ O teste é uma pergunta só: **a média desta coluna quer dizer alguma coisa?** 
 
 Se o modelo deve chegar perto dos dados, o melhor modelo é o que acerta todos? Parece lógico, e é um dos enganos mais comuns da área.
 
-Sorteei oito municípios produtores de café (IBGE, 2024) e ajustei dois modelos que calculam a produção a partir da área. O primeiro é uma reta. O segundo é uma curva flexível, com parâmetros suficientes para passar exatamente pelos oito pontos:
+Sorteei oito municípios produtores de café (IBGE, 2024) e ajustei dois modelos que calculam a produção a partir da área. O primeiro é uma reta. O segundo é uma curva flexível, com parâmetros suficientes para passar exatamente pelos oito pontos. Os dois estão no @grafico-sobreajuste.
 
-![Os dois modelos foram ajustados aos oito municípios em azul. Os pontos em cinza não participaram do ajuste. Fonte dos dados: IBGE, PAM 2024.](figuras/sobreajuste-cafe.svg){fig-alt="Dois gráficos de produção por área colhida. No primeiro, uma reta passa perto dos oito pontos azuis e dos pontos cinza. No segundo, uma curva passa por todos os oito pontos azuis, mas desce entre 7 e 9 mil hectares e sobe a mais de 23 mil toneladas perto de 11 mil hectares, longe dos pontos cinza."}
+::: {#grafico-sobreajuste}
+Uma reta e uma curva ajustadas aos mesmos oito municípios
+
+![](figuras/sobreajuste-cafe.svg){fig-alt="Dois gráficos de produção por área colhida. No primeiro, uma reta passa perto dos oito pontos azuis e dos pontos cinza. No segundo, uma curva passa por todos os oito pontos azuis, mas desce entre 7 e 9 mil hectares e sobe a mais de 23 mil toneladas perto de 11 mil hectares, longe dos pontos cinza."}
+
+Os oito municípios usados no ajuste estão em azul. Os pontos em cinza não participaram dele. Fonte: elaboração do autor, com dados do IBGE (2024).
+:::
 
 Nos oito municípios usados no ajuste, a curva tem erro zero. Só que ela diz que passar de 7 para 8,5 mil hectares **reduz** a produção, e que perto de 11,5 mil hectares a produção dispara. Nenhum agrônomo acreditaria.
 
-O teste de verdade são os outros 97 municípios da mesma faixa de área, que o modelo não viu:
+O teste de verdade são os outros 97 municípios da mesma faixa de área, que o modelo não viu. A @tabela-erro-dos-modelos compara os erros.
+
+::: {#tabela-erro-dos-modelos}
+Erro médio dos dois modelos, nos municípios usados no ajuste e nos outros
 
 | Modelo | Erro médio nos 8 usados | Erro médio nos outros 97 |
 |---|:-:|:-:|
@@ -84,6 +105,9 @@ O teste de verdade são os outros 97 municípios da mesma faixa de área, que o 
 | Curva que passa por todos | **0** | 870 toneladas |
 
 : {tbl-colwidths="[40,30,30]"}
+
+Fonte: elaboração do autor, com dados do IBGE (2024).
+:::
 
 A curva decorou os oito casos, com as particularidades de cada um. O nome disso é **sobreajuste** (*overfitting*). O'Neil e Schutt (2014, cap. 2) o descrevem como um modelo que não serve fora dos dados usados para ajustá-lo. É como o aluno que decora a prova do ano passado: tira dez se ela se repetir e vai mal se mudarem os números.
 
@@ -100,7 +124,10 @@ Ela é diferente da apresentação final. O'Neil e Schutt (2014, cap. 2) lembram
 
 ### Um roteiro para começar
 
-Usei este roteiro na tabela dos municípios. Ao lado, o que apareceu:
+Usei o roteiro do @quadro-roteiro-exploratorio na tabela dos municípios. A última coluna mostra o que apareceu.
+
+::: {#quadro-roteiro-exploratorio}
+Um roteiro de análise exploratória, aplicado aos municípios do Sul de Minas
 
 | Passo | Pergunta | O que encontrei |
 |---|---|---|
@@ -112,6 +139,9 @@ Usei este roteiro na tabela dos municípios. Ao lado, o que apareceu:
 | 6. Comparação com o que se sabe | Bate com outra fonte ou com o bom senso? | Três Pontas e Varginha no lugar esperado |
 
 : {tbl-colwidths="[22,38,40]"}
+
+Fonte: elaboração do autor.
+:::
 
 O passo 2 merece uma parada. "Zero" pode querer dizer que não houve, que ninguém mediu ou que o valor era pequeno demais para divulgar. São três histórias diferentes com o mesmo número na célula.
 

@@ -51,9 +51,15 @@ print(alunos)
 
 ## O acaso tem hábitos
 
-Lance uma moeda muitas vezes e acompanhe a proporção de caras. Fiz cinco sequências de dois mil lançamentos:
+Lance uma moeda muitas vezes e acompanhe a proporção de caras. Fiz cinco sequências de dois mil lançamentos, que estão no @grafico-moedas.
 
-![Cinco sequências de lançamentos simulados. A escala horizontal multiplica por dez a cada marca.](figuras/moedas.svg){fig-alt="Gráfico com cinco linhas que mostram a porcentagem acumulada de caras. Nos primeiros dez lançamentos, elas variam entre 0% e 100%. Depois de cem, ficam entre 40% e 60%. Perto de dois mil, todas estão quase em 50%."}
+::: {#grafico-moedas}
+Proporção de caras em cinco sequências de lançamentos
+
+![](figuras/moedas.svg){fig-alt="Gráfico com cinco linhas que mostram a porcentagem acumulada de caras. Nos primeiros dez lançamentos, elas variam entre 0% e 100%. Depois de cem, ficam entre 40% e 60%. Perto de dois mil, todas estão quase em 50%."}
+
+A escala horizontal multiplica por dez a cada marca. Fonte: simulação do autor.
+:::
 
 No começo, tudo pode acontecer. Depois de dez lançamentos, uma sequência estava em 70% de caras e outra em 20%. Com dois mil, as cinco ficaram entre 48% e 52%. O nome dessa tendência é **lei dos grandes números**.
 
@@ -139,7 +145,10 @@ E a lista vazia? `media([])` tenta dividir por zero. Decidir o que fazer nesses 
 
 ## O que você já sabe, e o que vem depois
 
-Com variáveis, funções, textos, listas, dicionários, laços, condições e sorteios, você já resolve problemas inteiros. A seção [4.5](4-5-perguntas-a-uma-rede-de-pessoas.qmd) foi um deles. Os próximos passos economizam trabalho, e quase todos estão em VanderPlas (2025):
+Com variáveis, funções, textos, listas, dicionários, laços, condições e sorteios, você já resolve problemas inteiros. A seção [4.5](4-5-perguntas-a-uma-rede-de-pessoas.qmd) foi um deles. Os próximos passos economizam trabalho, e quase todos estão em VanderPlas (2025). O @quadro-proximas-ferramentas apresenta cada um.
+
+::: {#quadro-proximas-ferramentas}
+As próximas ferramentas de Python
 
 | Ferramenta | Para que serve | Hoje você faria assim |
 |---|---|---|
@@ -149,6 +158,9 @@ Com variáveis, funções, textos, listas, dicionários, laços, condições e s
 | **scikit-learn** | Os algoritmos da seção 3.5 e muitos outros | Programar do zero |
 
 : {tbl-colwidths="[24,42,34]"}
+
+Fonte: elaboração do autor.
+:::
 
 Compare. Com o que aprendemos, a média de cada grupo pede um dicionário, um laço e uma divisão. Em pandas, com a tabela já carregada em `vendas`, é uma linha:
 

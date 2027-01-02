@@ -20,6 +20,20 @@ idades = [18, 19, 18, 22]
 print(sum(idades) / len(idades))
 ```
 
+Toda tabela, quadro, gráfico ou figura tem título, fonte e uma menção no texto antes de aparecer, como no @quadro-exemplo. O número sai sozinho. Use `quadro-` para textos, `tabela-` para números, `grafico-` para dados desenhados e `figura-` para o resto. Confira com `python3 scripts/conferir_legendas_livro.py`.
+
+::: {#quadro-exemplo}
+Título curto, sem ponto final
+
+| Coluna | Coluna |
+|---|---|
+| Texto | Texto |
+
+: {tbl-colwidths="[50,50]"}
+
+Fonte: elaboração do autor, com dados do IBGE (2024).
+:::
+
 ## Pratique
 
 1. Exercício curto.
