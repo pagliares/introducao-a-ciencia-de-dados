@@ -26,7 +26,7 @@ const campo = (texto, re, nome) => {
 };
 const site = campo(config, /site-url: "([^"]+)"/, "site-url no _quarto.yml");
 const titulo = campo(ler("livro/index.qmd"), /^title: "([^"]+)"/m, "o título do livro");
-const subtitulo = "Com Python e dados do Sul de Minas"; // só na capa
+const subtitulo = "Com Python e dados do Sul de Minas Gerais"; // só na capa
 
 const menu = config.slice(config.indexOf("- id: livro"), config.indexOf("page-footer:"));
 const abertura = []; // páginas antes do capítulo 1: prefácio e "Como usar este livro"
