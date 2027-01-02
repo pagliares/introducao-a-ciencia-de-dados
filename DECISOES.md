@@ -739,3 +739,4 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 
 - Subtítulo da capa: "Com Python e dados do Sul de Minas Gerais", para quem é de outro estado. No texto do livro, continua "Sul de Minas", o nome corrente da região.
 - Nota depois do sumário do PDF: passa a dizer, em duas frases, para que o livro foi feito. As ideias são do professor, numa versão curta, porque o parágrafo inteiro já abre o prefácio.
+- "Como usar este livro" ganha um parágrafo de abertura, que diz o que o aluno encontra ali.

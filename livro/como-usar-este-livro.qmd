@@ -2,6 +2,8 @@
 title: "Como usar este livro"
 ---
 
+Este é um guia prático: a ordem de leitura, as marcas do texto, a execução dos códigos e o uso dos exercícios. Leia-o antes do capítulo 1 e volte a ele quando tiver dúvida.
+
 ## O caminho
 
 São seis capítulos, divididos em seções numeradas. O começo de cada seção diz qual aula ela acompanha. Se você estuda por conta própria, siga a ordem dos números. No capítulo 4, isso é indispensável, porque cada seção de Python usa o que veio antes.
