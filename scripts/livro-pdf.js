@@ -170,9 +170,7 @@ const capa = `
   #show outline.entry.where(level: 1): it => { v(0.7em, weak: true); strong(it) }
   #outline(title: none, depth: 2, indent: 1.2em)
   #v(1.5em)
-  Este livro reúne, em português e de forma organizada, os principais conteúdos da bibliografia da disciplina: oito obras, cinco delas em inglês. Ele foi pensado para quem acaba de entrar na universidade, com um percurso que facilita os primeiros passos na área e diminui a barreira da língua.
-
-  O texto é atualizado constantemente. Esta versão é de ${data}. A mais recente está em #link(${txt(site + "livro/")}).
+  O texto deste livro é atualizado constantemente. Esta versão é de ${data}. A mais recente está em #link(${txt(site + "livro/")}).
 
   Foto da capa: #link("https://unsplash.com/photos/a-tree-with-red-berries-wg_9DiU1mSk")[Projeto Café Gato-Mourisco], no Unsplash.
 ]

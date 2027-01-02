@@ -798,3 +798,7 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Onde os três exercícios que valem nota também aparecem, o texto diz de quais se trata: "os exercícios da seção 2.1 do livro".
 - O endereço dessa parte é fixo, `#exercicios`.
 - O Apêndice A se chama "Respostas dos exercícios".
+
+## 2027-01-02 · Nota depois do sumário do PDF
+
+**Decidido.** O professor notou que o parágrafo "Este livro reúne..." repetia o começo do prefácio, na página seguinte. Ele sai. Depois do sumário ficam só a data da versão, o endereço da mais recente e o crédito da foto da capa. Esta entrada substitui o que foi dito sobre a nota na revisão do capítulo 1.
