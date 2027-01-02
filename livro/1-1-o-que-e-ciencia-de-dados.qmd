@@ -43,7 +43,7 @@ O IBGE publica a produção de café de cada município, ano a ano, na pesquisa 
 
 ![Produção de café em grão nos 146 municípios do Sul/Sudoeste de Minas. Fonte: IBGE, Produção Agrícola Municipal. [Baixar os dados](dados/cafe-sul-de-minas.csv).](figuras/cafe-sul-de-minas.svg){fig-alt="Gráfico de linha da produção de café no Sul de Minas de 2000 a 2024. A linha sobe e desce quase todo ano. O ponto mais alto é 2020, com 940 mil toneladas. Em 2021 cai para 567 mil e, em 2022, para 522 mil."}
 
-O gráfico muda a conversa. A linha sobe e desce em ziguezague: de 2003 a 2013, toda alta foi seguida de uma queda, e toda queda, de uma alta. Uma queda de 40% também não é inédita. Em 2003 a produção caiu 42% e, em 2007, 41%.
+O gráfico muda a interpretação da queda. A linha sobe e desce em ziguezague: de 2003 a 2013, toda alta foi seguida de uma queda, e toda queda, de uma alta. Uma queda de 40% também não é inédita. Em 2003 a produção caiu 42% e, em 2007, 41%.
 
 ### Então, entender o que se vê
 

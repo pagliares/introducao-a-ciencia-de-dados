@@ -743,3 +743,4 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Seção 1.1: "sobra de outra atividade" passa a "consequência de outra atividade", também no resumo, na seção 2.1 e no slide da aula 2.
 - "Guardar ficou barato" passa a "Guardar dados ficou barato", na seção 1.1, na 5.8 e no slide da aula 2.
 - Seção 1.1.2: a frase solta "Vamos voltar à cooperativa." vira um parágrafo de abertura, com as quatro etapas da seção.
+- Seção 1.1.2: "O gráfico muda a conversa" passa a "O gráfico muda a interpretação da queda".
