@@ -728,3 +728,7 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Aula 32: quatro slides novos. Para caber, a leitura de vagas em duplas passa de 12 para 10 minutos, e o rascunho do projeto vai para casa, onde já estava previsto.
 - Semana 17: a seção 6.2 entra nos 40 minutos de leitura. Os tempos do seminário não mudam.
 - Eventos, contatos e regras da universidade precisam ser revistos a cada oferta da disciplina.
+
+## 2027-01-02 · Nova versão do prefácio
+
+**Decidido.** O professor reescreveu os três primeiros parágrafos do prefácio. Depois da avaliação, eles ficaram em primeira pessoa, sem repetição, e dizem que as explicações e os exemplos foram desenvolvidos sob a orientação e a revisão dele, de acordo com a nota sobre o uso de inteligência artificial. Os exemplos do Sul de Minas, o hábito de perguntar e o agradecimento continuam como estavam. A data passa a janeiro de 2027.

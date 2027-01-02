@@ -132,5 +132,6 @@ Quem assina, responde. Para usar a IA nos seus estudos sem pular o esforço de a
 | 01/01/2027 | Um notebook por capítulo, com os códigos do livro, que abre no Colab |
 | 01/01/2027 | As respostas do "Pratique" vão para o Apêndice A |
 | 01/01/2027 | Nova seção 6.2, sobre como se aproximar do mercado durante o curso |
+| 02/01/2027 | Prefácio reescrito pelo professor |
 
 : {tbl-colwidths="[22,78]"}
