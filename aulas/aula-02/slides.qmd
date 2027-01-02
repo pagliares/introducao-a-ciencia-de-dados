@@ -107,7 +107,7 @@ Nosso livro 1.1 · *Por que há tantos dados*
 :::
 
 - **Antes:** alguém precisava ir até o lugar, perguntar, anotar e guardar o papel.
-- **Hoje:** muitos registros nascem sozinhos, como **sobra de outra atividade**.
+- **Hoje:** muitos registros são gerados automaticamente, como **consequência de outra atividade**.
 
 O Pix foi criado para transferir dinheiro, e não para produzir dados. Mesmo assim, cada transferência registra quem pagou, quem recebeu, quanto e quando.
 
@@ -120,7 +120,7 @@ Nosso livro 1.1 · *Por que há tantos dados*
 :::
 
 - **Mais gente conectada.** Em 2025, 90,5% dos brasileiros com 10 anos ou mais usaram a internet, segundo o IBGE.
-- **Guardar ficou barato.** Quando apagar dá mais trabalho do que manter, as organizações guardam quase tudo.
+- **Guardar dados ficou barato.** Quando apagá-los dá mais trabalho do que mantê-los, as organizações guardam quase tudo.
 - **Mais dados abertos.** Órgãos públicos, como o IBGE e o Tesouro Nacional, publicam dados que qualquer pessoa pode baixar.
 
 ## {.center}
@@ -190,10 +190,10 @@ Nosso livro 1.1 · *Uma pergunta, do começo ao fim*
 Nosso livro, seção 1.1
 :::
 
-## Uma definição
+## Uma definição de ciência de dados
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma definição*
+Nosso livro 1.1 · *Uma definição de ciência de dados*
 :::
 
 > **Ciência de dados** (*data science*) é o trabalho de **responder perguntas** sobre o mundo a partir de dados, combinando **estatística**, **computação** e **conhecimento do assunto**, de um jeito que outras pessoas possam **conferir**.
@@ -201,7 +201,7 @@ Nosso livro 1.1 · *Uma definição*
 ## Três ingredientes
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma definição*
+Nosso livro 1.1 · *Uma definição de ciência de dados*
 :::
 
 | Ingrediente | No exemplo do café | Se faltar... |
@@ -215,7 +215,7 @@ Pouca gente domina os três. Por isso, esse trabalho costuma ser feito em equipe
 ## Não é a única definição
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma definição*
+Nosso livro 1.1 · *Uma definição de ciência de dados*
 :::
 
 - Joel Grus, em *Data science do zero*, diz que cientista de dados é quem extrai *insights* de dados bagunçados. [Grus cap. 1]{.secao-inline}
@@ -326,8 +326,8 @@ Em 2023, esse único valor muda a despesa média dos municípios da região:
 
 | | Despesa média |
 |---|---:|
-| Sem o valor errado | R$ 95 milhões |
-| Com o valor errado | R$ 152 milhões |
+| Sem Varginha (145 municípios) | R$ 95 milhões |
+| Com Varginha e o valor errado (146) | R$ 152 milhões |
 
 O computador calcula a média com o valor errado sem reclamar. Por isso, boa parte do tempo de quem trabalha com dados vai para **conferir, limpar e organizar**.
 
@@ -385,7 +385,7 @@ A **Target**, uma grande rede de lojas dos Estados Unidos, usou o histórico de 
 
 Essa pergunta volta na aula de ética.
 
-# Uma espiada no código
+# Um primeiro contato com o código
 
 ::: {.secao-livro}
 Nosso livro, seção 1.1
@@ -394,10 +394,10 @@ Nosso livro, seção 1.1
 ## A queda de 2021 em Python
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma espiada no código*
+Nosso livro 1.1 · *Um primeiro contato com o código*
 :::
 
-Você ainda não precisa entender Python. É só para ver a cara do trabalho:
+Você ainda não precisa entender Python. Este é um primeiro exemplo:
 
 ```python
 producao_2020 = 939723   # toneladas
@@ -418,6 +418,6 @@ Abra o [notebook do capítulo 1](https://colab.research.google.com/github/paglia
 - Os dados só viram resposta quando alguém faz uma **boa pergunta**.
 - Ciência de dados combina estatística, computação e conhecimento do assunto, de um jeito que se possa **conferir**.
 - Um número sozinho engana: **compare**.
-- Perguntas descritivas, exploratórias, preditivas e causais pedem cuidados diferentes.
+- O **tipo de pergunta** define o que é preciso fazer antes de concluir. As causais são as mais exigentes, porque pedem que se descartem outras explicações.
 - Dados reais têm **erros**, e encontrá-los faz parte do trabalho.
 - Dados falam de **pessoas**. Poder descobrir algo não significa que se deva.

@@ -17,21 +17,21 @@ Com dois números, quase nada. Falta saber se quedas assim são comuns, o que ac
 
 ## Por que há tantos dados
 
-Contar safras não é novidade. O que mudou foi a quantidade de coisas que deixam registro. Durante a maior parte da história, registrar custava caro: alguém precisava ir até o lugar, perguntar, anotar e guardar o papel. Hoje, muitos registros nascem sozinhos, como sobra de outra atividade.
+Contar safras não é novidade. O que mudou foi a quantidade de coisas que deixam registro. Durante a maior parte da história, registrar custava caro: alguém precisava ir até o lugar, perguntar, anotar e guardar o papel. Hoje, muitos registros são gerados automaticamente, como consequência de outra atividade.
 
-O Pix é um bom exemplo. Ele foi criado para transferir dinheiro, e não para produzir dados. Mesmo assim, cada transferência registra quem pagou, quem recebeu, quanto e quando. Foram quase 80 bilhões de transações em 2025, cerca de 2.500 por segundo.
+O Pix é um bom exemplo. Ele foi criado para transferir dinheiro, e não para produzir dados. Mesmo assim, cada transferência registra quem pagou, quem recebeu, quanto e quando. Foram quase 80 bilhões de transações em 2025, cerca de 2.500 por segundo (Itatiaia, 2026).
 
 Três mudanças ajudam a explicar esse crescimento:
 
-- **Mais gente conectada.** Em 2025, 90,5% dos brasileiros com 10 anos ou mais usaram a internet, segundo o IBGE.
-- **Guardar ficou barato.** Quando apagar dá mais trabalho do que manter, as organizações guardam quase tudo.
+- **Mais gente conectada.** Em 2025, 90,5% dos brasileiros com 10 anos ou mais usaram a internet, segundo o IBGE (Teletime, 2026).
+- **Guardar dados ficou barato.** Quando apagá-los dá mais trabalho do que mantê-los, as organizações guardam quase tudo.
 - **Mais dados abertos.** Órgãos públicos como o IBGE e o Tesouro Nacional publicam na internet dados que qualquer pessoa pode baixar. Os números desta seção vieram deles.
 
 Mas dado guardado não é resposta. Um arquivo com 80 bilhões de linhas não diz nada até que alguém faça uma pergunta a ele.
 
 ## Uma pergunta, do começo ao fim
 
-Vamos voltar à cooperativa.
+Vamos voltar à cooperativa e preparar a resposta para o diretor. O caminho tem quatro etapas: melhorar a pergunta, buscar os dados, entender o que eles mostram e, só então, responder.
 
 ### Primeiro, melhorar a pergunta
 
@@ -39,33 +39,42 @@ Vamos voltar à cooperativa.
 
 ### Depois, buscar os dados
 
-O IBGE publica a produção de café de cada município, ano a ano, na pesquisa Produção Agrícola Municipal. Somei os 146 municípios da mesorregião Sul/Sudoeste de Minas, de 2000 a 2024.
+O IBGE (2024) publica a produção de café de cada município, ano a ano, na pesquisa Produção Agrícola Municipal. Somei os 146 municípios da mesorregião Sul/Sudoeste de Minas, de 2000 a 2024. O resultado está no @grafico-cafe-sul-de-minas.
 
-![Produção de café em grão nos 146 municípios do Sul/Sudoeste de Minas. Fonte: IBGE, Produção Agrícola Municipal. [Baixar os dados](dados/cafe-sul-de-minas.csv).](figuras/cafe-sul-de-minas.svg){fig-alt="Gráfico de linha da produção de café no Sul de Minas de 2000 a 2024. A linha sobe e desce quase todo ano. O ponto mais alto é 2020, com 940 mil toneladas. Em 2021 cai para 567 mil e, em 2022, para 522 mil."}
+::: {#grafico-cafe-sul-de-minas}
+Produção de café em grão no Sul/Sudoeste de Minas, de 2000 a 2024
 
-O gráfico muda a conversa. A linha sobe e desce em ziguezague: de 2003 a 2013, toda alta foi seguida de uma queda, e toda queda, de uma alta. Uma queda de 40% também não é inédita. Em 2003 a produção caiu 42% e, em 2007, 41%.
+![](figuras/cafe-sul-de-minas.svg){fig-alt="Gráfico de linha da produção de café no Sul de Minas de 2000 a 2024. A linha sobe e desce quase todo ano. O ponto mais alto é 2020, com 940 mil toneladas. Em 2021 cai para 567 mil e, em 2022, para 522 mil."}
+
+Soma dos 146 municípios da região. Fonte: elaboração do autor, com dados do IBGE (2024). [Baixar os dados](dados/cafe-sul-de-minas.csv).
+:::
+
+O gráfico muda a interpretação da queda. A linha sobe e desce em ziguezague: de 2003 a 2013, toda alta foi seguida de uma queda, e toda queda, de uma alta. Uma queda de 40% também não é inédita. Em 2003 a produção caiu 42% e, em 2007, 41%.
 
 ### Então, entender o que se vê
 
 Por que o ziguezague? O computador não sabe. Um produtor de café sabe: o pé que carrega muito num ano gasta energia e produz menos no ano seguinte. O nome disso é **bienalidade**. Como 2020 foi o maior ano da série, uma queda em 2021 já era esperada.
 
-O ano estranho, então, é outro. Pelo ziguezague, 2022 deveria ser de alta, e a produção caiu mais 8%. Um estudo da Embrapa ajuda a entender: a seca já tinha reduzido a safra de 2021, e as geadas de julho de 2021 atingiram cerca de 20% da área de café de Minas, com prejuízo esperado para as safras seguintes.
+O ano estranho, então, é outro. Pelo ziguezague, 2022 deveria ser de alta, e a produção caiu mais 8%. Guimarães e Landau (2021), num estudo da Embrapa, ajudam a entender: a seca já tinha reduzido a safra de 2021, e as geadas de julho de 2021 atingiram cerca de 20% da área de café de Minas, com prejuízo esperado para as safras seguintes.
 
 ### Por fim, responder
 
 Uma resposta honesta para o diretor seria:
 
-> A queda de 2021 está dentro do que já aconteceu outras vezes depois de um ano muito bom, e a seca contribuiu. O que saiu do padrão foi 2022, quando a recuperação esperada não veio, e a seca e as geadas de 2021 são a explicação mais provável. Desde então a produção voltou a subir, mas em 2024 ainda estava abaixo de 2020.
+> "A queda de 2021 está dentro do que já aconteceu outras vezes depois de um ano muito bom, e a seca contribuiu. O que saiu do padrão foi 2022, quando a recuperação esperada não veio, e a seca e as geadas de 2021 são a explicação mais provável. Desde então a produção voltou a subir, mas em 2024 ainda estava abaixo de 2020."
 
 Repare em três coisas. A resposta serve para uma decisão. Ela diz "mais provável" onde não há certeza. E qualquer pessoa pode conferir, porque os dados são públicos e o caminho está descrito.
 
-## Uma definição
+## Uma definição de ciência de dados
 
-Agora a definição que vou usar neste livro:
+Agora, a definição de ciência de dados que vou usar neste livro:
 
 > **Ciência de dados** (*data science*) é o trabalho de responder perguntas sobre o mundo a partir de dados, combinando estatística, computação e conhecimento do assunto, de um jeito que outras pessoas possam conferir.
 
-Cada parte apareceu na história do café:
+Cada parte apareceu na história do café, como mostra o @quadro-tres-ingredientes.
+
+::: {#quadro-tres-ingredientes}
+Os três ingredientes da ciência de dados
 
 | Ingrediente | O que faz | No exemplo do café |
 |---|---|---|
@@ -75,15 +84,21 @@ Cada parte apareceu na história do café:
 
 : {tbl-colwidths="[24,40,36]"}
 
-Se faltar um desses ingredientes, o trabalho fica incompleto. Sem estatística, uma oscilação comum vira notícia de crise. Sem computação, ninguém soma milhares de números à mão. Sem conhecimento do assunto, o ziguezague fica sem explicação.
+Fonte: elaboração do autor.
+:::
 
-Pouca gente domina os três, e por isso esse trabalho costuma ser feito em equipe. Voltaremos a isso na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd).
+Se faltar um desses ingredientes, o trabalho fica incompleto. Sem estatística, uma oscilação comum vira notícia de crise. Sem computação, ninguém soma milhares de números à mão. Sem conhecimento do assunto, o ziguezague fica sem explicação. Pouca gente domina os três, e por isso esse trabalho costuma ser feito em equipe, como defendem O'Neil e Schutt (2014, cap. 1). Voltaremos a isso na seção [3.1](3-1-o-perfil-do-cientista-de-dados.qmd).
 
-A minha definição não é a única. Quem vem da estatística, da computação ou dos negócios puxa a definição para o seu lado, e essa disputa tem história. Já em 1962, o estatístico John Tukey defendia que analisar dados era uma ciência própria, mais ampla do que a estatística matemática. Contarei essa história na seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd).
+A minha definição não é a única. Para Grus (2019, cap. 1), cientista de dados é quem extrai conhecimento de dados bagunçados. Quem vem da estatística, da computação ou dos negócios puxa a definição para o seu lado, e essa disputa tem história. Há mais de sessenta anos, o estatístico John Tukey (1962) defendia que analisar dados era uma ciência própria, mais ampla do que a estatística matemática. Contarei essa história na seção [2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd).
 
 ## Que perguntas os dados respondem
 
-Nem toda pergunta exige o mesmo cuidado. Os pesquisadores Jeffery Leek e Roger Peng propõem seis tipos de pergunta. Para começar, bastam quatro:
+Nem toda pergunta exige o mesmo cuidado na hora de responder. Algumas se resolvem com uma soma ou um gráfico. Outras exigem comparar situações e descartar explicações alternativas antes de chegar a uma conclusão.
+
+Leek e Peng (2015) propõem seis tipos de pergunta. Para começar, bastam os quatro do @quadro-tipos-de-pergunta.
+
+::: {#quadro-tipos-de-pergunta}
+Quatro tipos de pergunta
 
 | Tipo | A pergunta é... | Exemplo com o café |
 |---|---|---|
@@ -94,13 +109,24 @@ Nem toda pergunta exige o mesmo cuidado. Os pesquisadores Jeffery Leek e Roger P
 
 : {tbl-colwidths="[20,34,46]"}
 
-As perguntas causais são as mais difíceis. Se as fazendas irrigadas produzem mais, a causa pode ser a irrigação, mas também pode ser que elas pertençam a produtores com mais dinheiro, que adubam melhor. Um erro muito comum é responder a uma pergunta exploratória e anunciar o resultado como se fosse causal. Esse é o tema da seção [5.6](5-6-causalidade-e-saude.qmd).
+Fonte: elaboração do autor, com base em Leek e Peng (2015).
+:::
+
+Das quatro, as perguntas causais são as mais difíceis. Se as fazendas irrigadas produzem mais, a causa pode ser a irrigação, mas também pode ser que elas pertençam a produtores com mais dinheiro, que adubam melhor. Um erro muito comum é responder a uma pergunta exploratória e anunciar o resultado como se fosse causal. Esse é o tema da seção [5.6](5-6-causalidade-e-saude.qmd).
+
+Os outros dois tipos são a pergunta inferencial e a mecanicista. A **inferencial** quer saber se o padrão encontrado vale também para além dos dados analisados, e voltaremos a ela na seção [3.2](3-2-pensamento-estatistico.qmd). A **mecanicista** quer saber como, exatamente, uma coisa provoca a outra. Segundo os autores, fora da engenharia ela raramente tem resposta, e por isso não a usaremos neste livro.
 
 ## Os dados chegam bagunçados
 
-O café foi um caso fácil, com dados já organizados pelo IBGE. Nem sempre é assim. Veja o que aparece quando buscamos quanto a prefeitura de Varginha gastou em cada ano, segundo as declarações que as prefeituras enviam ao Tesouro Nacional.
+O café foi um caso fácil, com dados já organizados pelo IBGE. Nem sempre é assim. O @grafico-despesa-varginha mostra o que aparece quando buscamos quanto a prefeitura de Varginha gastou em cada ano, segundo as declarações que as prefeituras enviam ao Tesouro Nacional (2024).
 
-![Despesa empenhada, em reais da época, como consta no SICONFI em dezembro de 2026. Fonte: Tesouro Nacional, DCA Anexo I-E. [Baixar os dados](dados/despesa-varginha.csv).](figuras/despesa-varginha.svg){fig-alt="Gráfico de colunas da despesa declarada por Varginha de 2015 a 2024, em bilhões de reais. Os valores sobem aos poucos de 0,3 a 0,6 entre 2015 e 2021, saltam para 8,3 em 2022 e em 2023 e voltam a 0,9 em 2024."}
+::: {#grafico-despesa-varginha}
+Despesa empenhada declarada por Varginha, de 2015 a 2024
+
+![](figuras/despesa-varginha.svg){fig-alt="Gráfico de colunas da despesa declarada por Varginha de 2015 a 2024, em bilhões de reais. Os valores sobem aos poucos de 0,3 a 0,6 entre 2015 e 2021, saltam para 8,3 em 2022 e em 2023 e voltam a 0,9 em 2024."}
+
+Valores em reais da época, como constavam no SICONFI em dezembro de 2026. Fonte: elaboração do autor, com dados do Tesouro Nacional (2024). [Baixar os dados](dados/despesa-varginha.csv).
+:::
 
 O gráfico mostra as **despesas empenhadas**. São despesas públicas para as quais o governo formalizou um compromisso de pagamento, reservando recursos do orçamento para uma determinada finalidade. Isso não significa, necessariamente, que o pagamento já tenha sido realizado. Aqui, portanto, "gastou" quer dizer "se comprometeu a gastar".
 
@@ -110,13 +136,15 @@ A cidade gastou nove vezes mais em 2022 e 2023 do que em 2024? Três pistas dize
 2. O total daria cerca de R$ 60 mil por habitante. Em 2024, foram menos de R$ 7 mil.
 3. Entre os 146 municípios da região, nenhum outro dá um salto desse tamanho.
 
-A explicação mais razoável é um erro na declaração. Quem não olha paga caro: em 2023, esse único valor faz a despesa média dos municípios da região passar de R$ 95 milhões para R$ 152 milhões.
+A explicação mais razoável é um erro na declaração, e ele distorce também as contas da região inteira. Em 2023, a despesa média dos outros 145 municípios foi de R$ 95 milhões. Com Varginha e os seus R$ 8,3 bilhões, a média dos 146 sobe para R$ 152 milhões. Um único valor errado aumenta a média em quase 60%. Essa conta não sai do gráfico, que mostra só Varginha: ela foi feita com os [dados dos 146 municípios](dados/despesa-total-municipios.csv).
 
 O computador calcula a média com o valor errado sem reclamar. Desconfiar é tarefa sua. Por isso, boa parte do tempo de quem trabalha com dados vai para conferir, limpar e organizar, e só depois vem a análise.
 
 ## O que não é ciência de dados
 
-- **Não é só programar.** Python é a ferramenta que usaremos, e você vai aprendê-la no capítulo 4. Um programa que roda sem erros pode responder à pergunta errada.
+Uma definição também fica mais clara quando dizemos o que ela deixa de fora. Você vai encontrar o termo "ciência de dados" em notícias, cursos e vagas de emprego, nem sempre com o mesmo sentido. Estes cinco lembretes evitam os mal-entendidos mais comuns:
+
+- **Não é só programar.** A linguagem de programação Python é a ferramenta que usaremos, e você vai aprender os seus fundamentos no capítulo 4. Um programa que roda sem erros pode responder à pergunta errada.
 - **Não é só ter muitos dados.** A análise do café usou 25 números. Uma boa pergunta com poucos dados vale mais do que milhões de linhas sem pergunta.
 - **Não é só fazer gráficos e painéis.** Eles mostram o que aconteceu. Falta interpretar, desconfiar e apoiar uma decisão.
 - **Não é sinônimo de inteligência artificial.** Um modelo de aprendizado de máquina (*machine learning*), que aprende padrões a partir de exemplos, é uma das ferramentas da área. Muitos problemas se resolvem sem ele.
@@ -124,26 +152,32 @@ O computador calcula a média com o valor errado sem reclamar. Desconfiar é tar
 
 ## Dados no seu dia
 
-Você também produz dados. Pense numa quinta-feira de aula:
+Você também produz dados. Pense numa quinta-feira de aula, como a do @quadro-registros-do-dia.
+
+::: {#quadro-registros-do-dia}
+O que fica registrado numa quinta-feira de aula
 
 ::: {.table-responsive}
 | O que você faz | O que fica registrado | Quem guarda | Uma pergunta que isso responde |
 |---|---|---|---|
 | Paga o lanche com Pix | Valor, hora, quem pagou e quem recebeu | Os bancos e o Banco Central | Em que horário a lanchonete vende mais? |
-| Pede um carro por aplicativo | Origem, destino, trajeto e preço | A empresa do aplicativo | Onde faltam motoristas às 19h? |
+| Pede um carro por aplicativo | Origem, destino, hora e preço | A empresa do aplicativo | De quais bairros saem mais corridas às 19h? |
 | Ouve música a caminho da aula | Faixas, horários e o que você pulou | O serviço de música | O que sugerir a seguir? |
 | Entrega um exercício no Moodle | Arquivo, data e hora | A universidade | Quantos alunos entregam na última hora? |
 
 : {tbl-colwidths="[23,27,22,28]"}
 :::
 
-As perguntas da última coluna parecem inofensivas. Mas os mesmos registros, juntos, dizem onde você mora, a que horas sai de casa e com quem anda. No Brasil, a Lei Geral de Proteção de Dados (LGPD) trata como dado pessoal qualquer informação ligada a uma pessoa **identificada ou identificável**, e põe regras para quem usa esses dados. A pessoa é identificada quando o dado já diz quem ela é, como o nome completo ou o CPF. É identificável quando dá para descobrir quem ela é combinando informações, como data de nascimento, CEP e profissão.
+Fonte: elaboração do autor.
+:::
+
+As perguntas da última coluna parecem inofensivas. Mas os mesmos registros, juntos, dizem onde você mora, a que horas sai de casa e com quem anda. No Brasil, a Lei Geral de Proteção de Dados, ou LGPD (Brasil, 2018), trata como dado pessoal qualquer informação ligada a uma pessoa **identificada ou identificável**, e põe regras para quem usa esses dados. A pessoa é identificada quando o dado já diz quem ela é, como o nome completo ou o CPF. É identificável quando dá para descobrir quem ela é combinando informações, como data de nascimento, CEP e profissão.
 
 Guarde uma pergunta para o resto do curso: além de "o que dá para descobrir com estes dados?", pergunte "eu deveria?". Ela volta na seção [4.8](4-8-etica-e-responsabilidade.qmd).
 
-## Uma espiada no código
+## Um primeiro contato com o código
 
-Você ainda não precisa entender Python. Só para ver a cara do trabalho, este é o cálculo da queda de 2021. Ele está pronto no [notebook do capítulo 1](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-1.ipynb), que abre no Google Colab com uma conta Google. Clique na célula do código e aperte **Shift+Enter** para executar.
+Você ainda não precisa entender Python. Como primeiro exemplo, este é o cálculo da queda de 2021. Ele está pronto no [notebook do capítulo 1](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-1.ipynb), que abre no Google Colab com uma conta Google. Clique na célula do código e aperte **Shift+Enter** para executar. Na primeira vez, a execução demora alguns segundos, porque o Colab precisa se conectar a um computador remoto. Se aparecer o aviso “este notebook não é de autoria do Google”, clique em **Executar assim mesmo**.
 
 ```python
 producao_2020 = 939723   # toneladas
@@ -153,7 +187,7 @@ variacao = (producao_2021 - producao_2020) / producao_2020 * 100
 print(round(variacao, 1))
 ```
 
-O resultado é `-39.7`, a queda de 40% do começo da seção. O sinal de menos indica queda, e o Python usa ponto no lugar da vírgula decimal.
+O resultado é `-39.7`, a queda de 40% do começo da seção. O sinal de menos indica queda, e a linguagem Python usa ponto no lugar da vírgula decimal.
 
 ### Como ler a fórmula
 
@@ -163,9 +197,9 @@ A linha que começa com `variacao` calcula uma **variação percentual**. Ela re
 2. **A comparação com o ponto de partida.** Dividimos a diferença pela produção de 2020, o ano inicial, e chegamos a cerca de -0,397. Sozinha, a diferença não diz se a queda foi grande: perder 372 mil toneladas pesa muito para quem colhia 940 mil e pesaria bem menos para quem colhesse 10 milhões.
 3. **A porcentagem.** Multiplicar por 100 transforma -0,397 em -39,7%. O `round(variacao, 1)` arredonda o resultado para uma casa decimal.
 
-Dois cuidados evitam os erros mais comuns. Divida sempre pelo valor **inicial**: dividir pela produção de 2021 daria -65,8%, uma queda que não aconteceu. E mantenha os parênteses: o Python, como a matemática, divide e multiplica antes de subtrair, e sem eles a conta seria outra.
+Dois cuidados evitam os erros mais comuns. Divida sempre pelo valor **inicial**: dividir pela produção de 2021 daria -65,8%, uma queda que não aconteceu. E mantenha os parênteses: a linguagem Python, como a matemática, divide e multiplica antes de subtrair, e sem eles a conta seria outra.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. A produção de 2022 foi de 521.753 toneladas. Mude o código acima para calcular a variação de 2021 para 2022. O notebook tem uma célula vazia para isso.
 2. Classifique cada pergunta como descritiva, exploratória, preditiva ou causal:
@@ -180,28 +214,28 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-1-1).
 
 ## Resumo
 
-- Muitos dados nascem como sobra de outras atividades, mas só viram resposta quando alguém faz uma boa pergunta.
+- Muitos dados são gerados como consequência de outras atividades, mas só viram resposta quando alguém faz uma boa pergunta.
 - Ciência de dados é responder perguntas sobre o mundo a partir de dados, com estatística, computação e conhecimento do assunto, de um jeito que se possa conferir.
 - Um número sozinho engana. Compare-o com outros anos, outros lugares ou outros grupos.
-- Perguntas descritivas, exploratórias, preditivas e causais pedem cuidados diferentes.
+- O tipo de pergunta (descritiva, exploratória, preditiva ou causal) define o que é preciso fazer antes de concluir. As causais são as mais exigentes, porque pedem que se descartem outras explicações.
 - Dados reais têm erros, e encontrá-los faz parte do trabalho.
 - Dados falam de pessoas. Poder descobrir algo não significa que se deva.
 
 ## Fontes
 
-Para os dados e os fatos:
+Obras citadas:
 
-- IBGE. *Produção Agrícola Municipal*. Tabela 1613. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. (Produção de café por município, de 2000 a 2024.)
-- TESOURO NACIONAL. *SICONFI: Declaração de Contas Anuais*, Anexo I-E. Disponível em: <https://apidatalake.tesouro.gov.br/docs/siconfi/>. (Despesa declarada por Varginha.)
-- GUIMARÃES, D. P.; LANDAU, E. C. *Reflectância espectral do satélite Amazonia1 para a estimativa de efeitos provocados por geadas na cultura do café em Minas Gerais*. Sete Lagoas: Embrapa Milho e Sorgo, 2021. (Comunicado Técnico, 250). [Disponível em PDF](https://ainfo.cnptia.embrapa.br/digital/bitstream/item/226434/1/COT-250-EfeitoGeadas2021CafeMG.pdf). (Bienalidade, seca e geadas de 2021.)
-- ITATIAIA. *Pix: transações crescem 25,7% em 2025*. 11 ago. 2026. [Disponível on-line](https://www.itatiaia.com.br/economia/pix-transacoes-crescem-25-7-em-2025-bc-relatorio/). (Notícia sobre o *Relatório de Gestão do Pix*, do Banco Central.)
-- TELETIME. *Usuários de internet no Brasil ultrapassam 90%*. 2 jul. 2026. [Disponível on-line](https://teletime.com.br/02/07/2026/usuarios-internet-brasil-ultrapassa-90/). (Notícia sobre a PNAD Contínua TIC 2025, do IBGE.)
-- BRASIL. *Lei nº 13.709, de 14 de agosto de 2018*. Lei Geral de Proteção de Dados Pessoais. (O art. 5º define dado pessoal.)
+- BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 23 dez. 2026. (O art. 5º define dado pessoal.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 1. (Outra apresentação da área, com exemplos de empresas. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
+- GUIMARÃES, D. P.; LANDAU, E. C. *Reflectância espectral do satélite Amazonia1 para a estimativa de efeitos provocados por geadas na cultura do café em Minas Gerais*. Sete Lagoas: Embrapa Milho e Sorgo, 2021. (Comunicado Técnico, 250). Disponível em: <https://ainfo.cnptia.embrapa.br/digital/bitstream/item/226434/1/COT-250-EfeitoGeadas2021CafeMG.pdf>. Acesso em: 23 dez. 2026. (Bienalidade, seca e geadas de 2021.)
+- IBGE. *Produção Agrícola Municipal 2024*: tabela 1613. Rio de Janeiro: IBGE, 2024. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. Acesso em: 23 dez. 2026. (Produção de café por município, de 2000 a 2024.)
+- ITATIAIA. *Pix: transações crescem 25,7% em 2025*. 11 ago. 2026. Disponível em: <https://www.itatiaia.com.br/economia/pix-transacoes-crescem-25-7-em-2025-bc-relatorio/>. Acesso em: 23 dez. 2026. (Notícia sobre o *Relatório de Gestão do Pix*, do Banco Central.)
+- LEEK, Jeffery T.; PENG, Roger D. What is the question? *Science*, v. 347, n. 6228, p. 1314–1315, 2015. (Os seis tipos de pergunta, em duas páginas. Em inglês.)
+- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 1. (A discussão sobre o que é a área, a ideia de datificação e a defesa da equipe. Em inglês.)
+- TELETIME. *Usuários de internet no Brasil ultrapassam 90%*. 2 jul. 2026. Disponível em: <https://teletime.com.br/02/07/2026/usuarios-internet-brasil-ultrapassa-90/>. Acesso em: 23 dez. 2026. (Notícia sobre a PNAD Contínua TIC 2025, do IBGE.)
+- TESOURO NACIONAL. *SICONFI: Declaração de Contas Anuais*, Anexo I-E. Brasília, DF, 2024. Disponível em: <https://apidatalake.tesouro.gov.br/docs/siconfi/>. Acesso em: 23 dez. 2026. (Despesa declarada por Varginha.)
+- TUKEY, John W. The future of data analysis. *The Annals of Mathematical Statistics*, v. 33, n. 1, p. 1–67, 1962. (O texto em que Tukey defende a análise de dados como ciência. Em inglês.)
 
 Para ir além:
 
-- LEEK, Jeffery T.; PENG, Roger D. What is the question? *Science*, v. 347, n. 6228, p. 1314–1315, 2015. (Os seis tipos de pergunta, em duas páginas. Em inglês.)
 - DONOHO, David. 50 years of data science. *Journal of Computational and Graphical Statistics*, v. 26, n. 4, p. 745–766, 2017. (O que é a área e o que ela deve à estatística. Em inglês.)
-- TUKEY, John W. The future of data analysis. *The Annals of Mathematical Statistics*, v. 33, n. 1, p. 1–67, 1962. (O texto em que Tukey defende a análise de dados como ciência. Em inglês.)
-- GRUS, Joel. *Data science do zero*. 2. ed. Rio de Janeiro: Alta Books. Cap. 1. (Outra apresentação da área, com exemplos de empresas.)
-- O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science*. Sebastopol: O'Reilly Media, 2014. Cap. 1. (A discussão sobre o que é a área e a ideia de datificação. Em inglês.)

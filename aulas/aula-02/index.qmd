@@ -24,7 +24,7 @@ Nesta aula não há nada para me entregar.
 |---|:-:|
 | Criar a conta Google, abrir o Colab e rodar a primeira célula seguindo a página [Ambiente](../../ambiente.qmd) | 30 min |
 | Ler a [seção 1.1](../../livro/1-1-o-que-e-ciencia-de-dados.qmd) do nosso livro, anotando as ideias principais | 1h10 |
-| Fazer o [Pratique](../../livro/1-1-o-que-e-ciencia-de-dados.qmd#pratique) da seção 1.1 e só depois conferir as respostas no [Apêndice A](../../livro/apendice-a-respostas.qmd#respostas-1-1) | 40 min |
+| Fazer os [exercícios](../../livro/1-1-o-que-e-ciencia-de-dados.qmd#exercicios) da seção 1.1 e só depois conferir as respostas no [Apêndice A](../../livro/apendice-a-respostas.qmd#respostas-1-1) | 40 min |
 | Listar dez situações do seu dia a dia que geram dados (celular, banco, transporte, compras) e, para cada uma, quem guarda esses dados | 40 min |
 | Anotar as dúvidas para levar à próxima aula | 20 min |
 | **Total** | **3h20** |

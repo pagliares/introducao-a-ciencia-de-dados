@@ -187,6 +187,8 @@ const capa = `
 #show table: sem-recuo
 #show figure: sem-recuo
 #show quote: sem-recuo
+// Trechos em destaque (> no texto): recuados, com um traço à esquerda, como no site.
+#show quote.where(block: true): it => block(width: 100%, above: 1.4em, below: 1.4em, inset: (left: 1.2em, right: 1.2em, y: 0.3em), stroke: (left: 2.5pt + rgb("#ced3dc")), it.body)
 #show block: sem-recuo
 `;
 

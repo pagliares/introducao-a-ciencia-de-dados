@@ -17,7 +17,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SITE = "https://pagliares.github.io/introducao-a-ciencia-de-dados/livro/"
 COLAB = ("https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados"
          "/blob/main/livro/notebooks/capitulo-{}.ipynb")
-SEM_NUMERO = {"Exercícios", "Pratique", "Resumo", "Fontes"}  # como em recursos/livro-numeracao.lua
+SEM_NUMERO = {"Exercícios", "Respostas", "Resumo", "Fontes"}  # como em recursos/livro-numeracao.lua
 SO_LEITURA = ("vendas.groupby",)  # exemplo da seção 4.6 que não é para executar
 
 
@@ -56,7 +56,7 @@ def celulas_da_secao(arquivo):
                 titulos = []
             apresentacao, i = "", fim
         elif linha.startswith("## "):
-            nome = re.sub(r" \{#[^}]*\}$", "", linha[3:])
+            nome = re.sub(r" \{#.*\}$", "", linha[3:])
             if nome in SEM_NUMERO:
                 break  # os exercícios e as respostas ficam só no livro
             n += 1
@@ -72,7 +72,7 @@ def celulas_da_secao(arquivo):
     pagina = SITE + arquivo.with_suffix(".html").name
     inicio = texto(f"## {titulo}\n\nA explicação está na [seção {secao} do livro]({pagina}).")
     exercicios = [texto("### Exercícios\n\nUse a célula abaixo para os exercícios que pedem código."),
-                  codigo("# Escreva aqui o seu código")]
+                codigo("# Escreva aqui o seu código")]
     return [inicio, *celulas, *exercicios]
 
 
@@ -87,7 +87,10 @@ def main():
                   f"({COLAB.format(numero)})\n\n"
                   "Códigos do livro *Introdução à Ciência de Dados* · "
                   "Prof. Rodrigo Martins Pagliares · ICSA/UNIFAL-MG"),
-            texto("Execute cada célula com **Shift+Enter**, na ordem. Para guardar suas alterações, "
+            texto("Execute cada célula com **Shift+Enter**, na ordem. Na primeira vez, a execução demora "
+                  "alguns segundos, porque o Colab precisa se conectar a um computador remoto. Se aparecer "
+                  "o aviso “este notebook não é de autoria do Google”, clique em **Executar assim mesmo**. "
+                  "Para guardar suas alterações, "
                   "use **Arquivo → Salvar uma cópia no Drive**."),
         ]
         for secao in re.findall(rf"- livro/({numero}-\d+-\S+\.qmd)", menu):

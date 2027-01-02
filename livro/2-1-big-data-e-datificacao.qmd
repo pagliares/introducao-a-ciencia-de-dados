@@ -149,7 +149,7 @@ Tire uma dessas condições e a história muda. Sem celular barato, por exemplo,
 
 ## Quando o dado vira produto
 
-O dado que sobra de uma atividade pode servir para construir outra coisa. Um **produto de dados** (*data product*) é um produto que funciona à base de dados e, em geral, melhora quando recebe mais deles. O @quadro-produtos-de-dados traz quatro exemplos.
+O dado gerado por uma atividade pode servir para construir outra coisa. Um **produto de dados** (*data product*) é um produto que funciona à base de dados e, em geral, melhora quando recebe mais deles. O @quadro-produtos-de-dados traz quatro exemplos.
 
 ::: {#quadro-produtos-de-dados}
 Quatro produtos de dados

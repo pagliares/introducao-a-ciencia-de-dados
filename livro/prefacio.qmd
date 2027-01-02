@@ -6,7 +6,7 @@ Elaborei este livro para reunir, em português e de forma sistematizada, os prin
 
 Os conteúdos das aulas são acompanhados de explicações e exemplos próprios, desenvolvidos sob a minha orientação e revisão.
 
-Escrevo para você, que está iniciando a sua formação em Ciência de Dados. Não é preciso ter conhecimentos prévios de programação ou estatística. A linguagem Python é introduzida no capítulo 4, a partir dos conceitos fundamentais. Nos capítulos anteriores, apresento pequenos trechos de código, com caráter ilustrativo, para que você se familiarize com a aplicação prática dos conceitos estudados.
+Escrevo para você, que está iniciando a sua formação em Ciência de Dados. Não é preciso ter conhecimentos prévios de programação ou estatística. A linguagem de programação Python é introduzida no capítulo 4, a partir dos conceitos fundamentais. Nos capítulos anteriores, apresento pequenos trechos de código, com caráter ilustrativo, para que você se familiarize com a aplicação prática dos conceitos estudados.
 
 Muitos exemplos vêm do Sul de Minas: o café, as contas das prefeituras, o emprego nas cidades da região. Dados de perto são mais fáceis de questionar, porque você conhece os lugares por trás dos números.
 
