@@ -748,6 +748,7 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Sistema autor-data da NBR 10520:2023. Na frase: "Segundo Grus (2016, cap. 2)". Entre parênteses: (O'Neil; Schutt, 2014), sem caixa-alta. Com quatro autores ou mais, o primeiro e *et al.* Obras do mesmo autor e ano levam a, b na citação e na referência.
 - As referências seguem a NBR 6023, em ordem alfabética, na lista "Obras citadas" das Fontes. O que não é citado no texto fica em "Para ir além". O comentário curto depois de cada referência continua.
 - Livros-texto com os dados do programa de ensino, com o capítulo no lugar da página: as edições digitais não têm página fixa. Não se inventa página.
+- Cita-se a edição consultada. De Grus, o professor usa a edição em inglês, e é ela que aparece (2. ed., O'Reilly, 2019). A referência lembra que a edição brasileira, a do programa de ensino, está na biblioteca virtual. O programa de ensino não muda.
 - Só se atribui a um autor o que foi conferido na obra, num texto público dela ou nos slides que a traduziam, guardados no histórico do repositório. O que é do professor continua em primeira pessoa.
 - "Acesso em" é o dia em que o endereço entrou no livro. Em dados de órgãos públicos, o ano é o do dado. Páginas sem data levam o ano da consulta entre colchetes.
 - `scripts/conferir_citacoes_livro.py` confere se toda citação tem referência, se toda referência é citada e a ordem da lista.

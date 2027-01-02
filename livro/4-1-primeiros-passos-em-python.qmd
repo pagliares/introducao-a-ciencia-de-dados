@@ -15,7 +15,7 @@ Uma calculadora resolve. Mas amanhã o preço muda, o vizinho quer a mesma conta
 
 Um programa é uma conta que você escreve uma vez e usa quantas quiser. Nesta seção você vai escrever o primeiro. Os preços e os custos são inventados.
 
-A ordem dos assuntos deste capítulo segue o curso rápido de Python de Grus (2016, cap. 2), com outros exemplos. Quem preferir um ritmo mais lento encontra os mesmos assuntos desta seção em Perkovic (2016, caps. 1 e 2) e no tutorial oficial da linguagem (Python Software Foundation, 2026).
+A ordem dos assuntos deste capítulo segue o curso rápido de Python de Grus (2019, cap. 2), com outros exemplos. Quem preferir um ritmo mais lento encontra os mesmos assuntos desta seção em Perkovic (2016, caps. 1 e 2) e no tutorial oficial da linguagem (Python Software Foundation, 2026).
 
 Este capítulo só funciona se você **digitar e executar** os exemplos. Ler código sem executar é como aprender a nadar por correspondência.
 
@@ -227,7 +227,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-1).
 
 Obras citadas:
 
-- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Cap. 2. (O curso relâmpago de Python que as aulas seguem.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 2. (O curso relâmpago de Python que as aulas seguem. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
 - PERKOVIC, Ljubomir. *Introdução à computação usando Python: um foco no desenvolvimento de aplicações*. Rio de Janeiro: LTC, 2016. Caps. 1 e 2. (Uma apresentação mais lenta, com muitos exercícios.)
 - PETERS, Tim. *PEP 20: The Zen of Python*. 2004. Disponível em: <https://peps.python.org/pep-0020/>. Acesso em: 23 dez. 2026. (O texto que aparece com `import this`. Circulou pela primeira vez em 1999. Em inglês.)
 - PYTHON SOFTWARE FOUNDATION. *O tutorial de Python*. [S. l.], 2026. Disponível em: <https://docs.python.org/pt-br/3/tutorial/>. Acesso em: 23 dez. 2026. (O tutorial oficial, em português. Esta seção corresponde aos caps. 1 a 3.)

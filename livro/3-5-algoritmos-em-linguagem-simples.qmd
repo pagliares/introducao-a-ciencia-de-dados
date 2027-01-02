@@ -11,7 +11,7 @@ Três perguntas sobre os 146 municípios do Sul de Minas, com dados do IBGE (202
 2. Perdemos os dados de um município. Pela localização, ele é cafeeiro **ou não**?
 3. Dá para separar os municípios em **grupos** parecidos, sem dizer antes que grupos são esses?
 
-As três parecem semelhantes e pedem ferramentas diferentes. Nesta seção você vai conhecer uma para cada: a regressão linear, os vizinhos mais próximos e o k-médias. São os três algoritmos básicos de O'Neil e Schutt (2014, cap. 3), e Grus (2016, caps. 12, 14 e 20) programa todos eles do zero. São simples, antigas e continuam em uso. Quem as entende bem já compreende a ideia por trás de boa parte das outras.
+As três parecem semelhantes e pedem ferramentas diferentes. Nesta seção você vai conhecer uma para cada: a regressão linear, os vizinhos mais próximos e o k-médias. São os três algoritmos básicos de O'Neil e Schutt (2014, cap. 3), e Grus (2019, caps. 12, 14 e 20) programa todos eles do zero. São simples, antigas e continuam em uso. Quem as entende bem já compreende a ideia por trás de boa parte das outras.
 
 ## O que é um algoritmo
 
@@ -292,7 +292,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-3-5).
 Obras citadas:
 
 - BREIMAN, Leo. Statistical modeling: the two cultures. *Statistical Science*, v. 16, n. 3, p. 199–231, 2001. (Acertar ou explicar. Em inglês.)
-- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Caps. 12, 14 e 20. (Vizinhos, regressão e agrupamento programados do zero, em Python.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Caps. 12, 14 e 20. (Vizinhos, regressão e agrupamento programados do zero, em Python. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
 - IBGE. *Censo Demográfico 2022*: tabela 4709. Rio de Janeiro: IBGE, 2022a. Disponível em: <https://sidra.ibge.gov.br/tabela/4709>. Acesso em: 23 dez. 2026. (A população.)
 - IBGE. *Produção Agrícola Municipal 2024*: tabela 1613. Rio de Janeiro: IBGE, 2024. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. Acesso em: 23 dez. 2026. (O café. As localizações dos municípios vêm da [API de malhas](https://servicodados.ibge.gov.br/api/docs/malhas?versao=3).)
 - IBGE. *Produto Interno Bruto dos Municípios 2022*: tabela 5938. Rio de Janeiro: IBGE, 2022b. Disponível em: <https://sidra.ibge.gov.br/tabela/5938>. Acesso em: 23 dez. 2026. (O PIB.)

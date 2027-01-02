@@ -33,7 +33,7 @@ Isso muda o modo de pensar. Com uma máquina, o defeito é um acidente. Com milh
 
 ## Dividir, juntar, somar
 
-Como pôr cem computadores para contar palavras sem que um atrapalhe o outro? Dean e Ghemawat (2004), dois engenheiros do Google, publicaram uma receita que ficou famosa, o **MapReduce**. Grus (2016, cap. 25) a programa em Python. A @figura-contar-em-equipe mostra como ela funciona.
+Como pôr cem computadores para contar palavras sem que um atrapalhe o outro? Dean e Ghemawat (2004), dois engenheiros do Google, publicaram uma receita que ficou famosa, o **MapReduce**. Grus (2019, cap. 25) a programa em Python. A @figura-contar-em-equipe mostra como ela funciona.
 
 ::: {#figura-contar-em-equipe}
 Como contar palavras em equipe com o MapReduce
@@ -191,7 +191,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-8).
 Obras citadas:
 
 - DEAN, Jeffrey; GHEMAWAT, Sanjay. MapReduce: simplified data processing on large clusters. In: SYMPOSIUM ON OPERATING SYSTEMS DESIGN AND IMPLEMENTATION, 6., 2004, San Francisco. *Proceedings* [...]. Berkeley: USENIX, 2004. Disponível em: <https://courses.cs.cornell.edu/cs5410/2008fa/Readings/mapreduce-osdi04.pdf>. Acesso em: 23 dez. 2026. (O artigo original, com os números de agosto de 2004.)
-- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Cap. 25. (MapReduce em Python, com outros exemplos.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 25. (MapReduce em Python, com outros exemplos. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
 - O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Caps. 9 e 14. (MapReduce e o trabalho de engenharia, em inglês.)
 - REIS, Joe; HOUSLEY, Matt. *Fundamentos de engenharia de dados*. São Paulo: Novatec, 2023. (Uma visão geral da profissão e do caminho dos dados.)
 

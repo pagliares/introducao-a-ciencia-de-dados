@@ -11,7 +11,7 @@ Depois que o dinheiro sai, é tarde. Por isso os bancos tentam reconhecer a tran
 
 ## Um gráfico para ver, outro para mostrar
 
-Fazemos gráficos por dois motivos, como lembra Grus (2016, cap. 3). O primeiro é **explorar**: o gráfico é para mim, rápido e feio, e serve para eu descobrir o que há nos dados. O segundo é **comunicar**: já descobri, e agora quero que outra pessoa veja o mesmo em cinco segundos.
+Fazemos gráficos por dois motivos, como lembra Grus (2019, cap. 3). O primeiro é **explorar**: o gráfico é para mim, rápido e feio, e serve para eu descobrir o que há nos dados. O segundo é **comunicar**: já descobri, e agora quero que outra pessoa veja o mesmo em cinco segundos.
 
 A pergunta escolhe o desenho, como mostra o @quadro-pergunta-e-grafico.
 
@@ -46,7 +46,7 @@ Fonte: elaboração do autor, com dados do IBGE (2024). [Baixar os dados](dados/
 
 À esquerda, a colheita parece ter se multiplicado por nove ou dez. Ela cresceu 35%. O truque está no pé do gráfico: o eixo começa em 500. Numa barra, o olho compara **comprimentos**, e cortar o começo destrói a comparação.
 
-Regra: **barras começam no zero**. Grus (2016, cap. 3) e Wilke (2019) insistem nela. Linhas podem começar em outro valor, porque nelas o olho segue a inclinação, desde que o eixo esteja bem marcado. O programa de gráficos nem sempre faz a escolha certa sozinho.
+Regra: **barras começam no zero**. Grus (2019, cap. 3) e Wilke (2019) insistem nela. Linhas podem começar em outro valor, porque nelas o olho segue a inclinação, desde que o eixo esteja bem marcado. O programa de gráficos nem sempre faz a escolha certa sozinho.
 
 ### Do registro ao indicador
 
@@ -223,7 +223,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-4).
 
 Obras citadas:
 
-- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Cap. 3. (Os gráficos da aula, com `matplotlib`.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 3. (Os gráficos da aula, com `matplotlib`. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
 - IBGE. *Produção Agrícola Municipal 2024*: tabela 1613. Rio de Janeiro: IBGE, 2024. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. Acesso em: 23 dez. 2026. (A colheita de 2022 a 2024.)
 - O POVO+. *A cada R$ 100 em golpes no Pix, instituições devolvem apenas R$ 8,90*. 24 jul. 2026. Disponível em: <https://mais.opovo.com.br/reportagens-especiais/2026/07/24/a-cada-rs-100-em-golpes-no-pix-instituicoes-devolvem-apenas-rs-890.html>. Acesso em: 23 dez. 2026. (Dados do Banco Central, de janeiro de 2022 a abril de 2026.)
 - O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 9. (Visualização e detecção de fraudes em pagamentos, em inglês.)
