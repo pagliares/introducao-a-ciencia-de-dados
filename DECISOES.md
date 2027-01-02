@@ -732,3 +732,11 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 ## 2027-01-02 · Nova versão do prefácio
 
 **Decidido.** O professor reescreveu os três primeiros parágrafos do prefácio. Depois da avaliação, eles ficaram em primeira pessoa, sem repetição, e dizem que as explicações e os exemplos foram desenvolvidos sob a orientação e a revisão dele, de acordo com a nota sobre o uso de inteligência artificial. Os exemplos do Sul de Minas, o hábito de perguntar e o agradecimento continuam como estavam. A data passa a janeiro de 2027.
+
+## 2027-01-02 · Nova revisão do capítulo 1 do livro
+
+**Em avaliação.** O professor releu o capítulo 1 e a capa. As mudanças desta rodada:
+
+- Subtítulo da capa: "Com Python e dados do Sul de Minas Gerais", para quem é de outro estado. No texto do livro, continua "Sul de Minas", o nome corrente da região.
+- Nota depois do sumário do PDF: passa a dizer, em duas frases, para que o livro foi feito. As ideias são do professor, numa versão curta, porque o parágrafo inteiro já abre o prefácio.
+- "Como usar este livro" ganha um parágrafo de abertura, que diz o que o aluno encontra ali.

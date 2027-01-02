@@ -2,7 +2,7 @@
 title: "Apêndice A · Respostas do Pratique"
 ---
 
-Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta é um exemplo, e a sua pode ser diferente e boa.
+Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. Nas perguntas abertas, a resposta do livro é apenas um exemplo: a sua pode ser diferente e também estar correta.
 
 ## Seção 1.1 · O que é ciência de dados? {#respostas-1-1}
 
