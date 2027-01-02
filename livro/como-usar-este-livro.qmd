@@ -13,16 +13,16 @@ São seis capítulos, divididos em seções numeradas. O começo de cada seção
 - **Negrito** marca um termo importante, em geral onde ele é explicado, ou uma ideia que merece atenção.
 - *Itálico* entre parênteses traz o nome que o mercado usa em inglês: aprendizado de máquina (*machine learning*).
 - `Letra de máquina` indica código, nomes de arquivo e resultados do programa.
-- Nos textos, os decimais têm vírgula (3,5). No código, têm ponto (`3.5`), porque o Python exige.
+- Nos textos, os decimais têm vírgula (3,5). No código, têm ponto (`3.5`), porque a linguagem Python exige.
 - Dados inventados são identificados como inventados. Os dados reais têm a fonte indicada.
 - O resultado de um código vem logo abaixo dele ou na frase seguinte.
 
 ## Como executar os códigos
 
-Use o Google Colab, que é gratuito e roda no navegador. Cada capítulo tem um notebook com os códigos prontos: [1](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-1.ipynb), [2](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-2.ipynb), [3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), [4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb), [5](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-5.ipynb) e [6](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-6.ipynb). Abra-o com uma conta Google, clique numa célula e aperte **Shift+Enter**. Para começar um notebook vazio, entre em <https://colab.research.google.com>. A página [Ambiente](../ambiente.qmd) explica também como instalar o Python no seu computador.
+Use o Google Colab, que é gratuito e roda no navegador. Cada capítulo tem um notebook com os códigos prontos: [1](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-1.ipynb), [2](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-2.ipynb), [3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), [4](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-4.ipynb), [5](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-5.ipynb) e [6](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-6.ipynb). Abra-o com uma conta Google, clique numa célula e aperte **Shift+Enter**. Para começar um notebook vazio, entre em <https://colab.research.google.com>. A página [Ambiente](../ambiente.qmd) explica também como instalar Python no seu computador.
 
 - **Execute na ordem.** Dentro de uma seção, um trecho pode usar variáveis e funções criadas nos anteriores. Se aparecer `NameError`, volte e execute o que ficou para trás.
-- **Digite, principalmente no capítulo 4.** Se travar, compare com o notebook do capítulo. Não copie do PDF: a cópia pode perder os recuos, e no Python eles fazem parte do código.
+- **Digite, principalmente no capítulo 4.** Se travar, compare com o notebook do capítulo. Não copie do PDF: a cópia pode perder os recuos, e em Python eles fazem parte do código.
 - **Mude alguma coisa.** Troque um valor, tente prever o resultado e execute de novo.
 
 ## Como aproveitar o "Pratique"

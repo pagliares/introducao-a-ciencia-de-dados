@@ -87,7 +87,10 @@ def main():
                   f"({COLAB.format(numero)})\n\n"
                   "Códigos do livro *Introdução à Ciência de Dados* · "
                   "Prof. Rodrigo Martins Pagliares · ICSA/UNIFAL-MG"),
-            texto("Execute cada célula com **Shift+Enter**, na ordem. Para guardar suas alterações, "
+            texto("Execute cada célula com **Shift+Enter**, na ordem. Na primeira vez, a execução demora "
+                  "alguns segundos, porque o Colab precisa se conectar a um computador remoto. Se aparecer "
+                  "o aviso “este notebook não é de autoria do Google”, clique em **Executar assim mesmo**. "
+                  "Para guardar suas alterações, "
                   "use **Arquivo → Salvar uma cópia no Drive**."),
         ]
         for secao in re.findall(rf"- livro/({numero}-\d+-\S+\.qmd)", menu):

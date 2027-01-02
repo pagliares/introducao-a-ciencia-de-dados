@@ -753,3 +753,6 @@ Para seguir a ordem do capítulo, os temas das aulas 7 a 9 mudaram no cronograma
 - Seção 1.1.6: ganha um parágrafo de abertura.
 - Seção 1.1.6: o capítulo 4 ensina os fundamentos de Python, e não "Python".
 - Seção 1.1.7: na linha do carro por aplicativo, o registro passa a incluir a hora, e a pergunta passa a ser uma que esses dados respondem.
+- Seção 1.1.8: aviso de que a primeira execução no Colab demora alguns segundos e de como passar pelo aviso de autoria (textos conferidos na versão em português do Colab). A nota também está no início dos seis notebooks.
+- Seção 1.1.8: abertura menos informal ("Como primeiro exemplo…") e título "Um primeiro contato com o código". O título muda só na 1.1, que é mesmo o primeiro contato; as demais seções mantêm "Uma espiada no código".
+- Livro inteiro: "a linguagem de programação Python" na primeira menção de cada capítulo, "a linguagem Python" quando a frase pedir artigo e "Python" sem artigo nos demais casos. Nunca "o Python" nem "a Python". Aqui entram o capítulo 1 e as páginas iniciais; os demais capítulos vão em outro PR.

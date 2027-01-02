@@ -385,7 +385,7 @@ A **Target**, uma grande rede de lojas dos Estados Unidos, usou o histórico de 
 
 Essa pergunta volta na aula de ética.
 
-# Uma espiada no código
+# Um primeiro contato com o código
 
 ::: {.secao-livro}
 Nosso livro, seção 1.1
@@ -394,10 +394,10 @@ Nosso livro, seção 1.1
 ## A queda de 2021 em Python
 
 ::: {.secao-livro}
-Nosso livro 1.1 · *Uma espiada no código*
+Nosso livro 1.1 · *Um primeiro contato com o código*
 :::
 
-Você ainda não precisa entender Python. É só para ver a cara do trabalho:
+Você ainda não precisa entender Python. Este é um primeiro exemplo:
 
 ```python
 producao_2020 = 939723   # toneladas

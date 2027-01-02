@@ -120,7 +120,7 @@ O computador calcula a média com o valor errado sem reclamar. Desconfiar é tar
 
 Uma definição também fica mais clara quando dizemos o que ela deixa de fora. Você vai encontrar o termo "ciência de dados" em notícias, cursos e vagas de emprego, nem sempre com o mesmo sentido. Estes cinco lembretes evitam os mal-entendidos mais comuns:
 
-- **Não é só programar.** Python é a ferramenta que usaremos, e você vai aprender os seus fundamentos no capítulo 4. Um programa que roda sem erros pode responder à pergunta errada.
+- **Não é só programar.** A linguagem de programação Python é a ferramenta que usaremos, e você vai aprender os seus fundamentos no capítulo 4. Um programa que roda sem erros pode responder à pergunta errada.
 - **Não é só ter muitos dados.** A análise do café usou 25 números. Uma boa pergunta com poucos dados vale mais do que milhões de linhas sem pergunta.
 - **Não é só fazer gráficos e painéis.** Eles mostram o que aconteceu. Falta interpretar, desconfiar e apoiar uma decisão.
 - **Não é sinônimo de inteligência artificial.** Um modelo de aprendizado de máquina (*machine learning*), que aprende padrões a partir de exemplos, é uma das ferramentas da área. Muitos problemas se resolvem sem ele.
@@ -145,9 +145,9 @@ As perguntas da última coluna parecem inofensivas. Mas os mesmos registros, jun
 
 Guarde uma pergunta para o resto do curso: além de "o que dá para descobrir com estes dados?", pergunte "eu deveria?". Ela volta na seção [4.8](4-8-etica-e-responsabilidade.qmd).
 
-## Uma espiada no código
+## Um primeiro contato com o código
 
-Você ainda não precisa entender Python. Só para ver a cara do trabalho, este é o cálculo da queda de 2021. Ele está pronto no [notebook do capítulo 1](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-1.ipynb), que abre no Google Colab com uma conta Google. Clique na célula do código e aperte **Shift+Enter** para executar.
+Você ainda não precisa entender Python. Como primeiro exemplo, este é o cálculo da queda de 2021. Ele está pronto no [notebook do capítulo 1](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-1.ipynb), que abre no Google Colab com uma conta Google. Clique na célula do código e aperte **Shift+Enter** para executar. Na primeira vez, a execução demora alguns segundos, porque o Colab precisa se conectar a um computador remoto. Se aparecer o aviso “este notebook não é de autoria do Google”, clique em **Executar assim mesmo**.
 
 ```python
 producao_2020 = 939723   # toneladas
@@ -157,7 +157,7 @@ variacao = (producao_2021 - producao_2020) / producao_2020 * 100
 print(round(variacao, 1))
 ```
 
-O resultado é `-39.7`, a queda de 40% do começo da seção. O sinal de menos indica queda, e o Python usa ponto no lugar da vírgula decimal.
+O resultado é `-39.7`, a queda de 40% do começo da seção. O sinal de menos indica queda, e a linguagem Python usa ponto no lugar da vírgula decimal.
 
 ### Como ler a fórmula
 
@@ -167,7 +167,7 @@ A linha que começa com `variacao` calcula uma **variação percentual**. Ela re
 2. **A comparação com o ponto de partida.** Dividimos a diferença pela produção de 2020, o ano inicial, e chegamos a cerca de -0,397. Sozinha, a diferença não diz se a queda foi grande: perder 372 mil toneladas pesa muito para quem colhia 940 mil e pesaria bem menos para quem colhesse 10 milhões.
 3. **A porcentagem.** Multiplicar por 100 transforma -0,397 em -39,7%. O `round(variacao, 1)` arredonda o resultado para uma casa decimal.
 
-Dois cuidados evitam os erros mais comuns. Divida sempre pelo valor **inicial**: dividir pela produção de 2021 daria -65,8%, uma queda que não aconteceu. E mantenha os parênteses: o Python, como a matemática, divide e multiplica antes de subtrair, e sem eles a conta seria outra.
+Dois cuidados evitam os erros mais comuns. Divida sempre pelo valor **inicial**: dividir pela produção de 2021 daria -65,8%, uma queda que não aconteceu. E mantenha os parênteses: a linguagem Python, como a matemática, divide e multiplica antes de subtrair, e sem eles a conta seria outra.
 
 ## Pratique
 
