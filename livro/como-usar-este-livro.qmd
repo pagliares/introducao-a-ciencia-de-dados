@@ -15,7 +15,7 @@ São seis capítulos, divididos em seções numeradas. O começo de cada seção
 - `Letra de máquina` indica código, nomes de arquivo e resultados do programa.
 - Nos textos, os decimais têm vírgula (3,5). No código, têm ponto (`3.5`), porque o Python exige.
 - Dados inventados são identificados como inventados. Os dados reais têm a fonte indicada.
-- **Nome e ano entre parênteses** dizem de quem é a ideia ou de onde vem o dado, como manda a ABNT: "Segundo Grus (2016, cap. 2)" ou (O'Neil; Schutt, 2014). A referência completa está nas Fontes, no fim da seção. Quando o livro citado foi lido em formato digital, sem páginas fixas, indico o capítulo. Em dados do IBGE e de outros órgãos, o ano é o do dado.
+- **Nome e ano entre parênteses** dizem de quem é a ideia ou de onde vem o dado, como manda a ABNT: "Segundo Grus (2019, cap. 2)" ou (O'Neil; Schutt, 2014). A referência completa está nas Fontes, no fim da seção. Quando o livro citado foi lido em formato digital, sem páginas fixas, indico o capítulo. Em dados do IBGE e de outros órgãos, o ano é o do dado.
 - O resultado de um código vem logo abaixo dele ou na frase seguinte.
 
 ## Como executar os códigos

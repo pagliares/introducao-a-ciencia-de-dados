@@ -17,7 +17,7 @@ Uma loja anotou as vendas do dia assim:
 
 Para uma pessoa, são três valores em reais. Para o Python, são três textos, e somá-los daria uma colagem. O problema é comum: boa parte dos dados brasileiros chega com `R$`, com ponto nos milhares e com vírgula nos centavos.
 
-Ao fim desta seção, você vai ter uma ferramenta que transforma qualquer texto desses em número. Para isso, precisamos aprender a criar ferramentas, que são as **funções**, e a mexer em **textos**. Grus (2016, cap. 2) passa pelos dois assuntos depressa, e Perkovic (2016, caps. 3 e 4), com mais calma e muitos exercícios.
+Ao fim desta seção, você vai ter uma ferramenta que transforma qualquer texto desses em número. Para isso, precisamos aprender a criar ferramentas, que são as **funções**, e a mexer em **textos**. Grus (2019, cap. 2) passa pelos dois assuntos depressa, e Perkovic (2016, caps. 3 e 4), com mais calma e muitos exercícios.
 
 ## Funções: ferramentas com nome
 
@@ -263,7 +263,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-2).
 
 Obras citadas:
 
-- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Cap. 2. (Funções, *strings* e exceções, em ritmo mais rápido.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 2. (Funções, *strings* e exceções, em ritmo mais rápido. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
 - PERKOVIC, Ljubomir. *Introdução à computação usando Python: um foco no desenvolvimento de aplicações*. Rio de Janeiro: LTC, 2016. Caps. 3 e 4. (Funções e textos, com muitos exercícios.)
 - PYTHON SOFTWARE FOUNDATION. *Métodos de string*. [S. l.], 2026a. Disponível em: <https://docs.python.org/pt-br/3/library/stdtypes.html#string-methods>. Acesso em: 23 dez. 2026. (A lista completa, em português.)
 - PYTHON SOFTWARE FOUNDATION. *O tutorial de Python*. [S. l.], 2026b. Disponível em: <https://docs.python.org/pt-br/3/tutorial/>. Acesso em: 23 dez. 2026. (Funções estão no cap. 4, módulos no 6 e exceções no 8. Em português.)

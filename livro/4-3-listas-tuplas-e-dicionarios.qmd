@@ -9,7 +9,7 @@ Os códigos desta seção estão no [notebook do capítulo 4](https://colab.rese
 
 Até aqui, cada variável guardou um valor. Agora imagine as vendas de uma feira com 300 barracas. Criar `venda1`, `venda2`, `venda3` até `venda300` não tem cabimento, e nenhum laço consegue percorrer nomes assim.
 
-Precisamos de caixas em que caibam muitos valores. O Python tem quatro que você usará sempre, descritas em Grus (2016, cap. 2) e no tutorial oficial (Python Software Foundation, 2026b). A escolha depende da pergunta que pretende fazer:
+Precisamos de caixas em que caibam muitos valores. O Python tem quatro que você usará sempre, descritas em Grus (2019, cap. 2) e no tutorial oficial (Python Software Foundation, 2026b). A escolha depende da pergunta que pretende fazer:
 
 | Caixa | Pergunta que ela responde bem | Exemplo |
 |---|---|---|
@@ -306,7 +306,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-3).
 
 Obras citadas:
 
-- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Cap. 2. (As mesmas estruturas, com outros exemplos.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 2. (As mesmas estruturas, com outros exemplos. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
 - IBGE. *Censo Demográfico 2022*: tabela 4709. Rio de Janeiro: IBGE, 2022. Disponível em: <https://sidra.ibge.gov.br/tabela/4709>. Acesso em: 23 dez. 2026. (A população dos três municípios.)
 - IBGE. *Produção Agrícola Municipal 2024*: tabela 1613. Rio de Janeiro: IBGE, 2024. Disponível em: <https://sidra.ibge.gov.br/tabela/1613>. Acesso em: 23 dez. 2026. (O café dos três municípios. As vendas, os preços e as respostas da feira são inventados.)
 - PYTHON SOFTWARE FOUNDATION. *collections: tipos de dados de contêineres*. [S. l.], 2026a. Disponível em: <https://docs.python.org/pt-br/3/library/collections.html>. Acesso em: 23 dez. 2026. (`Counter` e `defaultdict`, em português.)

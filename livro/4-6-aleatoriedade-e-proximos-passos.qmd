@@ -28,7 +28,7 @@ print(random.choice(["cara", "coroa"]))      # um item da lista
 
 Com `random.seed(10)`, você deve ver os mesmos resultados que eu: `0.5714025946899135`, `4` e `coroa`.
 
-Como um sorteio pode dar o mesmo resultado? Porque não é bem um sorteio. O computador segue uma conta complicada que produz números **pseudoaleatórios**: parecem sorteados, mas saem todos de um ponto de partida, a **semente** (*seed*). Mesma semente, mesma sequência. Grus (2016, cap. 2) chama a atenção para isso logo ao apresentar o módulo.
+Como um sorteio pode dar o mesmo resultado? Porque não é bem um sorteio. O computador segue uma conta complicada que produz números **pseudoaleatórios**: parecem sorteados, mas saem todos de um ponto de partida, a **semente** (*seed*). Mesma semente, mesma sequência. Grus (2019, cap. 2) chama a atenção para isso logo ao apresentar o módulo.
 
 Isso é uma vantagem. Se o seu trabalho usa sorteio, fixe a semente, e qualquer pessoa poderá conferir o resultado. Mas não vá trocando a semente até sair o número de que você gosta. Isso é trapaça, mesmo sem intenção.
 
@@ -85,7 +85,7 @@ O modelo tem suas simplificações: ignora o dia 29 de fevereiro e supõe que to
 
 ## Duas ferramentas para terminar
 
-As duas também encerram o curso rápido de Grus (2016, cap. 2).
+As duas também encerram o curso rápido de Grus (2019, cap. 2).
 
 ### `zip`: andar em duas listas ao mesmo tempo
 
@@ -206,7 +206,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-4-6).
 
 Obras citadas:
 
-- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Cap. 2. (O fim do curso relâmpago: `random`, `zip`, `assert`, classes e geradores.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 2. (O fim do curso relâmpago: `random`, `zip`, `assert`, classes e geradores. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
 - O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 9. (Programar em dupla e escrever código que outros consigam ler. Em inglês.)
 - PYTHON SOFTWARE FOUNDATION. *random: gera números pseudoaleatórios*. [S. l.], 2026. Disponível em: <https://docs.python.org/pt-br/3/library/random.html>. Acesso em: 23 dez. 2026. (A documentação do módulo, em português.)
 - VANDERPLAS, Jake. *Guia do Python para data science: ferramentas essenciais para trabalhar com dados*. Rio de Janeiro: Alta Books, 2025. (NumPy, pandas, Matplotlib e scikit-learn.)

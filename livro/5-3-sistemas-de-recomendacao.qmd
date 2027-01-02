@@ -33,7 +33,7 @@ Pouca gente dá notas. Então os serviços observam o comportamento: você viu a
 
 ## Primeira tentativa: o mais popular
 
-Sigo aqui o caminho de Grus (2016, cap. 23), que começa pelo mais popular e só depois passa às pessoas parecidas. A regra mais simples é recomendar a todos o que tem a maior média. Para Ana, as médias dos dois filmes que faltam são:
+Sigo aqui o caminho de Grus (2019, cap. 23), que começa pelo mais popular e só depois passa às pessoas parecidas. A regra mais simples é recomendar a todos o que tem a maior média. Para Ana, as médias dos dois filmes que faltam são:
 
 - *Lisbela e o Prisioneiro*: (5 + 2 + 4) ÷ 3 = 3,7
 - *Bacurau*: (4 + 5 + 2) ÷ 3 = 3,7
@@ -170,7 +170,7 @@ As respostas estão no [Apêndice A](apendice-a-respostas.qmd#respostas-5-3).
 Obras citadas:
 
 - GOMEZ-URIBE, Carlos A.; HUNT, Neil. The Netflix recommender system: algorithms, business value, and innovation. *ACM Transactions on Management Information Systems*, v. 6, n. 4, 2015. Disponível em: <https://doi.org/10.1145/2843948>. Acesso em: 23 dez. 2026. (Os 80% das horas vindas de recomendação e 20% da busca, medidos pela própria empresa.)
-- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Cap. 23. (Recomendação em Python, com notas reais de filmes.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Cap. 23. (Recomendação em Python, com notas reais de filmes. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
 - O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Cap. 8. (Um sistema de recomendação contado por quem o construiu, em inglês.)
 - PARISER, Eli. *O filtro invisível: o que a internet está escondendo de você*. Rio de Janeiro: Zahar, 2012. (O livro que popularizou a expressão "bolha de filtro". O original é de 2011.)
 

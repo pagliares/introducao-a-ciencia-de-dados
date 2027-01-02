@@ -21,7 +21,7 @@ São 381 divisas. Que perguntas esse desenho responde e a tabela não respondia?
 
 **Quem tem mais vizinhos?** Alfenas e Carmo do Rio Claro, com dez cada. A média é cinco. Contar as ligações de cada um é a medida de importância mais simples, o **grau** (*degree*).
 
-**Quem está no meio do caminho?** Para cada par de municípios, procurei o caminho que atravessa menos divisas e contei por onde passa. Alfenas aparece em cerca de um quarto de todos os pares. Essa medida se chama **intermediação** (*betweenness*). As duas medidas são explicadas por O'Neil e Schutt (2014, cap. 10), e Grus (2016, cap. 22) programa a segunda passo a passo. Quem tem intermediação alta liga partes que, sem ele, ficariam mais distantes.
+**Quem está no meio do caminho?** Para cada par de municípios, procurei o caminho que atravessa menos divisas e contei por onde passa. Alfenas aparece em cerca de um quarto de todos os pares. Essa medida se chama **intermediação** (*betweenness*). As duas medidas são explicadas por O'Neil e Schutt (2014, cap. 10), e Grus (2019, cap. 22) programa a segunda passo a passo. Quem tem intermediação alta liga partes que, sem ele, ficariam mais distantes.
 
 **Em quantos passos uma notícia chega?** Suponha que ela atravesse uma divisa por dia. Saindo de Alfenas, chega a todos em 10 dias. Saindo de Extrema, na ponta sul, em 14. O melhor ponto de partida é Elói Mendes ou Cordislândia: 8 dias. Nenhum dos dois é grande nem tem muitos vizinhos. Estão bem no centro.
 
@@ -61,7 +61,7 @@ Quando o caso estranho é uma prefeitura, publicar cedo demais já é ruim. Quan
 
 ## Como conseguir os dados
 
-Há quatro portas. A API e a raspagem são as que O'Neil e Schutt (2014, cap. 4) e Grus (2016, cap. 9) ensinam. Acrescentei o arquivo pronto e o pedido. Tente nesta ordem.
+Há quatro portas. A API e a raspagem são as que O'Neil e Schutt (2014, cap. 4) e Grus (2019, cap. 9) ensinam. Acrescentei o arquivo pronto e o pedido. Tente nesta ordem.
 
 1. **O arquivo pronto.** Portais como o do IBGE, o Dados Abertos do governo federal e o Tesouro Nacional oferecem tabelas para baixar.
 2. **A API.** É uma porta de serviço do site, feita para programas. Você pede por um endereço e recebe os dados já organizados.
@@ -156,7 +156,7 @@ Obras citadas:
 
 - AGÊNCIA PÚBLICA; REPÓRTER BRASIL. *Sobre o mapa dos agrotóxicos na água*. 2019. Disponível em: <https://apublica.org/2019/05/sobre-o-mapa-dos-agrotoxicos-na-agua/>. Acesso em: 23 dez. 2026. (A origem dos dados, os 27 agrotóxicos, os anos de 2014 a 2017 e os limites do levantamento.)
 - BRASIL. Lei nº 12.527, de 18 de novembro de 2011. Regula o acesso a informações [...]. Brasília, DF: Presidência da República, 2011. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm>. Acesso em: 23 dez. 2026. (A Lei de Acesso à Informação. O prazo está no artigo 11.)
-- GRUS, Joel. *Data science do zero: noções fundamentais com Python*. 2. ed. Rio de Janeiro: Alta Books, 2016. Caps. 9 e 22. (Como obter dados pela internet e como analisar redes.)
+- GRUS, Joel. *Data science from scratch: first principles with Python*. 2nd ed. Sebastopol: O'Reilly Media, 2019. Caps. 9 e 22. (Como obter dados pela internet e como analisar redes. Em inglês. A edição brasileira, *Data science do zero*, está na biblioteca virtual da universidade.)
 - IBGE. *Malha municipal digital* e *Censo Demográfico 2022*, tabela 4709. Rio de Janeiro: IBGE, 2022. Disponível em: <https://servicodados.ibge.gov.br/api/docs/agregados?versao=3>. Acesso em: 23 dez. 2026. (As divisas foram calculadas a partir da malha.)
 - O'NEIL, Cathy; SCHUTT, Rachel. *Doing data science: straight talk from the frontline*. Sebastopol: O'Reilly Media, 2014. Caps. 4, 9 e 10. (Redes sociais e jornalismo de dados, em inglês.)
 - WIKIPEDIA. *Operation Serenata de Amor*. [S. l.], 2026. Disponível em: <https://en.wikipedia.org/wiki/Operation_Serenata_de_Amor>. Acesso em: 23 dez. 2026. (Os números da Rosie e das denúncias de 2017, com as reportagens da época.)

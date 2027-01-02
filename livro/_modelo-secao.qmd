@@ -13,7 +13,7 @@ Um parágrafo com o problema que motiva a seção, de preferência com dados bra
 
 ## Primeira ideia
 
-Texto próprio, com um exemplo próprio. Quando a ideia for de outra pessoa, diga de quem, no sistema autor-data da ABNT: "Segundo Grus (2016, cap. 2), ..." ou, no fim da frase, (O'Neil; Schutt, 2014, cap. 1). Comece pelos livros da [bibliografia da disciplina](../referencias.qmd). Na primeira vez que um termo técnico aparece, traga também o nome em inglês: aprendizado de máquina (*machine learning*).
+Texto próprio, com um exemplo próprio. Quando a ideia for de outra pessoa, diga de quem, no sistema autor-data da ABNT: "Segundo Grus (2019, cap. 2), ..." ou, no fim da frase, (O'Neil; Schutt, 2014, cap. 1). Comece pelos livros da [bibliografia da disciplina](../referencias.qmd). Na primeira vez que um termo técnico aparece, traga também o nome em inglês: aprendizado de máquina (*machine learning*).
 
 ```python
 idades = [18, 19, 18, 22]
