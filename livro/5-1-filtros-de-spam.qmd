@@ -23,7 +23,10 @@ Você poderia acrescentar regras, e regras para as exceções das regras. Existe
 
 ## O texto vira contagem
 
-Para contar, preciso de exemplos com resposta. Estes dez são inventados:
+Para contar, preciso de exemplos com resposta. Os dez do @quadro-dez-mensagens são inventados.
+
+::: {#quadro-dez-mensagens}
+Dez mensagens já classificadas
 
 | Spam (4) | Boas (6) |
 |---|---|
@@ -35,6 +38,9 @@ Para contar, preciso de exemplos com resposta. Estes dez são inventados:
 | | Envio o dinheiro do lanche amanhã |
 
 : {tbl-colwidths="[50,50]"}
+
+Fonte: elaboração do autor, com mensagens inventadas.
+:::
 
 Num filtro de verdade seriam milhões. De onde vêm as respostas? De você. Cada vez que alguém aperta "marcar como spam", entrega um exemplo rotulado de graça.
 
@@ -52,7 +58,10 @@ A força de cada palavra é uma divisão: a parte dos spams que a têm, dividida
 
 Com *aula*, a divisão dá 0 ÷ 0,67, que é zero. Parece razoável, mas cria um desastre. Como vamos multiplicar as forças de todas as palavras, um único zero apaga as outras. Bastaria o golpista escrever "aula" no fim da mensagem para passar por qualquer filtro.
 
-O erro foi confundir "nunca vi em quatro exemplos" com "é impossível". A correção é fingir que vi cada palavra um pouco mais: somo 1 à contagem e 2 ao total de mensagens. Isso se chama **suavização** (*smoothing*), e O'Neil e Schutt (2014, cap. 4) lembram que quanto somar é uma escolha de quem faz o modelo:
+O erro foi confundir "nunca vi em quatro exemplos" com "é impossível". A correção é fingir que vi cada palavra um pouco mais: somo 1 à contagem e 2 ao total de mensagens. Isso se chama **suavização** (*smoothing*), e O'Neil e Schutt (2014, cap. 4) lembram que quanto somar é uma escolha de quem faz o modelo. A @tabela-forca-das-palavras traz as forças corrigidas.
+
+::: {#tabela-forca-das-palavras}
+A força de quatro palavras, depois da suavização
 
 | Palavra | Nos spams | Nas boas | Força |
 |---|---|---|---|
@@ -62,6 +71,9 @@ O erro foi confundir "nunca vi em quatro exemplos" com "é impossível". A corre
 | aula | (0 + 1) ÷ 6 = 0,17 | (4 + 1) ÷ 8 = 0,625 | 0,27 |
 
 : {tbl-colwidths="[18,30,30,22]"}
+
+Fonte: elaboração do autor.
+:::
 
 ### Juntar as pistas
 
@@ -130,7 +142,10 @@ Repare na última linha da função. Uma razão de 3 significa "três para um", 
 
 ## Os dois erros
 
-Um classificador de sim ou não erra de dois jeitos:
+Um classificador de sim ou não erra de dois jeitos, como mostra o @quadro-matriz-de-confusao.
+
+::: {#quadro-matriz-de-confusao}
+Os dois acertos e os dois erros de um filtro de spam
 
 | | O filtro disse "spam" | O filtro disse "boa" |
 |---|---|---|
@@ -139,7 +154,10 @@ Um classificador de sim ou não erra de dois jeitos:
 
 : {tbl-colwidths="[20,40,40]"}
 
-Essa tabela é a **matriz de confusão** (*confusion matrix*). Para o filtro de spam, os dois erros não têm o mesmo custo. Um spam que passou me faz perder dois segundos. A convocação para uma entrevista de emprego jogada no lixo pode me custar o emprego. Por isso exijo mais certeza antes de condenar: só vai para o lixo o que passar de 0,9, por exemplo. Passarão mais spams, e eu aceito.
+Fonte: elaboração do autor.
+:::
+
+Esse quadro é a **matriz de confusão** (*confusion matrix*). Para o filtro de spam, os dois erros não têm o mesmo custo. Um spam que passou me faz perder dois segundos. A convocação para uma entrevista de emprego jogada no lixo pode me custar o emprego. Por isso exijo mais certeza antes de condenar: só vai para o lixo o que passar de 0,9, por exemplo. Passarão mais spams, e eu aceito.
 
 Em outros problemas o custo se inverte. Num exame que procura uma doença grave, deixar passar um doente é pior do que chamar um saudável para repetir o teste. O computador não sabe qual erro dói mais. Essa parte da decisão é nossa.
 
@@ -151,7 +169,7 @@ O golpista não fica parado. O'Neil e Schutt (2014, cap. 4) fazem esse alerta so
 
 Um filtro também não serve em qualquer lugar. As contagens de uma universidade dizem que "bolsa" é palavra de mensagem boa. Numa loja de acessórios, pode ser propaganda. Quem reaproveita um modelo deve perguntar: os exemplos com que ele aprendeu se parecem com os meus?
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Cite duas razões para não fazer um filtro só com regras escritas à mão.
 2. Calcule à mão a força da palavra *hoje*, com a suavização. Ela é pista de quê?

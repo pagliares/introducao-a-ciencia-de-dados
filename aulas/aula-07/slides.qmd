@@ -342,7 +342,7 @@ Diante de qualquer tabela, grande ou pequena:
 ## Atividade: aplique as quatro perguntas
 
 ::: {.secao-livro}
-Nosso livro 3.2 · *Pratique*
+Nosso livro 3.2 · *Exercícios*
 :::
 
 > “Analisamos todas as 2 milhões de mensagens enviadas na nossa rede social e concluímos que o brasileiro está mais triste.”

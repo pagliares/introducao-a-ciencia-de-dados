@@ -15,7 +15,10 @@ Ninguém quis prejudicar ninguém. A escolha estava numa linha de código, e a c
 
 ## Onde as escolhas se escondem
 
-Já vimos várias. A tabela junta algumas, com a pergunta que ajuda a enxergá-las:
+Já vimos várias. O @quadro-escolhas-e-perguntas junta algumas, com a pergunta que ajuda a enxergá-las.
+
+::: {#quadro-escolhas-e-perguntas}
+Escolhas técnicas e as perguntas por trás delas
 
 | Escolha técnica | A pergunta por trás | Onde vimos |
 |---|---|---|
@@ -26,6 +29,9 @@ Já vimos várias. A tabela junta algumas, com a pergunta que ajuda a enxergá-l
 | Quanta folga somar | Qual dos dois erros prejudica mais, e a quem? | [3.4](3-4-o-processo-de-ciencia-de-dados.qmd) |
 
 : {tbl-colwidths="[28,52,20]"}
+
+Fonte: elaboração do autor.
+:::
 
 O passo mais arriscado do caso dos hospitais tem nome. Quando não dá para medir o que interessa, usamos um **substituto** (*proxy*). Notas substituem aprendizado, curtidas substituem interesse, prisões substituem crimes. Substitutos são inevitáveis. O perigo é esquecer que são substitutos.
 
@@ -53,7 +59,10 @@ Você conta um problema de saúde ao médico e não o conta ao chefe. O fato é 
 
 ### Tirar o nome não basta
 
-Uma pesquisa sobre saúde publica esta tabela, sem os nomes. As pessoas são inventadas:
+Uma pesquisa sobre saúde publica a tabela do @quadro-pesquisa-sem-nomes, sem os nomes. As pessoas são inventadas.
+
+::: {#quadro-pesquisa-sem-nomes}
+Trecho de uma pesquisa sobre saúde publicada sem os nomes
 
 | Cidade | Sexo | Nascimento | Diagnóstico |
 |---|:-:|:-:|---|
@@ -63,6 +72,9 @@ Uma pesquisa sobre saúde publica esta tabela, sem os nomes. As pessoas são inv
 | Cidade pequena | M | 1941 | Depressão |
 
 : {tbl-colwidths="[30,14,22,34]"}
+
+Fonte: elaboração do autor, com pessoas inventadas.
+:::
 
 Quantos homens nascidos em 1941 moram numa cidade de 1.500 habitantes? Talvez uns cinco. Quem conhece a cidade precisa de mais um detalhe, e já sabe de quem é o diagnóstico.
 
@@ -76,7 +88,7 @@ Outra medida comum é trocar o nome por um código, como "paciente 0417", e guar
 
 A **Lei Geral de Proteção de Dados**, ou LGPD (Brasil, 2018), vale para empresas, governos e para o seu estágio. O essencial, em cinco ideias:
 
-- **Dado pessoal** é qualquer informação ligada a uma pessoa identificada ou identificável. A linha da tabela acima pode ser um dado pessoal, mesmo sem nome.
+- **Dado pessoal** é qualquer informação ligada a uma pessoa identificada ou identificável. Uma linha do @quadro-pesquisa-sem-nomes pode ser um dado pessoal, mesmo sem nome.
 - **Dado sensível** tem proteção maior: saúde, cor ou raça, religião, opinião política, vida sexual, biometria, entre outros.
 - **É preciso um motivo previsto na lei** para usar dados pessoais. O consentimento é um deles, e há outros, como cumprir uma obrigação legal, executar uma política pública ou fazer pesquisa.
 - **A finalidade amarra o uso.** Dado coletado para entregar uma encomenda não pode ser usado para qualquer outra coisa. E só se deve coletar o **necessário**.
@@ -146,7 +158,7 @@ B 0.7 em 20 pessoas
 
 O modelo acerta 90% no total. No grupo B, erra com três em cada dez. Como o grupo é menor, o problema quase some na média. Se você só publicar o primeiro número, ninguém ficará sabendo, talvez nem você.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Que substituto está sendo usado, e o que ele deixa de fora?
     a. Uma escola mede a qualidade dos professores pela nota média dos alunos.

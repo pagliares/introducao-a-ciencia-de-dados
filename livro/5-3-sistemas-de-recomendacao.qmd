@@ -11,7 +11,10 @@ Esse "alguém" é um **sistema de recomendação** (*recommender system*). Você
 
 ## O problema é uma tabela com buracos
 
-Cinco amigos deram notas de 1 a 5 para filmes brasileiros. As notas são inventadas:
+Cinco amigos deram notas de 1 a 5 para filmes brasileiros. As notas da @tabela-notas-filmes são inventadas.
+
+::: {#tabela-notas-filmes}
+As notas de cinco amigos para seis filmes
 
 | | O Auto da Compadecida | Cidade de Deus | Tropa de Elite | Que Horas Ela Volta? | Lisbela e o Prisioneiro | Bacurau |
 |---|---|---|---|---|---|---|
@@ -23,9 +26,12 @@ Cinco amigos deram notas de 1 a 5 para filmes brasileiros. As notas são inventa
 
 : {tbl-colwidths="[13,17,14,13,15,15,13]"}
 
+A interrogação marca o que queremos prever. Fonte: elaboração do autor, com notas inventadas.
+:::
+
 Recomendar um filme para Ana é **adivinhar os pontos de interrogação** e sugerir o que tiver a maior nota prevista.
 
-Aqui a tabela está quase cheia. Num serviço com milhões de pessoas e milhares de títulos, mais de 99% das casas ficam vazias. Uma casa vazia também não quer dizer "não gostou". Quase sempre quer dizer "nem sabe que existe".
+Aqui, a tabela está quase cheia. Num serviço com milhões de pessoas e milhares de títulos, mais de 99% das casas ficam vazias. Uma casa vazia também não quer dizer "não gostou". Quase sempre quer dizer "nem sabe que existe".
 
 ### O que conta como opinião?
 
@@ -42,9 +48,12 @@ Empate. A média não sabe nada sobre Ana. Ela é o nosso ponto de comparação,
 
 ## Segunda tentativa: gente parecida
 
-Olhe outra vez para a tabela. Ana adora comédia e drama e não gosta de tiroteio. Elisa e Célia são assim também. Bruno e Davi são o contrário. Faz sentido ouvir mais a opinião de quem se parece com ela.
+Olhe outra vez para a @tabela-notas-filmes. Ana adora comédia e drama e não gosta de tiroteio. Elisa e Célia são assim também. Bruno e Davi são o contrário. Faz sentido ouvir mais a opinião de quem se parece com ela.
 
-É a ideia dos vizinhos mais próximos, usada também por O'Neil e Schutt (2014, cap. 8) e já vista na seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd). Lá a distância estava no mapa. Aqui está no gosto. Para medi-la, comparo as notas dos filmes que as duas pessoas viram:
+É a ideia dos vizinhos mais próximos, usada também por O'Neil e Schutt (2014, cap. 8) e já vista na seção [3.5](3-5-algoritmos-em-linguagem-simples.qmd). Lá a distância estava no mapa. Aqui está no gosto. Para medi-la, comparo as notas dos filmes que as duas pessoas viram (@tabela-diferencas-de-gosto).
+
+::: {#tabela-diferencas-de-gosto}
+A diferença de gosto entre Ana e cada amigo
 
 | Ana e... | Filmes em comum | Diferenças | Média das diferenças |
 |---|---|---|---|
@@ -54,6 +63,9 @@ Olhe outra vez para a tabela. Ana adora comédia e drama e não gosta de tirotei
 | Davi | Cidade, Tropa | 3, 3 | 3,00 |
 
 : {tbl-colwidths="[18,34,24,24]"}
+
+Fonte: elaboração do autor.
+:::
 
 Diferença pequena é semelhança grande. Transformo uma na outra com 1 ÷ (1 + diferença): se duas pessoas concordam em tudo, a semelhança é 1; quanto mais discordam, mais perto de zero.
 
@@ -143,7 +155,7 @@ Vale um cuidado: o tamanho desse efeito é discutido. Também escolhemos amigos,
 
 O que se pode fazer? Quem constrói pode reservar algumas posições para itens fora do padrão, e isso ainda ajuda o sistema a aprender. Quem usa pode buscar por conta própria, em vez de só aceitar.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Calcule à mão a semelhança entre Célia e Elisa.
 2. Preveja a nota de Célia para *Bacurau*. Antes da conta, diga se espera um número alto ou baixo.

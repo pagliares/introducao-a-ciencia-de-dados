@@ -15,9 +15,15 @@ A seção [6.1](6-1-o-mercado-de-dados-no-brasil.qmd) mostrou como ler o mercado
 
 "Quem faz estágio consegue emprego mais fácil." Parece óbvio. Mas você leu a seção [5.6](5-6-causalidade-e-saude.qmd) e já tem uma pergunta pronta: quem faz estágio não é diferente de quem não faz? Talvez seja mais organizado, tenha mais contatos ou more numa cidade com mais empresas. Comparar os dois grupos não separa o efeito do estágio do efeito de tudo isso.
 
-Nunley *et al.* (2016), economistas dos Estados Unidos, resolveram o problema com um sorteio. Em 2013, eles enviaram cerca de 9.400 **currículos fictícios** a vagas reais de início de carreira em áreas de negócios, como bancos, seguros e vendas. Um sorteio decidia quais currículos traziam um estágio de três meses, feito antes da formatura. Depois, bastou contar os convites para entrevista.
+Nunley *et al.* (2016), economistas dos Estados Unidos, resolveram o problema com um sorteio. Em 2013, eles enviaram cerca de 9.400 **currículos fictícios** a vagas reais de início de carreira em áreas de negócios, como bancos, seguros e vendas. Um sorteio decidia quais currículos traziam um estágio de três meses, feito antes da formatura. Depois, bastou contar os convites para entrevista. O @grafico-curriculos-com-estagio mostra a conta.
 
-![De cada cem currículos, quantos receberam convite para entrevista. O experimento foi feito em sete cidades dos Estados Unidos, em 2013. Fonte: Nunley *et al.* (2016).](figuras/curriculos-com-estagio.svg){fig-alt="Dois quadros com cem pontos cada. Entre os currículos sem estágio, 16 pontos estão destacados. Entre os currículos com estágio, 18."}
+::: {#grafico-curriculos-com-estagio}
+Convites para entrevista a cada cem currículos, com e sem estágio
+
+![](figuras/curriculos-com-estagio.svg){fig-alt="Dois quadros com cem pontos cada. Entre os currículos sem estágio, 16 pontos estão destacados. Entre os currículos com estágio, 18."}
+
+O experimento foi feito em sete cidades dos Estados Unidos, em 2013. Fonte: elaboração do autor, com dados de Nunley *et al.* (2016).
+:::
 
 O estágio aumentou os convites em cerca de **14%**. Parece muito. Olhe agora os pontos: são 16 convites em cada cem sem estágio e 18 com. As duas frases contam o mesmo resultado, a primeira em relação ao que já havia, a segunda em pontos. Peça sempre as duas.
 
@@ -31,7 +37,10 @@ E um currículo só mostra que o estágio existiu. O que você aprende nele, e q
 
 ## O estágio no nosso curso
 
-O projeto pedagógico do Bacharelado em Ciência de Dados (UNIFAL-MG, 2027) prevê dois tipos:
+O projeto pedagógico do Bacharelado em Ciência de Dados (UNIFAL-MG, 2027) prevê dois tipos, comparados no @quadro-tipos-de-estagio.
+
+::: {#quadro-tipos-de-estagio}
+Os dois tipos de estágio no curso
 
 | | Obrigatório | Não obrigatório |
 |---|---|---|
@@ -40,6 +49,9 @@ O projeto pedagógico do Bacharelado em Ciência de Dados (UNIFAL-MG, 2027) prev
 | **No currículo do curso** | Conta como estágio | Pode contar nas 300 horas de atividades complementares |
 
 : {tbl-colwidths="[26,37,37]"}
+
+Fonte: elaboração do autor, com base em UNIFAL-MG (2027) e Brasil (2008).
+:::
 
 Horas de um estágio não obrigatório não viram estágio obrigatório sozinhas. Depende do regulamento do curso e de uma avaliação.
 
@@ -111,7 +123,10 @@ Vale acompanhar também:
 
 ### Comunidades e eventos
 
-Uma **comunidade** de tecnologia é um grupo de pessoas que trocam ajuda, vagas e notícias por gosto pelo assunto. Há grupos on-line e encontros presenciais, e iniciante é bem-vindo.
+Uma **comunidade** de tecnologia é um grupo de pessoas que trocam ajuda, vagas e notícias por gosto pelo assunto. Há grupos on-line e encontros presenciais, e iniciante é bem-vindo. O @quadro-comunidades traz quatro para começar.
+
+::: {#quadro-comunidades}
+Comunidades e eventos para começar
 
 | Onde | O que é |
 |---|---|
@@ -121,6 +136,9 @@ Uma **comunidade** de tecnologia é um grupo de pessoas que trocam ajuda, vagas 
 | **PyLadies** | Grupos locais, no mundo todo, de mentoria e apoio a mulheres que programam em Python |
 
 : {tbl-colwidths="[24,76]"}
+
+Fonte: elaboração do autor.
+:::
 
 Num evento, não tente ver tudo. Escolha três palestras, faça uma pergunta e fale com duas pessoas. Anote os nomes no mesmo dia. E não espere saber muito para se inscrever. Perguntar também se aprende perguntando.
 
@@ -158,7 +176,10 @@ Lembre-se só de que cada pessoa conta a **própria** história. Quem aceita con
 
 ## Um plano para oito semestres
 
-O curso tem oito semestres, e cada um traz ferramentas novas. Este plano é uma sugestão minha, para você riscar e refazer:
+O curso tem oito semestres, e cada um traz ferramentas novas. O plano do @quadro-plano-de-semestres é uma sugestão minha, para você riscar e refazer.
+
+::: {#quadro-plano-de-semestres}
+Um plano para os oito semestres do curso
 
 | Período | No curso | Para se aproximar do mercado |
 |:-:|---|---|
@@ -168,6 +189,9 @@ O curso tem oito semestres, e cada um traz ferramentas novas. Este plano é uma 
 | **7º e 8º** | Laboratório de prática, trabalho de conclusão | Concluir as 180 horas de estágio, escolher os três melhores projetos, candidatar-se |
 
 : {tbl-colwidths="[14,36,50]"}
+
+Fonte: elaboração do autor.
+:::
 
 Não deixe as 180 horas para o fim. A 20 horas por semana, são nove semanas. Quem só procura no último semestre depende de achar vaga depressa, e o diploma espera junto.
 
@@ -212,7 +236,7 @@ for n in [1, 5, 10, 20]:
 
 Uma candidatura é quase um bilhete de loteria. Dez são um plano. Mas a conta supõe que cada resposta não depende das outras, e isso é falso se você mandar o **mesmo currículo ruim** a vinte lugares. Depois de umas dez sem resposta, não aumente o número: mostre o currículo a alguém e mude alguma coisa.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Um anúncio diz: "Estágio em dados, 8 horas por dia, sem bolsa, não obrigatório, início amanhã". Liste o que está errado.
 2. Uma notícia diz que um curso "aumenta em 50% a chance de entrevista". Antes, eram 4 convites em cada cem. Quantos passam a ser? Como você daria a notícia?

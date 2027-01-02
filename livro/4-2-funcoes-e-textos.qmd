@@ -15,7 +15,7 @@ Uma loja anotou as vendas do dia assim:
 " R$ 15,00 "
 ```
 
-Para uma pessoa, são três valores em reais. Para o Python, são três textos, e somá-los daria uma colagem. O problema é comum: boa parte dos dados brasileiros chega com `R$`, com ponto nos milhares e com vírgula nos centavos.
+Para uma pessoa, são três valores em reais. Para a linguagem Python, são três textos, e somá-los daria uma colagem. O problema é comum: boa parte dos dados brasileiros chega com `R$`, com ponto nos milhares e com vírgula nos centavos.
 
 Ao fim desta seção, você vai ter uma ferramenta que transforma qualquer texto desses em número. Para isso, precisamos aprender a criar ferramentas, que são as **funções**, e a mexer em **textos**. Grus (2019, cap. 2) passa pelos dois assuntos depressa, e Perkovic (2016, caps. 3 e 4), com mais calma e muitos exercícios.
 
@@ -97,7 +97,7 @@ Uma função deve fazer **uma** coisa. Se o nome precisar de um "e", como em `le
 
 ### Funções que recebem funções
 
-No Python, uma função é um valor como os outros. Dá para entregá-la a outra função:
+Em Python, uma função é um valor como os outros. Dá para entregá-la a outra função:
 
 ```python
 def aplica(f, x):
@@ -111,7 +111,7 @@ O resultado é `42` e `22`. O `lambda` cria uma função curta, sem nome, para u
 
 ## Módulos: ferramentas dos outros
 
-O Python vem com muitas funções guardadas em **módulos** (*modules*), explicados no cap. 6 do tutorial oficial (Python Software Foundation, 2026b). Você os traz com `import`:
+A linguagem Python vem com muitas funções guardadas em **módulos** (*modules*), explicados no cap. 6 do tutorial oficial (Python Software Foundation, 2026b). Você os traz com `import`:
 
 ```python
 import math
@@ -229,9 +229,9 @@ print(le_reais_ou_none("a combinar"))
 None
 ```
 
-O Python tenta executar o que está em `try`. Se der um `ValueError`, executa o que está em `except`. A escolha do que devolver é sua, e ela tem consequências. Devolver `None` diz "não sei". Devolver `0` diria que a venda foi de graça, e a média do dia ficaria errada sem ninguém perceber. É a questão do zero e do vazio, da seção [3.3](3-3-modelos-e-analise-exploratoria.qmd), agora dentro do código.
+Primeiro, Python tenta executar o que está em `try`. Se der um `ValueError`, executa o que está em `except`. A escolha do que devolver é sua, e ela tem consequências. Devolver `None` diz "não sei". Devolver `0` diria que a venda foi de graça, e a média do dia ficaria errada sem ninguém perceber. É a questão do zero e do vazio, da seção [3.3](3-3-modelos-e-analise-exploratoria.qmd), agora dentro do código.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Escreva a função `imc(peso, altura)`, que devolve o peso dividido pela altura ao quadrado. Teste com 70 kg e 1,75 m.
 2. O que o programa mostra?

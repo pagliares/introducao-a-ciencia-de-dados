@@ -13,9 +13,15 @@ O restaurante e os números desta seção são inventados. Eu simulei os dados n
 
 ## O caminho inteiro
 
-Quem vê o resultado de um projeto imagina uma linha reta. Na prática, ele se parece mais com isto:
+Quem vê o resultado de um projeto imagina uma linha reta. Na prática, ele se parece mais com a @figura-processo.
 
-![As etapas de um projeto de ciência de dados. As setas laranja são as voltas.](figuras/processo-ciclo.svg){fig-alt="Diagrama com sete etapas ligadas por setas: pergunta, coleta, limpeza, exploração, modelo, decisão e uso. Uma seta tracejada volta da exploração para a coleta. Outra vai do uso para a pergunta, porque o uso gera dados e perguntas novas."}
+::: {#figura-processo}
+As etapas de um projeto de ciência de dados
+
+![](figuras/processo-ciclo.svg){fig-alt="Diagrama com sete etapas ligadas por setas: pergunta, coleta, limpeza, exploração, modelo, decisão e uso. Uma seta tracejada volta da exploração para a coleta. Outra vai do uso para a pergunta, porque o uso gera dados e perguntas novas."}
+
+As setas laranja são as voltas. Fonte: elaboração do autor.
+:::
 
 Não existe um desenho oficial. O mais conhecido nas empresas, o **CRISP-DM**, nasceu no fim dos anos 1990 e tem seis fases (Chapman *et al.*, 2000). O'Neil e Schutt (2014, cap. 2) desenham o caminho dos dados brutos até o produto que volta ao mundo. Wickham, Çetinkaya-Rundel e Grolemund (2023, introdução) falam em importar, arrumar, transformar, visualizar, modelar e comunicar. O que todos têm em comum são as setas que voltam. Se um projeto seu andar em linha reta, desconfie.
 
@@ -37,7 +43,10 @@ Antes de seguir, a pergunta da seção [3.2](3-2-pensamento-estatistico.qmd): **
 
 ### 3. Limpeza
 
-Duas linhas chamaram a atenção:
+Duas linhas chamaram a atenção, e estão no @quadro-linhas-estranhas.
+
+::: {#quadro-linhas-estranhas}
+As duas linhas estranhas nos dados do restaurante
 
 | Semana | Dia | Refeições | O que descobrimos |
 |:-:|:-:|:-:|---|
@@ -45,6 +54,9 @@ Duas linhas chamaram a atenção:
 | 10 | terça | 4.480 | Um zero a mais: eram 448, segundo o caderno |
 
 : {tbl-colwidths="[14,14,16,56]"}
+
+Fonte: elaboração do autor, com dados simulados.
+:::
 
 Os dois casos pedem soluções diferentes. O feriado sai da conta, porque ninguém quer prever dias em que o restaurante não abre. O erro de digitação é corrigido, e só porque existia um caderno para conferir. Sem o caderno, o certo seria tratar o valor como desconhecido.
 
@@ -54,9 +66,15 @@ Cada decisão dessas vai para um registro: o que mudou, por quê e quem confirmo
 
 ### 4. Exploração
 
-Agora o gráfico:
+Agora, o gráfico dos dados limpos (@grafico-refeicoes).
 
-![Fonte: dados simulados. [Baixar os dados](dados/restaurante-inventado.csv), ainda com os dois defeitos.](figuras/restaurante.svg){fig-alt="Gráfico de refeições por dia em 16 semanas. De segunda a quinta, os valores ficam entre 390 e 490. Nas sextas, caem para cerca de 300. Nas semanas 7, 8, 14 e 15, de provas, tudo sobe."}
+::: {#grafico-refeicoes}
+Refeições servidas por dia no restaurante inventado
+
+![](figuras/restaurante.svg){fig-alt="Gráfico de refeições por dia em 16 semanas. De segunda a quinta, os valores ficam entre 390 e 490. Nas sextas, caem para cerca de 300. Nas semanas 7, 8, 14 e 15, de provas, tudo sobe."}
+
+Fonte: elaboração do autor, com dados simulados. [Baixar os dados](dados/restaurante-inventado.csv), ainda com os dois defeitos.
+:::
 
 Três coisas saltam aos olhos. Às sextas, o movimento cai, porque muita gente viaja para casa. As semanas de prova têm mais movimento. E, tirando isso, um dia se parece com o mesmo dia da semana anterior.
 
@@ -64,7 +82,10 @@ A cozinheira já sabia das três. Ótimo: quando os dados concordam com quem tem
 
 ### 5. Modelo
 
-Comecei pelo mais simples e fui complicando. Os três modelos foram ajustados com as semanas 1 a 12. As semanas 13 a 16 ficaram guardadas para o teste.
+Comecei pelo mais simples e fui complicando. Os três modelos foram ajustados com as semanas 1 a 12. As semanas 13 a 16 ficaram guardadas para o teste. A @tabela-tres-modelos traz o resultado.
+
+::: {#tabela-tres-modelos}
+Três modelos para prever as refeições e o erro de cada um
 
 | Modelo | Como prevê | Erro médio nas semanas 13 a 16 |
 |---|---|:-:|
@@ -73,6 +94,9 @@ Comecei pelo mais simples e fui complicando. Os três modelos foram ajustados co
 | C. Dia e prova | A média do dia e, em semana de prova, 16% a mais | 13 refeições |
 
 : {tbl-colwidths="[22,48,30]"}
+
+Fonte: elaboração do autor, com dados simulados.
+:::
 
 O modelo A existe para servir de comparação. Chamamos isso de **linha de base** (*baseline*). Sem ela, "erro de 13" não quer dizer nada.
 
@@ -145,7 +169,7 @@ print("Erro médio:", sum(erros) / 5)
 
 O resultado é `[36, 3, 20, 2, 1]`, com erro médio de 12,4. A função `abs` tira o sinal de menos. Sem ela, um erro de 20 para cima e outro de 20 para baixo se cancelariam, e o modelo pareceria perfeito.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Em que etapa está cada tarefa?
     a. Descobrir que "Varginha" e "VARGINHA-MG" são a mesma cidade.

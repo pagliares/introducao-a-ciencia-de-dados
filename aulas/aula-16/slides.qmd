@@ -110,7 +110,7 @@ Ficar perdido diante de um problema aberto não é sinal de que você escolheu o
 
 - Pensem em algo que aprenderam bem: um jogo, um instrumento, um esporte, um idioma.
 - O que vocês faziam quando travavam?
-- O que desse processo serve para o Python?
+- O que desse processo serve para aprender Python?
 
 # Dois analistas, duas respostas
 

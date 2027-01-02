@@ -30,7 +30,15 @@ pares = [("Ana", "Bia"), ("Ana", "Caio"), ("Ana", "Davi"),
          ("Iara", "João")]
 ```
 
-![A rede de caronas. O tamanho do círculo mostra com quantas pessoas cada um já viajou.](figuras/rede-de-caronas.svg){fig-alt="Rede com dez pessoas. Ana, Bia, Caio e Davi formam um grupo à esquerda. Fábio, Gabi, Hugo, Iara e João formam outro à direita. Elisa, em laranja, liga os dois grupos, por Davi e por Fábio."}
+A @figura-rede-de-caronas mostra os mesmos pares em forma de desenho.
+
+::: {#figura-rede-de-caronas}
+A rede de caronas
+
+![](figuras/rede-de-caronas.svg){fig-alt="Rede com dez pessoas. Ana, Bia, Caio e Davi formam um grupo à esquerda. Fábio, Gabi, Hugo, Iara e João formam outro à direita. Elisa, em laranja, liga os dois grupos, por Davi e por Fábio."}
+
+O tamanho do círculo mostra com quantas pessoas cada um já viajou. Fonte: elaboração do autor, com dados inventados.
+:::
 
 Em computação, isso se chama **grafo** (*graph*): pontos ligados por linhas. Os pontos são os **nós** (*nodes*) e as linhas, as **arestas** (*edges*). Ruas, amizades, voos e páginas da internet cabem no mesmo desenho.
 
@@ -70,7 +78,7 @@ Caio 3
 
 Fábio lidera. Essa medida se chama **centralidade de grau** (*degree centrality*), e é com ela que Grus (2019, cap. 1) procura os conectores mais importantes da DataSciencester. Ela é simples e, muitas vezes, basta. Elisa, com dois contatos, fica entre as últimas.
 
-Mas olhe a figura de novo. O que acontece se Elisa trancar a matrícula?
+Mas olhe a @figura-rede-de-caronas de novo. O que acontece se Elisa trancar a matrícula?
 
 ```python
 def alcanca(inicio, ausente):
@@ -158,7 +166,7 @@ print(parecidos("Ana"))
 
 O resultado é `[(2, 'Elisa'), (1, 'João')]`. Ana e Elisa nunca viajaram juntas e gostam de estatística e de café. O `&` entre dois conjuntos dá o que eles têm em comum, como na seção [4.3](4-3-listas-tuplas-e-dicionarios.qmd).
 
-O segundo lugar esconde um problema. Vários colegas têm **um** interesse em comum com Ana. João apareceu porque, no empate, o Python ordenou pelo nome, de trás para a frente. Ninguém decidiu isso: foi um acidente do código. Num sistema real, um acidente desses poderia dar vantagem permanente a quem se chama João. Pense sempre no que acontece nos empates.
+O segundo lugar esconde um problema. Vários colegas têm **um** interesse em comum com Ana. João apareceu porque, no empate, a função `sorted` ordenou pelo nome, de trás para a frente. Ninguém decidiu isso: foi um acidente do código. Num sistema real, um acidente desses poderia dar vantagem permanente a quem se chama João. Pense sempre no que acontece nos empates.
 
 Essa ideia de recomendar pelo que é parecido volta, mais completa, na seção [5.3](5-3-sistemas-de-recomendacao.qmd).
 
@@ -173,7 +181,7 @@ print(todos.most_common(3))
 [('café', 4), ('programação', 4), ('futebol', 3)]
 ```
 
-São três linhas para uma resposta que serve para escolher o tema de um encontro. E o texto precisa estar padronizado: se alguém tivesse escrito "Café", com maiúscula, o Python contaria outro interesse.
+São três linhas para uma resposta que serve para escolher o tema de um encontro. E o texto precisa estar padronizado: se alguém tivesse escrito "Café", com maiúscula, o programa contaria outro interesse.
 
 ## Quanto custa uma carona?
 
@@ -240,7 +248,7 @@ Antes de entregar o sistema, releia o que foi feito com o olhar da seção [2.2]
 
 São dez pessoas. Numa rede com dez milhões, os mesmos pontos valem, e ninguém consegue conferir os casos um a um.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Quem é a pessoa com menos contatos? Escreva o código com `min` e `key`.
 2. Sem executar, diga quem `sugestoes("Bia")` devolve. Depois confira.

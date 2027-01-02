@@ -30,11 +30,14 @@ else:
     print("sem febre")
 ```
 
-O resultado é `febre`. O Python testa as condições **de cima para baixo** e executa só o primeiro bloco que servir. `elif` é a abreviação de *else if*, "senão, se".
+O resultado é `febre`. Python testa as condições **de cima para baixo** e executa só o primeiro bloco que servir. `elif` é a abreviação de *else if*, "senão, se".
 
 Por isso a ordem importa. Se o teste `t >= 37.8` viesse primeiro, quem tem 39,4 cairia nele, e "febre alta" nunca apareceria. O programa rodaria sem erro e daria a resposta errada. Os limites deste exemplo são simplificados e não servem de orientação médica.
 
-As comparações são:
+As comparações estão no @quadro-comparacoes.
+
+::: {#quadro-comparacoes}
+As comparações em Python
 
 | Escreva | Para perguntar |
 |:-:|---|
@@ -45,6 +48,9 @@ As comparações são:
 | `in` | Está dentro de? |
 
 : {tbl-colwidths="[24,76]"}
+
+Fonte: elaboração do autor.
+:::
 
 Cuidado com `=` e `==`. Um sinal guarda, dois comparam.
 
@@ -124,7 +130,7 @@ O resultado é `8`. Um `while` cuja condição nunca fica falsa não termina jam
 
 ## O que conta como falso
 
-Num `if`, o Python aceita qualquer valor. São considerados falsos `False`, `None`, o zero, o texto vazio `""` e as caixas vazias `[]`, `{}`. O resto é verdadeiro. Isso permite escrever:
+Num `if`, Python aceita qualquer valor. São considerados falsos `False`, `None`, o zero, o texto vazio `""` e as caixas vazias `[]`, `{}`. O resto é verdadeiro. Isso permite escrever:
 
 ```python
 pendencias = []
@@ -203,7 +209,7 @@ for t in temperaturas:
 print(validas)
 ```
 
-O Python tem uma forma curta, a **compreensão de lista** (*list comprehension*):
+A linguagem Python tem uma forma curta, a **compreensão de lista** (*list comprehension*):
 
 ```python
 validas = [t for t in temperaturas if 35 <= t <= 42]
@@ -261,7 +267,7 @@ Descartadas: 1
 
 Duas escolhas deste programa não são de programação. A primeira é supor que 385 era 38,5. Parece razoável, mas é uma suposição, e alguém deveria confirmar. A segunda é mostrar quantas medidas foram descartadas. Um programa que joga dados fora em silêncio esconde um problema de quem vai usar o resultado.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. O que cada trecho mostra?
 

@@ -33,9 +33,15 @@ Isso muda o modo de pensar. Com uma máquina, o defeito é um acidente. Com milh
 
 ## Dividir, juntar, somar
 
-Como pôr cem computadores para contar palavras sem que um atrapalhe o outro? Dean e Ghemawat (2004), dois engenheiros do Google, publicaram uma receita que ficou famosa, o **MapReduce**. Grus (2019, cap. 25) a programa em Python. Ela funciona assim:
+Como pôr cem computadores para contar palavras sem que um atrapalhe o outro? Dean e Ghemawat (2004), dois engenheiros do Google, publicaram uma receita que ficou famosa, o **MapReduce**. Grus (2019, cap. 25) a programa em Python. A @figura-contar-em-equipe mostra como ela funciona.
 
-![Contar palavras em equipe. Cada linha da segunda coluna pode ser um computador diferente.](figuras/contar-em-equipe.svg){fig-alt="Esquema em quatro etapas. Dividir: três frases, café bom café, bom dia e café dia dia. Cada máquina conta a sua frase. Juntar por palavra: café recebe 2 e 1; bom, 1 e 1; dia, 1 e 2. Somar: café 3, bom 2, dia 3."}
+::: {#figura-contar-em-equipe}
+Como contar palavras em equipe com o MapReduce
+
+![](figuras/contar-em-equipe.svg){fig-alt="Esquema em quatro etapas. Dividir: três frases, café bom café, bom dia e café dia dia. Cada máquina conta a sua frase. Juntar por palavra: café recebe 2 e 1; bom, 1 e 1; dia, 1 e 2. Somar: café 3, bom 2, dia 3."}
+
+Cada linha da segunda coluna pode ser um computador diferente. Fonte: elaboração do autor, com base em Dean e Ghemawat (2004).
+:::
 
 1. **Dividir.** Cada máquina recebe um pedaço do texto.
 2. **Mapear** (*map*). Cada uma conta as palavras do seu pedaço, sem falar com ninguém.
@@ -58,7 +64,10 @@ Hoje quase ninguém escreve MapReduce à mão. Ferramentas mais novas, como o Sp
 
 ## Quem faz os dados chegarem
 
-O analista abre a tabela de vendas às 8 da manhã, e ela está lá: atualizada, sem linhas repetidas, com os valores em reais. Isso é trabalho de alguém. A **engenheira** ou o **engenheiro de dados** constrói e mantém o caminho entre o lugar em que o dado nasce e o lugar em que é usado. Esse caminho se chama ***pipeline***, que quer dizer "encanamento". Reis e Housley (2023) escreveram um livro inteiro sobre ele. Aqui vai um resumo meu:
+O analista abre a tabela de vendas às 8 da manhã, e ela está lá: atualizada, sem linhas repetidas, com os valores em reais. Isso é trabalho de alguém. A **engenheira** ou o **engenheiro de dados** constrói e mantém o caminho entre o lugar em que o dado nasce e o lugar em que é usado. Esse caminho se chama ***pipeline***, que quer dizer "encanamento". Reis e Housley (2023) escreveram um livro inteiro sobre ele. O @quadro-etapas-do-pipeline é um resumo meu.
+
+::: {#quadro-etapas-do-pipeline}
+As etapas do caminho dos dados
 
 | Etapa | O que faz | O que costuma dar errado |
 |---|---|---|
@@ -69,6 +78,9 @@ O analista abre a tabela de vendas às 8 da manhã, e ela está lá: atualizada,
 | **Entregar** | Avisa que está pronto | Ninguém percebeu que parou há três dias |
 
 : {tbl-colwidths="[18,41,41]"}
+
+Fonte: elaboração do autor.
+:::
 
 A última linha é a pior. Encanamento quebrado que faz barulho é consertado. O que quebra em silêncio alimenta decisões erradas por semanas. Por isso os bons sistemas **conferem a si mesmos**: chegaram menos linhas do que ontem? Avise alguém.
 
@@ -149,7 +161,7 @@ for maquinas in [1, 10, 100, 1000, 10000]:
 10000 máquinas: 100.0 %
 ```
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Qual destas tarefas se divide entre muitas pessoas que não conversam?
     a. Corrigir 600 provas de múltipla escolha.

@@ -206,3 +206,15 @@ body.quarto-dark .chamada-livro { background: #13233d; }
 .pagina-livro #quarto-document-content > p:has(> .selo:first-child),
 .pagina-livro #quarto-document-content p:has(> .btn),
 .pagina-livro #quarto-document-content p:has(> img:only-child) { text-indent: 0; }
+
+/* ===== Livro: tabelas, quadros, gráficos e figuras =====
+   Título em cima e fonte embaixo, montados por recursos/livro-legendas.lua.
+   O quadro tem bordas em todas as células; a tabela de números fica aberta. */
+.livro-item { margin: 1.5rem 0; }
+.livro-titulo { text-align: center; font-size: 0.95rem; margin-bottom: 0.5rem; }
+.livro-fonte { font-size: 0.85rem; margin-top: 0.5rem; }
+.livro-item p, .livro-item table { margin-bottom: 0; }
+.livro-fonte p + p { margin-top: 0.3rem; }
+.livro-item img { display: block; margin: 0 auto; }
+.livro-quadro th, .livro-quadro td { border: 1px solid #b9c2cf; }
+body.quarto-dark .livro-quadro th, body.quarto-dark .livro-quadro td { border-color: #2a3d5c; }

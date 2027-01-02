@@ -23,7 +23,7 @@ Nesta aula não há nada para me entregar.
 | Atividade | Tempo |
 |---|:-:|
 | Ler a [seção 5.4](../../livro/5-4-visualizacao-e-deteccao-de-fraudes.qmd) e a [seção 5.5](../../livro/5-5-redes-sociais-e-jornalismo-de-dados.qmd) do nosso livro | 1h |
-| Resolver as questões 3 e 4 do "Pratique" da seção 5.4 | 20 min |
+| Resolver os exercícios 3 e 4 da seção 5.4 do livro | 20 min |
 | Ler as fontes restantes e anotar os dados e exemplos que entram no seminário | 40 min |
 | Pesquisar as vagas e o mercado no Brasil para o contexto escolhido | 40 min |
 | Escrever o roteiro com o grupo: ordem das partes e quem apresenta cada uma | 40 min |

@@ -84,6 +84,8 @@ function prepara(texto) {
     if (/^\[[^\]]+\]\{\.selo /.test(linha)) linha = `::: {.situacao}\n${linha}\n:::`;
     return linha
       .replace(/^(#{2,5}) /, "#$1 ")
+      // No PDF, tudo é um documento só, e o identificador se repetiria em cada seção.
+      .replace(/^(#+ .*) \{#exercicios\}$/, "$1")
       // Links para uma resposta do apêndice levam à página do próprio PDF.
       .replace(/\]\(apendice-[\w-]+\.qmd(#[\w-]+)\)/g, "]($1)")
       .replace(/\[([^\]]+)\]\{\.selo \.selo-(\w+)\}/g, selo)
@@ -144,6 +146,11 @@ const cabecalho = `
 #show heading.where(level: 1): it => { pagebreak(weak: true); block(above: 0pt, below: 1.6em, text(size: 1.5em, it.body)) }
 #show heading.where(level: 2): it => block(above: 2.2em, below: 1em, sticky: true, text(size: 1.15em, it.body))
 #show heading.where(level: 3): it => block(above: 1.5em, below: 0.9em, sticky: true, it.body)
+// Título em cima e fonte embaixo de tabelas, quadros, gráficos e figuras (recursos/livro-legendas.lua).
+// O quadro tem bordas em todas as células. A tabela de números, só linhas horizontais.
+#let livro-titulo(it) = block(above: 1.4em, below: 0.7em, sticky: true, width: 100%, align(center, text(size: 0.92em, hyphenate: false, it)))
+#let livro-fonte(it) = block(above: 0.7em, below: 1.5em, width: 100%, { set par(justify: false); text(size: 0.85em, it) })
+#let livro-quadro(it) = { set table(stroke: 0.5pt + rgb("#9aa5b5")); it }
 `;
 const capa = `
 #page(margin: 2.5cm, header: none, footer: none, background: image("livro-capa.jpg", width: 100%, height: 100%))[
@@ -163,9 +170,7 @@ const capa = `
   #show outline.entry.where(level: 1): it => { v(0.7em, weak: true); strong(it) }
   #outline(title: none, depth: 2, indent: 1.2em)
   #v(1.5em)
-  Este livro reúne, em português e de forma organizada, os principais conteúdos da bibliografia da disciplina: oito obras, cinco delas em inglês. Ele foi pensado para quem acaba de entrar na universidade, com um percurso que facilita os primeiros passos na área e diminui a barreira da língua.
-
-  O texto é atualizado constantemente. Esta versão é de ${data}. A mais recente está em #link(${txt(site + "livro/")}).
+  O texto deste livro é atualizado constantemente. Esta versão é de ${data}. A mais recente está em #link(${txt(site + "livro/")}).
 
   Foto da capa: #link("https://unsplash.com/photos/a-tree-with-red-berries-wg_9DiU1mSk")[Projeto Café Gato-Mourisco], no Unsplash.
 ]
@@ -187,10 +192,11 @@ const capa = `
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "livro-pdf-"));
 try {
-  fs.cpSync(path.join(raiz, "livro"), tmp, { recursive: true, filter: (f) => !f.endsWith(".qmd") });
-  // O filtro que numera os subtítulos (1.1.1) é o mesmo do site. O _metadata.yml é só do site.
+  fs.cpSync(path.join(raiz, "livro"), tmp, { recursive: true, filter: (f) => !f.endsWith(".qmd") || /^\d/.test(path.basename(f)) });
+  // Os filtros que numeram os subtítulos (1.1.1) e as tabelas e figuras são os mesmos do site. O das
+  // figuras lê as seções, copiadas acima, para saber a ordem. O _metadata.yml é só do site.
   fs.rmSync(path.join(tmp, "_metadata.yml"), { force: true });
-  fs.copyFileSync(path.join(raiz, "recursos/livro-numeracao.lua"), path.join(tmp, "livro-numeracao.lua"));
+  for (const filtro of ["livro-numeracao.lua", "livro-legendas.lua"]) fs.copyFileSync(path.join(raiz, "recursos", filtro), path.join(tmp, filtro));
   fs.copyFileSync(path.join(raiz, "recursos/capa/livro-capa.jpg"), path.join(tmp, "livro-capa.jpg"));
   fs.writeFileSync(path.join(tmp, "cabecalho.typ"), cabecalho);
   fs.writeFileSync(path.join(tmp, "capa.typ"), capa);
@@ -199,6 +205,7 @@ lang: pt-BR
 engine: markdown
 filters:
   - livro-numeracao.lua
+  - livro-legendas.lua
 format:
   typst:
     papersize: a4

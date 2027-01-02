@@ -16,7 +16,7 @@ Se você ainda não tem conta Google, crie uma antes da aula 1 em <https://accou
 
 Opcional, para quem quiser rodar os notebooks no próprio computador.
 
-1. Instale o Python 3.11 ou mais recente.
+1. Instale Python 3.11 ou mais recente.
 2. Baixe o repositório e instale as dependências:
 
 ```bash

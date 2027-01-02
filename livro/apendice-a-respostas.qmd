@@ -31,7 +31,7 @@ Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. 
 **5.** Não há resposta única. Por exemplo, conversas: hoje, um aplicativo guarda com quem você falou, quando e por quanto tempo. O tom de voz e o motivo da conversa se perdem.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 2.1](2-1-big-data-e-datificacao.qmd#pratique)
+[Voltar aos exercícios da seção 2.1](2-1-big-data-e-datificacao.qmd#exercicios)
 :::
 
 ## Seção 2.2 · De onde veio o cientista de dados {#respostas-2-2}
@@ -49,7 +49,7 @@ Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. 
 **6.** a) BI. b) Aprendizado de máquina. c) Análise de dados. d) IA generativa, com alguém para conferir antes de enviar.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd#pratique)
+[Voltar aos exercícios da seção 2.2](2-2-de-onde-veio-o-cientista-de-dados.qmd#exercicios)
 :::
 
 ## Seção 3.1 · O perfil do cientista de dados {#respostas-3-1}
@@ -67,7 +67,7 @@ Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. 
 **6.** a) Painel de BI: a mesma pergunta, todos os dias, para quem decide. b) Planilha: são poucos dados e a conta é feita uma vez. c) SQL: o banco de dados faz a busca sem que você precise baixar tudo. d) Python: os passos ficam escritos e podem ser repetidos.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 3.1](3-1-o-perfil-do-cientista-de-dados.qmd#pratique)
+[Voltar aos exercícios da seção 3.1](3-1-o-perfil-do-cientista-de-dados.qmd#exercicios)
 :::
 
 ## Seção 3.2 · Pensamento estatístico na era do Big Data {#respostas-3-2}
@@ -83,7 +83,7 @@ Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. 
 **5.** Com 25, os resultados pulam muito de um sorteio para outro. Com 4000, ficam quase iguais, todos perto de 25,4%.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 3.2](3-2-pensamento-estatistico.qmd#pratique)
+[Voltar aos exercícios da seção 3.2](3-2-pensamento-estatistico.qmd#exercicios)
 :::
 
 ## Seção 3.3 · Modelos e análise exploratória de dados {#respostas-3-3}
@@ -101,7 +101,7 @@ Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. 
 **6.** a) Categórica: a camisa 10 não vale duas camisas 5. b) Numérica. c) Categórica. d) Numérica. e) Categórica com ordem. Muitos sites tiram a média das estrelas, e ao fazer isso supõem que a distância entre 1 e 2 é igual à distância entre 4 e 5.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 3.3](3-3-modelos-e-analise-exploratoria.qmd#pratique)
+[Voltar aos exercícios da seção 3.3](3-3-modelos-e-analise-exploratoria.qmd#exercicios)
 :::
 
 ## Seção 3.4 · O processo de ciência de dados {#respostas-3-4}
@@ -117,7 +117,7 @@ Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. 
 **5.** Não há resposta única. É comum travar na primeira, porque transformar curiosidade em pergunta dá trabalho.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 3.4](3-4-o-processo-de-ciencia-de-dados.qmd#pratique)
+[Voltar aos exercícios da seção 3.4](3-4-o-processo-de-ciencia-de-dados.qmd#exercicios)
 :::
 
 ## Seção 3.5 · Algoritmos e modelos {#respostas-3-5}
@@ -137,7 +137,7 @@ Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. 
 **7.** Se a página existe e se ela traz aquele número, com o mesmo ano, lugar e unidade. O texto do assistente pode ser provável e estar errado nos dois pontos.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 3.5](3-5-algoritmos-em-linguagem-simples.qmd#pratique)
+[Voltar aos exercícios da seção 3.5](3-5-algoritmos-em-linguagem-simples.qmd#exercicios)
 :::
 
 ## Seção 4.1 · Primeiros passos em Python {#respostas-4-1}
@@ -155,7 +155,7 @@ Tente resolver cada exercício antes de olhar, mesmo que não consiga terminar. 
 **6.** Com 312 sacas a R$ 1.300, a receita é 405.600, e falta dinheiro: o prejuízo é de R$ 14.400. O menor preço é `420000 / 312`, cerca de R$ 1.346,15 por saca.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 4.1](4-1-primeiros-passos-em-python.qmd#pratique)
+[Voltar aos exercícios da seção 4.1](4-1-primeiros-passos-em-python.qmd#exercicios)
 :::
 
 ## Seção 4.2 · Funções e textos {#respostas-4-2}
@@ -199,7 +199,7 @@ print(conta(100))
 Mostra `55.00000000000001`. O computador guarda números decimais com uma precisão limitada, e às vezes sobra uma sujeira no fim. Use `round(..., 2)` ao mostrar dinheiro.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 4.2](4-2-funcoes-e-textos.qmd#pratique)
+[Voltar aos exercícios da seção 4.2](4-2-funcoes-e-textos.qmd#exercicios)
 :::
 
 ## Seção 4.3 · Listas, tuplas e dicionários {#respostas-4-3}
@@ -232,7 +232,7 @@ Mostra `245204`.
 **6.** Vinte respostas repetem um nome já visto. Pode ser a mesma pessoa que respondeu duas vezes ou pessoas diferentes com o mesmo nome. Só o nome não decide. É preciso outra informação, como a data de nascimento.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 4.3](4-3-listas-tuplas-e-dicionarios.qmd#pratique)
+[Voltar aos exercícios da seção 4.3](4-3-listas-tuplas-e-dicionarios.qmd#exercicios)
 :::
 
 ## Seção 4.4 · Decisões e repetições {#respostas-4-4}
@@ -263,7 +263,7 @@ A falta vem primeiro. Do contrário, o aluno com nota 8 e 20 faltas apareceria c
 **6.** Não há resposta única. Uma regra possível soma pontos por febre alta e por idade acima de 60. Qualquer regra curta esquece algo: outras doenças, dor, gravidez, há quanto tempo a pessoa espera. É por isso que a classificação de risco nos hospitais tem protocolo próprio e é feita por profissionais.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 4.4](4-4-decisoes-e-repeticoes.qmd#pratique)
+[Voltar aos exercícios da seção 4.4](4-4-decisoes-e-repeticoes.qmd#exercicios)
 :::
 
 ## Seção 4.5 · Perguntas a uma rede de pessoas {#respostas-4-5}
@@ -296,7 +296,7 @@ Mostra `['Iara', 'João']`.
 **6.** Por exemplo: quem escreve muito não é necessariamente quem mais contribui, e quem liga dois setores pode trocar poucas mensagens. Além disso, as pessoas escreveram para trabalhar, e não para serem avaliadas. Usar as mensagens para isso exige informar os funcionários e ter uma base legal, como veremos na seção [4.8](4-8-etica-e-responsabilidade.qmd).
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 4.5](4-5-perguntas-a-uma-rede-de-pessoas.qmd#pratique)
+[Voltar aos exercícios da seção 4.5](4-5-perguntas-a-uma-rede-de-pessoas.qmd#exercicios)
 :::
 
 ## Seção 4.6 · Aleatoriedade e próximos passos {#respostas-4-6}
@@ -334,7 +334,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **6.** Por exemplo, `assert le_reais("R$ 1.234,56") == 1234.56` e `assert le_reais("15,00") == 15`.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 4.6](4-6-aleatoriedade-e-proximos-passos.qmd#pratique)
+[Voltar aos exercícios da seção 4.6](4-6-aleatoriedade-e-proximos-passos.qmd#exercicios)
 :::
 
 ## Seção 4.7 · Aprender ciência de dados {#respostas-4-7}
@@ -350,7 +350,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **5.** Não há resposta única. Se a pergunta não couber numa frase, ela ainda está grande demais.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 4.7](4-7-aprender-ciencia-de-dados.qmd#pratique)
+[Voltar aos exercícios da seção 4.7](4-7-aprender-ciencia-de-dados.qmd#exercicios)
 :::
 
 ## Seção 4.8 · Ética e responsabilidade {#respostas-4-8}
@@ -366,7 +366,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **5.** Não há resposta única. As mais úteis são concretas: "não publico tabela com linhas de pessoas" orienta mais do que "não faço o mal".
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 4.8](4-8-etica-e-responsabilidade.qmd#pratique)
+[Voltar aos exercícios da seção 4.8](4-8-etica-e-responsabilidade.qmd#exercicios)
 :::
 
 ## Seção 5.1 · Filtros de spam {#respostas-5-1}
@@ -384,7 +384,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **6.** Por exemplo: "das mensagens boas, quantas foram para o lixo?" e "em que mensagens isso foi medido, e elas se parecem com as nossas?".
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 5.1](5-1-filtros-de-spam.qmd#pratique)
+[Voltar aos exercícios da seção 5.1](5-1-filtros-de-spam.qmd#exercicios)
 :::
 
 ## Seção 5.2 · Finanças e dados no tempo {#respostas-5-2}
@@ -402,7 +402,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **6.** Divida `valor_dolares` por `peso_kg` e multiplique por 60. O maior valor de 2011 foi o de setembro, com 312 dólares por saca.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 5.2](5-2-financas-e-dados-no-tempo.qmd#pratique)
+[Voltar aos exercícios da seção 5.2](5-2-financas-e-dados-no-tempo.qmd#exercicios)
 :::
 
 ## Seção 5.3 · Sistemas de recomendação {#respostas-5-3}
@@ -420,7 +420,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **6.** Resposta pessoal. "Livros retirados" é fácil de medir e favorece os livros obrigatórios das disciplinas. "Livros lidos até o fim" é melhor, mas a biblioteca não tem como saber, e talvez não deva.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 5.3](5-3-sistemas-de-recomendacao.qmd#pratique)
+[Voltar aos exercícios da seção 5.3](5-3-sistemas-de-recomendacao.qmd#exercicios)
 :::
 
 ## Seção 5.4 · Visualização e detecção de fraudes {#respostas-5-4}
@@ -440,7 +440,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **7.** Março: 900 ÷ 300 = 3 livros por aluno. Abril: 1.000 ÷ 400 = 2,5. Abril teve mais empréstimos, e cada aluno, em média, pegou menos livros. Depende do objetivo: atrair mais alunos ou fazer cada um ler mais. Se a meta fosse só "emprestar mais", bastaria reduzir o prazo e contar cada renovação como um empréstimo novo.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 5.4](5-4-visualizacao-e-deteccao-de-fraudes.qmd#pratique)
+[Voltar aos exercícios da seção 5.4](5-4-visualizacao-e-deteccao-de-fraudes.qmd#exercicios)
 :::
 
 ## Seção 5.5 · Redes sociais e jornalismo de dados {#respostas-5-5}
@@ -458,7 +458,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **6.** Troque `3170701` por `3101607`. A resposta é 78.970 habitantes.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 5.5](5-5-redes-sociais-e-jornalismo-de-dados.qmd#pratique)
+[Voltar aos exercícios da seção 5.5](5-5-redes-sociais-e-jornalismo-de-dados.qmd#exercicios)
 :::
 
 ## Seção 5.6 · Causalidade e saúde {#respostas-5-6}
@@ -476,7 +476,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **6.** Dá. Sorteie metade dos pacientes para receber o lembrete durante três meses e compare as faltas. Ninguém é prejudicado, porque o outro grupo recebe o atendimento de sempre. Peça autorização e avise as pessoas.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 5.6](5-6-causalidade-e-saude.qmd#pratique)
+[Voltar aos exercícios da seção 5.6](5-6-causalidade-e-saude.qmd#exercicios)
 :::
 
 ## Seção 5.7 · Competições de dados {#respostas-5-7}
@@ -494,7 +494,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **6.** Resposta pessoal. Boas suspeitas são números de identificação, datas e colunas com valores vazios só em um dos grupos.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 5.7](5-7-competicoes-de-dados.qmd#pratique)
+[Voltar aos exercícios da seção 5.7](5-7-competicoes-de-dados.qmd#exercicios)
 :::
 
 ## Seção 5.8 · Engenharia de dados {#respostas-5-8}
@@ -512,7 +512,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **6.** Ela constrói o caminho por onde os dados chegam, limpos e no horário. O analista parte daí para responder às perguntas. Em empresas pequenas, a mesma pessoa faz as duas coisas.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 5.8](5-8-engenharia-de-dados.qmd#pratique)
+[Voltar aos exercícios da seção 5.8](5-8-engenharia-de-dados.qmd#exercicios)
 :::
 
 ## Seção 6.1 · O mercado de dados no Brasil {#respostas-6-1}
@@ -530,7 +530,7 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **6.** Resposta pessoal. Por exemplo: "em que meses a minha cidade mais contrata?", com os dados do Novo CAGED, e a limitação de que só aparece o trabalho com carteira.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 6.1](6-1-o-mercado-de-dados-no-brasil.qmd#pratique)
+[Voltar aos exercícios da seção 6.1](6-1-o-mercado-de-dados-no-brasil.qmd#exercicios)
 :::
 
 ## Seção 6.2 · Do curso ao mercado {#respostas-6-2}
@@ -548,5 +548,5 @@ Com esta semente, o resultado é 0,1744. O valor exato é 6 em 36, cerca de 0,16
 **6.** Resposta pessoal. Confira se a mensagem diz quem você é, mostra que você conhece o trabalho da pessoa, pede pouco tempo e não pede emprego.
 
 ::: {.content-visible when-format="html"}
-[Voltar aos exercícios da seção 6.2](6-2-do-curso-ao-mercado.qmd#pratique)
+[Voltar aos exercícios da seção 6.2](6-2-do-curso-ao-mercado.qmd#exercicios)
 :::

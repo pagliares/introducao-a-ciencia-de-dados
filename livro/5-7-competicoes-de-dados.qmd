@@ -26,15 +26,24 @@ O'Neil e Schutt (2014, cap. 13) separam a competição "limpa", em que a tabela 
 
 ## Quem procura, acha
 
-Fiz uma experiência no computador. Duzentos "modelos" respondem sim ou não **por sorteio**, sem olhar para nada. Cada um foi avaliado em 100 casos do placar público e em outros 100, guardados:
+Fiz uma experiência no computador. Duzentos "modelos" respondem sim ou não **por sorteio**, sem olhar para nada. Cada um foi avaliado em 100 casos do placar público e em outros 100, guardados. O @grafico-placar-chutes mostra os acertos.
 
-![Cada ponto é um modelo que sorteia as respostas. Simulação do autor.](figuras/placar-chutes.svg){fig-alt="Gráfico de dispersão. No eixo horizontal, os acertos no placar público, de 36 a 63. No vertical, os acertos no teste guardado, de 37 a 64. A nuvem não tem direção. O campeão do placar, com 63 acertos, fez 49 no teste final."}
+::: {#grafico-placar-chutes}
+Acertos de duzentos modelos que respondem por sorteio
+
+![](figuras/placar-chutes.svg){fig-alt="Gráfico de dispersão. No eixo horizontal, os acertos no placar público, de 36 a 63. No vertical, os acertos no teste guardado, de 37 a 64. A nuvem não tem direção. O campeão do placar, com 63 acertos, fez 49 no teste final."}
+
+Cada ponto é um modelo. Fonte: simulação do autor.
+:::
 
 O campeão acertou 63 no placar. Bonito, para quem não sabe nada. No teste guardado, acertou 49: moeda. Repeti a experiência dezenas de vezes, e o campeão sempre ficou entre 60 e 68 no placar e, em média, perto de 50 no fim.
 
 Ninguém trapaceou. Quando se testam muitas coisas e se mostra a melhor, a sorte vai junto. Numa competição, isso acontece com quem envia uma tentativa por dia e fica com a que subiu no placar. No trabalho, acontece com quem testa trinta análises até uma "dar certo". Na seção [3.3](3-3-modelos-e-analise-exploratoria.qmd) chamamos de sobreajuste o modelo que decora os dados. Aqui, quem decora é **a pessoa**, e o placar é o que ela decorou.
 
-A defesa é dividir os dados em três partes:
+A defesa é dividir os dados nas três partes do @quadro-tres-partes.
+
+::: {#quadro-tres-partes}
+As três partes em que os dados são divididos
 
 | Parte | Para quê | Quantas vezes posso olhar |
 |---|---|---|
@@ -43,6 +52,9 @@ A defesa é dividir os dados em três partes:
 | **Teste** | Descubro o quanto ele vale | **Uma**, no final |
 
 : {tbl-colwidths="[20,45,35]"}
+
+Fonte: elaboração do autor.
+:::
 
 ## Bom demais para ser verdade
 
@@ -104,7 +116,7 @@ disse 50%, choveu em 50% de 4 dias
 disse 10%, choveu em 33% de 3 dias
 ```
 
-A soma funciona porque o Python trata `True` como 1 e `False` como 0. Os dois primeiros grupos parecem ótimos. O terceiro parece ruim, mas são três dias. Um único dia de chuva vira 33%. Com tão pouco, não dá para acusar nem elogiar. Eu pediria um ano de previsões.
+A soma funciona porque Python trata `True` como 1 e `False` como 0. Os dois primeiros grupos parecem ótimos. O terceiro parece ruim, mas são três dias. Um único dia de chuva vira 33%. Com tão pouco, não dá para acusar nem elogiar. Eu pediria um ano de previsões.
 
 E o campeão que chuta cabe em poucas linhas:
 
@@ -135,7 +147,7 @@ for quantos in [1, 10, 100, 1000]:
 
 Quanto mais gente chuta, melhor parece o melhor. Lembre disso quando alguém mostrar o fundo de investimento campeão do ano.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Por que o placar público usa só uma parte da tabela sem respostas?
 2. Diga se há vazamento em cada previsão:

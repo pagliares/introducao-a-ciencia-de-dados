@@ -4,7 +4,7 @@ subtitle: "Capítulo 4 · Aspectos da formação profissional"
 ---
 
 ::: {.abertura-capitulo}
-Este capítulo trata da sua formação. A maior parte dele ensina Python do zero, das primeiras contas a um pequeno sistema que responde perguntas sobre uma rede de pessoas, e termina com simulações. As duas últimas seções cuidam do que a programação sozinha não ensina: como continuar aprendendo numa área que muda depressa e como usar dados com ética e responsabilidade.
+Este capítulo trata da sua formação. A maior parte dele ensina a linguagem de programação Python do zero, das primeiras contas a um pequeno sistema que responde perguntas sobre uma rede de pessoas, e termina com simulações. As duas últimas seções cuidam do que a programação sozinha não ensina: como continuar aprendendo numa área que muda depressa e como usar dados com ética e responsabilidade.
 :::
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [11](../aulas/aula-11/index.qmd).
@@ -21,7 +21,7 @@ Este capítulo só funciona se você **digitar e executar** os exemplos. Ler có
 
 ## Onde escrever: o Google Colab
 
-O **Python** é uma linguagem de programação: um conjunto de regras para dar instruções ao computador. Ele é gratuito, tem bibliotecas prontas para quase tudo e é muito usado em ciência de dados. Para VanderPlas (2025, prefácio), é justamente aí que está a sua força: no conjunto de bibliotecas que a comunidade criou em volta da linguagem.
+**Python** é uma linguagem de programação: um conjunto de regras para dar instruções ao computador. Ela é gratuita, tem bibliotecas prontas para quase tudo e é muito usada em ciência de dados. Para VanderPlas (2025, prefácio), é justamente aí que está a sua força: no conjunto de bibliotecas que a comunidade criou em volta da linguagem.
 
 Para não instalar nada, usaremos o **Google Colab**, que roda no navegador. Entre em <https://colab.research.google.com>, faça login com uma conta Google e crie um notebook. O passo a passo está na página [Ambiente](../ambiente.qmd).
 
@@ -59,8 +59,8 @@ Os resultados são `18720`, `18.72`, `1024`, `3` e `2`. As 312 sacas pesam 18,72
 
 Três observações:
 
-- O Python usa **ponto** para separar os decimais. `3,5` não é três e meio.
-- O que vem depois de `#` é um **comentário**. O Python ignora, e as pessoas agradecem.
+- Em Python, um **ponto** separa os decimais. `3,5` não é três e meio.
+- O que vem depois de `#` é um **comentário**. Ele não é executado, e as pessoas agradecem.
 - A ordem das operações é a da matemática: primeiro a potência, depois vezes e dividido, por fim mais e menos. Na dúvida, use parênteses.
 
 ## Variáveis: dar nome aos valores
@@ -91,7 +91,7 @@ sacas = sacas + 50    # chegaram mais 50 sacas
 print(sacas)
 ```
 
-Agora `sacas` vale 362. E a `receita`? Continua 577200. Ela foi calculada antes, e o Python não volta para refazer a conta. Se quiser o valor novo, execute de novo a linha que calcula a receita.
+Agora `sacas` vale 362. E a `receita`? Continua 577200. Ela foi calculada antes, e Python não volta para refazer a conta. Se quiser o valor novo, execute de novo a linha que calcula a receita.
 
 ### Bons nomes
 
@@ -100,11 +100,14 @@ Compare `x = 312` com `sacas = 312`. Os dois funcionam. O segundo você ainda va
 - use letras, números e `_`, sem espaços: `preco_da_saca`;
 - não comece com número;
 - maiúsculas e minúsculas são diferentes: `Sacas` e `sacas` são duas variáveis;
-- evite acentos nos nomes. O Python aceita, mas nem todo programa que vai conversar com o seu aceita.
+- evite acentos nos nomes. A linguagem Python aceita, mas nem todo programa que vai conversar com o seu aceita.
 
 ### Tipos de valor
 
-Cada valor tem um **tipo** (*type*). Por enquanto, quatro bastam:
+Cada valor tem um **tipo** (*type*). Por enquanto, bastam os quatro do @quadro-tipos-de-valor.
+
+::: {#quadro-tipos-de-valor}
+Quatro tipos de valor em Python
 
 | Tipo | O que é | Exemplo |
 |---|---|---|
@@ -114,6 +117,9 @@ Cada valor tem um **tipo** (*type*). Por enquanto, quatro bastam:
 | `bool` | Verdadeiro ou falso | `True`, `False` |
 
 : {tbl-colwidths="[16,44,40]"}
+
+Fonte: elaboração do autor.
+:::
 
 O tipo decide o que cada operação faz:
 
@@ -126,7 +132,7 @@ O primeiro dá `4` e o segundo, `22`. Com textos, `+` cola um no outro. Esse é 
 
 ## Blocos e indentação
 
-Às vezes, várias instruções formam um grupo. Em muitas linguagens, o grupo fica entre chaves. No Python, o que marca o grupo é o **recuo** no começo da linha, chamado de **indentação** (*indentation*):
+Às vezes, várias instruções formam um grupo. Em muitas linguagens, o grupo fica entre chaves. Em Python, o que marca o grupo é o **recuo** no começo da linha, chamado de **indentação** (*indentation*):
 
 ```python
 for produtor in ["Rosa", "Tião", "Neide"]:
@@ -149,7 +155,10 @@ As duas linhas recuadas pertencem ao `for` e se repetem para cada nome. A últim
 
 ## Erros são mensagens
 
-Você vai ver muitas mensagens em vermelho, e quem programa há vinte anos também vê. A mensagem não é uma bronca, é uma pista. Leia **de baixo para cima**: a última linha diz o que aconteceu, e a seta mostra onde.
+Você vai ver muitas mensagens em vermelho, e quem programa há vinte anos também vê. A mensagem não é uma bronca, é uma pista. Leia **de baixo para cima**: a última linha diz o que aconteceu, e a seta mostra onde. O @quadro-mensagens-de-erro traduz as mais comuns.
+
+::: {#quadro-mensagens-de-erro}
+Mensagens de erro comuns e o que elas costumam ser
 
 | Mensagem | O que costuma ser |
 |---|---|
@@ -160,11 +169,14 @@ Você vai ver muitas mensagens em vermelho, e quem programa há vinte anos tamb�
 
 : {tbl-colwidths="[46,54]"}
 
-O erro mais perigoso é o que **não** aparece em vermelho. Se você escrever `sacas + preco` em vez de `sacas * preco`, o Python responde 2162 sem reclamar. Por isso, antes de executar, tente adivinhar a ordem de grandeza. Trezentas sacas a quase dois mil reais têm de dar perto de 600 mil.
+Fonte: elaboração do autor.
+:::
+
+O erro mais perigoso é o que **não** aparece em vermelho. Se você escrever `sacas + preco` em vez de `sacas * preco`, a resposta é 2162, sem nenhuma reclamação. Por isso, antes de executar, tente adivinhar a ordem de grandeza. Trezentas sacas a quase dois mil reais têm de dar perto de 600 mil.
 
 ## O jeito Python de fazer
 
-Execute `import this`. Aparece um pequeno texto em inglês, o **Zen do Python**, que Tim Peters (2004) escreveu em 1999. São frases sobre o que faz um código ser bom. Fico com três ideias:
+Execute `import this`. Aparece um pequeno texto em inglês, ***The Zen of Python***, que Tim Peters (2004) escreveu em 1999. São frases sobre o que faz um código ser bom. Fico com três ideias:
 
 - **O simples é melhor do que o complicado.**
 - **A leitura conta.** Você escreve o código uma vez e o lê muitas.
@@ -172,7 +184,7 @@ Execute `import this`. Aparece um pequeno texto em inglês, o **Zen do Python**,
 
 Os programadores chamam de "pythônico" (*pythonic*) o código que segue esse espírito. Não se preocupe com isso no começo. Primeiro faça funcionar, depois deixe claro.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Quantos minutos há numa semana? Calcule numa linha só.
 2. Um café custa R$ 6,50 e você toma um por dia útil. Crie variáveis e calcule quanto gasta em 22 dias.

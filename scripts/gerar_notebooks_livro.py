@@ -17,7 +17,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SITE = "https://pagliares.github.io/introducao-a-ciencia-de-dados/livro/"
 COLAB = ("https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados"
          "/blob/main/livro/notebooks/capitulo-{}.ipynb")
-SEM_NUMERO = {"Exercícios", "Pratique", "Respostas", "Resumo", "Fontes"}  # como em recursos/livro-numeracao.lua
+SEM_NUMERO = {"Exercícios", "Respostas", "Resumo", "Fontes"}  # como em recursos/livro-numeracao.lua
 SO_LEITURA = ("vendas.groupby",)  # exemplo da seção 4.6 que não é para executar
 
 

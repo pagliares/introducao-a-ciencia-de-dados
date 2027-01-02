@@ -68,5 +68,5 @@ Capas: Google Livros, Open Library e O'Reilly.
 
 ## Material de apoio gratuito
 
-- Tutorial oficial do Python, em português: <https://docs.python.org/pt-br/3/tutorial/>.
+- Tutorial oficial da linguagem Python, em português: <https://docs.python.org/pt-br/3/tutorial/>.
 - WICKHAM, Hadley; ÇETINKAYA-RUNDEL, Mine; GROLEMUND, Garrett. *R for Data Science*. 2. ed. Versão online gratuita: <https://r4ds.hadley.nz/>.

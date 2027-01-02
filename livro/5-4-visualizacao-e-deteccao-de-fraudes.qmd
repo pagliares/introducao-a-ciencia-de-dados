@@ -13,7 +13,10 @@ Depois que o dinheiro sai, é tarde. Por isso os bancos tentam reconhecer a tran
 
 Fazemos gráficos por dois motivos, como lembra Grus (2019, cap. 3). O primeiro é **explorar**: o gráfico é para mim, rápido e feio, e serve para eu descobrir o que há nos dados. O segundo é **comunicar**: já descobri, e agora quero que outra pessoa veja o mesmo em cinco segundos.
 
-A pergunta escolhe o desenho:
+A pergunta escolhe o desenho, como mostra o @quadro-pergunta-e-grafico.
+
+::: {#quadro-pergunta-e-grafico}
+O gráfico que responde a cada pergunta
 
 | Pergunta | Gráfico |
 |---|---|
@@ -24,13 +27,22 @@ A pergunta escolhe o desenho:
 
 : {tbl-colwidths="[55,45]"}
 
+Fonte: elaboração do autor.
+:::
+
 O gráfico que comunica precisa ainda de um título, do nome e da unidade dos eixos e da fonte. Sem isso, o leitor tem um desenho, e não uma informação.
 
 ### O eixo que mente
 
-A colheita de café do Sul de Minas foi de 522 mil toneladas em 2022, 669 mil em 2023 e 707 mil em 2024. Os dois gráficos abaixo mostram **os mesmos números** (IBGE, 2024):
+A colheita de café do Sul de Minas foi de 522 mil toneladas em 2022, 669 mil em 2023 e 707 mil em 2024. Os dois desenhos do @grafico-eixo-cortado mostram **os mesmos números** (IBGE, 2024).
 
-![Os mesmos três valores com dois eixos. Fonte: IBGE, PAM, tabela 1613. [Baixar os dados](dados/cafe-sul-de-minas.csv).](figuras/eixo-cortado.svg){fig-alt="Dois gráficos de barras da colheita de 2022, 2023 e 2024. À esquerda, o eixo começa em 500 mil toneladas e a barra de 2024 parece quase dez vezes maior que a de 2022. À direita, o eixo começa em zero e a diferença é de pouco mais de um terço."}
+::: {#grafico-eixo-cortado}
+Colheita de café do Sul de Minas, de 2022 a 2024, em dois eixos
+
+![](figuras/eixo-cortado.svg){fig-alt="Dois gráficos de barras da colheita de 2022, 2023 e 2024. À esquerda, o eixo começa em 500 mil toneladas e a barra de 2024 parece quase dez vezes maior que a de 2022. À direita, o eixo começa em zero e a diferença é de pouco mais de um terço."}
+
+Fonte: elaboração do autor, com dados do IBGE (2024). [Baixar os dados](dados/cafe-sul-de-minas.csv).
+:::
 
 À esquerda, a colheita parece ter se multiplicado por nove ou dez. Ela cresceu 35%. O truque está no pé do gráfico: o eixo começa em 500. Numa barra, o olho compara **comprimentos**, e cortar o começo destrói a comparação.
 
@@ -38,7 +50,10 @@ Regra: **barras começam no zero**. Grus (2019, cap. 3) e Wilke (2019) insistem 
 
 ### Do registro ao indicador
 
-Muitos gráficos de trabalho vivem num **painel** (*dashboard*), uma tela que alguém olha toda semana para decidir. Antes do gráfico, é preciso escolher o número. Volte ao restaurante universitário da seção [3.4](3-4-o-processo-de-ciencia-de-dados.qmd), com duas semanas inventadas:
+Muitos gráficos de trabalho vivem num **painel** (*dashboard*), uma tela que alguém olha toda semana para decidir. Antes do gráfico, é preciso escolher o número. Volte ao restaurante universitário da seção [3.4](3-4-o-processo-de-ciencia-de-dados.qmd), com as duas semanas inventadas da @tabela-sobra-por-refeicao.
+
+::: {#tabela-sobra-por-refeicao}
+Do registro ao indicador: a sobra por refeição em duas semanas
 
 | Semana | Refeições servidas | Comida que sobrou | Sobra por refeição |
 |:-:|:-:|:-:|:-:|
@@ -46,6 +61,9 @@ Muitos gráficos de trabalho vivem num **painel** (*dashboard*), uma tela que al
 | 2 | 1.400 | 140 kg | 100 g |
 
 : {tbl-colwidths="[16,28,28,28]"}
+
+Fonte: elaboração do autor, com dados inventados.
+:::
 
 São três degraus. O **registro** é cada pesagem, no fim do dia. A **medida** junta os registros: 176 kg na semana. A última coluna compara a medida com o tamanho da semana e é uma **métrica** (*metric*). Quem olhasse só os quilos diria que a semana 2 foi melhor. Por refeição, ela foi pior.
 
@@ -57,9 +75,15 @@ E cuidado quando o indicador vira meta. Se a cozinha for cobrada só pela sobra,
 
 Na seção [1.1](1-1-o-que-e-ciencia-de-dados.qmd), achamos um erro na despesa declarada por Varginha porque olhamos para Varginha. E se eu tivesse 146 municípios e dez anos? Não dá para examinar 1.457 valores um a um. Preciso de um jeito de os estranhos levantarem a mão.
 
-Procurar o maior valor não serve: Poços de Caldas gasta mais do que uma cidade de 3 mil habitantes, e não há nada de errado nisso. Cada município deve ser comparado **com ele mesmo**. Dividi a despesa de cada ano, declarada ao Tesouro Nacional (2024), pela do ano anterior:
+Procurar o maior valor não serve: Poços de Caldas gasta mais do que uma cidade de 3 mil habitantes, e não há nada de errado nisso. Cada município deve ser comparado **com ele mesmo**. Dividi a despesa de cada ano, declarada ao Tesouro Nacional (2024), pela do ano anterior. O resultado está no @grafico-saltos-despesa.
 
-![Quantas vezes a despesa de um ano cabe na do seguinte, em 146 municípios. Fonte: Tesouro Nacional, SICONFI, DCA Anexo I-E. [Baixar os dados](dados/despesa-total-municipios.csv).](figuras/saltos-despesa.svg){fig-alt="Gráfico de pontos por ano, de 2016 a 2024. Quase todos os 1.309 pontos ficam entre 0,8 e 1,7. Varginha, em 2022, está sozinha em 14. Dois pontos de 2024 ficam abaixo de 0,5."}
+::: {#grafico-saltos-despesa}
+Quantas vezes a despesa de um ano cabe na do seguinte, em 146 municípios
+
+![](figuras/saltos-despesa.svg){fig-alt="Gráfico de pontos por ano, de 2016 a 2024. Quase todos os 1.309 pontos ficam entre 0,8 e 1,7. Varginha, em 2022, está sozinha em 14. Dois pontos de 2024 ficam abaixo de 0,5."}
+
+Fonte: elaboração do autor, com dados do Tesouro Nacional (2024). [Baixar os dados](dados/despesa-total-municipios.csv).
+:::
 
 Um ponto grita, e dois sussurram lá embaixo, em 2024. Foram 1.309 comparações, e nenhum programa inteligente. Bastou escolher a **medida certa**. Um valor que foge do padrão dos outros é uma **anomalia** (*anomaly*).
 
@@ -88,7 +112,10 @@ Invente 10 mil transferências, das quais 100 são fraudes. Um programa que resp
 - **Das fraudes que existiam, quantas ele pegou?** É a **revocação** (*recall*).
 - **Dos avisos que deu, quantos eram fraude mesmo?** É a **precisão** (*precision*).
 
-As duas brigam. Quem decide a briga é o **limite** a partir do qual a nota de suspeita vira bloqueio. Veja três limites do mesmo modelo inventado:
+As duas brigam. Quem decide a briga é o **limite** a partir do qual a nota de suspeita vira bloqueio. A @tabela-tres-limites traz três limites do mesmo modelo inventado.
+
+::: {#tabela-tres-limites}
+Três limites para o mesmo modelo de detecção de fraudes
 
 | Limite | Avisos | Fraudes pegas | Clientes honestos bloqueados | Revocação | Precisão |
 |---|---|---|---|---|---|
@@ -98,7 +125,10 @@ As duas brigam. Quem decide a briga é o **limite** a partir do qual a nota de s
 
 : {tbl-colwidths="[13,13,18,22,17,17]"}
 
-Com o limite baixo, quase nenhum golpe passa, mas 900 pessoas ficam com o pagamento preso na fila do mercado. Com o alto, quase ninguém é incomodado, e 60 vítimas perdem o dinheiro. Qual é o melhor? A tabela não diz. Depende do custo de cada erro e de quem paga por ele.
+Fonte: elaboração do autor, com dados inventados.
+:::
+
+Com o limite baixo, quase nenhum golpe passa, mas 900 pessoas ficam com o pagamento preso na fila do mercado. Com o alto, quase ninguém é incomodado, e 60 vítimas perdem o dinheiro. Qual é o melhor? A @tabela-tres-limites não diz. Depende do custo de cada erro e de quem paga por ele.
 
 Um meio-termo é não bloquear, e sim **perguntar**: "você reconhece esta transferência?". Com isso, o alarme falso custa dez segundos em vez de uma compra perdida.
 
@@ -164,7 +194,7 @@ plt.show()
 
 São seis linhas depois da importação. Troque `plt.ylim(0, 800)` por `plt.ylim(500, 740)` e você terá o gráfico que mente. O computador desenha os dois com a mesma boa vontade.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Que gráfico você usaria para mostrar:
     a. o preço da gasolina nos últimos 12 meses;

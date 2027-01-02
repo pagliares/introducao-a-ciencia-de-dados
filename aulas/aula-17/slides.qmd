@@ -98,7 +98,7 @@ else:
 febre
 ```
 
-O Python testa **de cima para baixo** e executa só o primeiro bloco que servir.
+Python testa **de cima para baixo** e executa só o primeiro bloco que servir.
 
 **E se o teste `t >= 37.8` viesse primeiro?** O que apareceria para quem tem 39,4?
 

@@ -19,7 +19,10 @@ Um **algoritmo** (*algorithm*) é uma sequência de passos sem ambiguidade que l
 
 Na seção [3.3](3-3-modelos-e-analise-exploratoria.qmd), o modelo era a simplificação do mundo. O algoritmo é o procedimento que chega até ela. A reta que liga área e produção é um modelo. Os passos para encontrar a melhor reta são um algoritmo.
 
-Os três que veremos se dividem assim:
+O @quadro-tres-algoritmos mostra como se dividem os três que veremos.
+
+::: {#quadro-tres-algoritmos}
+Três perguntas e o tipo de tarefa de cada uma
 
 | Pergunta | Tipo de tarefa | O algoritmo recebe as respostas de exemplo? |
 |---|---|---|
@@ -29,15 +32,24 @@ Os três que veremos se dividem assim:
 
 : {tbl-colwidths="[24,41,35]"}
 
+Fonte: elaboração do autor.
+:::
+
 Essa divisão é a mesma que VanderPlas (2025, parte V) apresenta. "Supervisionado" quer dizer que os exemplos vêm com a resposta, como uma lista de exercícios com gabarito.
 
 Existe ainda um terceiro jeito de aprender, que não usaremos: o **aprendizado por reforço** (*reinforcement learning*). Nele não há gabarito, e sim uma recompensa. O programa tenta, recebe pontos quando vai bem e repete o que deu ponto. É assim que um computador aprende a jogar sem que ninguém lhe mostre as jogadas certas.
 
 ## Quanto? A regressão linear
 
-Cada ponto abaixo é um município produtor de café. Na horizontal, a área colhida. Na vertical, a produção.
+Cada ponto do @grafico-reta-cafe é um município produtor de café. Na horizontal, a área colhida. Na vertical, a produção.
 
-![Área colhida e produção de café em 2024. Fonte: IBGE, Produção Agrícola Municipal. [Baixar os dados](dados/municipios-sul-de-minas.csv).](figuras/reta-cafe.svg){fig-alt="Gráfico de dispersão com 120 municípios. Os pontos seguem de perto uma reta que sobe da origem até cerca de 29 mil toneladas em 19,5 mil hectares. Ibiraci fica bem acima da reta e Três Pontas, um pouco abaixo."}
+::: {#grafico-reta-cafe}
+Área colhida e produção de café nos municípios do Sul de Minas, em 2024
+
+![](figuras/reta-cafe.svg){fig-alt="Gráfico de dispersão com 120 municípios. Os pontos seguem de perto uma reta que sobe da origem até cerca de 29 mil toneladas em 19,5 mil hectares. Ibiraci fica bem acima da reta e Três Pontas, um pouco abaixo."}
+
+Fonte: elaboração do autor, com dados do IBGE (2024). [Baixar os dados](dados/municipios-sul-de-minas.csv).
+:::
 
 Os pontos quase formam uma reta. A **regressão linear** (*linear regression*) encontra a reta que melhor os acompanha. "Melhor" precisa de uma definição, e a mais usada é esta: para cada ponto, meça a distância vertical até a reta, eleve ao quadrado e some tudo. A melhor reta é a que dá a menor soma. O nome do método é **mínimos quadrados** (*least squares*).
 
@@ -61,9 +73,15 @@ A diferença entre o valor real e o previsto se chama **resíduo** (*residual*).
 
 Chamei de "cafeeiro" o município que tem 10% ou mais do território com café colhido. São 63 dos 146. O limite de 10% é uma escolha minha, e outro limite daria outra lista.
 
-Agora esconda o dado de Varginha. Só pelo mapa, o que você diria?
+Agora esconda o dado de Varginha. Só pelo mapa da @figura-vizinhos-cafe, o que você diria?
 
-![Cada ponto é o centro de um município. As linhas laranja ligam Varginha aos três vizinhos mais próximos. Fontes: IBGE, PAM 2024 e malha municipal.](figuras/vizinhos-cafe.svg){width=85% fig-alt="Mapa de pontos do Sul de Minas. Os municípios cafeeiros, em azul, se concentram no norte e no centro da região. Os não cafeeiros, em cinza, ficam no sul e no leste. Varginha está em laranja, ligada a três vizinhos azuis."}
+::: {#figura-vizinhos-cafe}
+Mapa dos municípios cafeeiros, com os três vizinhos mais próximos de Varginha
+
+![](figuras/vizinhos-cafe.svg){width=85% fig-alt="Mapa de pontos do Sul de Minas. Os municípios cafeeiros, em azul, se concentram no norte e no centro da região. Os não cafeeiros, em cinza, ficam no sul e no leste. Varginha está em laranja, ligada a três vizinhos azuis."}
+
+Cada ponto é o centro de um município. As linhas laranja ligam Varginha aos três vizinhos. Fonte: elaboração do autor, com dados e malha municipal do IBGE (2024).
+:::
 
 Você olharia em volta. É exatamente o que faz o algoritmo dos **k vizinhos mais próximos** (*k-nearest neighbors*, ou k-NN):
 
@@ -75,7 +93,10 @@ Com *k* = 3, os vizinhos de Varginha são Três Pontas, Elói Mendes e Monsenhor
 
 ### Quantos vizinhos ouvir?
 
-Repeti o jogo com todos: escondi um município de cada vez e pedi a previsão. O acerto depende de *k*:
+Repeti o jogo com todos: escondi um município de cada vez e pedi a previsão. O acerto depende de *k*, como mostra a @tabela-acertos-por-k.
+
+::: {#tabela-acertos-por-k}
+Acertos do método dos vizinhos mais próximos, conforme o número de vizinhos
 
 | Vizinhos consultados (*k*) | Acertos em 146 | Porcentagem |
 |:-:|:-:|:-:|
@@ -87,6 +108,9 @@ Repeti o jogo com todos: escondi um município de cada vez e pedi a previsão. O
 | 145 (todos os outros) | 83 | 57% |
 
 : {tbl-colwidths="[40,30,30]"}
+
+Fonte: elaboração do autor, com dados do IBGE (2024).
+:::
 
 Com um vizinho só, um caso esquisito ao lado estraga a previsão. Com gente demais, a votação junta lugares distantes que não têm nada a ver. Com todos, o algoritmo responde sempre "não cafeeiro", que é a maioria. Esses 57% são a linha de base: qualquer método precisa superá-la.
 
@@ -107,7 +131,10 @@ Na terceira pergunta não há gabarito. Quero que o algoritmo proponha os grupos
 
 ### Um exemplo à mão
 
-Seis colegas levam 5, 8, 10, 35, 40 e 48 minutos para chegar ao campus. Quero dois grupos, e começo mal de propósito, com os centros em 5 e 8:
+Seis colegas levam 5, 8, 10, 35, 40 e 48 minutos para chegar ao campus. Quero dois grupos, e começo mal de propósito, com os centros em 5 e 8. A @tabela-rodadas-k-medias acompanha cada rodada.
+
+::: {#tabela-rodadas-k-medias}
+As rodadas do *k*-médias com os tempos de seis colegas
 
 | Rodada | Centros | Grupo 1 | Grupo 2 |
 |:-:|:-:|---|---|
@@ -117,13 +144,25 @@ Seis colegas levam 5, 8, 10, 35, 40 e 48 minutos para chegar ao campus. Quero do
 
 : {tbl-colwidths="[16,24,24,36]"}
 
+Os centros e os grupos estão em minutos. Fonte: elaboração do autor.
+:::
+
 Na rodada 3 ninguém mudou, e o algoritmo para. Mesmo com um começo ruim, ele encontrou quem mora perto e quem mora longe. Nem sempre dá certo: com mais dados, começos diferentes podem terminar em grupos diferentes. Por isso se roda várias vezes e se fica com o melhor resultado, como recomenda VanderPlas (2025, parte V).
 
 ### Os municípios em grupos
 
-Para cada município usei duas medidas, na mesma escala: a parte do território com café e o PIB por habitante. Pedi quatro grupos:
+Para cada município usei duas medidas, na mesma escala: a parte do território com café e o PIB por habitante. Pedi quatro grupos. Eles aparecem no @grafico-grupos-municipios, e a @tabela-quatro-grupos descreve cada um.
 
-![Os quatro grupos, um por cor. Fontes: IBGE, PAM 2024, Censo 2022 e PIB dos Municípios 2022.](figuras/grupos-municipios.svg){fig-alt="Gráfico de dispersão com a parte do território com café na horizontal e o PIB por habitante na vertical. Um grupo cinza fica no canto de baixo à esquerda. Um grupo azul se estende para a direita, com mais café. Um grupo verde fica acima, com PIB maior. Extrema aparece sozinha no topo, em laranja."}
+::: {#grafico-grupos-municipios}
+Os municípios do Sul de Minas em quatro grupos, um por cor
+
+![](figuras/grupos-municipios.svg){fig-alt="Gráfico de dispersão com a parte do território com café na horizontal e o PIB por habitante na vertical. Um grupo cinza fica no canto de baixo à esquerda. Um grupo azul se estende para a direita, com mais café. Um grupo verde fica acima, com PIB maior. Extrema aparece sozinha no topo, em laranja."}
+
+Fonte: elaboração do autor, com dados do IBGE (2022a, 2022b, 2024).
+:::
+
+::: {#tabela-quatro-grupos}
+Os quatro grupos de municípios
 
 | Cor | Municípios | Média de café no território | PIB médio por habitante | Alguns deles |
 |---|:-:|:-:|:-:|---|
@@ -134,13 +173,16 @@ Para cada município usei duas medidas, na mesma escala: a parte do território 
 
 : {tbl-colwidths="[13,15,21,21,30]"}
 
+Fonte: elaboração do autor, com dados do IBGE (2022a, 2022b, 2024).
+:::
+
 O algoritmo devolve números de grupo, e não nomes. Sou eu que olho e digo: "azul são os cafeeiros, verde são os de PIB mais alto". Extrema ficou sozinha, porque não se parece com ninguém.
 
 Desconfie um pouco desses grupos. VanderPlas (2025, parte V) faz o mesmo alerta: o número de grupos é escolhido antes, e o algoritmo não descobre sozinho qual é o certo. O k-médias **sempre** entrega a quantidade que você pediu, exista ela ou não. Se eu pedisse sete, viriam sete. E a escolha das medidas decide quase tudo: com população e área no lugar de café e PIB, os grupos seriam outros. Use o resultado como ponto de partida para pensar, e não como um retrato da realidade.
 
 ## E os programas que escrevem?
 
-Os assistentes de **IA generativa**, como o ChatGPT, o Gemini e o Claude, parecem não caber na tabela do começo da seção. Cabem, com um truque. Eles respondem muitas vezes seguidas a uma pergunta de classificação: **qual é a próxima palavra?**
+Os assistentes de **IA generativa**, como o ChatGPT, o Gemini e o Claude, parecem não caber no @quadro-tres-algoritmos. Cabem, com um truque. Eles respondem muitas vezes seguidas a uma pergunta de classificação: **qual é a próxima palavra?**
 
 Complete: "o café está...". Você pensou em "quente", "pronto" ou "caro", e não em "quinta-feira". Aprendeu isso ouvindo português. Um **modelo de linguagem** (*language model*) aprende lendo uma quantidade enorme de texto. E aqui está o truque: ninguém precisa preparar o gabarito. Basta esconder a palavra seguinte e conferir, porque a resposta já está no próprio texto. Por isso se fala em aprendizado **autossupervisionado** (*self-supervised*).
 
@@ -174,7 +216,7 @@ E resista à tentação de começar pelo algoritmo. Quem acabou de ganhar um mar
 
 O código desta parte está pronto no [notebook do capítulo 3](https://colab.research.google.com/github/pagliares/introducao-a-ciencia-de-dados/blob/main/livro/notebooks/capitulo-3.ipynb), que abre no Google Colab. Execute cada célula com **Shift+Enter**, na ordem.
 
-A biblioteca `statistics`, que já vem com o Python, calcula a reta. Aqui estão só seis municípios (Alfenas, Carmo da Cachoeira, Elói Mendes, Machado, Três Pontas e Varginha):
+A biblioteca `statistics`, que já vem com Python, calcula a reta. Aqui estão só seis municípios (Alfenas, Carmo da Cachoeira, Elói Mendes, Machado, Três Pontas e Varginha):
 
 ```python
 from statistics import linear_regression
@@ -221,7 +263,7 @@ o leite está quente .
 
 Acrescente ao texto mais duas frases com "está frio ." e execute de novo. O leite esfria, e o café também.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Regressão, classificação ou agrupamento?
     a. Prever o preço de um apartamento.

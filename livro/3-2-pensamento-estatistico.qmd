@@ -34,9 +34,15 @@ Repare que o tamanho da panela quase não importa. Uma colher bem tirada serve p
 
 O Ministério da Saúde registra os óbitos do país (Brasil, 2020). Em 2020, morreram 19.926 moradores dos 146 municípios do Sul de Minas. É um assunto triste e muito importante para a saúde pública, a previdência e os seguros. A idade média ao morrer foi de 68,7 anos.
 
-Como temos todos os registros, sei a resposta certa. Agora finjo que não sei e que só posso consultar alguns, sorteados. Repeti o sorteio mil vezes para cada tamanho de amostra:
+Como temos todos os registros, sei a resposta certa. Agora finjo que não sei e que só posso consultar alguns, sorteados. Repeti o sorteio mil vezes para cada tamanho de amostra. O resultado está no @grafico-medias-de-amostras.
 
-![Médias de mil amostras sorteadas entre os 19.926 óbitos de 2020 no Sul de Minas. Fonte: Ministério da Saúde, SIM. [Baixar os dados](dados/obitos-por-idade-2020.csv).](figuras/medias-de-amostras.svg){fig-alt="Três histogramas empilhados. Com amostras de 25 registros, as médias se espalham de cerca de 60 a 77 anos. Com 100, de 64 a 73. Com 400, ficam entre 66 e 71. Os três têm o centro em 68,7."}
+::: {#grafico-medias-de-amostras}
+Médias de idade ao morrer em mil amostras sorteadas, por tamanho de amostra
+
+![](figuras/medias-de-amostras.svg){fig-alt="Três histogramas empilhados. Com amostras de 25 registros, as médias se espalham de cerca de 60 a 77 anos. Com 100, de 64 a 73. Com 400, ficam entre 66 e 71. Os três têm o centro em 68,7."}
+
+Amostras tiradas dos 19.926 óbitos de 2020 no Sul de Minas. Fonte: elaboração do autor, com dados de Brasil (2020). [Baixar os dados](dados/obitos-por-idade-2020.csv).
+:::
 
 Três coisas para notar:
 
@@ -48,7 +54,10 @@ A faixa que cobre a maior parte dos sorteios é a ideia por trás da **margem de
 
 ## Quando a colher é ruim
 
-Tudo isso vale para amostras **sorteadas**. A margem de erro mede o azar do sorteio e não diz nada sobre outros defeitos. Um **viés** (*bias*) é um erro que empurra o resultado sempre para o mesmo lado, e ele não diminui quando a amostra cresce. Meng (2018) mostra, com contas, que uma amostra enorme e torta vale muito menos do que parece. A seção [2.1](2-1-big-data-e-datificacao.qmd) mostrou o viés de seleção, com o aplicativo de corridas. Aqui estão outros três:
+Tudo isso vale para amostras **sorteadas**. A margem de erro mede o azar do sorteio e não diz nada sobre outros defeitos. Um **viés** (*bias*) é um erro que empurra o resultado sempre para o mesmo lado, e ele não diminui quando a amostra cresce. Meng (2018) mostra, com contas, que uma amostra enorme e torta vale muito menos do que parece. A seção [2.1](2-1-big-data-e-datificacao.qmd) mostrou o viés de seleção, com o aplicativo de corridas. O @quadro-tres-vieses traz outros três.
+
+::: {#quadro-tres-vieses}
+Três vieses comuns
 
 | Viés | Como acontece | Exemplo |
 |---|---|---|
@@ -57,6 +66,9 @@ Tudo isso vale para amostras **sorteadas**. A margem de erro mede o azar do sort
 | **De medida** | O instrumento ou a pergunta distorce | "Você costuma beber antes de dirigir?" recebe menos "sim" do que deveria |
 
 : {tbl-colwidths="[24,36,40]"}
+
+Fonte: elaboração do autor.
+:::
 
 O viés de sobrevivência merece atenção, porque vive em conselhos de carreira. "Larguei a faculdade e fiquei rico" é a história de quem ficou rico. Os que largaram a faculdade e não ficaram raramente são convidados para dar palestra.
 
@@ -118,7 +130,7 @@ for vez in range(5):
 
 O resultado é 27.3, 24.8, 27.5, 18.8 e 24.5. Quatro amostras chegam perto de 25,4%. A quarta erra por quase 7 pontos, sem que ninguém tenha feito nada de errado. Foi azar, e quem tivesse só aquela amostra não saberia. Por isso, uma estimativa honesta vem com a margem de erro.
 
-## Pratique
+## Exercícios {#exercicios}
 
 1. Em cada caso, diga qual é a população e qual é a amostra:
     a. Um laboratório testa 50 lâmpadas de um lote de 10 mil.
